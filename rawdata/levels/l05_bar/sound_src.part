@@ -1,0 +1,138 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 6
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 40.000000
+        max_dist                         = 60.000000
+        min_dist                         = 2.000000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = 162.638397, -13.046759, 99.297760
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = anomaly\steam
+        snd_position                     = 162.638397, -13.046759, 99.297760
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_1]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 40.000000
+        min_dist                         = 5.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = 131.925934, -2.589890, 15.686028
+        random_pause                     = 2000.000000, 30000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\bar\kitchen_3
+        snd_position                     = 131.925934, -2.589890, 15.686028
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_2]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 40.000000
+        min_dist                         = 7.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = 131.725967, -3.403142, 16.039890
+        random_pause                     = 2000.000000, 30000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\bar\kitchen_4
+        snd_position                     = 131.725967, -3.403142, 16.039890
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_3]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 40.000000
+        min_dist                         = 7.000000
+        name                             = sound_src_0002
+        play_time                        = 0.000000, 0.000000
+        position                         = 131.775970, -2.957276, 16.752180
+        random_pause                     = 2000.000000, 30000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\bar\kitchen_5
+        snd_position                     = 131.775970, -2.957276, 16.752180
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_4]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 40.000000
+        min_dist                         = 7.000000
+        name                             = sound_src_0003
+        play_time                        = 0.000000, 0.000000
+        position                         = 133.988922, -3.273996, 17.248924
+        random_pause                     = 2000.000000, 30000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\bar\kitchen_1
+        snd_position                     = 133.988922, -3.273996, 17.248924
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_5]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 40.000000
+        min_dist                         = 7.000000
+        name                             = sound_src_0004
+        play_time                        = 0.000000, 0.000000
+        position                         = 134.288712, -3.523994, 16.735027
+        random_pause                     = 2000.000000, 30000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\bar\kitchen_2
+        snd_position                     = 134.288712, -3.523994, 16.735027
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 

@@ -1,0 +1,34 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 1
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src
+         position                           = -150.255539, 32.992645, -293.595703
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\silence
+         snd_position                       = -150.255539, 32.992645, -293.595703
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+

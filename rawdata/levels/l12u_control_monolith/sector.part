@@ -1,0 +1,459 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 26
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0044
+        items_count                      = 1
+        name                             = sector
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_1]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0036
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0043
+        items_count                      = 2
+        name                             = sector_0000
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_10]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_mesh_name_0002              = modelShape
+        item_mesh_name_0003              = modelShape
+        item_mesh_name_0004              = modelShape
+        item_mesh_name_0005              = modelShape
+        item_mesh_name_0006              = modelShape
+        item_mesh_name_0007              = modelShape
+        item_mesh_name_0008              = modelShape
+        item_mesh_name_0009              = modelShape
+        item_mesh_name_0010              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0011
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0017
+        item_object_name_0002            = levels\l12u_control_monolith\l12u_control_monolith_part0018
+        item_object_name_0003            = levels\l12u_control_monolith\l12u_control_monolith_part0024
+        item_object_name_0004            = levels\l12u_control_monolith\l12u_control_monolith_part0025
+        item_object_name_0005            = levels\l12u_control_monolith\l12u_control_monolith_part0032
+        item_object_name_0006            = levels\l12u_control_monolith\l12u_control_monolith_part0033
+        item_object_name_0007            = levels\l12u_control_monolith\l12u_control_monolith_part0041
+        item_object_name_0008            = levels\l12u_control_monolith\l12u_control_monolith_part0042
+        item_object_name_0009            = levels\l12u_control_monolith\l12u_control_monolith_part0046
+        item_object_name_0010            = levels\l12u_control_monolith\l12u_control_monolith_part0047
+        items_count                      = 11
+        name                             = sector_0009
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_11]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0048
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0049
+        items_count                      = 2
+        name                             = sector_0010
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_12]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0001
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0006
+        items_count                      = 2
+        name                             = sector_0011
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_13]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0014
+        items_count                      = 1
+        name                             = sector_0012
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_14]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0026
+        items_count                      = 1
+        name                             = sector_0013
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_15]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0052
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0053
+        items_count                      = 2
+        name                             = sector_0014
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_16]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0040
+        items_count                      = 1
+        name                             = sector_0015
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_17]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_mesh_name_0002              = modelShape
+        item_mesh_name_0003              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0008
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0009
+        item_object_name_0002            = levels\l12u_control_monolith\l12u_control_monolith_part0010
+        item_object_name_0003            = levels\l12u_control_monolith\l12u_control_monolith_part0021
+        items_count                      = 4
+        name                             = sector_0016
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_18]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0031
+        items_count                      = 1
+        name                             = sector_0017
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_19]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0039
+        items_count                      = 1
+        name                             = sector_0018
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_2]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0013
+        items_count                      = 1
+        name                             = sector_0001
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_20]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0020
+        items_count                      = 1
+        name                             = sector_0019
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_21]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0019
+        items_count                      = 1
+        name                             = sector_0020
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_22]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0022
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0023
+        items_count                      = 2
+        name                             = sector_0021
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_23]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0027
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0030
+        items_count                      = 2
+        name                             = sector_0022
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_24]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0038
+        items_count                      = 1
+        name                             = sector_0023
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_25]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0000
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0037
+        items_count                      = 2
+        name                             = Sector_DEFAULT
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_3]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0004
+        items_count                      = 1
+        name                             = sector_0002
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_4]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0045
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0051
+        items_count                      = 2
+        name                             = sector_0003
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_5]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0050
+        items_count                      = 1
+        name                             = sector_0004
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_6]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0007
+        items_count                      = 1
+        name                             = sector_0005
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_7]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0002
+        items_count                      = 1
+        name                             = sector_0006
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 
+[object_8]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0003
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0005
+        items_count                      = 2
+        name                             = sector_0007
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 
+[object_9]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 2
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_mesh_name_0001              = modelShape
+        item_mesh_name_0002              = modelShape
+        item_mesh_name_0003              = modelShape
+        item_mesh_name_0004              = modelShape
+        item_mesh_name_0005              = modelShape
+        item_mesh_name_0006              = modelShape
+        item_object_name_0000            = levels\l12u_control_monolith\l12u_control_monolith_part0012
+        item_object_name_0001            = levels\l12u_control_monolith\l12u_control_monolith_part0015
+        item_object_name_0002            = levels\l12u_control_monolith\l12u_control_monolith_part0016
+        item_object_name_0003            = levels\l12u_control_monolith\l12u_control_monolith_part0028
+        item_object_name_0004            = levels\l12u_control_monolith\l12u_control_monolith_part0029
+        item_object_name_0005            = levels\l12u_control_monolith\l12u_control_monolith_part0034
+        item_object_name_0006            = levels\l12u_control_monolith\l12u_control_monolith_part0035
+        items_count                      = 7
+        name                             = sector_0008
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 0, 0, 255
+        version                          = 18
+ 

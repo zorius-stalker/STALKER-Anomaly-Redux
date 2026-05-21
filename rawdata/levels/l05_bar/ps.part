@@ -1,0 +1,34 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 2
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 223.789749, -4.894142, 122.974953
+        ref_name                         = explosions\campfire_boar_grill
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = 162.388885, -13.012609, 99.189880
+        ref_name                         = industrial_particles\exhaust_isparenie_blue_down
+        rotation                         = -1.117074, 1.557996, 0.041001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

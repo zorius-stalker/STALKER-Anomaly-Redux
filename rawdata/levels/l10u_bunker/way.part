@@ -1,0 +1,1754 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+
+[main]
+        objects_count                    = 89
+        version                          = 0
+
+[modif]
+        name                             = 
+        time                             = 0
+
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00|count=1
+        wp_0_pos                         = 1.235022, -9.287621, -31.626910
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.002768, -8.866863, 0.428188
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_home_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -22.205150, -8.988907, 17.489880
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_home_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.576427, -23.694900, -3.080790
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_home_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00|count=1
+        wp_0_pos                         = -30.451140, -23.516600, 3.940161
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 0.834982, -9.287643, -27.924120
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -0.402782, -9.012310, -22.253570
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 8.604985, -8.989260, 8.623226
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 16.582550, -8.989340, 8.505424
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 4.868606, -8.989264, 8.595801
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 1.655882, -8.989384, 10.808630
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 19.456910, -9.038531, 16.862310
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 19.516530, -8.989309, 19.980870
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.138525, -8.989384, -5.444844
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.052605, -8.989678, 1.893739
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 8.835289, -8.989384, -7.292592
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_st_bloodsucker_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 13.888040, -9.061392, -7.105422
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -49.312010, -23.491740, 49.560880
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 4.408287, -23.694900, -6.624206
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_home_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.821516, -21.905450, 53.788070
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_20]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_home_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -49.385220, -23.589040, -5.882463
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_21]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_home_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -23.048650, -23.518710, -15.089060
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_22]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -41.290680, -21.747950, 56.760910
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_23]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -34.506940, -17.407790, 53.851890
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_24]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -22.293830, -21.837070, 41.770130
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_25]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -15.383030, -21.847920, 42.754280
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_26]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -20.519780, -21.836600, 54.562310
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_27]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -15.273770, -21.905700, 54.306120
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_28]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -39.967560, -21.836440, 56.631950
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_29]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -38.878310, -19.284890, 49.184310
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_30]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -35.745310, -21.831640, 57.306720
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_31]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -32.964740, -21.018700, 57.371690
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_32]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -39.692630, -21.836320, 56.737610
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_33]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun2_tushkano_lair_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -31.563350, -17.462130, 44.121640
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_34]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 11.000000, 1.000000
+        link_wp_2_0                      = 12.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_10_0                     = 0.000000, 1.000000
+        link_wp_11_0                     = 0.000000, 1.000000
+        link_wp_12_0                     = 3.000000, 1.000000
+        name                             = bun_2c_01_f_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 16.478110, -33.901290, 25.558980
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 16.284200, -33.752690, 23.331680
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 15.406030, -33.813680, 22.117400
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 12.506650, -33.848690, 21.706360
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = wp04
+        wp_4_pos                         = 10.622910, -33.989530, 23.100400
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = wp05
+        wp_5_pos                         = 9.983606, -33.851460, 24.905590
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = wp06
+        wp_6_pos                         = 10.472960, -33.975730, 26.726980
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = wp07
+        wp_7_pos                         = 11.601360, -33.811690, 28.078580
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = wp08
+        wp_8_pos                         = 13.617440, -33.796540, 28.475890
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = wp09
+        wp_9_pos                         = 14.822920, -33.780810, 28.075210
+        wp_9_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = wp10
+        wp_10_pos                        = 16.079830, -33.739000, 27.013150
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = wp11
+        wp_11_pos                        = 16.547560, -33.691550, 24.231890
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = wp12
+        wp_12_pos                        = 13.813580, -33.720090, 21.732640
+        wp_12_selected                   = off
+        wp_count                         = 13
+
+[object_35]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper10_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -29.533210, -23.517950, -1.752842
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_36]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper10_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -21.734380, -23.518690, -9.960831
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_37]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper11_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 11.187550, -23.582730, -7.284710
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_38]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper11_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 11.454350, -23.536040, -2.789960
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_39]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper12_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 13.328240, -12.680490, -2.040157
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_40]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper12_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 13.537120, -9.081130, -7.518474
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_41]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper13_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.206451, -9.001412, -10.170640
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_42]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper13_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -10.173430, -8.970221, -13.420890
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_43]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper14_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 2.667538, -9.287642, -29.395770
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_44]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper14_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -3.025228, -9.287710, -46.670810
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_45]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper15_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -1.063727, -8.989384, 7.891168
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_46]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper15_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -13.366030, -8.861145, 6.086668
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_47]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper16_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 9.941082, -8.173012, 16.054550
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_48]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper16_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 1.867734, -9.974370, 23.345070
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_49]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper17_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 6.424651, -9.974236, 16.216100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_50]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper17_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 8.406115, -8.196743, 26.784770
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_51]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper18_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 4.455703, -9.974232, 16.972710
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_52]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper18_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -8.450844, -8.207711, 23.726660
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_53]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper19_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -23.656370, -6.573048, 26.351560
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_54]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper19_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -18.223570, -8.762191, 19.555520
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_55]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper1_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 6.876824, -21.905230, 52.748270
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_56]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper1_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 12.173400, -21.905120, 51.889710
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_57]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper20_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -34.329100, -9.417362, 18.926400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_58]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper20_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -37.767660, -9.414295, 12.502320
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_59]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper21_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -31.135510, -9.550539, 1.080074
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_60]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper21_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -23.835540, -9.550559, -2.881882
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_61]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper22_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.598321, -7.501344, -63.007430
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_62]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper22_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 1.013865, -7.480213, -73.600780
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_63]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper2_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 1.094341, -21.905700, 55.258580
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_64]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper2_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 1.374097, -21.633890, 49.840620
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_65]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper3_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -19.809300, -21.836600, 55.660210
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_66]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper3_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -25.463200, -17.450340, 53.816060
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_67]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper4_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.665850, -21.837010, 42.917730
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_68]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper4_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -35.703900, -21.837200, 50.219890
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_69]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper5_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -29.242400, -21.836710, 40.710380
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_70]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper5_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -38.962470, -19.249860, 46.194110
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_71]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper6_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -56.570820, -21.892770, 35.649340
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_72]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper6_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -65.639610, -21.767470, 36.686860
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_73]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper7_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -63.161150, -21.892330, 27.721940
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_74]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper7_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -55.364850, -21.892770, 28.209630
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_75]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper8_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -49.259900, -23.589360, -7.372906
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_76]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper8_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -55.011520, -23.589280, -7.699502
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_77]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper9_l
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -40.062820, -23.519880, -12.693840
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_78]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_camper9_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -38.072500, -23.519220, -19.900990
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_79]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_krovosos_nest_h1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.460490, -21.836770, 41.573190
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_80]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_krovosos_nest_h2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -37.308720, -23.519660, -17.459900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_81]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bun_krovosos_nest_h3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.285067, -9.974113, 24.236570
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_82]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_14_0                     = 15.000000, 1.000000
+        link_wp_15_0                     = 16.000000, 1.000000
+        link_wp_16_0                     = 17.000000, 1.000000
+        link_wp_17_0                     = 18.000000, 1.000000
+        link_wp_17_1                     = 19.000000, 1.000000
+        link_wp_18_0                     = 19.000000, 1.000000
+        link_wp_19_0                     = 17.000000, 1.000000
+        name                             = bun_patrol1_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -49.303500, -23.593040, -2.967260
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -48.144750, -23.520940, 1.379328
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -48.161210, -23.509900, 6.936470
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -48.147970, -23.510170, 13.183130
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -59.309960, -21.889530, 12.868140
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -65.370030, -21.891860, 17.299180
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = -64.441870, -21.892370, 28.700160
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = -61.283170, -21.893530, 35.533250
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name08
+        wp_8_pos                         = -57.388920, -21.892580, 36.505740
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = name09
+        wp_9_pos                         = -57.592610, -21.889900, 43.556770
+        wp_9_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = name10
+        wp_10_pos                        = -58.648000, -23.495740, 51.030330
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = name11
+        wp_11_pos                        = -53.226170, -23.498720, 56.202750
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = name12
+        wp_12_pos                        = -44.955990, -23.506700, 56.632190
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = name13
+        wp_13_pos                        = -37.380250, -21.831150, 56.682190
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = name14
+        wp_14_pos                        = -36.557560, -21.837250, 43.915940
+        wp_14_selected                   = off
+        wp_15_flags                      = 0
+        wp_15_name                       = name15
+        wp_15_pos                        = -27.110260, -21.836950, 42.172330
+        wp_15_selected                   = off
+        wp_16_flags                      = 0
+        wp_16_name                       = name16
+        wp_16_pos                        = -24.399340, -21.837190, 52.346790
+        wp_16_selected                   = off
+        wp_17_flags                      = 0
+        wp_17_name                       = name17
+        wp_17_pos                        = -14.648140, -21.905700, 55.180560
+        wp_17_selected                   = off
+        wp_18_flags                      = 0
+        wp_18_name                       = name18
+        wp_18_pos                        = 0.267527, -21.905700, 55.445740
+        wp_18_selected                   = off
+        wp_19_flags                      = 0
+        wp_19_name                       = name19
+        wp_19_pos                        = 7.806826, -21.905480, 53.670700
+        wp_19_selected                   = off
+        wp_count                         = 20
+
+[object_83]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_14_0                     = 15.000000, 1.000000
+        link_wp_15_0                     = 16.000000, 1.000000
+        link_wp_16_0                     = 17.000000, 1.000000
+        link_wp_17_0                     = 18.000000, 1.000000
+        link_wp_18_0                     = 17.000000, 1.000000
+        name                             = bun_patrol2_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 6.596540, -23.695040, -4.663091
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -1.452954, -23.723000, 1.794495
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -12.528540, -23.516600, 2.786164
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -27.662480, -23.468560, 2.220918
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -35.005110, -23.519760, -5.291288
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -41.796150, -23.522420, -11.807830
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = -48.516040, -23.589920, -12.221080
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = -49.258040, -23.593690, -2.230222
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name08
+        wp_8_pos                         = -47.924130, -23.509900, 5.741778
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = name09
+        wp_9_pos                         = -48.149800, -23.509900, 11.847340
+        wp_9_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = name10
+        wp_10_pos                        = -59.673640, -21.889320, 13.308560
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = name11
+        wp_11_pos                        = -65.537010, -21.889000, 14.159820
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = name12
+        wp_12_pos                        = -65.863270, -21.862010, 22.744750
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = name13
+        wp_13_pos                        = -64.485150, -21.892600, 28.988620
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = name14
+        wp_14_pos                        = -60.265930, -21.892340, 35.873220
+        wp_14_selected                   = off
+        wp_15_flags                      = 0
+        wp_15_name                       = name15
+        wp_15_pos                        = -57.526760, -21.889900, 42.992070
+        wp_15_selected                   = off
+        wp_16_flags                      = 0
+        wp_16_name                       = name16
+        wp_16_pos                        = -59.175690, -23.499050, 50.289210
+        wp_16_selected                   = off
+        wp_17_flags                      = 0
+        wp_17_name                       = name17
+        wp_17_pos                        = -58.117760, -23.494400, 56.617410
+        wp_17_selected                   = off
+        wp_18_flags                      = 0
+        wp_18_name                       = name18
+        wp_18_pos                        = -46.230230, -23.412670, 56.555330
+        wp_18_selected                   = off
+        wp_count                         = 19
+
+[object_84]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_6_1                      = 10.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_10_0                     = 6.000000, 1.000000
+        name                             = bun_patrol3_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -2.534164, -9.973981, 33.812870
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -0.589804, -9.973818, 29.012630
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 1.453460, -9.974582, 22.562990
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 5.097516, -9.974235, 16.332140
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 16.081270, -8.989287, 16.052270
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 18.380530, -8.989340, 8.391203
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 8.336344, -8.989170, 7.592261
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = 0.677210, -8.989384, 7.571556
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name08
+        wp_8_pos                         = -5.484366, -8.989384, -1.217098
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = name09
+        wp_9_pos                         = -3.286147, -8.989384, -6.486886
+        wp_9_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = name10
+        wp_10_pos                        = 5.046198, -8.989384, -6.313210
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_85]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_14_0                     = 15.000000, 1.000000
+        link_wp_15_0                     = 16.000000, 1.000000
+        link_wp_16_0                     = 17.000000, 1.000000
+        link_wp_17_0                     = 18.000000, 1.000000
+        link_wp_17_1                     = 19.000000, 1.000000
+        link_wp_18_0                     = 19.000000, 1.000000
+        link_wp_19_0                     = 17.000000, 1.000000
+        name                             = bun_patrol4_w
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -2.786895, -7.450888, -68.278110
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 0.121670, -7.483726, -64.347520
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 1.485853, -7.450837, -56.896140
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -9.411699, -7.815466, -56.710760
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -19.332290, -9.548511, -57.140010
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -19.748900, -9.548527, -47.457080
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = -19.826830, -9.548529, -39.339300
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = -19.614270, -9.548529, -29.784850
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name08
+        wp_8_pos                         = -19.817270, -9.450142, -22.988560
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = name09
+        wp_9_pos                         = -19.744380, -9.548531, -15.281510
+        wp_9_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = name10
+        wp_10_pos                        = -19.808800, -9.548532, -8.385052
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = name11
+        wp_11_pos                        = -20.650300, -9.550537, -2.736936
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = name12
+        wp_12_pos                        = -27.185200, -9.549816, 2.155904
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = name13
+        wp_13_pos                        = -30.827500, -9.550484, 1.042103
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = name14
+        wp_14_pos                        = -38.067660, -9.417645, 1.102319
+        wp_14_selected                   = off
+        wp_15_flags                      = 0
+        wp_15_name                       = name15
+        wp_15_pos                        = -38.712260, -9.416197, 10.209980
+        wp_15_selected                   = off
+        wp_16_flags                      = 0
+        wp_16_name                       = name16
+        wp_16_pos                        = -34.917150, -9.417241, 14.054150
+        wp_16_selected                   = off
+        wp_17_flags                      = 0
+        wp_17_name                       = name17
+        wp_17_pos                        = -33.590820, -9.279474, 20.016210
+        wp_17_selected                   = off
+        wp_18_flags                      = 0
+        wp_18_name                       = name18
+        wp_18_pos                        = -25.097610, -8.989653, 20.198570
+        wp_18_selected                   = off
+        wp_19_flags                      = 0
+        wp_19_name                       = name19
+        wp_19_pos                        = -20.329540, -8.987899, 23.876300
+        wp_19_selected                   = off
+        wp_count                         = 20
+
+[object_86]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = lim_smart_terrain_3_csky_retreat_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 2
+        wp_0_name                        = name00
+        wp_0_pos                         = -19.805540, -5.058923, -128.213500
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = -24.953260, -5.000038, -124.393600
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_87]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_wanderer_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 13.217780, 9.408164, 188.534900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_88]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_rad
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.359592, -7.450120, -81.465140
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 0.377199, -7.450744, -75.812040
+        wp_1_selected                    = off
+        wp_count                         = 2

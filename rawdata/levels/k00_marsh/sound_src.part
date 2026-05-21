@@ -1,0 +1,810 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 38
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 65.000000
+        min_dist                         = 1.000000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = 292.203583, 31.154520, -159.924866
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\house_wind1
+        snd_position                     = 292.203583, 31.154520, -159.924866
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_1]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.900000
+        max_ai_dist                      = 200.000000
+        max_dist                         = 200.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = 273.509155, 32.088963, -162.752457
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\whistling_wind1
+        snd_position                     = 273.509155, 32.088963, -162.752457
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_10]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 35.000000
+        max_dist                         = 75.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0009
+        play_time                        = 0.000000, 0.000000
+        position                         = -0.844853, -0.000001, 35.494366
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_bubbles
+        snd_position                     = -0.844853, -0.000001, 35.494366
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_11]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0010
+        play_time                        = 0.000000, 0.000000
+        position                         = 244.008316, 2.893710, -48.246979
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_1
+        snd_position                     = 244.008316, 2.893710, -48.246979
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_12]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0011
+        play_time                        = 0.000000, 0.000000
+        position                         = -318.731293, -0.000008, 186.516144
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_2
+        snd_position                     = -318.731293, -0.000008, 186.516144
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_13]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0012
+        play_time                        = 0.000000, 0.000000
+        position                         = -265.477722, 0.558187, 7.480083
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_3
+        snd_position                     = -265.477722, 0.558187, 7.480083
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_14]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0013
+        play_time                        = 0.000000, 0.000000
+        position                         = 247.084351, 1.492696, 397.500183
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_1
+        snd_position                     = 247.084351, 1.492696, 397.500183
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_15]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0014
+        play_time                        = 0.000000, 0.000000
+        position                         = -16.285425, 1.120656, -46.049049
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_2
+        snd_position                     = -16.285425, 1.120656, -46.049049
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_16]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0015
+        play_time                        = 0.000000, 0.000000
+        position                         = 131.863190, -0.440942, -314.807739
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_3
+        snd_position                     = 131.863190, -0.440942, -314.807739
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_17]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0016
+        play_time                        = 0.000000, 0.000000
+        position                         = -245.462067, 0.000012, -267.715210
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_1
+        snd_position                     = -245.462067, 0.000012, -267.715210
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_18]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0017
+        play_time                        = 0.000000, 0.000000
+        position                         = -407.484436, -0.000183, -124.805618
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_2
+        snd_position                     = -407.484436, -0.000183, -124.805618
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_19]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0018
+        play_time                        = 0.000000, 0.000000
+        position                         = 137.318237, 19.525330, 619.554443
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_3
+        snd_position                     = 137.318237, 19.525330, 619.554443
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_2]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.100000
+        max_ai_dist                      = 35.000000
+        max_dist                         = 75.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = -13.655441, -0.000001, 14.102151
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_bubbles
+        snd_position                     = -13.655441, -0.000001, 14.102151
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_20]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0019
+        play_time                        = 0.000000, 0.000000
+        position                         = -324.266174, 1.654053, 436.231689
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_1
+        snd_position                     = -324.266174, 1.654053, 436.231689
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_21]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0020
+        play_time                        = 0.000000, 0.000000
+        position                         = 432.583252, 0.286377, 163.249084
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_2
+        snd_position                     = 432.583252, 0.286377, 163.249084
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_22]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0021
+        play_time                        = 0.000000, 0.000000
+        position                         = 549.802673, 0.000000, 414.365967
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_3
+        snd_position                     = 549.802673, 0.000000, 414.365967
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_23]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.990000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 15.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0022
+        play_time                        = 0.000000, 0.000000
+        position                         = -172.452576, 3.296094, -271.611725
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_2
+        snd_position                     = -172.452576, 3.296094, -271.611725
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_24]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.010000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 15.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0023
+        play_time                        = 0.000000, 0.000000
+        position                         = -172.312531, 3.059777, -273.744293
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_3
+        snd_position                     = -172.312531, 3.059777, -273.744293
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 0.500000
+ 
+[object_25]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 20.000000
+        min_dist                         = 0.900000
+        name                             = sound_src_0024
+        play_time                        = 0.000000, 0.000000
+        position                         = -165.977371, 3.448432, -271.560425
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_1
+        snd_position                     = -165.977371, 3.448432, -271.560425
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_26]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.010000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 20.000000
+        min_dist                         = 0.900000
+        name                             = sound_src_0025
+        play_time                        = 0.000000, 0.000000
+        position                         = -155.030624, 3.448432, -278.867615
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_1
+        snd_position                     = -155.030624, 3.448432, -278.867615
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_27]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.800000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 15.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0026
+        play_time                        = 0.000000, 0.000000
+        position                         = -160.886307, 3.596076, -273.186646
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_2
+        snd_position                     = -160.886307, 3.596076, -273.186646
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 0.500000
+ 
+[object_28]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.800000
+        name                             = sound_src_0027
+        play_time                        = 0.000000, 0.000000
+        position                         = -160.908813, 2.938106, -273.764282
+        random_pause                     = 5000000.000000, 15000001.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_beep_2
+        snd_position                     = -160.908813, 2.938106, -273.764282
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_29]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.800000
+        name                             = sound_src_0028
+        play_time                        = 0.000000, 0.000000
+        position                         = -164.113403, 2.777173, -271.193726
+        random_pause                     = 5000000.000000, 20000000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_beep_1
+        snd_position                     = -164.113403, 2.777173, -271.193726
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_3]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.900000
+        max_ai_dist                      = 35.000000
+        max_dist                         = 75.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0002
+        play_time                        = 0.000000, 0.000000
+        position                         = -17.592896, -0.000000, 5.374604
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_bubbles
+        snd_position                     = -17.592896, -0.000000, 5.374604
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_30]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0029
+        play_time                        = 0.000000, 0.000000
+        position                         = -166.168686, 3.178472, -271.535217
+        random_pause                     = 10000000.000000, 20000000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_click_3a
+        snd_position                     = -166.168686, 3.178472, -271.535217
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_31]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0030
+        play_time                        = 0.000000, 0.000000
+        position                         = -165.480896, 3.212767, -271.545624
+        random_pause                     = 15000001.000000, 20000000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_click_3
+        snd_position                     = -165.480896, 3.212767, -271.545624
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_32]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0031
+        play_time                        = 0.000000, 0.000000
+        position                         = -155.030380, 3.114802, -278.893707
+        random_pause                     = 10000000.000000, 20000000.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_click_3a
+        snd_position                     = -155.030380, 3.114802, -278.893707
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_33]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 5.000000
+        min_dist                         = 0.350000
+        name                             = sound_src_0032
+        play_time                        = 0.000000, 0.000000
+        position                         = -180.029419, 2.128141, -321.663879
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\indoors\small_fan
+        snd_position                     = -180.029419, 2.128141, -321.663879
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_34]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0033
+        play_time                        = 0.000000, 0.000000
+        position                         = -178.495209, 5.838619, -277.182068
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\pc_1
+        snd_position                     = -178.495209, 5.838619, -277.182068
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_35]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 15.000000
+        min_dist                         = 0.700000
+        name                             = sound_src_0034
+        play_time                        = 0.000000, 0.000000
+        position                         = -177.388901, 5.209186, -276.263672
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\device_hum_2
+        snd_position                     = -177.388901, 5.209186, -276.263672
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 0.500000
+ 
+[object_36]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 5.000000
+        max_dist                         = 5.250000
+        min_dist                         = 0.300000
+        name                             = sound_src_0035
+        play_time                        = 0.000000, 0.000000
+        position                         = -137.320450, 4.946942, -305.190094
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\sparks1
+        snd_position                     = -137.320450, 4.946942, -305.190094
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_37]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 24.000000
+        max_dist                         = 24.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0036
+        play_time                        = 0.000000, 0.000000
+        position                         = -175.216660, 2.308789, -306.179657
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\transformer_hum1
+        snd_position                     = -175.216660, 2.308789, -306.179657
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_4]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 100.000000
+        min_dist                         = 5.000000
+        name                             = sound_src_0003
+        play_time                        = 0.000000, 0.000000
+        position                         = 0.963555, 5.485294, 16.109091
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_generator
+        snd_position                     = 0.963555, 5.485294, 16.109091
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_5]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 100.000000
+        min_dist                         = 4.000000
+        name                             = sound_src_0004
+        play_time                        = 0.000000, 0.000000
+        position                         = -1.317570, 5.880736, 14.491964
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\special\marsh_pump
+        snd_position                     = -1.317570, 5.880736, 14.491964
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_6]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.900000
+        max_ai_dist                      = 200.000000
+        max_dist                         = 200.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0005
+        play_time                        = 0.000000, 0.000000
+        position                         = -26.414223, 52.629070, 269.053162
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\whistling_wind1
+        snd_position                     = -26.414223, 52.629070, 269.053162
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_7]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0006
+        play_time                        = 0.000000, 0.000000
+        position                         = -110.383148, 0.436838, 196.176544
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_1
+        snd_position                     = -110.383148, 0.436838, 196.176544
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_8]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0007
+        play_time                        = 0.000000, 0.000000
+        position                         = 0.796088, -0.448131, 405.971405
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_2
+        snd_position                     = 0.796088, -0.448131, 405.971405
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_9]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 250.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0008
+        play_time                        = 0.000000, 0.000000
+        position                         = 147.890030, 2.826170, 161.189407
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_3
+        snd_position                     = 147.890030, 2.826170, 161.189407
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 

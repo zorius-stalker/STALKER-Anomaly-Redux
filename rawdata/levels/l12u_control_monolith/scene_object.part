@@ -1,0 +1,625 @@
+[appendrandom]
+        AppendRandomMaxRotation          = 0.000000, 0.000000, 0.000000
+        AppendRandomMaxScale             = 1.000000, 1.000000, 1.000000
+        AppendRandomMinRotation          = 0.000000, 0.000000, 0.000000
+        AppendRandomMinScale             = 1.000000, 1.000000, 1.000000
+        AppendRandomObjects_size         = 0
+ 
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 55
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0000
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0000
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0001
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0001
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_10]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0010
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0010
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_11]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0011
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0011
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0012
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0012
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_13]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0013
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0013
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_14]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0014
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0014
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_15]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0015
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0015
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_16]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0016
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0016
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_17]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0017
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0017
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_18]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0018
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0018
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_19]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0019
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0019
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0002
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0002
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_20]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0020
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0020
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_21]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0021
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0021
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_22]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0022
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0022
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_23]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0023
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0023
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_24]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0024
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0024
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_25]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0025
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0025
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_26]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0026
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0026
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_27]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0027
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0027
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_28]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0028
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0028
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_29]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0029
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0029
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0003
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0003
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_30]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0030
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0030
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_31]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0031
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0031
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_32]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0032
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0032
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_33]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0033
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0033
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_34]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0034
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0034
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_35]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0035
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0035
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_36]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0036
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0036
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_37]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0037
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0037
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_38]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0038
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0038
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_39]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0039
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0039
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0004
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0004
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_40]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0040
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0040
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_41]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0041
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0041
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_42]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0042
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0042
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_43]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0043
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0043
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_44]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0044
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0044
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_45]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0045
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0045
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_46]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0046
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0046
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_47]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0047
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0047
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_48]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0048
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0048
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_49]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0049
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0049
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0005
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0005
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_50]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0050
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0050
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_51]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0051
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0051
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_52]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0052
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0052
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_53]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0053
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0053
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_54]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_occ
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_occ
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0006
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0006
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_7]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0007
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0007
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_8]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0008
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0008
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_9]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l12u_control_monolith\l12u_control_monolith_part0009
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l12u_control_monolith\l12u_control_monolith_part0009
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 

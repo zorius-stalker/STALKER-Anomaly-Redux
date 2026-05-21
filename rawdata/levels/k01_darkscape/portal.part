@@ -1,0 +1,49 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 2
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = Sector_DEFAULT
+        sector_front                     = sector
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 237.460220, -3.682162, 558.803955
+        vertex_0001                      = 239.258850, -3.682162, 558.803955
+        vertex_0002                      = 239.912537, -2.293352, 558.803955
+        vertex_0003                      = 239.819016, -1.107191, 558.803955
+        vertex_0004                      = 238.045746, -0.020398, 558.803955
+        vertex_0005                      = 236.557083, -1.763587, 558.803955
+ 
+[object_1]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0000
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = Sector_DEFAULT
+        sector_front                     = sector
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 242.861649, -3.682162, 577.657349
+        vertex_0001                      = 241.161591, -3.682162, 578.244690
+        vertex_0002                      = 240.153809, -1.417223, 578.592834
+        vertex_0003                      = 241.657776, -0.442170, 578.073242
+        vertex_0004                      = 243.005249, -0.554371, 577.607727
+        vertex_0005                      = 243.589554, -2.046036, 577.405884
+ 

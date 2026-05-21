@@ -1,0 +1,2649 @@
+[appendrandom]
+        AppendRandomMaxRotation          = 0.000000, 0.000000, 0.000000
+        AppendRandomMaxScale             = 1.000000, 1.000000, 1.000000
+        AppendRandomMinRotation          = 0.000000, 0.000000, 0.000000
+        AppendRandomMinScale             = 1.000000, 1.000000, 1.000000
+        AppendRandomObjects_size         = 0
+ 
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 239
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0000
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0000
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0001
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0001
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_10]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0010
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0010
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_100]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0100
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0100
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_101]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0101
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0101
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_102]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0102
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0102
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_103]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0103
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0103
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_104]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0104
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0104
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_105]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0105
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0105
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_106]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0106
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0106
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_107]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0107
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0107
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_108]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0108
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0108
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_109]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0109
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0109
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_11]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0011
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0011
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_110]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0110
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0110
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_111]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0111
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0111
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_112]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0112
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0112
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_113]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0113
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0113
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_114]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0114
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0114
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_115]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0115
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0115
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_116]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0116
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0116
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_117]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0117
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0117
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_118]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0118
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0118
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_119]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0119
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0119
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0012
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0012
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_120]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0120
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0120
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_121]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0121
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0121
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_122]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0122
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0122
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_123]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0123
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0123
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_124]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0124
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0124
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_125]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0125
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0125
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_126]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0126
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0126
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_127]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0127
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0127
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_128]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0128
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0128
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_129]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0129
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0129
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_13]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0013
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0013
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_130]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0130
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0130
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_131]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0131
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0131
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_132]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0132
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0132
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_133]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0133
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0133
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_134]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0134
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0134
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_135]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0135
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0135
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_136]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0136
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0136
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_137]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0137
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0137
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_138]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0138
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0138
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_139]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0139
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0139
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_14]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0014
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0014
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_140]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0140
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0140
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_141]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0141
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0141
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_142]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0142
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0142
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_143]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0143
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0143
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_144]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0144
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0144
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_145]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0145
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0145
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_146]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0146
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0146
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_147]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0147
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0147
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_148]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0148
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0148
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_149]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0149
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0149
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_15]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0015
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0015
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_150]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0150
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0150
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_151]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0151
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0151
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_152]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0152
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0152
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_153]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0153
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0153
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_154]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0154
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0154
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_155]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0155
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0155
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_156]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0156
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0156
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_157]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0157
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0157
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_158]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0158
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0158
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_159]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0159
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0159
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_16]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0016
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0016
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_160]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0160
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0160
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_161]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0161
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0161
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_162]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0162
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0162
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_163]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0163
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0163
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_164]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0164
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0164
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_165]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0165
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0165
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_166]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0166
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0166
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_167]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0167
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0167
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_168]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0168
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0168
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_169]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0169
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0169
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_17]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0017
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0017
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_170]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0170
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0170
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_171]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0171
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0171
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_172]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0172
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0172
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_173]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0173
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0173
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_174]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0174
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0174
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_175]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0175
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0175
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_176]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0176
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0176
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_177]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0177
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0177
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_178]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0178
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0178
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_179]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0179
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0179
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_18]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0018
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0018
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_180]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0180
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0180
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_181]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0181
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0181
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_182]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0182
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0182
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_183]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0183
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0183
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_184]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0184
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0184
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_185]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0185
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0185
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_186]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0186
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0186
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_187]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0187
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0187
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_188]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0188
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0188
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_189]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0189
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0189
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_19]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0019
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0019
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_190]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0190
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0190
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_191]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0191
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0191
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_192]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0192
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0192
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_193]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0193
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0193
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_194]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0194
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0194
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_195]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0195
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0195
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_196]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0196
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0196
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_197]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0197
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0197
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_198]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0198
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0198
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_199]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0199
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0199
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0002
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0002
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_20]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0020
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0020
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_200]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0200
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0200
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_201]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0201
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0201
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_202]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0202
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0202
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_203]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0203
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0203
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_204]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0204
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0204
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_205]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0205
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0205
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_206]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0206
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0206
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_207]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0207
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0207
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_208]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0208
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0208
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_209]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0209
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0209
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_21]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0021
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0021
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_210]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0210
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0210
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_211]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0211
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0211
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_212]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0212
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0212
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_213]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0000
+        position                         = 99.558266, -16.126110, 60.800884
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0000
+        rotation                         = 0.000000, -1.728000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_214]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0001
+        position                         = 71.819969, -16.116444, 101.079826
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0001
+        rotation                         = -0.000960, -0.260701, 0.004531
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_215]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0002
+        position                         = 95.688148, -15.012021, -167.350143
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0002
+        rotation                         = 0.000000, 2.155828, -0.000000
+        scale                            = 1.500399, 1.500399, 1.500399
+        version                          = 18
+ 
+[object_216]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0002_0000
+        position                         = 100.703659, -16.002022, -155.423248
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0002
+        rotation                         = 0.000000, -0.791957, -0.000000
+        scale                            = 1.500399, 1.500399, 1.500399
+        version                          = 18
+ 
+[object_217]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0002_0001
+        position                         = 82.527786, -16.002018, -167.081741
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0002
+        rotation                         = 0.000000, -1.213772, -0.000000
+        scale                            = 1.500399, 1.500399, 1.500399
+        version                          = 18
+ 
+[object_218]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0002_0002
+        position                         = 120.322845, -17.183289, -63.824883
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0002
+        rotation                         = 0.000000, 0.003600, -0.000000
+        scale                            = 0.933400, 0.933400, 0.933400
+        version                          = 18
+ 
+[object_219]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0003
+        position                         = 102.478226, -14.256018, -157.079926
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0003
+        rotation                         = 0.000000, 2.345722, -0.000000
+        scale                            = 1.224999, 1.224999, 1.224999
+        version                          = 18
+ 
+[object_22]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0022
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0022
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_220]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0004
+        position                         = 84.593941, -15.930017, -172.159393
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0004
+        rotation                         = 0.000000, -1.198188, -0.000000
+        scale                            = 0.807399, 0.807399, 0.807399
+        version                          = 18
+ 
+[object_221]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0004_0000
+        position                         = 120.876724, -14.501287, -63.825367
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0004
+        rotation                         = 0.000000, -3.122386, -0.000000
+        scale                            = 0.641800, 0.641800, 0.641800
+        version                          = 18
+ 
+[object_222]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0004_0001
+        position                         = 121.223053, -17.849289, -63.817898
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0004
+        rotation                         = 0.000000, -0.003600, -0.000000
+        scale                            = 0.641800, 0.641800, 0.641800
+        version                          = 18
+ 
+[object_223]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0005
+        position                         = 84.270828, -14.094018, -171.203705
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0005
+        rotation                         = 0.000000, 1.929599, -0.000000
+        scale                            = 1.224999, 1.224999, 1.224999
+        version                          = 18
+ 
+[object_224]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0005_0000
+        position                         = 78.002357, -15.678006, -169.371521
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0005
+        rotation                         = 0.000000, 0.203400, -0.000000
+        scale                            = 1.224999, 1.224999, 1.224999
+        version                          = 18
+ 
+[object_225]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0005_0001
+        position                         = 122.745911, -14.951299, -65.398254
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0005
+        rotation                         = 0.000000, 0.005400, -0.000000
+        scale                            = 1.034200, 1.034200, 1.034200
+        version                          = 18
+ 
+[object_226]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0006
+        position                         = 77.104065, -15.660008, -169.674606
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0006
+        rotation                         = 0.000000, 0.280800, -0.000000
+        scale                            = 1.224999, 1.224999, 1.224999
+        version                          = 18
+ 
+[object_227]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0006_0000
+        position                         = 120.059853, -15.779298, -50.504490
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0006
+        rotation                         = 0.000000, -2.935186, -0.000000
+        scale                            = 1.034200, 1.034200, 1.034200
+        version                          = 18
+ 
+[object_228]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0007
+        position                         = 105.524818, 18.612425, 51.386627
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0007
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.200000, 1.200000, 1.200000
+        version                          = 18
+ 
+[object_229]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0007_0000
+        position                         = -13.016420, 8.452597, 5.378516
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0007
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_23]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0023
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0023
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_230]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0008
+        position                         = 82.497749, 8.132553, 182.940445
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0008
+        rotation                         = 0.000000, 3.116984, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_231]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_lod0008_0000
+        position                         = -4.789026, 7.765376, 7.123050
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_lod0008
+        rotation                         = 0.000000, -2.356195, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_232]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_fake
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_fake
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_233]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_occ
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_occ
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_234]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_sound_occ
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_sound_occ
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_235]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = 35.060688, 10.843143, 32.234547
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.570796, -0.000000
+        scale                            = 1.000000, 10.000000, 1.000000
+        version                          = 18
+ 
+[object_236]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = -14.832450, 4.268284, 6.840010
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.012944, -0.392699, 0.000746
+        scale                            = 1.000000, 5.000000, 1.000000
+        version                          = 18
+ 
+[object_237]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_01
+        position                         = 38.483730, 1.784547, 157.963272
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -2.181650, -0.000000
+        scale                            = 1.000000, 8.000000, 1.000000
+        version                          = 18
+ 
+[object_238]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_02
+        position                         = 76.741890, 4.327290, 185.398575
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.010424, -1.570788, -0.017550
+        scale                            = 1.000000, 5.000000, 1.000000
+        version                          = 18
+ 
+[object_24]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0024
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0024
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_25]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0025
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0025
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_26]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0026
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0026
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_27]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0027
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0027
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_28]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0028
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0028
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_29]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0029
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0029
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0003
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0003
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_30]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0030
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0030
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_31]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0031
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0031
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_32]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0032
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0032
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_33]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0033
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0033
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_34]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0034
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0034
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_35]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0035
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0035
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_36]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0036
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0036
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_37]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0037
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0037
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_38]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0038
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0038
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_39]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0039
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0039
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0004
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0004
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_40]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0040
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0040
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_41]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0041
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0041
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_42]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0042
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0042
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_43]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0043
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0043
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_44]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0044
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0044
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_45]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0045
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0045
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_46]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0046
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0046
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_47]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0047
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0047
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_48]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0048
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0048
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_49]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0049
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0049
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0005
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0005
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_50]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0050
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0050
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_51]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0051
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0051
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_52]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0052
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0052
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_53]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0053
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0053
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_54]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0054
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0054
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_55]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0055
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0055
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_56]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0056
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0056
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_57]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0057
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0057
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_58]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0058
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0058
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_59]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0059
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0059
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0006
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0006
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_60]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0060
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0060
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_61]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0061
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0061
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_62]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0062
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0062
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_63]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0063
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0063
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_64]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0064
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0064
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_65]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0065
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0065
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_66]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0066
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0066
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_67]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0067
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0067
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_68]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0068
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0068
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_69]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0069
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0069
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_7]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0007
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0007
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_70]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0070
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0070
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_71]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0071
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0071
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_72]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0072
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0072
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_73]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0073
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0073
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_74]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0074
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0074
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_75]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0075
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0075
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_76]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0076
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0076
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_77]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0077
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0077
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_78]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0078
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0078
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_79]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0079
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0079
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_8]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0008
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0008
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_80]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0080
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0080
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_81]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0081
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0081
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_82]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0082
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0082
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_83]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0083
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0083
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_84]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0084
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0084
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_85]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0085
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0085
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_86]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0086
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0086
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_87]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0087
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0087
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_88]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0088
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0088
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_89]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0089
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0089
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_9]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0009
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0009
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_90]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0090
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0090
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_91]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0091
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0091
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_92]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0092
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0092
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_93]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0093
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0093
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_94]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0094
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0094
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_95]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0095
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0095
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_96]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0096
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0096
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_97]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0097
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0097
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_98]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0098
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0098
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_99]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = levels\l03u_agr_underground\l03u_agr_underground_part0099
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_part0099
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 

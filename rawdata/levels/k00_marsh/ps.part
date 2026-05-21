@@ -1,0 +1,67 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 5
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = -7.070920, 4.299106, 12.483698
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = -176.584610, 2.152592, -277.388794
+        ref_name                         = explosions\campfire_no_flame
+        rotation                         = 0.000000, 0.363600, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = -181.565674, 5.801794, -282.714661
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = -133.592743, 2.704661, -276.326752
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000001, 0.008393, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = -138.484604, 1.656501, -319.322784
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.001972, -0.966589, -0.001399
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

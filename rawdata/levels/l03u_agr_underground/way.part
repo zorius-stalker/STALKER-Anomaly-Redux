@@ -1,0 +1,2184 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 118
+        version                          = 0
+ 
+[modif]
+        name                             =
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 34.645370, -8.233954, 161.394806
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 52.868881, 1.742954, 158.454193
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 55.604290, 1.652923, 157.339493
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_100]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_9
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 116.959297, -19.290440, -74.213364
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_101]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_walkall
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 52.457909, -19.448380, -172.340302
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_102]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchik_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 137.120499, -16.126181, 76.131126
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_103]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchik_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 137.614899, -16.039049, 74.749298
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_104]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchik_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 136.002304, -16.043390, 76.146599
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_105]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchiks_spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 116.062302, -16.116529, 126.556000
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_106]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchiks_spawn_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 118.023102, -16.076490, 127.527702
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_107]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_tushkanchiks_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 116.085602, -16.088881, 128.933197
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_108]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = kat_teleport_to_dark_city_orientation
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 45.658718, 1.218424, 73.020760
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_109]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = kat_teleport_to_dark_city_position
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 45.062229, 1.218424, 73.021172
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 63.708549, 1.662641, 166.030304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_110]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = particle_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00|s=agro_test
+        wp_0_pos                         = 32.297562, 2.591276, 74.665459
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_111]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_agr1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -13.277920, 4.193152, 5.383296
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -9.762194, 4.274747, 4.344356
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_112]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_agr2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 11.432130, 3.677563, 1.968029
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 16.201441, 3.669900, 2.384060
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_113]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_agr4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 76.680443, 4.255426, 183.326706
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 76.730782, 4.252283, 179.330200
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_114]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_agr5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 38.307430, 1.703911, 158.847000
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 38.116322, 1.703911, 160.227295
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_115]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_0_2                      = 3.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 3.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 0.000000, 1.000000
+        link_wp_2_2                      = 1.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 1.000000, 1.000000
+        link_wp_3_2                      = 2.000000, 1.000000
+        name                             = yan_soldier_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 14.421880, -8.314167, 68.616997
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 21.198799, -8.240376, 68.967407
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 21.579651, -8.314167, 65.061371
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 14.701790, -8.314167, 64.757683
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_116]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_0_2                      = 3.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 3.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 0.000000, 1.000000
+        link_wp_2_2                      = 1.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 1.000000, 1.000000
+        link_wp_3_2                      = 2.000000, 1.000000
+        name                             = yan_soldier_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 27.898331, -8.314167, 105.547997
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 33.230679, -8.287926, 100.911102
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 30.506161, -8.314167, 97.642509
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 25.070690, -8.195110, 102.667702
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_117]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = yan_soldier_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 26.504789, -8.310425, 67.984978
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 26.093321, -8.310442, 74.821922
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 29.735279, -8.310206, 81.924141
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 62.605091, 1.664131, 169.960999
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 68.123711, 1.663947, 150.817902
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 32.483131, -8.328734, 146.809692
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 40.013729, 1.748465, 159.082199
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 63.809120, 1.720496, 160.912903
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 58.768509, 1.733559, 159.964493
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 58.473030, 1.733559, 156.800095
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 57.786251, 1.733352, 153.948196
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 42.603321, 1.699485, 157.345001
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_20]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 43.999352, 1.733557, 158.849594
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_21]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 47.101780, 1.733558, 159.654099
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_22]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 55.965679, 1.682220, 152.035400
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_23]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 50.940201, 1.733558, 153.605392
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_24]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 48.129070, 1.733554, 158.404800
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_25]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 50.430161, 1.841208, 158.253998
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_26]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 65.148666, 1.744768, 163.798996
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_27]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 65.285606, 1.744768, 158.568497
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_28]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_blood_look_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 13.520250, -8.310900, 114.813301
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_29]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 51.263710, -8.201896, 106.396500
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 56.043171, 1.652872, 162.727203
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_30]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 69.897888, -8.215908, 103.647400
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_31]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 26.543730, -8.237118, 67.356651
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_32]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = agr_u_bloodsucker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 29.669800, -8.238386, 82.340172
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name02
+        wp_1_pos                         = 32.576359, -8.238416, 89.364342
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_33]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 27.913380, -8.229634, 78.099403
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_34]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 28.585461, -8.229601, 79.789253
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_35]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 43.502411, -8.229595, 100.808403
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_36]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 40.234360, -8.229637, 98.918922
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_37]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 26.523529, -8.233530, 105.637703
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_38]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 26.032169, -8.233529, 103.445801
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_39]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 35.086510, -8.229805, 96.040443
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 74.105949, 4.493452, 169.483200
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_40]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 31.197109, -8.233530, 96.727257
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_41]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 20.567089, -8.233932, 107.061501
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_42]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 22.920610, -8.233932, 110.208000
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_43]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.316570, -8.233932, 79.113892
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_44]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_2_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.281330, -8.203038, 81.655708
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_45]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 4.378114, -8.230263, 108.166801
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_46]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bloodsucker_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 8.343445, -8.252307, 105.183998
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_47]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_monsters_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 98.057617, -6.932158, -24.487061
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_48]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_monsters_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 136.914307, -7.793380, -24.896000
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_49]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_monsters_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 139.089203, -7.732784, -24.682409
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 75.470757, 4.241844, 169.830093
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_50]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_monsters_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp01
+        wp_0_pos                         = 110.392197, -6.748307, -10.222590
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_51]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_14_0                     = 0.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        name                             = agr_u_monsters_walk1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 111.028999, -7.780927, -54.616249
+        wp_0_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = name10
+        wp_10_pos                        = 97.200401, -6.705790, -24.221781
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = name11
+        wp_11_pos                        = 106.471497, -6.893826, -17.859449
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = name12
+        wp_12_pos                        = 123.709702, -7.121240, -39.563339
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = name13
+        wp_13_pos                        = 112.520103, -6.893826, -15.931810
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = name14
+        wp_14_pos                        = 122.882301, -7.121240, -8.326994
+        wp_14_selected                   = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 137.029602, -6.893824, -35.709721
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 110.089401, -6.697832, -38.193130
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 138.060699, -7.746887, -25.126980
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 124.300102, -6.733434, -24.659430
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 98.366814, -7.121242, -8.553717
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 126.932899, -6.893824, -51.664440
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = 108.803299, -6.486126, -42.647800
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name08
+        wp_8_pos                         = 108.395103, -6.486134, -51.050072
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = name09
+        wp_9_pos                         = 93.539543, -6.893825, -51.210560
+        wp_9_selected                    = off
+        wp_count                         = 15
+ 
+[object_52]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 0.000000, 1.000000
+        name                             = agr_u_monsters_walk2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 109.169899, -6.893824, -39.948700
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 127.332100, -7.121240, -35.912411
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 133.723404, -6.893826, -20.553310
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 122.396698, -6.893828, -25.884310
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = wp04
+        wp_4_pos                         = 109.789101, -6.893828, -10.715650
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = wp05
+        wp_5_pos                         = 95.181374, -7.121240, -11.166150
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = wp06
+        wp_6_pos                         = 86.848068, -6.893824, -30.153730
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = wp07
+        wp_7_pos                         = 111.124199, -7.703373, -52.102829
+        wp_7_selected                    = off
+        wp_count                         = 8
+ 
+[object_53]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 0.000000, 1.000000
+        name                             = agr_u_monsters_walk3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 114.951103, -6.893826, -1.043226
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 89.616814, -6.893826, 0.541416
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 136.574402, -7.771122, -22.944611
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 106.415497, -7.297832, -49.295010
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = wp04
+        wp_4_pos                         = 83.596581, -6.893822, -36.380909
+        wp_4_selected                    = off
+        wp_count                         = 5
+ 
+[object_54]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 0.000000, 1.000000
+        name                             = agr_u_monsters_walk4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 110.601402, -6.733204, -38.226700
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 124.959999, -6.816666, -24.586750
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 83.032570, -7.697407, -24.312820
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 111.469200, -7.710462, 3.517362
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 133.055695, -6.486130, -19.295660
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 134.208099, -6.893826, -46.877590
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 110.304802, -7.696061, -51.457272
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = 97.227982, -7.121240, -39.887642
+        wp_7_selected                    = off
+        wp_count                         = 8
+ 
+[object_55]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_home1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 46.552921, 4.335932, 4.581502
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_56]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_home2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 11.324930, 3.943438, 3.412039
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_57]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 43.265469, 4.312337, 24.502131
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_58]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 31.731239, -8.202830, 44.415070
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_59]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 42.352242, -7.798692, 31.545601
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 75.836159, 3.592664, 146.343796
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_60]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 37.172710, -2.020469, 35.163109
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_61]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 44.133709, 4.135965, 10.449680
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_62]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 8.749252, -8.314570, 87.734398
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_63]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 43.556149, 4.135965, 9.638550
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_64]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 7.218195, -8.314570, 67.662651
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_65]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 46.593700, 4.136102, 8.453938
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_66]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_look8
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 12.797020, -8.298479, 44.703869
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_67]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp01|a=hide
+        wp_0_pos                         = 37.346062, -2.099896, 34.883350
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_68]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 0.000000, 1.000000
+        name                             = agr_u_soldiers_walk10
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 40.710140, 4.350566, 28.113991
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 39.141991, 4.380006, 27.654671
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 37.208580, 4.343452, 28.706499
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 35.257801, 4.349366, 31.354160
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 36.287460, 4.495863, 34.962410
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 40.714241, 5.742934, 35.492432
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 42.680672, 4.392493, 29.482019
+        wp_6_selected                    = off
+        wp_count                         = 7
+ 
+[object_69]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 0.000000, 1.000000
+        name                             = agr_u_soldiers_walk11
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 42.828579, 9.128253, 32.071301
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 41.308750, 10.699180, 28.684071
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 38.009060, 10.738810, 27.783831
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 35.192051, 10.676770, 30.398149
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 35.589859, 10.877610, 33.506908
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 39.107620, 10.876620, 35.908669
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 42.796120, 7.763660, 33.594872
+        wp_6_selected                    = off
+        wp_count                         = 7
+ 
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_look6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 36.906620, -6.260320, 158.187897
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_70]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        name                             = agr_u_soldiers_walk12
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 42.646172, 10.719530, 29.586040
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 41.753750, 10.699180, 28.832090
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 39.460011, 10.703170, 27.451710
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 35.318691, 10.703170, 29.586519
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 36.383808, 10.699180, 34.229580
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 37.976101, 10.699180, 35.720249
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = 42.643440, 9.573977, 31.380800
+        wp_6_selected                    = off
+        wp_count                         = 7
+ 
+[object_71]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp01
+        wp_0_pos                         = 37.639019, 4.533825, 34.825340
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_72]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 47.240101, 4.165110, 17.295691
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_73]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.167460, -8.249992, 62.839100
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_74]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 44.212650, 10.397680, 17.163980
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_75]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 11.770020, -8.298479, 46.473221
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_76]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 41.071331, 10.419840, 16.730169
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_77]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_soldiers_walk8
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp01
+        wp_0_pos                         = 29.834829, -8.298479, 43.613300
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_78]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        name                             = agr_u_soldiers_walk9
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 42.299099, -7.871246, 34.046360
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 42.663891, -8.278881, 30.040609
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 40.324409, -8.278881, 28.510290
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 35.099331, -8.260802, 30.110821
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 36.618549, -8.278881, 33.765160
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 39.821468, -8.086797, 35.045780
+        wp_5_selected                    = off
+        wp_count                         = 6
+ 
+[object_79]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_end_poltergeist_squad_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 41.277802, 4.335488, 28.334030
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = agr_u_bandits_look7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 57.013260, 1.733715, 166.932999
+        wp_0_selected                    = off
+        wp_1_flags                       = 1
+        wp_1_name                        = wp01
+        wp_1_pos                         = 51.017830, 1.733326, 148.890198
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_80]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = agru_level_changer_to_agroprom_1_reject_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 35.341091, 10.811310, 31.770700
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 36.252869, 10.762670, 30.890341
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_81]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_nv_camera_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 106.514397, -7.724278, 14.149950
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_82]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_nv_camera_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 106.056396, -7.724272, 12.969470
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_83]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_phisics_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 61.516998, -8.229727, 107.065102
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_84]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_kamp_1_task
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 8.208481, -8.155930, 71.069260
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_85]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_kamp_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 8.251126, -8.242686, 67.937851
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_86]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_kamp_2_task
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 26.414410, -8.237538, 66.523216
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_87]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        name                             = agru_smart_terrain_1_patrol_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00|count=1
+        wp_0_pos                         = 26.293650, -8.238132, 65.517853
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 27.391899, -8.237950, 78.036163
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 31.374929, -8.237926, 88.319550
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 35.117569, -8.237932, 94.012772
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_88]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = agru_smart_terrain_1_patrol_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00|count=1
+        wp_0_pos                         = 56.654701, -8.191976, 107.035004
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 37.045609, -8.238114, 96.727859
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_89]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_spawnpoint
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=sit_ass
+        wp_0_pos                         = 15.947700, -8.240948, 66.536201
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_u_bandits_walk1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=hide
+        wp_0_pos                         = 43.783981, 1.652921, 151.760101
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_90]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=sit_ass
+        wp_0_pos                         = 14.927370, -8.244004, 64.884506
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_91]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_smart_terrain_1_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 14.333750, -8.077268, 64.164291
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_92]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 101.426300, -19.290449, -164.892807
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_93]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_10
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 120.901199, -19.495319, -62.117729
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_94]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 103.636101, -19.290449, -150.090302
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_95]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 118.274300, -19.290449, -146.570206
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_96]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 114.203201, -19.290630, -132.268707
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_97]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 116.893600, -19.290449, -121.757797
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_98]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 126.118401, -19.289949, -110.628700
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_99]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agru_snork_spawn_7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 126.649101, -19.289680, -98.739166
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 

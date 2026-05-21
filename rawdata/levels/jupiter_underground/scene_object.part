@@ -1,0 +1,2110 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[appendrandom]
+         AppendRandomMaxRotation            = 0.000000, 0.000000, 0.000000
+         AppendRandomMaxScale               = 1.000000, 1.000000, 1.000000
+         AppendRandomMinRotation            = 0.000000, 0.000000, 0.000000
+         AppendRandomMinScale               = 1.000000, 1.000000, 1.000000
+         AppendRandomObjects_size           = 0
+
+[main]
+         flags                              = 0
+         version                            = 0
+         objects_count                      = 190
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0000
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0000
+         version                            = 18
+
+[object_1]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0001
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0001
+         version                            = 18
+
+[object_2]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0002
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0002
+         version                            = 18
+
+[object_3]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0003
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0003
+         version                            = 18
+
+[object_4]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0004
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0004
+         version                            = 18
+
+[object_5]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0005
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0005
+         version                            = 18
+
+[object_6]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0006
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0006
+         version                            = 18
+
+[object_7]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0007
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0007
+         version                            = 18
+
+[object_8]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0008
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0008
+         version                            = 18
+
+[object_9]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0009
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0009
+         version                            = 18
+
+[object_10]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0010
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0010
+         version                            = 18
+
+[object_11]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0011
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0011
+         version                            = 18
+
+[object_12]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0012
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0012
+         version                            = 18
+
+[object_13]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0013
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0013
+         version                            = 18
+
+[object_14]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0014
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0014
+         version                            = 18
+
+[object_15]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0015
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0015
+         version                            = 18
+
+[object_16]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0016
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0016
+         version                            = 18
+
+[object_17]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0017
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0017
+         version                            = 18
+
+[object_18]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0018
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0018
+         version                            = 18
+
+[object_19]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0019
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0019
+         version                            = 18
+
+[object_20]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0020
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0020
+         version                            = 18
+
+[object_21]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0021
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0021
+         version                            = 18
+
+[object_22]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0022
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0022
+         version                            = 18
+
+[object_23]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0023
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0023
+         version                            = 18
+
+[object_24]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0024
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0024
+         version                            = 18
+
+[object_25]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0025
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0025
+         version                            = 18
+
+[object_26]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0026
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0026
+         version                            = 18
+
+[object_27]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0027
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0027
+         version                            = 18
+
+[object_28]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0028
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0028
+         version                            = 18
+
+[object_29]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0029
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0029
+         version                            = 18
+
+[object_30]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0030
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0030
+         version                            = 18
+
+[object_31]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0031
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0031
+         version                            = 18
+
+[object_32]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0032
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0032
+         version                            = 18
+
+[object_33]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0033
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0033
+         version                            = 18
+
+[object_34]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0034
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0034
+         version                            = 18
+
+[object_35]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0035
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0035
+         version                            = 18
+
+[object_36]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0036
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0036
+         version                            = 18
+
+[object_37]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0037
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0037
+         version                            = 18
+
+[object_38]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0038
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0038
+         version                            = 18
+
+[object_39]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0039
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0039
+         version                            = 18
+
+[object_40]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0040
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0040
+         version                            = 18
+
+[object_41]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0041
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0041
+         version                            = 18
+
+[object_42]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0042
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0042
+         version                            = 18
+
+[object_43]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0043
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0043
+         version                            = 18
+
+[object_44]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0044
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0044
+         version                            = 18
+
+[object_45]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0045
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0045
+         version                            = 18
+
+[object_46]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0046
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0046
+         version                            = 18
+
+[object_47]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0047
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0047
+         version                            = 18
+
+[object_48]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0048
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0048
+         version                            = 18
+
+[object_49]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0049
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0049
+         version                            = 18
+
+[object_50]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0050
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0050
+         version                            = 18
+
+[object_51]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0051
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0051
+         version                            = 18
+
+[object_52]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0052
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0052
+         version                            = 18
+
+[object_53]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0053
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0053
+         version                            = 18
+
+[object_54]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0054
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0054
+         version                            = 18
+
+[object_55]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0055
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0055
+         version                            = 18
+
+[object_56]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0056
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0056
+         version                            = 18
+
+[object_57]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0057
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0057
+         version                            = 18
+
+[object_58]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0058
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0058
+         version                            = 18
+
+[object_59]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0059
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0059
+         version                            = 18
+
+[object_60]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0060
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0060
+         version                            = 18
+
+[object_61]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0061
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0061
+         version                            = 18
+
+[object_62]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0062
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0062
+         version                            = 18
+
+[object_63]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0063
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0063
+         version                            = 18
+
+[object_64]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0064
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0064
+         version                            = 18
+
+[object_65]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0065
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0065
+         version                            = 18
+
+[object_66]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0066
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0066
+         version                            = 18
+
+[object_67]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0067
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0067
+         version                            = 18
+
+[object_68]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0068
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0068
+         version                            = 18
+
+[object_69]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0069
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0069
+         version                            = 18
+
+[object_70]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0070
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0070
+         version                            = 18
+
+[object_71]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0071
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0071
+         version                            = 18
+
+[object_72]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0072
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0072
+         version                            = 18
+
+[object_73]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0073
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0073
+         version                            = 18
+
+[object_74]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0074
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0074
+         version                            = 18
+
+[object_75]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0075
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0075
+         version                            = 18
+
+[object_76]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0076
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0076
+         version                            = 18
+
+[object_77]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0077
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0077
+         version                            = 18
+
+[object_78]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0078
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0078
+         version                            = 18
+
+[object_79]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0079
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0079
+         version                            = 18
+
+[object_80]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0080
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0080
+         version                            = 18
+
+[object_81]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0081
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0081
+         version                            = 18
+
+[object_82]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0082
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0082
+         version                            = 18
+
+[object_83]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0083
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0083
+         version                            = 18
+
+[object_84]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0084
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0084
+         version                            = 18
+
+[object_85]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0085
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0085
+         version                            = 18
+
+[object_86]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0086
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0086
+         version                            = 18
+
+[object_87]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0087
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0087
+         version                            = 18
+
+[object_88]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0088
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0088
+         version                            = 18
+
+[object_89]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0089
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0089
+         version                            = 18
+
+[object_90]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0090
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0090
+         version                            = 18
+
+[object_91]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0091
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0091
+         version                            = 18
+
+[object_92]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0092
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0092
+         version                            = 18
+
+[object_93]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0093
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0093
+         version                            = 18
+
+[object_94]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0094
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0094
+         version                            = 18
+
+[object_95]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0095
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0095
+         version                            = 18
+
+[object_96]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0096
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0096
+         version                            = 18
+
+[object_97]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0097
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0097
+         version                            = 18
+
+[object_98]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0098
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0098
+         version                            = 18
+
+[object_99]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0099
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0099
+         version                            = 18
+
+[object_100]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0100
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0100
+         version                            = 18
+
+[object_101]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0101
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0101
+         version                            = 18
+
+[object_102]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0102
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0102
+         version                            = 18
+
+[object_103]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0103
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0103
+         version                            = 18
+
+[object_104]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0104
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0104
+         version                            = 18
+
+[object_105]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0105
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0105
+         version                            = 18
+
+[object_106]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0106
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0106
+         version                            = 18
+
+[object_107]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0107
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0107
+         version                            = 18
+
+[object_108]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0108
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0108
+         version                            = 18
+
+[object_109]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0109
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0109
+         version                            = 18
+
+[object_110]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0110
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0110
+         version                            = 18
+
+[object_111]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0111
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0111
+         version                            = 18
+
+[object_112]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0112
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0112
+         version                            = 18
+
+[object_113]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0113
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0113
+         version                            = 18
+
+[object_114]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0114
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0114
+         version                            = 18
+
+[object_115]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0115
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0115
+         version                            = 18
+
+[object_116]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0116
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0116
+         version                            = 18
+
+[object_117]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0117
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0117
+         version                            = 18
+
+[object_118]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0118
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0118
+         version                            = 18
+
+[object_119]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0119
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0119
+         version                            = 18
+
+[object_120]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0120
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0120
+         version                            = 18
+
+[object_121]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0121
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0121
+         version                            = 18
+
+[object_122]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0122
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0122
+         version                            = 18
+
+[object_123]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0123
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0123
+         version                            = 18
+
+[object_124]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0124
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0124
+         version                            = 18
+
+[object_125]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0125
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0125
+         version                            = 18
+
+[object_126]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0126
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0126
+         version                            = 18
+
+[object_127]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0127
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0127
+         version                            = 18
+
+[object_128]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0128
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0128
+         version                            = 18
+
+[object_129]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0129
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0129
+         version                            = 18
+
+[object_130]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0130
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0130
+         version                            = 18
+
+[object_131]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0131
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0131
+         version                            = 18
+
+[object_132]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_part0132
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_part0132
+         version                            = 18
+
+[object_133]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0000
+         position                           = -44.717754, 8.008164, 430.269073
+         rotation                           = 0.000000, -2.258943, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0000
+         version                            = 18
+
+[object_134]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0000_0000
+         position                           = -7.587639, 8.031770, 401.244232
+         rotation                           = -0.000004, 2.474322, -0.000003
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0000
+         version                            = 18
+
+[object_135]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0000_0001
+         position                           = 2.678675, 8.047786, 324.309479
+         rotation                           = 0.000000, -2.113261, 0.000002
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0000
+         version                            = 18
+
+[object_136]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0000_0002
+         position                           = 44.508205, -0.500000, 29.158005
+         rotation                           = 0.000000, -2.286061, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0000
+         version                            = 18
+
+[object_137]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0001
+         position                           = -24.647476, 8.067680, 403.704346
+         rotation                           = -0.016200, 1.827988, -0.027000
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0001
+         version                            = 18
+
+[object_138]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0002
+         position                           = -48.957405, 8.033557, 416.640137
+         rotation                           = 0.007604, -2.594967, 0.048969
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0002
+         version                            = 18
+
+[object_139]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0002_0000
+         position                           = 18.866501, 8.139680, 262.288757
+         rotation                           = -0.064800, 1.595375, -0.095400
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0002
+         version                            = 18
+
+[object_140]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0002_0001
+         position                           = 9.824188, 8.067680, 274.289154
+         rotation                           = 0.000001, -0.350508, 0.000003
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0002
+         version                            = 18
+
+[object_141]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0003
+         position                           = 8.031947, 8.067818, 394.398132
+         rotation                           = 0.000000, 0.153558, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0003
+         version                            = 18
+
+[object_142]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0003_0000
+         position                           = 13.374103, 8.643692, 255.138626
+         rotation                           = -0.032400, -2.353842, -0.160200
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0003
+         version                            = 18
+
+[object_143]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0004
+         position                           = 7.886223, 8.067816, 394.852051
+         rotation                           = -0.000002, 0.666217, 0.000001
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0004
+         version                            = 18
+
+[object_144]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0004_0000
+         position                           = 13.699737, 8.481688, 254.942017
+         rotation                           = 0.061201, -1.927583, -0.100802
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0004
+         version                            = 18
+
+[object_145]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0005
+         position                           = 1.771893, 8.067690, 380.024323
+         rotation                           = -0.000002, -1.933262, 0.000005
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0005
+         version                            = 18
+
+[object_146]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0005_0000
+         position                           = 6.063177, 8.041682, 287.842407
+         rotation                           = 0.000002, -0.513060, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0005
+         version                            = 18
+
+[object_147]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0006
+         position                           = -7.708822, 8.168355, 411.208252
+         rotation                           = 0.134092, -0.965479, 0.115504
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0006
+         version                            = 18
+
+[object_148]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0007
+         position                           = 4.386764, 8.063358, 421.032593
+         rotation                           = -0.002493, -2.864983, -0.000008
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0007
+         version                            = 18
+
+[object_149]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0007_0000
+         position                           = 3.362089, 8.039510, 366.177307
+         rotation                           = -0.006898, 2.877653, -0.004069
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0007
+         version                            = 18
+
+[object_150]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0008
+         position                           = 8.849793, 8.056059, 410.892914
+         rotation                           = -0.002416, -0.037452, -0.000130
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0008
+         version                            = 18
+
+[object_151]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0008_0000
+         position                           = 2.903224, 8.064542, 227.805084
+         rotation                           = 0.011963, 3.129649, 0.025345
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0008
+         version                            = 18
+
+[object_152]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0008_0001
+         position                           = 7.000808, 8.035453, 216.121719
+         rotation                           = -0.003111, -2.523198, 0.007601
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0008
+         version                            = 18
+
+[object_153]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0009
+         position                           = 10.676537, 8.065828, 372.107300
+         rotation                           = 0.013124, -0.172788, 0.009860
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0009
+         version                            = 18
+
+[object_154]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0009_0000
+         position                           = -9.013992, 1.592063, 1.247622
+         rotation                           = 0.000002, 0.108987, -0.000001
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0009
+         version                            = 18
+
+[object_155]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0010
+         position                           = 11.249760, 8.588671, 378.827057
+         rotation                           = -0.155110, 0.422944, -0.099783
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0010
+         version                            = 18
+
+[object_156]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0010_0000
+         position                           = -19.416895, 1.592526, 26.613159
+         rotation                           = -0.000096, -1.694613, -0.000095
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0010
+         version                            = 18
+
+[object_157]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0011
+         position                           = 8.749187, 7.915634, 358.172638
+         rotation                           = -0.016391, 0.117597, -0.027128
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0011
+         version                            = 18
+
+[object_158]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0012
+         position                           = 9.651153, 8.046192, 329.547455
+         rotation                           = -0.003901, 0.071779, 0.003943
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0012
+         version                            = 18
+
+[object_159]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0012_0000
+         position                           = 9.605875, 8.023590, 319.316650
+         rotation                           = 0.006444, -0.073993, -0.002653
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0012
+         version                            = 18
+
+[object_160]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0012_0001
+         position                           = 4.120465, 7.975744, 314.346344
+         rotation                           = -0.000006, -2.834596, -0.000020
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0012
+         version                            = 18
+
+[object_161]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0013
+         position                           = 4.760608, 7.997700, 301.226593
+         rotation                           = 0.000000, 0.320687, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0013
+         version                            = 18
+
+[object_162]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0013_0000
+         position                           = 38.274635, -0.500000, 15.689769
+         rotation                           = 0.000000, -1.074136, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0013
+         version                            = 18
+
+[object_163]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0014
+         position                           = -5.512342, 9.460752, 297.999634
+         rotation                           = 0.000000, -0.761400, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0014
+         version                            = 18
+
+[object_164]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0015
+         position                           = 24.298002, 8.278167, 255.989059
+         rotation                           = -0.035774, -1.307094, -0.259275
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0015
+         version                            = 18
+
+[object_165]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0015_0000
+         position                           = 9.884590, 8.046020, 243.615494
+         rotation                           = 0.006460, 2.992860, -0.009520
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0015
+         version                            = 18
+
+[object_166]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0016
+         position                           = 3.923444, 8.038584, 187.214767
+         rotation                           = 0.012434, 0.519987, -0.007779
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0016
+         version                            = 18
+
+[object_167]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0017
+         position                           = 3.018916, 8.823683, 264.477661
+         rotation                           = -0.068400, 0.385199, -0.100798
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0017
+         version                            = 18
+
+[object_168]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018
+         position                           = -34.721596, 47.202385, 23.610533
+         rotation                           = 0.000000, -0.784800, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_169]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0000
+         position                           = -56.531219, 48.255989, -19.349434
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_170]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0001
+         position                           = -55.501488, 50.414139, -2.049732
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_171]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0002
+         position                           = -65.469635, 50.738167, -73.223373
+         rotation                           = 0.000000, 0.093601, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_172]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0003
+         position                           = -61.267483, 48.732361, -53.473305
+         rotation                           = 0.000000, -3.121196, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_173]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0004
+         position                           = -58.938927, 50.738167, -104.555603
+         rotation                           = 0.000000, -1.133999, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_174]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0005
+         position                           = -59.968658, 48.255989, -121.855309
+         rotation                           = 0.000000, 1.132200, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_175]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0006
+         position                           = -54.736786, 48.732361, -84.805328
+         rotation                           = 0.000000, -1.884598, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_176]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0018_0007
+         position                           = -51.299343, 48.732361, 17.700552
+         rotation                           = 0.000000, -0.784800, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0018
+         version                            = 18
+
+[object_177]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0019
+         position                           = -47.169594, 47.961357, -19.359367
+         rotation                           = -0.163667, 0.029841, 0.181191
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0019
+         version                            = 18
+
+[object_178]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0019_0000
+         position                           = -53.366398, 48.783894, 9.150166
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0019
+         version                            = 18
+
+[object_179]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0020
+         position                           = -37.665871, 36.263660, 11.031742
+         rotation                           = -0.021823, 1.655882, 0.077019
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0020
+         version                            = 18
+
+[object_180]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0021
+         position                           = -48.773800, 38.568428, 4.826383
+         rotation                           = 0.000000, -0.000000, 0.327600
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0021
+         version                            = 18
+
+[object_181]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0021_0000
+         position                           = -47.393730, 33.708256, -13.817400
+         rotation                           = 0.000000, 0.280800, 0.327600
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0021
+         version                            = 18
+
+[object_182]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0022
+         position                           = -48.310375, 38.437321, -6.830229
+         rotation                           = -0.081494, 0.080376, 0.780124
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0022
+         version                            = 18
+
+[object_183]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0023
+         position                           = -33.247784, 4.035429, -10.153835
+         rotation                           = 0.297495, -0.064470, 0.216784
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0023
+         version                            = 18
+
+[object_184]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0023_0000
+         position                           = -23.242910, 2.610361, 7.680218
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0023
+         version                            = 18
+
+[object_185]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0023_0001
+         position                           = -23.162588, 2.470122, 1.711166
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 0.690400, 0.690400, 0.690400
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0023
+         version                            = 18
+
+[object_186]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0023_0002
+         position                           = -27.456497, 3.748928, 5.616570
+         rotation                           = 0.107926, -0.028810, 0.261409
+         scale                              = 0.755200, 0.755200, 0.755200
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0023
+         version                            = 18
+
+[object_187]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_lod0024
+         position                           = -13.315832, 1.591903, -13.811532
+         rotation                           = 0.000010, -0.607412, 0.000009
+         scale                              = 1.050000, 1.050000, 1.050000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_lod0024
+         version                            = 18
+
+[object_188]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_fake
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_fake
+         version                            = 18
+
+[object_189]
+         clsid                              = 2
+         co_flags                           = 2
+         flags                              = 0
+         name                               = levels\jupiter_underground\jupiter_underground_occ
+         position                           = 0.000000, 0.000000, 0.000000
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         reference_name                     = levels\jupiter_underground\jupiter_underground_occ
+         version                            = 18
+

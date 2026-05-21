@@ -1,0 +1,1629 @@
+[appendrandom]
+        AppendRandomMaxRotation          = 0.026180, 0.026180, 0.026180
+        AppendRandomMaxScale             = 1.500000, 1.500000, 1.500000
+        AppendRandomMinRotation          = 0.017453, 0.017453, 0.017453
+        AppendRandomMinScale             = 0.750000, 0.750000, 0.750000
+        AppendRandomObjects_size         = 3
+        object_name_0                    = trees\new_trees\bush_1_sux_01
+        object_name_1                    = trees\new_trees\bush_1_sux_02
+        object_name_2                    = trees\new_trees\bush_1_sux_03
+ 
+[guid]
+        guid_g0                          = 5126254019974817440
+        guid_g1                          = 5170754812399224459
+ 
+[main]
+        flags                            = 1073741824
+        objects_count                    = 146
+        version                          = 0
+ 
+[modif]
+        name                             =
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d1
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d1
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d2
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d2
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_10]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\school
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\deadcity_school
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_100]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\zabory
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\zabory
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_101]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\bordur
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\bordur
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_102]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\ostanovki
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\ostanovki
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_103]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\stolby
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\deadcity_stolby
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_104]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\voda
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\voda
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_105]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\deadcity_house_1
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\deadcity_house_1
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_106]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\fake
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\fake
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_107]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\deadcity_house_2
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\deadcity_house_2
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_108]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\dead_city_home
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\dead_city_home
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_109]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\garage
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\garage
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_11]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\doma
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\doma
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_110]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\dead_city_dom_doski
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\dead_city_dom_doski
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_111]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\dead_city_skladrazvalina
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\dead_city_skladrazvalina
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_112]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\deadcity_shop
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\deadcity_shop
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_113]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost
+        position                         = -4.674167, 1.251420, -126.172203
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_114]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0000
+        position                         = -4.444557, 1.251428, -73.376137
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_115]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0001
+        position                         = -18.433790, 1.251423, -99.891647
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_116]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0002
+        position                         = -18.329041, 1.251426, -63.321861
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_117]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0003
+        position                         = -18.349911, 1.251442, -32.045269
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_118]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0004
+        position                         = -18.360029, 1.251443, -6.094772
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_119]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0005
+        position                         = 32.700569, 1.251433, -3.191371
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\terrain
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\dead_city_terrain_
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_120]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0006
+        position                         = -114.509201, 1.251437, -3.245787
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_121]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0007
+        position                         = -83.366173, 1.251436, -6.079738
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_122]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0008
+        position                         = -83.510780, 1.251431, -63.465000
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_123]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0009
+        position                         = -83.693672, 1.251427, -124.824203
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_124]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0010
+        position                         = -69.799927, 1.251427, -101.520103
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_125]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0011
+        position                         = -69.740402, 1.251430, -51.062126
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_126]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0012
+        position                         = 71.844437, 1.251447, -115.046303
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_127]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0013
+        position                         = 71.849533, 1.251451, -58.713661
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_128]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\lampost_0014
+        position                         = 74.844307, 1.181458, 73.413063
+        reference_name                   = iov\lampost
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_129]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\dead_city_prison
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\dead_city_prison
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_13]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0000
+        position                         = -5.557373, 1.097787, -140.463898
+        reference_name                   = iov\stolbik
+        rotation                         = 0.101284, 1.566834, 0.028013
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_130]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder
+        position                         = -28.777269, 1.251428, -99.159393
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_131]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0000
+        position                         = -3.340352, 0.573221, -99.189079
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_132]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0001
+        position                         = 14.488680, 0.573221, -99.224480
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_133]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0002
+        position                         = -62.185612, 1.305428, -99.159393
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_134]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0003
+        position                         = -137.803696, 1.140763, -106.032303
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_135]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0004
+        position                         = -138.000397, 0.427273, -69.527344
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_136]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0005
+        position                         = -24.411440, 1.619728, 20.643230
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_137]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0006
+        position                         = -7.405136, 1.475435, 21.839029
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_138]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0007
+        position                         = -7.331951, 1.457501, 64.235420
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_139]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0008
+        position                         = -7.285644, 0.739340, 80.867538
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_14]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0001
+        position                         = -5.336380, 1.413055, -144.194305
+        reference_name                   = iov\stolbik
+        rotation                         = 0.101284, 1.566834, 0.028013
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_140]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\ladder_0009
+        position                         = -3.947172, 0.754969, 2.797670
+        reference_name                   = iov\prop\ladder
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_141]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\deadcity\dead_city_truba
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = iov\deadcity\dead_city_truba
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_142]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\armory
+        position                         = 28.614220, 6.264809, -100.512199
+        reference_name                   = iov\prop\armory
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_143]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\armory_0000
+        position                         = 30.022310, 6.264809, -100.512199
+        reference_name                   = iov\prop\armory
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_144]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\armory_0001
+        position                         = 27.205191, 6.264809, -100.512199
+        reference_name                   = iov\prop\armory
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_145]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = iov\prop\vorota
+        position                         = 176.349503, 4.534855, 2.558638
+        reference_name                   = iov\prop\vorota
+        rotation                         = 0.045000, 0.415800, -0.000000
+        scale                            = 0.994600, 1.737197, 1.248399
+        version                          = 18
+ 
+[object_15]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0002
+        position                         = -5.155166, 1.778846, -148.567703
+        reference_name                   = iov\stolbik
+        rotation                         = 0.080375, 1.572275, -0.052695
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_16]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0003
+        position                         = -5.109409, 1.873345, -152.688705
+        reference_name                   = iov\stolbik
+        rotation                         = 0.158051, 1.566629, -0.021504
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_17]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0004
+        position                         = -4.815395, 1.625688, -156.588120
+        reference_name                   = iov\stolbik
+        rotation                         = 0.116786, 1.599335, -0.250214
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_18]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0005
+        position                         = -4.551414, 1.087365, -160.381897
+        reference_name                   = iov\stolbik
+        rotation                         = 0.146173, 1.628215, -0.364238
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_19]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0006
+        position                         = -4.647586, 0.492988, -164.606705
+        reference_name                   = iov\stolbik
+        rotation                         = 0.176719, 1.626882, -0.348602
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d3
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d3
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_20]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0007
+        position                         = 113.175598, 1.055095, -137.300003
+        reference_name                   = iov\stolbik
+        rotation                         = 0.002007, 1.570798, -0.001611
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_21]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0008
+        position                         = 113.146896, 1.050799, -133.149506
+        reference_name                   = iov\stolbik
+        rotation                         = 0.002286, 1.570796, -0.000547
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_22]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0009
+        position                         = 113.390404, 1.051268, -128.010101
+        reference_name                   = iov\stolbik
+        rotation                         = 0.000242, 1.570796, -0.000005
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_23]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0010
+        position                         = 113.386002, 1.051021, -122.737198
+        reference_name                   = iov\stolbik
+        rotation                         = -0.000753, 1.570796, -0.000071
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_24]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0011
+        position                         = 113.311501, 1.055417, -117.338097
+        reference_name                   = iov\stolbik
+        rotation                         = -0.001307, 1.570796, 0.000002
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_25]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0012
+        position                         = 113.808296, 0.732634, -111.111603
+        reference_name                   = iov\stolbik
+        rotation                         = 0.093767, 1.574661, -0.082453
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_26]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0020
+        position                         = 113.187302, 1.062272, -93.673470
+        reference_name                   = iov\stolbik
+        rotation                         = -0.002890, 1.561965, 0.001415
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_27]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0021
+        position                         = 113.158401, 1.052423, -89.475616
+        reference_name                   = iov\stolbik
+        rotation                         = 0.014033, 1.560342, -0.001539
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_28]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0022
+        position                         = 113.378502, 1.024008, -84.334038
+        reference_name                   = iov\stolbik
+        rotation                         = 0.012236, 1.567843, -0.010989
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_29]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0023
+        position                         = 113.399200, 1.018564, -79.074310
+        reference_name                   = iov\stolbik
+        rotation                         = 0.014457, 1.560837, -0.010633
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d31
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d31
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_30]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0024
+        position                         = 113.318703, 1.018891, -73.677681
+        reference_name                   = iov\stolbik
+        rotation                         = 0.015079, 1.560667, -0.013119
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_31]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0025
+        position                         = 113.186996, 1.018918, -69.373703
+        reference_name                   = iov\stolbik
+        rotation                         = 0.015396, 1.561965, -0.011082
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_32]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0026
+        position                         = 113.157997, 1.023806, -65.175797
+        reference_name                   = iov\stolbik
+        rotation                         = 0.013987, 1.560384, -0.014320
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_33]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0027
+        position                         = 113.378998, 1.044952, -60.034229
+        reference_name                   = iov\stolbik
+        rotation                         = 0.005142, 1.567698, -0.018369
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_34]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0028
+        position                         = 113.399200, 1.101825, -54.775200
+        reference_name                   = iov\stolbik
+        rotation                         = -0.035006, 1.560614, 0.016124
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_35]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0029
+        position                         = 113.317299, 1.139239, -49.378922
+        reference_name                   = iov\stolbik
+        rotation                         = -0.028091, 1.560289, 0.024177
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_36]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0030
+        position                         = 106.590103, 0.853189, -139.566299
+        reference_name                   = iov\stolbik
+        rotation                         = 0.121984, -0.126424, -0.086667
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_37]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0031
+        position                         = 101.904297, 0.676652, -139.526794
+        reference_name                   = iov\stolbik
+        rotation                         = 0.222611, -0.105397, -0.154575
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_38]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0032
+        position                         = 98.502647, 0.666330, -139.525604
+        reference_name                   = iov\stolbik
+        rotation                         = 0.220991, -0.105641, -0.153672
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_39]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0033
+        position                         = 93.805084, 0.714259, -139.536194
+        reference_name                   = iov\stolbik
+        rotation                         = 0.206619, -0.107547, -0.135430
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d32
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d32
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_40]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0034
+        position                         = 88.405479, 0.704408, -139.533203
+        reference_name                   = iov\stolbik
+        rotation                         = 0.199648, -0.108538, -0.138121
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_41]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0035
+        position                         = 83.722748, 0.891978, -139.556503
+        reference_name                   = iov\stolbik
+        rotation                         = 0.148018, -0.105352, 0.020686
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_42]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0036
+        position                         = 80.332603, 1.056227, -139.583511
+        reference_name                   = iov\stolbik
+        rotation                         = 0.005661, -0.109271, -0.003970
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_43]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0037
+        position                         = 75.645264, 0.947491, -139.549911
+        reference_name                   = iov\stolbik
+        rotation                         = 0.149561, -0.096203, -0.156768
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_44]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0038
+        position                         = 69.741432, 0.754000, -139.530807
+        reference_name                   = iov\stolbik
+        rotation                         = 0.174238, -0.091637, -0.122739
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_45]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0039
+        position                         = 65.098183, 1.058115, -139.571701
+        reference_name                   = iov\stolbik
+        rotation                         = 0.005296, -0.095780, -0.003172
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_46]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0040
+        position                         = 61.660641, 1.058867, -139.586304
+        reference_name                   = iov\stolbik
+        rotation                         = 0.005028, -0.096871, -0.003356
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_47]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0041
+        position                         = 56.969589, 1.060695, -139.571594
+        reference_name                   = iov\stolbik
+        rotation                         = 0.006286, -0.097789, -0.004342
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_48]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0042
+        position                         = 12.501050, 1.034917, -139.602905
+        reference_name                   = iov\stolbik
+        rotation                         = 0.018863, -0.077401, -0.097327
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_49]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0043
+        position                         = 7.830465, 1.068469, -139.579300
+        reference_name                   = iov\stolbik
+        rotation                         = 0.003852, -0.080497, -0.000769
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\d33
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\d33
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_50]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0044
+        position                         = 4.368422, 1.065521, -139.621307
+        reference_name                   = iov\stolbik
+        rotation                         = 0.006133, -0.070609, -0.003942
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_51]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0045
+        position                         = -0.290291, 1.077424, -139.584305
+        reference_name                   = iov\stolbik
+        rotation                         = 0.001643, -0.078882, -0.000211
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_52]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0046
+        position                         = -21.472151, 1.224644, -139.584900
+        reference_name                   = iov\stolbik
+        rotation                         = -0.072237, -0.006699, 0.062280
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_53]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0047
+        position                         = -26.138769, 1.177693, -139.556198
+        reference_name                   = iov\stolbik
+        rotation                         = -0.050589, -0.024879, 0.042215
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_54]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0048
+        position                         = -29.630711, 1.182037, -139.621796
+        reference_name                   = iov\stolbik
+        rotation                         = -0.052355, -0.069111, 0.039747
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_55]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0049
+        position                         = -34.290241, 1.175790, -139.588303
+        reference_name                   = iov\stolbik
+        rotation                         = -0.050334, -0.064720, 0.038461
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_56]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0050
+        position                         = -39.370510, 1.151084, -139.589294
+        reference_name                   = iov\stolbik
+        rotation                         = -0.035467, -0.007297, 0.030634
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_57]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0051
+        position                         = -44.040401, 1.118207, -139.560898
+        reference_name                   = iov\stolbik
+        rotation                         = -0.009299, -0.006793, -0.032496
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_58]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0052
+        position                         = -47.523880, 1.076092, -139.619995
+        reference_name                   = iov\stolbik
+        rotation                         = 0.007447, -0.056034, -0.000351
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_59]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0053
+        position                         = -52.187672, 1.068925, -139.588699
+        reference_name                   = iov\stolbik
+        rotation                         = 0.004801, -0.063684, -0.004073
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\lenin
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\lenin
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_60]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0054
+        position                         = -57.271111, 1.071264, -139.591797
+        reference_name                   = iov\stolbik
+        rotation                         = 0.004073, 0.001159, -0.002681
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_61]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0055
+        position                         = -61.940430, 1.070526, -139.561707
+        reference_name                   = iov\stolbik
+        rotation                         = 0.002840, 0.001067, -0.001956
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_62]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0056
+        position                         = -65.393852, 0.749744, -139.558594
+        reference_name                   = iov\stolbik
+        rotation                         = 0.094535, -0.037896, -0.201174
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_63]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0057
+        position                         = -70.068237, 0.680270, -139.548904
+        reference_name                   = iov\stolbik
+        rotation                         = 0.205096, -0.028033, -0.165188
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_64]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0058
+        position                         = -75.433800, 0.689272, -139.516205
+        reference_name                   = iov\stolbik
+        rotation                         = 0.192531, 0.037647, -0.175663
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_65]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0059
+        position                         = -80.110657, 0.689370, -139.499695
+        reference_name                   = iov\stolbik
+        rotation                         = 0.193407, 0.037892, -0.181505
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_66]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0060
+        position                         = -83.586990, 0.674711, -139.542999
+        reference_name                   = iov\stolbik
+        rotation                         = 0.204595, -0.020097, -0.169372
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_67]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0061
+        position                         = -88.268227, 0.673524, -139.547104
+        reference_name                   = iov\stolbik
+        rotation                         = 0.205834, -0.027878, -0.167840
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_68]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0074
+        position                         = 139.268097, 0.997213, 30.410299
+        reference_name                   = iov\stolbik
+        rotation                         = 0.054329, 1.570961, -0.024388
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_69]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0075
+        position                         = 139.629501, 1.058351, 33.684139
+        reference_name                   = iov\stolbik
+        rotation                         = -0.023464, 1.570485, -0.029507
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_7]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\selmag
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\selmag
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_70]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0076
+        position                         = 139.802094, 1.074632, 37.959530
+        reference_name                   = iov\stolbik
+        rotation                         = 0.001706, 1.570795, -0.000154
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_71]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0077
+        position                         = 139.915497, 1.075198, 43.281769
+        reference_name                   = iov\stolbik
+        rotation                         = 0.000742, 1.570796, -0.000852
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_72]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0078
+        position                         = 140.247803, 1.074659, 49.578651
+        reference_name                   = iov\stolbik
+        rotation                         = 0.000422, 1.570797, -0.000260
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_73]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0079
+        position                         = 138.226395, 1.064410, 89.036163
+        reference_name                   = iov\stolbik
+        rotation                         = 0.004804, 1.570798, -0.002418
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_74]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0080
+        position                         = 138.387405, 1.059582, 92.790436
+        reference_name                   = iov\stolbik
+        rotation                         = 0.009564, 1.570899, -0.014097
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_75]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0081
+        position                         = 138.280197, 1.056903, 98.252937
+        reference_name                   = iov\stolbik
+        rotation                         = 0.008421, 1.570818, -0.006203
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_76]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0082
+        position                         = 126.887199, 1.108819, -4.952868
+        reference_name                   = iov\stolbik
+        rotation                         = -0.023862, 0.000143, 0.015603
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_77]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0083
+        position                         = 130.887100, 1.126445, -4.952478
+        reference_name                   = iov\stolbik
+        rotation                         = -0.019230, 0.000087, 0.010200
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_78]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0084
+        position                         = 134.888107, 1.146493, -4.951982
+        reference_name                   = iov\stolbik
+        rotation                         = -0.019229, 0.000174, 0.010201
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_79]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0085
+        position                         = 139.984894, 1.218723, -4.950189
+        reference_name                   = iov\stolbik
+        rotation                         = -0.053486, 0.000122, -0.022240
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_8]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\kpss
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\kpss
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_80]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0086
+        position                         = 143.976700, 1.124226, -4.930055
+        reference_name                   = iov\stolbik
+        rotation                         = 0.147889, -0.005568, -0.056145
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_81]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0087
+        position                         = 147.962296, 0.911900, -4.892648
+        reference_name                   = iov\stolbik
+        rotation                         = 0.147653, -0.001346, -0.056767
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_82]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0088
+        position                         = 151.957703, 0.908782, -4.912583
+        reference_name                   = iov\stolbik
+        rotation                         = 0.218206, 0.021517, -0.185597
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_83]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0089
+        position                         = 157.055511, 0.900711, -4.901574
+        reference_name                   = iov\stolbik
+        rotation                         = 0.277680, 0.040061, -0.317932
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_84]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0090
+        position                         = 160.858704, 0.958630, -4.920022
+        reference_name                   = iov\stolbik
+        rotation                         = 0.207449, 0.022131, -0.266004
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_85]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0091
+        position                         = 164.844406, 1.187016, -4.997155
+        reference_name                   = iov\stolbik
+        rotation                         = 0.259046, 0.034309, -0.356703
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_86]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0092
+        position                         = 168.815002, 1.457950, -5.146103
+        reference_name                   = iov\stolbik
+        rotation                         = 0.313465, 0.058787, -0.356444
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_87]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0093
+        position                         = 173.920502, 1.580552, -5.180946
+        reference_name                   = iov\stolbik
+        rotation                         = 0.313950, 0.060930, -0.325766
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_88]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0094
+        position                         = 177.412506, 1.645247, -5.218445
+        reference_name                   = iov\stolbik
+        rotation                         = 0.313652, 0.061858, -0.326052
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_89]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0095
+        position                         = 181.410706, 1.696145, -5.233528
+        reference_name                   = iov\stolbik
+        rotation                         = 0.264075, 0.039787, -0.259459
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_9]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = rainbow\sity\podzemka
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = rainbow\sity\podzemka
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_90]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0096
+        position                         = 185.408005, 1.723843, -5.268920
+        reference_name                   = iov\stolbik
+        rotation                         = 0.245391, 0.039411, -0.226195
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_91]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0097
+        position                         = 190.515305, 1.667461, -5.222267
+        reference_name                   = iov\stolbik
+        rotation                         = 0.297662, 0.052718, -0.225358
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_92]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0098
+        position                         = 194.604599, 1.531408, -5.179984
+        reference_name                   = iov\stolbik
+        rotation                         = 0.227271, 0.038105, -0.178982
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_93]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0099
+        position                         = 198.600906, 1.444558, -5.147086
+        reference_name                   = iov\stolbik
+        rotation                         = 0.228404, 0.031649, -0.177524
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_94]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0100
+        position                         = 202.597198, 1.369617, -5.148879
+        reference_name                   = iov\stolbik
+        rotation                         = 0.240032, 0.038248, -0.205902
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_95]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0101
+        position                         = 207.705597, 1.335268, -5.110724
+        reference_name                   = iov\stolbik
+        rotation                         = 0.239960, 0.039868, -0.216177
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_96]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0102
+        position                         = 212.079697, 1.078036, -5.032675
+        reference_name                   = iov\stolbik
+        rotation                         = 0.317042, 0.055124, -0.157715
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_97]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0103
+        position                         = 216.026001, 0.623806, -4.888342
+        reference_name                   = iov\stolbik
+        rotation                         = 0.284997, 0.046120, -0.090492
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_98]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0104
+        position                         = 219.983307, 0.336059, -4.830175
+        reference_name                   = iov\stolbik
+        rotation                         = 0.150405, 0.029315, -0.137684
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_99]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = dach\stolbik0105
+        position                         = 225.095596, 0.338662, -4.803731
+        reference_name                   = iov\stolbik
+        rotation                         = 0.082213, 0.020844, -0.095745
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 

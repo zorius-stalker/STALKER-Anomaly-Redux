@@ -1,0 +1,232 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 20
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 134.139267, 5.961992, -189.647858
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000001, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = -109.321861, -7.872848, -226.309479
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_10]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0009
+        position                         = -211.185730, -1.408747, -57.175430
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.184464, 0.078002, 0.402828
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_11]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0010
+        position                         = -205.360062, -2.377888, -53.671562
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.349849, 0.050631, 0.146780
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_12]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0011
+        position                         = -213.290359, -2.100571, -50.772221
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.390075, 0.159024, 0.399124
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_13]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0012
+        position                         = -209.434570, -2.647516, -49.302818
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.206081, -0.003093, -0.015117
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_14]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0013
+        position                         = -210.243484, -2.256029, -45.186928
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.083116, -0.005541, -0.066645
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_15]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0014
+        position                         = -202.271011, -2.527258, -41.589462
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = 0.451276, -0.038495, 0.088084
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_16]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0015
+        position                         = -205.724487, -1.726093, -37.429832
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = 0.233913, -0.022691, 0.097604
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_17]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0016
+        position                         = -200.385925, -2.023130, -36.193573
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = 0.048931, -0.001864, 0.038084
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_18]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0017
+        position                         = -196.393356, -2.245604, -38.630936
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.065257, 0.006856, 0.104759
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_19]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0018
+        position                         = -196.137802, -2.515149, -46.244011
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = 0.245061, 0.531184, -1.070914
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = -121.386566, -11.176966, -226.154099
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = -140.626251, -8.009422, -223.512268
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = -139.481918, -11.176630, -214.783493
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0004
+        position                         = -139.507004, -10.614511, -205.604568
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0005
+        position                         = -202.054153, -1.323923, -59.331863
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.350927, 0.081974, 0.068044
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0006
+        position                         = -197.911850, -1.296623, -57.656143
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = 0.029256, 0.001413, -0.048280
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0007
+        position                         = -196.764023, -2.141508, -52.791004
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.439759, -0.072094, -0.117469
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0008
+        position                         = -192.774063, -1.990059, -49.797791
+        ref_name                         = zones\zone_thermal_idle
+        rotation                         = -0.232183, 0.025862, 0.111948
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

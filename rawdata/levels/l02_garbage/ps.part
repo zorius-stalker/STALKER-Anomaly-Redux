@@ -1,0 +1,133 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 11
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = -82.594734, 2.346269, -35.538475
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 1.612800, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = -142.429733, 0.400001, -24.975044
+        ref_name                         = explosions\campfire_boar_grill
+        rotation                         = 0.000000, -2.818707, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_10]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0009
+        position                         = 100.730270, 3.880193, 173.456345
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.011120, 0.000099, -0.008867
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = 101.674782, -3.405673, 163.751144
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.009444, 1.312369, 0.035710
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = -71.165932, -1.647303, 20.574001
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.000001, -3.141592, 0.000003
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = -101.239822, 2.081706, -2.780568
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.015923, 0.008350, 0.002693
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0004
+        position                         = -80.613159, 3.311393, 8.178534
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.008350, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0005
+        position                         = -107.749199, 1.941026, 21.891973
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.022620, 0.008359, -0.001298
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0006
+        position                         = -103.228653, 3.014184, -26.610891
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.008359, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0007
+        position                         = -58.397175, 1.501403, -34.473537
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.008350, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0008
+        position                         = 103.510231, 8.346960, 178.272507
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

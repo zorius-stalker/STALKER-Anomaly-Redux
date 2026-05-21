@@ -1,0 +1,364 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 16
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src
+         position                           = -16.161732, 89.867676, 205.147964
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 1000000.000000, 10000000.000000
+         snd_name                           = ambient\metal_squeak_2
+         snd_position                       = -16.161732, 89.867676, 205.147964
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_1]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0000
+         position                           = 187.167068, 119.356285, -337.170044
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.200000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 5000000.000000, 8000000.000000
+         snd_name                           = ambient\metal_squeak_2
+         snd_position                       = 187.167068, 119.356285, -337.170044
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_2]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0001
+         position                           = -37.773708, 52.536415, -287.469330
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = -37.773708, 52.536415, -287.469330
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_3]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0002
+         position                           = 79.107986, 53.088665, -331.204437
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = 79.107986, 53.088665, -331.204437
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_4]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0003
+         position                           = 35.377590, 47.185661, -218.208374
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_3
+         snd_position                       = 35.377590, 47.185661, -218.208374
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_5]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0004
+         position                           = -83.724442, 41.842911, -153.568848
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = -83.724442, 41.842911, -153.568848
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_6]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0005
+         position                           = 28.701063, 55.144058, -115.244675
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = 28.701063, 55.144058, -115.244675
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_7]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0006
+         position                           = -50.825569, 39.200760, -26.457470
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_3
+         snd_position                       = -50.825569, 39.200760, -26.457470
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_8]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0007
+         position                           = 86.518570, 38.499989, 32.131561
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = 86.518570, 38.499989, 32.131561
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_9]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0008
+         position                           = -71.515190, 33.699722, 98.043526
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = -71.515190, 33.699722, 98.043526
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_10]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0009
+         position                           = 43.088326, 46.479336, 107.311569
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_3
+         snd_position                       = 43.088326, 46.479336, 107.311569
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_11]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0010
+         position                           = -62.144566, 52.794907, 175.724899
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = -62.144566, 52.794907, 175.724899
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_12]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0011
+         position                           = 98.719810, 159.087646, 181.456879
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\hangar_wind1
+         snd_position                       = 98.719810, 159.087646, 181.456879
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_13]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0012
+         position                           = 129.833969, 58.160965, 218.346436
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = 129.833969, 58.160965, 218.346436
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_14]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0013
+         position                           = -8.651650, 47.299679, 293.869781
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 0.900000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_3
+         snd_position                       = -8.651650, 47.299679, 293.869781
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_15]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0014
+         position                           = 88.754318, 47.306313, 378.554321
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\wind_city_1
+         snd_position                       = 88.754318, 47.306313, 378.554321
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+

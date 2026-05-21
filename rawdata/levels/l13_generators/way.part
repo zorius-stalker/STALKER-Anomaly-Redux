@@ -1,0 +1,2837 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+
+[main]
+        objects_count                    = 132
+        version                          = 0
+
+[modif]
+        name                             = 
+        time                             = 0
+
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 5.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 2.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_5_1                      = 7.000000, 1.000000
+        link_wp_5_2                      = 3.000000, 1.000000
+        name                             = gen_2c_01_ss_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -203.677600, 48.111900, -542.374600
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -202.676900, 51.580300, -523.958900
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = -209.305300, 52.445110, -516.017800
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = -200.775700, 51.937290, -510.960300
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = wp04
+        wp_4_pos                         = -207.607500, 51.318740, -499.997000
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = wp05
+        wp_5_pos                         = -192.868300, 50.793480, -518.588300
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = wp06
+        wp_6_pos                         = -185.670900, 50.090640, -522.175800
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = wp07
+        wp_7_pos                         = -184.184800, 49.026620, -504.653900
+        wp_7_selected                    = off
+        wp_count                         = 8
+
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_crow_spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -219.031800, 33.548570, -339.164200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_crow_spawn_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -204.691700, 33.483550, -152.368500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_crow_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 71.686280, 23.441400, -57.085880
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_crow_spawn_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 244.069900, 26.959580, -342.613900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_crow_spawn_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 158.953100, 28.020600, -574.219000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_part_points
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 13.537420, 39.202180, -230.714200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_cemetery_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -171.668900, 49.007380, -517.190700
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -189.943900, 48.543590, -538.312300
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -192.288700, 46.445020, -556.771100
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -174.822000, 46.474090, -564.046100
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -157.037100, 46.299800, -550.599400
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -158.636300, 46.684060, -530.134300
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = -195.684700, 47.874260, -543.062100
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = -184.357300, 46.279410, -563.412700
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = -162.340100, 45.724900, -561.202600
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = -154.179900, 46.355580, -539.058300
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = -165.571700, 47.672810, -524.905600
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_cemetery_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -177.913000, 48.440070, -534.766200
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -184.159800, 47.951660, -542.691500
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -178.095500, 46.960790, -555.003500
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -168.530100, 45.897920, -555.582000
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -169.870200, 47.052070, -544.525200
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -169.502300, 47.761870, -535.934900
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -180.588100, 48.183680, -540.238500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -114.363900, 43.022890, -553.172700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -145.816500, 45.664670, -552.431600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = -138.360200, 38.731640, -511.257800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -154.121700, 46.713910, -532.229100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = -169.663600, 41.618180, -483.015600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_cemetery_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -174.839900, 49.440170, -511.699000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_forest_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 176.866500, 28.263770, -268.416700
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 149.570300, 26.057110, -288.673700
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = 168.397800, 27.327970, -306.124600
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = 184.992700, 27.700810, -310.907200
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = 197.953000, 29.167600, -295.951800
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = 196.007700, 30.851530, -281.162100
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = 149.005500, 25.881740, -296.901600
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = 176.022500, 27.607220, -313.447700
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = 190.845100, 27.469720, -314.189600
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = 196.138400, 29.936760, -288.704900
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = 198.714000, 30.412070, -285.726500
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_forest_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 177.359200, 30.152580, -282.765500
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 166.999300, 27.762020, -290.035500
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = 175.302100, 27.431280, -298.468700
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = 185.661400, 28.484800, -299.871200
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = 184.226500, 29.061260, -291.811300
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = 184.928500, 30.465240, -282.438200
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 176.728000, 28.848460, -290.713900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 153.133100, 26.874440, -260.765400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_20]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 167.695400, 28.711280, -278.936700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_21]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = 135.662800, 20.747240, -335.263000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_22]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 157.804400, 26.106510, -307.104800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_23]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = 197.672200, 29.003610, -238.540200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_24]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_forest_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 197.192900, 30.419720, -271.972800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_25]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_junk_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -45.977700, 35.328610, -366.236600
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -64.452740, 35.124000, -385.596700
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -59.016220, 32.746350, -403.883700
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -41.796530, 31.496690, -406.752300
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -20.639720, 31.866550, -395.412400
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -31.589480, 32.575180, -373.549600
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = -69.434800, 34.511250, -395.723100
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = -51.020760, 31.167980, -409.477800
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = -22.872880, 32.327720, -407.712400
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = -26.159650, 32.178310, -388.197200
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = -29.982670, 32.648060, -388.044500
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_26]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_junk_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -49.500980, 34.591540, -384.447200
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -57.237240, 33.960820, -392.617800
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -50.364570, 32.404590, -401.201900
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -40.627190, 32.480450, -400.598800
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -41.863170, 33.167950, -392.870400
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -40.345100, 33.936930, -383.983100
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_27]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -44.081320, 34.131150, -385.882000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_28]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -71.465670, 32.569430, -428.599100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_29]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -68.885040, 33.247290, -408.177500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_30]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = -18.256330, 32.278760, -425.846100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_31]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -32.742750, 32.640810, -399.678500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_32]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = -8.543415, 26.262320, -365.811500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_33]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_junk_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -36.438600, 33.371170, -371.408900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_34]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_2_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -132.152500, 28.777120, -267.571800
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -154.797900, 30.647290, -293.183100
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -139.202800, 22.732100, -327.167100
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -133.316700, 24.776420, -320.282700
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -106.084600, 24.235430, -314.376500
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -114.826400, 26.377360, -280.794700
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = -155.986400, 30.647290, -296.969100
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = -144.970800, 24.948440, -322.013000
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = -121.168900, 24.941530, -322.210200
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = -112.743900, 23.132270, -302.916400
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = -117.205200, 23.766470, -295.600000
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_35]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_2_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -137.546700, 29.980450, -285.059400
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -146.102400, 30.647290, -293.966800
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -134.645900, 28.813240, -304.131100
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -126.626500, 25.662160, -303.632800
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -128.672600, 27.540420, -296.923400
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -124.718400, 27.790990, -279.122900
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_36]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -110.108300, 23.541960, -301.634600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_37]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -160.323700, 30.647290, -295.525000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_38]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -167.095400, 30.647290, -297.269000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_39]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -166.093200, 30.647290, -293.553600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_40]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -128.348600, 26.293720, -331.044300
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_41]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -138.904200, 29.759300, -310.004700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_42]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = -107.663300, 22.322010, -305.398900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_43]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -133.485800, 28.893680, -300.418000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_44]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = -126.342800, 28.083300, -263.526700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_45]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_2_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -137.882300, 29.930410, -288.124500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_46]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_camper_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 99.889950, 32.865120, -483.882900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_47]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_camper_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 134.730500, 38.212010, -472.853000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_48]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 138.427000, 31.916960, -441.460100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_49]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 152.631100, 31.885850, -446.629500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_50]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 5.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        link_wp_1_1                      = 4.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_4_0                      = 2.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 188.414400, 29.702300, -530.194100
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 183.889700, 29.846250, -524.384200
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = name02
+        wp_2_pos                         = 154.607200, 30.379010, -529.946400
+        wp_2_selected                    = off
+        wp_3_flags                       = 4
+        wp_3_name                        = name03
+        wp_3_pos                         = 140.402600, 29.105610, -540.219700
+        wp_3_selected                    = off
+        wp_4_flags                       = 2
+        wp_4_name                        = name04
+        wp_4_pos                         = 170.013300, 30.384140, -521.281100
+        wp_4_selected                    = off
+        wp_5_flags                       = 1
+        wp_5_name                        = name05
+        wp_5_pos                         = 194.689500, 29.674340, -542.555100
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_51]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 175.348600, 31.876520, -511.149000
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 171.667200, 31.979460, -505.582200
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = name02
+        wp_2_pos                         = 165.471300, 32.005310, -510.878500
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_52]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 96.636130, 31.083820, -466.770600
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 114.831500, 30.932210, -521.300700
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_53]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 131.079800, 31.825200, -494.568500
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 119.263100, 32.798290, -476.231100
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_54]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 109.857300, 33.056790, -488.456900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_55]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 144.459000, 40.343430, -477.644200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_56]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 105.050100, 33.002690, -500.343200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_57]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_guard_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 144.613800, 40.343440, -486.776600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_58]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 186.499400, 30.061440, -520.635700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_59]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 150.005800, 31.975460, -456.696400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_60]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_home_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 180.582900, 30.224990, -427.143300
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_61]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_home_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 129.469000, 30.544490, -513.049600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_62]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_patrol_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 137.848100, 32.121060, -437.663000
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 121.923800, 32.017410, -411.804800
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 99.177740, 31.542060, -396.843900
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 69.988320, 29.949950, -398.110400
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 43.306030, 27.140300, -415.392400
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name051|ret=0
+        wp_5_pos                         = 44.727690, 28.688140, -444.368900
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name05|sig=arrive_to_wait
+        wp_6_pos                         = 62.389090, 30.684040, -478.625900
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name06
+        wp_7_pos                         = 66.613940, 31.815150, -499.488300
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = name07
+        wp_8_pos                         = 81.318000, 30.654150, -507.063400
+        wp_8_selected                    = off
+        wp_count                         = 9
+
+[object_63]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_patrol_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 171.734000, 31.821400, -514.485800
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 149.836000, 30.179200, -528.225800
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02|a=sneak|ret=0
+        wp_2_pos                         = 126.778800, 30.083010, -532.081200
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03|sig=arrive_to_wait
+        wp_3_pos                         = 105.299600, 31.303600, -523.915200
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name03
+        wp_4_pos                         = 86.964490, 33.068660, -515.329700
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name04
+        wp_5_pos                         = 54.996860, 31.007210, -490.300800
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name05
+        wp_6_pos                         = 9.218952, 27.772660, -491.692100
+        wp_6_selected                    = off
+        wp_count                         = 7
+
+[object_64]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sleep_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 198.229900, 31.952170, -490.391500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_65]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sleep_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 198.276200, 31.976070, -483.774500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_66]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sleep_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 161.649700, 32.262540, -473.448000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_67]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sniper_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 183.095200, 29.597030, -530.757100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_68]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sniper_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 195.246500, 38.994720, -493.726100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_69]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sniper_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 118.418600, 32.399790, -450.465600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_70]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_sniper_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 170.335400, 38.292290, -445.935500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_71]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_10_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 92.777650, 28.531130, -505.998600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_72]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_11_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 89.791910, 29.041840, -506.486000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_73]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_12_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 86.934130, 29.840900, -506.689500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_74]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 140.227300, 31.975460, -447.351500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_75]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 153.289600, 31.885850, -446.339800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_76]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 160.224900, 31.993350, -445.756000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_77]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 154.587200, 31.885850, -446.233200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_78]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 155.054700, 20.429810, -494.279700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_79]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 157.956900, 22.373100, -494.508100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_80]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 163.920000, 25.070310, -494.384800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_81]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 166.826700, 26.934600, -494.401900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_82]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_7_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 169.410600, 27.796490, -494.259600
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_83]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_8_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 171.079400, 27.963930, -494.182500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_84]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_lab_entrance_surge_hide_9_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 165.288800, 25.936570, -494.402500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_85]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 147.389500, 31.975470, -445.688100
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 187.490100, 32.008400, -485.821400
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = name03|a=sit_knee
+        wp_2_pos                         = 137.606100, 31.819730, -452.312400
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_86]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        link_wp_1_1                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 163.790500, 31.975470, -451.114900
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01
+        wp_1_pos                         = 171.703700, 32.002570, -476.568100
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = name03
+        wp_2_pos                         = 153.140600, 31.975560, -466.484800
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_87]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 4
+        wp_0_name                        = name00
+        wp_0_pos                         = 145.227700, 31.975460, -449.610800
+        wp_0_selected                    = off
+        wp_1_flags                       = 1
+        wp_1_name                        = name01
+        wp_1_pos                         = 163.656300, 31.976560, -505.513000
+        wp_1_selected                    = off
+        wp_2_flags                       = 2
+        wp_2_name                        = name02
+        wp_2_pos                         = 181.601800, 31.978690, -503.989700
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_88]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_lab_entrance_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 4
+        wp_0_name                        = name00
+        wp_0_pos                         = 157.313400, 31.977290, -481.033000
+        wp_0_selected                    = off
+        wp_1_flags                       = 1
+        wp_1_name                        = name01
+        wp_1_pos                         = 189.993900, 31.989440, -473.298400
+        wp_1_selected                    = off
+        wp_2_flags                       = 2
+        wp_2_name                        = name02
+        wp_2_pos                         = 175.903000, 32.085690, -504.026100
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_89]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_military_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 81.743540, 24.219630, -44.233530
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 58.924910, 25.229340, -63.253940
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = 76.601050, 24.594160, -76.050090
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = 91.220340, 26.464780, -77.217290
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = 97.418950, 26.252590, -69.071780
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = 102.532600, 27.970920, -55.601670
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = 60.065880, 25.537990, -68.696260
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = 82.208220, 24.613010, -78.411840
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = 98.557850, 26.731910, -75.780540
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = 96.314300, 26.047720, -63.637670
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = 101.748500, 27.087020, -61.079010
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_90]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_military_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 82.252860, 25.548580, -57.761910
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 75.574140, 24.844120, -67.238360
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = 83.072310, 25.508080, -72.743480
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = 94.253880, 26.754700, -74.051460
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = 92.920720, 26.170040, -66.181950
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = 89.487520, 25.809200, -61.386560
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_91]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 98.592190, 26.730760, -77.432930
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_92]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 88.686000, 26.500450, -69.843060
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_93]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 86.093660, 26.147120, -66.146000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_94]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = 84.876750, 25.459080, -76.385980
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_95]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 83.833270, 25.901820, -71.041120
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_96]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = 76.209150, 24.727920, -78.001140
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_97]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_military_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 75.489840, 24.935550, -69.461610
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_98]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = gen_smart_terrain_urod_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 20.034460, 37.395840, -233.302600
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = 12.403820, 37.218980, -222.744300
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = 8.546280, 37.485900, -235.285900
+        wp_2_selected                    = off
+        wp_count                         = 3
+
+[object_99]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 4.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 0.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        name                             = gen_smart_terrain_urod_af_way_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 37.778880, 34.856900, -212.779200
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = -3.179246, 34.865180, -214.734700
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = -19.216820, 34.359010, -241.908600
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = "wp03"
+        wp_3_pos                         = -3.256711, 34.801190, -258.223100
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = "wp04"
+        wp_4_pos                         = 30.860940, 34.837460, -249.378000
+        wp_4_selected                    = off
+        wp_count                         = 5
+
+[object_100]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 4.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 0.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        name                             = gen_smart_terrain_urod_af_way_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 29.475170, 34.863400, -199.987400
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = -3.751682, 34.860220, -203.675900
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = -18.928660, 34.702430, -234.442300
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = "wp03"
+        wp_3_pos                         = 13.345160, 34.854370, -259.679300
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = "wp04"
+        wp_4_pos                         = 44.594470, 34.865200, -233.274300
+        wp_4_selected                    = off
+        wp_count                         = 5
+
+[object_101]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 4.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 0.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        name                             = gen_smart_terrain_urod_af_way_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -2.328856, 34.990640, -228.632200
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = 0.855742, 34.849780, -241.994800
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = 10.178460, 35.999150, -255.259400
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = "wp03"
+        wp_3_pos                         = 37.419300, 34.860340, -228.353500
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = "wp04"
+        wp_4_pos                         = 16.266410, 35.803870, -216.310900
+        wp_4_selected                    = off
+        wp_count                         = 5
+
+[object_102]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_1_2                      = 6.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 7.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_3_2                      = 8.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_4_2                      = 9.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_5_2                      = 10.000000, 1.000000
+        name                             = gen_smart_terrain_urod_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -112.901900, 34.401230, -85.730640
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -121.762500, 32.123160, -107.357400
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -116.463800, 30.257830, -124.496500
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -101.353700, 28.617420, -126.934100
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -79.638040, 29.028170, -117.676700
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -86.155420, 32.326330, -87.956570
+        wp_5_selected                    = off
+        wp_6_flags                       = 2
+        wp_6_name                        = wp06
+        wp_6_pos                         = -120.720900, 31.217380, -113.698300
+        wp_6_selected                    = off
+        wp_7_flags                       = 4
+        wp_7_name                        = wp07
+        wp_7_pos                         = -108.066600, 28.655560, -129.038000
+        wp_7_selected                    = off
+        wp_8_flags                       = 8
+        wp_8_name                        = wp08
+        wp_8_pos                         = -90.643260, 28.464460, -125.645300
+        wp_8_selected                    = off
+        wp_9_flags                       = 16
+        wp_9_name                        = wp09
+        wp_9_pos                         = -83.194770, 30.200240, -107.956200
+        wp_9_selected                    = off
+        wp_10_flags                      = 32
+        wp_10_name                       = wp10
+        wp_10_pos                        = -86.861650, 31.600550, -96.140430
+        wp_10_selected                   = off
+        wp_count                         = 11
+
+[object_103]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 5.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 0.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        name                             = gen_smart_terrain_urod_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -106.316000, 31.953400, -104.599500
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -113.354600, 31.295560, -112.834500
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = -106.682300, 29.989600, -120.918900
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = wp03
+        wp_3_pos                         = -96.636800, 29.638230, -121.491300
+        wp_3_selected                    = off
+        wp_4_flags                       = 16
+        wp_4_name                        = wp04
+        wp_4_pos                         = -98.951610, 30.549660, -114.096400
+        wp_4_selected                    = off
+        wp_5_flags                       = 32
+        wp_5_name                        = wp05
+        wp_5_pos                         = -97.764140, 31.447100, -104.496100
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_104]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -101.848100, 30.922580, -112.136100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_105]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -127.333400, 24.419030, -158.040700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_106]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -123.314600, 29.790390, -131.292200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_107]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_knee
+        wp_0_pos                         = -52.361850, 28.321850, -145.966500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_108]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -77.914680, 28.413800, -124.105900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_109]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit_ass
+        wp_0_pos                         = -145.358200, 28.994710, -154.462100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_110]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_smart_terrain_urod_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -144.084200, 28.114790, -121.351900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_111]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_space_restrictor_to_aes2_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -75.948520, 35.185540, -552.273100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_112]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_space_restrictor_to_warlab_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 160.349100, 23.507010, -494.056200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_113]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -153.350500, 30.706730, -295.277300
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_114]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -154.729800, 30.645870, -296.643100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_115]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -159.493600, 30.647090, -294.459000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_116]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -161.416900, 30.645660, -294.603200
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_117]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -168.872000, 30.645890, -295.192800
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_118]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -169.169400, 30.645890, -297.240900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_119]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -166.992700, 30.644570, -294.066900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_120]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_guard_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -167.751000, 30.642970, -292.726000
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_121]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -207.226600, 5.567454, -294.630900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_122]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -194.444900, 5.570541, -290.229400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_123]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -182.595500, 5.539237, -294.090400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_124]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -186.708100, 5.584193, -319.000700
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_125]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -143.873900, 5.585256, -321.906500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_126]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_burers_home_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -127.276800, 5.580962, -288.883300
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_127]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_controller_home_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -320.634100, 5.550459, -252.690900
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_128]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gen_undeground_smart_mlr_giant_home_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -101.619200, 5.583762, -276.584500
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_129]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = gen_way_if_reject_to_aes2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -62.932660, 33.077830, -536.640900
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -62.800450, 33.152190, -529.860500
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_130]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = gen_way_if_reject_to_warlab
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 171.970300, 32.081700, -483.555800
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 172.188100, 32.205840, -480.669400
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_131]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = red_smart_terrain_3_1_kamp_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -73.946410, 0.293991, 54.331810
+        wp_0_selected                    = off
+        wp_count                         = 1

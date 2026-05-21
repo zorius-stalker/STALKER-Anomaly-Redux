@@ -1,0 +1,34 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 2
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 24.940451, 49.670429, 42.769848
+        ref_name                         = anomaly2\monolith
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = 66.955399, 56.817020, 26.423883
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.129980, 0.016714, 0.128257
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

@@ -1,0 +1,122 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 5
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src
+         position                           = 7.271812, 2.840480, 12.697876
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\x18\waterdrops2
+         snd_position                       = 7.271812, 2.840480, 12.697876
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_1]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0000
+         position                           = 95.991928, 5.875470, -32.410500
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\x18\waterdrops2
+         snd_position                       = 95.991928, 5.875470, -32.410500
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_2]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0001
+         position                           = 112.684174, 29.237803, -19.478340
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\x18\fan1
+         snd_position                       = 112.684174, 29.237803, -19.478340
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_3]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0002
+         position                           = -45.596973, 25.214600, -12.452137
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\x16\x16_brain_run
+         snd_position                       = -45.596973, 25.214600, -12.452137
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+
+[object_4]
+         clsid                              = 5
+         co_flags                           = 2
+         flags                              = 0
+         name                               = sound_src_0003
+         position                           = -45.596973, 25.214600, -12.452137
+         rotation                           = 0.000000, 0.000000, 0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         active_time                        = 0.000000, 0.000000
+         flags                              = 1
+         freq                               = 1.000000
+         max_ai_dist                        = 30.000000
+         max_dist                           = 30.000000
+         min_dist                           = 1.000000
+         play_time                          = 0.000000, 0.000000
+         random_pause                       = 0.000000, 0.000000
+         snd_name                           = ambient\x16\x16_brain_run
+         snd_position                       = -45.596973, 25.214600, -12.452137
+         snd_type                           = 0
+         version                            = 20
+         volume                             = 1.000000
+

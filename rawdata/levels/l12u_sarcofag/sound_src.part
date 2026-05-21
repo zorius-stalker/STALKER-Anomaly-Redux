@@ -1,0 +1,138 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 6
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 10.000000
+        max_dist                         = 50.000000
+        min_dist                         = 2.000000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = 26.459793, 26.023609, -5.663487
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\lava1
+        snd_position                     = 26.459793, 26.023609, -5.663487
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_1]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.330000
+        max_ai_dist                      = 300.000000
+        max_dist                         = 300.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = 73.952377, 2.609062, 1.748998
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\x18\fan1
+        snd_position                     = 73.952377, 2.609062, 1.748998
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_2]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.800000
+        max_ai_dist                      = 300.000000
+        max_dist                         = 300.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = 47.363098, 14.656058, -12.274306
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\x18\fan1
+        snd_position                     = 47.363098, 14.656058, -12.274306
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_3]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 1.000000
+        max_dist                         = 500.000000
+        min_dist                         = 50.000000
+        name                             = sound_src_0002
+        play_time                        = 0.000000, 0.000000
+        position                         = 38.463379, 76.634743, 23.487919
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\hangar_wind1
+        snd_position                     = 38.463379, 76.634743, 23.487919
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_4]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 150.000000
+        min_dist                         = 20.000000
+        name                             = sound_src_0003
+        play_time                        = 0.000000, 0.000000
+        position                         = 65.112190, 19.084116, 6.437434
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\darkwind1
+        snd_position                     = 65.112190, 19.084116, 6.437434
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_5]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 25.000000
+        max_dist                         = 30.000000
+        min_dist                         = 4.000000
+        name                             = sound_src_0004
+        play_time                        = 0.000000, 0.000000
+        position                         = 20.223536, 15.260637, 25.376032
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\lamp_squeaks_2
+        snd_position                     = 20.223536, 15.260637, 25.376032
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 

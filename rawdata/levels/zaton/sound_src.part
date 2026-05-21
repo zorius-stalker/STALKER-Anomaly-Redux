@@ -1,0 +1,264 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 12
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = -69.568642, -7.199520, 463.205353
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_1
+        snd_position                     = -69.568642, -7.199520, 463.205353
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_1]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = -121.200813, -7.199530, 606.495300
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_2
+        snd_position                     = -121.200813, -7.199530, 606.495300
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_10]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 65.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0009
+        play_time                        = 0.000000, 0.000000
+        position                         = -550.262634, 60.719795, 2.465466
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\house_wind1
+        snd_position                     = -550.262634, 60.719795, 2.465466
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_11]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 65.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0010
+        play_time                        = 0.000000, 0.000000
+        position                         = 23.674555, 69.888290, -456.454498
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\house_wind1
+        snd_position                     = 23.674555, 69.888290, -456.454498
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_2]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = -197.934067, -7.358482, 307.905579
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_3
+        snd_position                     = -197.934067, -7.358482, 307.905579
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_3]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0002
+        play_time                        = 0.000000, 0.000000
+        position                         = 94.058250, -7.517198, 497.498993
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_3
+        snd_position                     = 94.058250, -7.517198, 497.498993
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_4]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0003
+        play_time                        = 0.000000, 0.000000
+        position                         = -250.368118, -7.199516, 206.390259
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_1
+        snd_position                     = -250.368118, -7.199516, 206.390259
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_5]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0004
+        play_time                        = 0.000000, 0.000000
+        position                         = -257.587860, -7.199497, 29.435982
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_3
+        snd_position                     = -257.587860, -7.199497, 29.435982
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_6]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 45.000000
+        max_dist                         = 60.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0005
+        play_time                        = 0.000000, 0.000000
+        position                         = 225.831375, 54.193398, 10.342262
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\wind_gusty_2
+        snd_position                     = 225.831375, 54.193398, 10.342262
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_7]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0006
+        play_time                        = 0.000000, 0.000000
+        position                         = 186.615234, -7.199516, 282.438477
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_1
+        snd_position                     = 186.615234, -7.199516, 282.438477
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_8]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 150.000000
+        max_dist                         = 350.000000
+        min_dist                         = 6.000000
+        name                             = sound_src_0007
+        play_time                        = 0.000000, 0.000000
+        position                         = 417.329346, -7.199505, 342.723877
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\outdoors\frogs_choir_2
+        snd_position                     = 417.329346, -7.199505, 342.723877
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_9]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 30.000000
+        max_dist                         = 65.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0008
+        play_time                        = 0.000000, 0.000000
+        position                         = -301.211334, 62.043793, -216.424881
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\house_wind1
+        snd_position                     = -301.211334, 62.043793, -216.424881
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 

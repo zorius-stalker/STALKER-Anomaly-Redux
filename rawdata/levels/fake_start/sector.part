@@ -1,0 +1,28 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 1
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = modelShape
+        item_object_name_0000            = levels\fake_start\fake_start_part0000
+        items_count                      = 1
+        name                             = Sector_DEFAULT
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 1, 0, 0, 255
+        version                          = 18
+ 

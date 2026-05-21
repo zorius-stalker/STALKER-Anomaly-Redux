@@ -1,0 +1,144 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 12
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 36.358276, -3.828220, 34.839600
+        ref_name                         = industrial_particles\exhaust_isparenie_white_hor
+        rotation                         = 0.000000, 2.879794, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = -6.971548, 4.380037, 4.739558
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.019160, 0.000319, -0.016640
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_10]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0009
+        position                         = 110.396721, 14.516964, -24.472431
+        ref_name                         = nature\tornado_01
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_11]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0010
+        position                         = 61.542690, -8.172490, 108.873711
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = -0.053198, -0.000070, -0.001309
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = 43.575890, -6.568713, 97.833817
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.001792, 0.000004, 0.002483
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = 27.423174, -8.182214, 141.437180
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.047619, -0.002510, 0.052685
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = 77.527626, 1.842193, 107.979149
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000071, -0.000000, -0.000041
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0004
+        position                         = 0.835286, -6.685938, 119.010124
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0005
+        position                         = 5.327212, -6.699928, 132.909683
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000057, -0.000000, 0.000004
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0006
+        position                         = 42.466606, 10.587929, 17.778231
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0007
+        position                         = 109.357010, -0.256064, -24.435781
+        ref_name                         = industrial_particles\exhaust_isparenie_green_down
+        rotation                         = 1.265364, 1.570796, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0008
+        position                         = 112.703979, 13.401096, -24.477213
+        ref_name                         = industrial_particles\exhaust_workshop_1_small
+        rotation                         = 0.698132, -1.570796, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

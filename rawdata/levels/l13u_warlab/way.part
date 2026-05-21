@@ -1,0 +1,1246 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+
+[main]
+        objects_count                    = 64
+        version                          = 0
+
+[modif]
+        name                             = 
+        time                             = 0
+
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.285510, -17.760220, 48.680430
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -27.887670, -17.717830, 47.687250
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -26.900620, -17.708680, 45.285420
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -27.882140, -17.822480, 42.880990
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.291890, -17.798980, 41.915110
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -32.672950, -17.746530, 42.910150
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = monolith_generator_way7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -33.680300, -17.820490, 45.299230
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = oso_actor_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.253850, -18.090740, 34.191230
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = oso_actor_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.472210, -19.860890, 31.859610
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = oso_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.452110, -18.052600, 33.507120
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = oso_particle_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.467290, -19.860890, 34.204750
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = oso_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -30.453470, -18.090740, 34.189400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_common_consciousness_smart_terrain_main_polter_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -24.662870, -11.469770, -4.722868
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_common_consciousness_smart_terrain_main_polter_home_attack
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 19.404250, -4.994090, 12.301440
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_common_consciousness_smart_terrain_psycontroller_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 7.349422, -7.309771, 14.451480
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_common_consciousness_smart_terrain_psysucker_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -4.465943, -11.385440, -46.197840
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_invisible_stalker_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -24.539030, -11.469770, -4.720752
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_jump_gen_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -6.465249, 19.430750, 21.423190
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_jump_gen_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -5.557254, 19.322680, 21.627610
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_jump_sar2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.524060, 19.430900, 20.631780
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_20]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_jump_sar2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 8.691051, 19.322830, 20.529790
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_21]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_11
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -4.589096, -6.394762, -0.286975
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -4.796678, -6.969640, -0.297399
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -4.755926, -6.067546, -0.230462
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -3.511982, -6.149412, -0.299295
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -4.189489, -6.504145, -0.287905
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -4.618210, -8.090515, -0.291603
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_22]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_12
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.650071, -6.341208, -4.204024
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -0.857653, -6.916086, -4.214448
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -0.816901, -6.013991, -4.147511
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 0.427043, -6.095858, -4.216344
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -0.250464, -6.450590, -4.204954
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -0.679186, -8.036966, -4.208652
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_23]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_14
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -17.381370, -2.362722, -9.041997
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -17.588960, -2.937599, -9.052421
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -17.548200, -2.035504, -8.949607
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -16.304280, -2.117372, -9.054317
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -16.981770, -2.472104, -9.042926
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -17.410490, -4.058476, -9.046624
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_24]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_15
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -11.558230, -2.362722, -4.460916
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -11.765810, -2.937599, -4.471340
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -11.725060, -2.035504, -4.368528
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -10.481120, -2.117372, -4.473236
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -11.158620, -2.472104, -4.461846
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -11.587340, -4.058476, -4.465544
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_25]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_17
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 0.290291, 0.112661, -1.457516
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 0.316479, 1.444382, -1.783650
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 0.357418, 1.913367, -1.637700
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 0.356177, 1.813395, -0.529984
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 0.295864, 1.613276, -0.641637
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 0.261275, 0.811907, -0.504183
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_26]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_18
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 12.846700, -1.591909, 22.243350
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 12.984490, 0.425847, 22.241440
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 12.211840, 0.640454, 22.196980
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 11.809800, -0.097512, 22.219110
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 11.859740, -0.541908, 22.216300
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 13.155020, -0.484447, 22.241400
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_27]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 19.805960, -4.134770, 4.880144
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 19.943750, -2.117014, 4.878236
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 19.171110, -1.902408, 4.833774
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 18.769060, -2.640374, 4.855898
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 18.819000, -3.084770, 4.853095
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 20.114280, -3.027308, 4.878196
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_28]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 11.085110, 0.384715, -1.475362
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 11.111300, 1.716436, -1.801496
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 11.152240, 2.185423, -1.655546
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 11.150990, 2.085450, -0.547830
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 11.090680, 1.885331, -0.659484
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 11.056090, 1.083961, -0.522030
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_29]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 0.290291, 0.112661, -3.438908
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 0.316479, 1.444382, -3.765043
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 0.357418, 1.913367, -3.619092
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 0.356177, 1.813395, -2.511376
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 0.295864, 1.613276, -2.623029
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 0.261275, 0.811907, -2.485575
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_30]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -3.883130, 0.361519, 5.237466
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -3.882528, 2.023272, 5.284290
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = -4.782422, 2.237880, 5.239829
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -5.013499, 1.499914, 5.261952
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -4.799816, 0.416018, 5.238730
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -3.855590, 1.112979, 5.245770
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_31]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = warlab_knock_points_9
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 11.074760, -12.110520, -1.736958
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 11.089800, -11.114790, -1.825223
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 11.078240, -10.309810, -1.645404
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 11.052310, -10.409780, -0.928883
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 11.089670, -11.011400, -0.893389
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 11.086720, -11.411270, -0.861525
+        wp_5_selected                    = off
+        wp_count                         = 6
+
+[object_32]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_main_polter_squad_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -24.654200, -11.469770, -4.726780
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_33]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_part_points
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.470370, -11.425460, -6.459928
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_34]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_particle_way2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -28.096960, -10.907000, -5.258088
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_35]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_particle_way3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -28.196370, -10.510000, -5.557148
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_36]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_particle_way4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -28.113000, -11.110000, -5.557155
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_37]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_particle_way5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -28.083020, -10.410000, -5.557180
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_38]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pod_room_spawn_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.444390, -11.608890, -2.597094
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_39]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pod_room_spawn_look2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.509960, -19.879210, 30.612470
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_40]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pod_room_spawn_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.446960, -11.418160, -6.669146
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_41]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pod_room_spawn_walk2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.442040, -19.879390, 28.754540
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_42]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pods_particle1_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.277400, -17.559150, 45.232820
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_43]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_pods_particle2_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.271220, -17.564650, 45.262120
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_44]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -27.795730, -11.469770, -5.392088
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_45]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 3.063099, 0.149230, -5.080298
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_46]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_10
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -3.658350, -11.469770, 1.432910
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_47]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_11
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -4.028507, -7.309770, 0.445746
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_48]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_12
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -0.826525, -7.309194, -4.879174
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_49]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_13
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 20.738890, 1.010230, -3.805058
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_50]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_14
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -16.996370, -3.084771, -7.445434
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_51]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_15
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -11.550440, -3.148239, -3.621247
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_52]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_16
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 6.247832, -3.149492, -18.236400
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_53]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_17
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.972268, 1.010230, -1.093618
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_54]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_18
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 12.117060, -0.546489, 21.406850
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_55]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 19.433940, -3.149768, 3.780377
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_56]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.082960, 1.010230, -1.162360
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_57]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.785782, 1.010230, -2.998765
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_58]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -4.206746, 1.003365, 4.579844
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_59]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_6
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 8.591544, 1.010230, -4.451004
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_60]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_7
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.181840, 1.010230, -3.053654
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_61]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_8
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.263380, -7.332560, -1.223448
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_62]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_point_knock_9
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.144390, -11.469770, -1.292084
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_63]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = warlab_poltergeist_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -30.068460, -19.860890, 54.654770
+        wp_0_selected                    = off
+        wp_count                         = 1

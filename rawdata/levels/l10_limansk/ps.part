@@ -1,0 +1,156 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 12
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps
+         position                           = 29.976259, 2.228172, -61.731075
+         rotation                           = 0.000000, 3.116213, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_1]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0000
+         position                           = 86.775352, 7.491152, 246.441986
+         rotation                           = 0.000000, -1.507377, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_2]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0001
+         position                           = 31.991213, 3.138740, -51.346375
+         rotation                           = -0.000006, 3.116213, -0.000001
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_3]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0002
+         position                           = -52.549793, -6.108033, 64.332161
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_4]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0003
+         position                           = -38.627831, -4.060436, 81.375954
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_5]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0004
+         position                           = -42.730160, -5.306018, 73.273384
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_6]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0005
+         position                           = -26.629400, -3.648126, 81.706985
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_7]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0006
+         position                           = -25.485559, -0.612568, 77.976486
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_8]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0007
+         position                           = -35.939030, -0.921708, 67.639099
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_9]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0008
+         position                           = -38.698490, -2.780971, 67.496559
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_10]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0009
+         position                           = -40.856750, -4.466620, 69.416527
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+
+[object_11]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0010
+         position                           = -43.746185, -3.920698, 64.690277
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_teleport
+         version                            = 19
+

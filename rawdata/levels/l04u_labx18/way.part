@@ -1,0 +1,1310 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 69
+        version                          = 0
+ 
+[modif]
+        name                             =
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_14_0                     = 15.000000, 1.000000
+        link_wp_15_0                     = 16.000000, 1.000000
+        link_wp_16_0                     = 17.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        name                             = aes_heli_attack_desant_walk2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 898.142273, 44.820099, -557.580017
+        wp_0_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = wp10|v=15
+        wp_10_pos                        = 584.773926, 29.538679, -264.770508
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = wp11|v=15
+        wp_11_pos                        = 608.871277, 31.122271, -333.002899
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = wp12
+        wp_12_pos                        = 668.249512, 26.964279, -396.346710
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = wp13
+        wp_13_pos                        = 738.484314, 25.902010, -426.648285
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = wp14|v=15
+        wp_14_pos                        = 818.823730, 22.572001, -415.687103
+        wp_14_selected                   = off
+        wp_15_flags                      = 0
+        wp_15_name                       = wp15|v=10
+        wp_15_pos                        = 858.142212, 16.992001, -390.929993
+        wp_15_selected                   = off
+        wp_16_flags                      = 0
+        wp_16_name                       = wp16|v=5
+        wp_16_pos                        = 878.106689, 12.914000, -357.022491
+        wp_16_selected                   = off
+        wp_17_flags                      = 32
+        wp_17_name                       = wp17|dv=0|sig=final
+        wp_17_pos                        = 896.890381, -0.002449, -339.244690
+        wp_17_selected                   = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 897.231018, 47.700100, -458.603210
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 897.884827, 50.165081, -328.448914
+        wp_2_selected                    = off
+        wp_3_flags                       = 1
+        wp_3_name                        = wp03|e|v=25|w=2
+        wp_3_pos                         = 910.870178, 40.050011, -166.621994
+        wp_3_selected                    = off
+        wp_4_flags                       = 2
+        wp_4_name                        = wp04|e|v=15|dv=15|w=2
+        wp_4_pos                         = 902.015686, 37.054428, -111.540298
+        wp_4_selected                    = off
+        wp_5_flags                       = 4
+        wp_5_name                        = wp05|e|w=2
+        wp_5_pos                         = 869.388916, 37.043991, -51.423908
+        wp_5_selected                    = off
+        wp_6_flags                       = 8
+        wp_6_name                        = wp06|e|w=2
+        wp_6_pos                         = 799.809998, 37.431499, -43.896580
+        wp_6_selected                    = off
+        wp_7_flags                       = 16
+        wp_7_name                        = wp07|e|w=2
+        wp_7_pos                         = 705.024902, 39.366009, -48.863621
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = wp08
+        wp_8_pos                         = 641.280884, 37.584011, -72.854698
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = wp09|v=15
+        wp_9_pos                         = 593.768372, 39.290680, -135.030304
+        wp_9_selected                    = off
+        wp_count                         = 18
+ 
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 9.750624, -16.343069, 70.257317
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 9.258511, -16.343069, 65.852737
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 5.993442, -16.343069, 69.465752
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 16.101540, -16.343580, 58.117790
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 17.092319, -16.343069, 60.994389
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 2.229120, -16.343069, 63.506321
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 2.540939, -16.343069, 63.839500
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.649220, -16.343550, 52.425270
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 10.562060, -16.344250, 53.098789
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_com_center_tushkano_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 40.521320, -6.359224, -31.714399
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_control_poltergeist_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.090150, -10.819330, -22.388439
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 15.983210, -16.343069, 47.883751
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_20]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_control_poltergeist_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 26.042330, -10.819780, -20.970261
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_21]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_control_poltergeist_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 37.275600, -6.359224, -34.842739
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_22]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = dar_control_poltergeist_walk_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 24.480801, -6.616613, -14.353210
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 21.046709, -6.615480, -15.973740
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_23]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_corpse_1_deadway
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 0.365580, 9.374165, -2.437256
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_24]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_corpse_2_deadway
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 27.613430, 4.190248, 10.531720
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_25]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_corpse_ecolog_guard_deadway
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.507870, -16.343069, 74.876419
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_26]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_corpse_kalugin_deadway
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 24.750759, 4.190244, 18.007090
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_27]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        name                             = dar_knock_points
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 23.298260, -9.914746, -4.206044
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 23.324440, -8.583025, -4.236018
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 23.376591, -8.114038, -3.729311
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = 23.375351, -8.214011, -2.595679
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = 23.303829, -8.414130, -2.369599
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = 23.269239, -9.215500, -2.364332
+        wp_5_selected                    = off
+        wp_count                         = 6
+ 
+[object_28]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_lower_tushkano_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 16.129160, -12.428620, 17.487921
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_29]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=hide_na
+        wp_0_pos                         = -6.155689, 1.692018, -13.257320
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 13.170690, -16.343069, 72.449997
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_30]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -0.699378, 4.189508, -12.605580
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_31]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=hide_na
+        wp_0_pos                         = 0.170172, 4.189220, -7.718106
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_32]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -8.006926, 4.190201, -9.037158
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_33]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=hide_na
+        wp_0_pos                         = -0.986416, 4.189828, -14.465260
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_34]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_camper3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 3.162241, 4.191257, 0.476678
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_35]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_look_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=hide_na
+        wp_0_pos                         = -7.790023, 9.275692, -0.263598
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_36]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_military_scout_walk_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -3.497666, 9.444367, -8.935480
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_37]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_particle_way2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 28.020281, -9.614485, -10.145530
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_38]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 0.000000, 1.000000
+        name                             = dar_poltergeist_ring_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -2.302759, -10.814010, 1.081047
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -2.409571, -10.814010, 19.409550
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = name02
+        wp_2_pos                         = 13.270510, -12.412020, 20.385059
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = name03
+        wp_3_pos                         = -12.634870, -10.789200, 20.083019
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = name04
+        wp_4_pos                         = -13.009570, -11.103480, 3.793234
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = name05
+        wp_5_pos                         = -31.300190, -10.814200, 3.887869
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = name06
+        wp_6_pos                         = -30.852591, -10.813050, -4.298602
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = name07
+        wp_7_pos                         = -6.633089, -10.813910, -4.111766
+        wp_7_selected                    = off
+        wp_count                         = 8
+ 
+[object_39]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_poltergeist_tele_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -43.907749, -13.005140, -20.525591
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_home_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -8.466927, -10.814390, 23.523790
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_40]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_poltergeist_tele_round_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -14.889580, -11.069830, 5.321481
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_41]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -5.474336, 4.186481, -6.221061
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_42]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 11.248090, 4.190244, 6.345638
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_43]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -13.809890, 4.190246, 5.344644
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_44]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -14.896790, 4.190250, 1.740681
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_45]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -11.560020, 4.190251, 9.957150
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_46]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -16.337120, 4.298640, 14.110430
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_47]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -5.692950, 4.190245, 8.636032
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_48]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -6.694738, 4.190248, 9.669901
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_49]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -10.201340, 4.252428, 1.885943
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_home_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 4.088248, -10.814010, 19.553610
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_50]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -10.243570, 4.190245, 0.529013
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_51]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -1.415940, 4.243850, 7.639106
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_52]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -1.531508, 4.190246, 9.188421
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_53]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -2.720670, 4.190250, 5.622367
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_54]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_smart_snork_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -3.633305, 4.190247, 5.533698
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_55]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_upper_big_tushkano_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 30.796780, 4.190253, 1.920685
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_56]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_upper_small_tushkano_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -15.464580, 4.190246, 8.523889
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_57]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        name                             = labx18_2c_01_deep_burn_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -47.855690, -13.005130, -23.708481
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -48.613411, -12.986030, -16.349951
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = -44.314678, -12.950780, -22.304171
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_58]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 0.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 1.000000, 1.000000
+        name                             = labx18_2c_02_ff_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 18.616619, -16.343069, 42.520020
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 18.866140, -16.343069, 44.439800
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 21.229719, -16.343069, 44.304352
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 22.011370, -16.343069, 41.697762
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_59]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 2.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_5_1                      = 0.000000, 1.000000
+        link_wp_5_2                      = 3.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_7_0                      = 5.000000, 1.000000
+        name                             = labx18_2c_03_elders_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 20.014240, -10.813760, -13.647860
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 13.139130, -10.815340, -15.337780
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 16.400789, -10.818310, -20.300949
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 20.078360, -10.819750, -21.082750
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = wp04
+        wp_4_pos                         = 20.061581, -10.815940, -24.204121
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = wp05
+        wp_5_pos                         = 22.624411, -10.819500, -20.517429
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = wp06
+        wp_6_pos                         = 30.281811, -10.818380, -20.569090
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = wp07
+        wp_7_pos                         = 25.466940, -10.820450, -24.328779
+        wp_7_selected                    = off
+        wp_count                         = 8
+ 
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = 21.618231, -16.343069, 67.842720
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_60]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 3.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        name                             = labx18_2c_04_bioh_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp01
+        wp_0_pos                         = 4.111630, 4.198402, -17.933870
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp02
+        wp_1_pos                         = 10.780130, 4.202348, -21.105450
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp03
+        wp_2_pos                         = 3.182458, 4.203108, -24.687920
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp00
+        wp_3_pos                         = 4.954726, 4.248952, -15.178640
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_61]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        name                             = lim_smart_terrain_3_csky_retreat_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -27.985399, -4.998344, -91.163353
+        wp_0_selected                    = off
+        wp_1_flags                       = 1
+        wp_1_name                        = name01
+        wp_1_pos                         = -21.821501, -5.058590, -90.019302
+        wp_1_selected                    = off
+        wp_2_flags                       = 2
+        wp_2_name                        = name02
+        wp_2_pos                         = -29.101879, -4.931017, -114.728203
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_62]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_val
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -3.638065, 9.339759, -7.756851
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -4.997890, 9.315860, -3.927571
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_63]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x18_point_knock
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 21.706060, -10.824050, -3.442138
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_64]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x18_snork_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 20.509609, 4.190245, 20.434509
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_65]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x18_snork_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 23.355591, 4.190245, 17.826170
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_66]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x18_snork_walk_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 24.455589, 4.190245, 16.326170
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_67]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = x18_snork_walk_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 3.581570, 4.190246, 15.658390
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 2.221834, 4.190244, 3.232746
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_68]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = x18_snork_walk_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 18.550619, 4.190245, 2.213416
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 18.194490, 4.190244, -12.873060
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 22.115431, -16.343069, 68.359802
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.118080, -16.343069, 70.698540
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = dar_angar_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 15.209200, -16.343069, 71.650818
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 

@@ -1,0 +1,394 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        objects_count                    = 23
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector
+        sector_front                     = sector_0000
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 38.970459, -8.964211, -271.642822
+        vertex_0001                      = 38.970459, -8.856949, -271.800629
+        vertex_0002                      = 38.970459, -8.856949, -273.031769
+        vertex_0003                      = 38.970459, -11.589370, -273.031769
+        vertex_0004                      = 38.970459, -11.589370, -271.800690
+        vertex_0005                      = 38.970459, -11.482125, -271.642822
+ 
+[object_1]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0000
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0002
+        sector_front                     = sector_0001
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -3.963110, 12.235501, -8.817622
+        vertex_0001                      = -2.030440, 12.235501, -8.817622
+        vertex_0002                      = -2.030440, 9.405501, -8.817622
+        vertex_0003                      = -3.963110, 9.405501, -8.817622
+ 
+[object_10]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0009
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298110, 10.218140, -10.699842
+        vertex_0001                      = -6.295930, 13.013263, -10.704181
+        vertex_0002                      = -6.295930, 13.013319, -12.900021
+        vertex_0003                      = -6.298110, 10.218262, -12.902357
+ 
+[object_11]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0010
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -3.351247, 14.550343, -6.216840
+        vertex_0001                      = -1.467147, 14.550343, -6.216840
+        vertex_0002                      = -1.467147, 17.313250, -6.216840
+        vertex_0003                      = -3.351247, 17.313250, -6.216840
+ 
+[object_12]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0011
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 7.060540, 9.683863, -10.509291
+        vertex_0001                      = 7.060039, 5.380113, -10.692092
+        vertex_0002                      = 7.059835, 5.380934, -12.888930
+        vertex_0003                      = 7.060178, 8.953341, -13.536218
+        vertex_0004                      = 7.060699, 13.058414, -12.890930
+        vertex_0005                      = 7.060903, 13.058118, -10.693699
+ 
+[object_13]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0012
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 5
+        vertex_0000                      = 7.059433, 6.961094, -10.786903
+        vertex_0001                      = 7.059433, 6.961094, -10.843003
+        vertex_0002                      = 7.059433, 6.977442, -10.843001
+        vertex_0003                      = 7.059433, 7.014810, -10.804300
+        vertex_0004                      = 7.059433, 7.014810, -10.786901
+ 
+[object_14]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0013
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 5
+        vertex_0000                      = 7.059433, 6.961094, -12.421859
+        vertex_0001                      = 7.059433, 6.961094, -12.477958
+        vertex_0002                      = 7.059433, 7.014805, -12.477958
+        vertex_0003                      = 7.059433, 7.014805, -12.460458
+        vertex_0004                      = 7.059433, 6.977442, -12.421859
+ 
+[object_15]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0014
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -5.774856, 15.260742, -7.830824
+        vertex_0001                      = -5.774981, 17.999043, -7.832226
+        vertex_0002                      = -5.774981, 17.999043, -9.700219
+        vertex_0003                      = -5.774856, 15.260742, -9.702772
+ 
+[object_16]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0015
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -5.774981, 17.999043, -11.574405
+        vertex_0001                      = -5.774981, 17.998981, -13.445581
+        vertex_0002                      = -5.774856, 15.260742, -13.446792
+        vertex_0003                      = -5.774856, 15.260742, -11.574842
+ 
+[object_17]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0016
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298110, 5.395997, -10.699904
+        vertex_0001                      = -6.295929, 8.206665, -10.704212
+        vertex_0002                      = -6.295929, 8.206665, -12.900051
+        vertex_0003                      = -6.298110, 5.395998, -12.902419
+ 
+[object_18]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0017
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -5.750137, 3.318922, -10.484117
+        vertex_0001                      = -5.750137, 3.318922, -13.360582
+        vertex_0002                      = -5.750137, 0.318604, -13.361198
+        vertex_0003                      = -5.750137, 0.318482, -10.485900
+ 
+[object_19]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0018
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = 7.059433, 6.976864, -10.818803
+        vertex_0001                      = 7.059433, 6.976864, -12.452362
+        vertex_0002                      = 7.059433, 7.052756, -12.452362
+        vertex_0003                      = 7.059433, 7.052756, -10.818803
+ 
+[object_2]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0001
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0003
+        sector_front                     = sector_0001
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -2.030440, 4.565500, -8.817466
+        vertex_0001                      = -3.963110, 4.565500, -8.817466
+        vertex_0002                      = -3.963110, 7.395550, -8.817468
+        vertex_0003                      = -2.030440, 7.395550, -8.817468
+ 
+[object_20]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0019
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0004
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298152, 1.324586, -5.080992
+        vertex_0001                      = -6.298516, 3.865218, -5.084246
+        vertex_0002                      = -6.298452, 3.865121, -7.288474
+        vertex_0003                      = -6.298089, 1.324586, -7.287504
+ 
+[object_21]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0020
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0004
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -5.952584, 1.324524, 0.310334
+        vertex_0001                      = -5.952584, 3.864963, 0.310074
+        vertex_0002                      = -5.952584, 3.864963, -1.916967
+        vertex_0003                      = -5.952584, 1.324524, -1.916305
+ 
+[object_22]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0021
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 41.795712, -11.483114, -271.642822
+        vertex_0001                      = 41.795712, -11.588598, -271.799957
+        vertex_0002                      = 41.795712, -11.588598, -273.031830
+        vertex_0003                      = 41.795712, -8.857879, -273.031830
+        vertex_0004                      = 41.795712, -8.857879, -271.800110
+        vertex_0005                      = 41.795712, -8.963243, -271.642792
+ 
+[object_3]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0002
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0004
+        sector_front                     = sector_0001
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -2.086746, 3.176392, -8.817657
+        vertex_0001                      = -0.154098, 3.176392, -8.817657
+        vertex_0002                      = -0.154098, 0.346436, -8.817657
+        vertex_0003                      = -2.086746, 0.346436, -8.817657
+ 
+[object_4]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0003
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0002
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298110, 10.218140, -5.080948
+        vertex_0001                      = -6.295930, 13.013258, -5.081780
+        vertex_0002                      = -6.295930, 13.013258, -7.291401
+        vertex_0003                      = -6.298110, 10.218140, -7.287490
+ 
+[object_5]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0004
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0002
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 5
+        vertex_0000                      = -6.295335, 10.218206, 0.310279
+        vertex_0001                      = -6.301289, 13.013275, 0.309116
+        vertex_0002                      = -6.309929, 13.013988, -1.996688
+        vertex_0003                      = -6.309924, 13.011454, -1.996791
+        vertex_0004                      = -6.303677, 10.218188, -1.916253
+ 
+[object_6]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0005
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0005
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = -87.151207, -3.658195, -201.665848
+        vertex_0001                      = -87.394211, -3.658195, -200.768280
+        vertex_0002                      = -86.986816, -3.658195, -200.292831
+        vertex_0003                      = -86.256447, -3.658195, -200.342178
+        vertex_0004                      = -86.052864, -3.658195, -201.068268
+        vertex_0005                      = -86.378304, -3.658195, -201.456619
+ 
+[object_7]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0006
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0003
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298110, 5.395996, 0.310349
+        vertex_0001                      = -6.295930, 8.202881, 0.309127
+        vertex_0002                      = -6.295930, 8.202881, -1.915243
+        vertex_0003                      = -6.298110, 5.395996, -1.916274
+ 
+[object_8]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0007
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0003
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 4
+        vertex_0000                      = -6.298110, 5.395996, -5.081007
+        vertex_0001                      = -6.295930, 8.202881, -5.081810
+        vertex_0002                      = -6.295930, 8.202881, -7.291399
+        vertex_0003                      = -6.298110, 5.395996, -7.287489
+ 
+[object_9]
+        clsid                            = 9
+        co_flags                         = 2
+        name                             = portal_0008
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_back                      = sector_0001
+        sector_front                     = Sector_DEFAULT
+        version                          = 16
+        vert_count                       = 6
+        vertex_0000                      = 6.675546, -0.131664, -9.363239
+        vertex_0001                      = 6.673961, -1.503418, -11.132807
+        vertex_0002                      = 6.674782, -0.790829, -12.802670
+        vertex_0003                      = 6.676507, 0.703784, -13.178641
+        vertex_0004                      = 6.677866, 1.880309, -11.910645
+        vertex_0005                      = 6.677461, 1.527327, -9.239031
+ 
