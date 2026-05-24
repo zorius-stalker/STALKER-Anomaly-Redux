@@ -1,24 +1,23 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 1
-         version                            = 0
-
+        objects_count                    = 1
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps
-         position                           = -45.324471, 19.216404, -12.338049
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\mozg
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = -45.324471, 19.216404, -12.338049
+        ref_name                         = anomaly2\mozg
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

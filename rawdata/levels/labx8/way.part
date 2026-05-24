@@ -1,15 +1,15 @@
 [guid]
         guid_g0                          = 6148914691236517205
         guid_g1                          = 6148914691236517205
-
+ 
 [main]
         objects_count                    = 50
         version                          = 0
-
+ 
 [modif]
-        name                             = 
+        name                             =
         time                             = 0
-
+ 
 [object_0]
         clsid                            = 7
         co_flags                         = 2
@@ -21,10 +21,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -78.133510, 22.276210, 101.903000
+        wp_0_pos                         = -78.133507, 22.276211, 101.903000
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_1]
         clsid                            = 7
         co_flags                         = 2
@@ -36,130 +36,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -78.073460, 22.276210, 100.754600
+        wp_0_pos                         = -78.073463, 22.276211, 100.754601
         wp_0_selected                    = off
         wp_count                         = 1
-
-[object_2]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_body_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 2
-        wp_0_name                        = wp00
-        wp_0_pos                         = -77.056890, -10.365550, 56.429740
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_3]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_burer_home
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -56.743720, -22.013440, 88.134160
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_4]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_controller_home
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -79.191090, -15.978100, 69.231650
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_5]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -47.935990, -20.553180, 71.065860
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_6]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_home_2
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -70.785610, -16.019440, 64.448970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_7]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_home_3
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -84.029140, -15.937580, 104.344600
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_8]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_home_4
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -113.965900, -28.483180, 81.994900
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_9]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = lx8_smart_terrain_home_5
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -55.126900, -22.013440, 87.926520
-        wp_0_selected                    = off
-        wp_count                         = 1
-
+ 
 [object_10]
         clsid                            = 7
         co_flags                         = 2
@@ -171,10 +51,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -106.409300, -32.401340, 83.287540
+        wp_0_pos                         = -106.409302, -32.401340, 83.287537
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_11]
         clsid                            = 7
         co_flags                         = 2
@@ -186,10 +66,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -66.578180, -24.142540, 73.428830
+        wp_0_pos                         = -66.578178, -24.142540, 73.428833
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_12]
         clsid                            = 7
         co_flags                         = 2
@@ -201,10 +81,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -79.154610, -10.365620, 58.142140
+        wp_0_pos                         = -79.154610, -10.365620, 58.142139
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_13]
         clsid                            = 7
         co_flags                         = 2
@@ -216,10 +96,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -94.914400, -20.161970, 74.148560
+        wp_0_pos                         = -94.914398, -20.161970, 74.148560
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_14]
         clsid                            = 7
         co_flags                         = 2
@@ -231,10 +111,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -90.439320, -15.938180, 85.460610
+        wp_0_pos                         = -90.439323, -15.938180, 85.460609
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_15]
         clsid                            = 7
         co_flags                         = 2
@@ -246,10 +126,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -91.608000, -15.938180, 85.906790
+        wp_0_pos                         = -91.608002, -15.938180, 85.906792
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_16]
         clsid                            = 7
         co_flags                         = 2
@@ -261,10 +141,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -89.628350, -15.972100, 77.644610
+        wp_0_pos                         = -89.628349, -15.972100, 77.644608
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_17]
         clsid                            = 7
         co_flags                         = 2
@@ -276,10 +156,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|sig=jump
-        wp_0_pos                         = -89.004810, -15.972100, 78.586070
+        wp_0_pos                         = -89.004807, -15.972100, 78.586067
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_18]
         clsid                            = 7
         co_flags                         = 2
@@ -291,10 +171,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -93.740170, -20.161990, 75.029270
+        wp_0_pos                         = -93.740173, -20.161989, 75.029266
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_19]
         clsid                            = 7
         co_flags                         = 2
@@ -306,10 +186,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|sig=jump
-        wp_0_pos                         = -90.547290, -24.141180, 76.876460
+        wp_0_pos                         = -90.547287, -24.141180, 76.876457
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_body_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 2
+        wp_0_name                        = wp00
+        wp_0_pos                         = -77.056892, -10.365550, 56.429741
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_20]
         clsid                            = 7
         co_flags                         = 2
@@ -321,10 +216,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -89.010810, -23.978200, 77.152660
+        wp_0_pos                         = -89.010811, -23.978201, 77.152657
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_21]
         clsid                            = 7
         co_flags                         = 2
@@ -336,10 +231,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -83.305030, -24.323180, 83.328470
+        wp_0_pos                         = -83.305031, -24.323179, 83.328468
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_22]
         clsid                            = 7
         co_flags                         = 2
@@ -351,10 +246,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -88.236290, -24.323180, 82.596550
+        wp_0_pos                         = -88.236290, -24.323179, 82.596550
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_23]
         clsid                            = 7
         co_flags                         = 2
@@ -366,10 +261,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -95.196400, -20.120570, 74.230410
+        wp_0_pos                         = -95.196404, -20.120569, 74.230408
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_24]
         clsid                            = 7
         co_flags                         = 2
@@ -381,10 +276,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -91.762020, -24.323180, 81.269750
+        wp_0_pos                         = -91.762016, -24.323179, 81.269753
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_25]
         clsid                            = 7
         co_flags                         = 2
@@ -396,10 +291,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -91.798290, -24.312310, 83.155710
+        wp_0_pos                         = -91.798286, -24.312309, 83.155708
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_26]
         clsid                            = 7
         co_flags                         = 2
@@ -411,10 +306,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -91.642270, -24.323180, 72.847240
+        wp_0_pos                         = -91.642273, -24.323179, 72.847237
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_27]
         clsid                            = 7
         co_flags                         = 2
@@ -426,10 +321,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|sig=kill
-        wp_0_pos                         = -90.947680, -24.323180, 72.131880
+        wp_0_pos                         = -90.947678, -24.323179, 72.131882
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_28]
         clsid                            = 7
         co_flags                         = 2
@@ -441,10 +336,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -91.122760, -15.900000, 91.356710
+        wp_0_pos                         = -91.122757, -15.900000, 91.356712
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_29]
         clsid                            = 7
         co_flags                         = 2
@@ -456,10 +351,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -98.744500, -16.003180, 90.495970
+        wp_0_pos                         = -98.744499, -16.003180, 90.495972
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_burer_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -56.743721, -22.013439, 88.134163
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_30]
         clsid                            = 7
         co_flags                         = 2
@@ -471,10 +381,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -100.941900, -16.003180, 90.511590
+        wp_0_pos                         = -100.941902, -16.003180, 90.511589
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_31]
         clsid                            = 7
         co_flags                         = 2
@@ -486,10 +396,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -74.912100, -15.937360, 113.335100
+        wp_0_pos                         = -74.912102, -15.937360, 113.335098
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_32]
         clsid                            = 7
         co_flags                         = 2
@@ -501,10 +411,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -76.182460, -23.854480, 59.496700
+        wp_0_pos                         = -76.182457, -23.854481, 59.496700
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_33]
         clsid                            = 7
         co_flags                         = 2
@@ -516,10 +426,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -85.350080, -36.622730, 86.167130
+        wp_0_pos                         = -85.350082, -36.622730, 86.167130
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_34]
         clsid                            = 7
         co_flags                         = 2
@@ -531,10 +441,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -75.512180, -16.204550, 64.434930
+        wp_0_pos                         = -75.512177, -16.204550, 64.434929
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_35]
         clsid                            = 7
         co_flags                         = 2
@@ -546,10 +456,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -73.453060, -24.330220, 71.727500
+        wp_0_pos                         = -73.453056, -24.330219, 71.727501
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_36]
         clsid                            = 7
         co_flags                         = 2
@@ -561,10 +471,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -73.589900, -24.330220, 71.456750
+        wp_0_pos                         = -73.589897, -24.330219, 71.456749
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_37]
         clsid                            = 7
         co_flags                         = 2
@@ -576,10 +486,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -85.266160, -24.323180, 81.229920
+        wp_0_pos                         = -85.266159, -24.323179, 81.229919
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_38]
         clsid                            = 7
         co_flags                         = 2
@@ -591,10 +501,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -84.511160, -24.323180, 81.449480
+        wp_0_pos                         = -84.511162, -24.323179, 81.449478
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_39]
         clsid                            = 7
         co_flags                         = 2
@@ -606,10 +516,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -75.069150, -24.323180, 81.146240
+        wp_0_pos                         = -75.069153, -24.323179, 81.146240
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_controller_home
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -79.191093, -15.978100, 69.231651
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_40]
         clsid                            = 7
         co_flags                         = 2
@@ -621,10 +546,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -75.664780, -24.323180, 81.269590
+        wp_0_pos                         = -75.664780, -24.323179, 81.269592
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_41]
         clsid                            = 7
         co_flags                         = 2
@@ -636,10 +561,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -77.226680, -20.160780, 79.282880
+        wp_0_pos                         = -77.226677, -20.160780, 79.282883
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_42]
         clsid                            = 7
         co_flags                         = 2
@@ -651,10 +576,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -77.721990, -20.160780, 79.216080
+        wp_0_pos                         = -77.721992, -20.160780, 79.216080
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_43]
         clsid                            = 7
         co_flags                         = 2
@@ -666,10 +591,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -87.927850, -20.059820, 81.971530
+        wp_0_pos                         = -87.927849, -20.059820, 81.971527
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_44]
         clsid                            = 7
         co_flags                         = 2
@@ -681,10 +606,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -89.096710, -20.145580, 81.994190
+        wp_0_pos                         = -89.096710, -20.145580, 81.994186
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_45]
         clsid                            = 7
         co_flags                         = 2
@@ -696,10 +621,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -84.887890, -22.516190, 73.503940
+        wp_0_pos                         = -84.887894, -22.516190, 73.503937
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_46]
         clsid                            = 7
         co_flags                         = 2
@@ -711,10 +636,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -85.264970, -22.516190, 73.479510
+        wp_0_pos                         = -85.264969, -22.516190, 73.479507
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_47]
         clsid                            = 7
         co_flags                         = 2
@@ -726,10 +651,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -70.739580, -28.292680, 74.672000
+        wp_0_pos                         = -70.739578, -28.292681, 74.671997
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_48]
         clsid                            = 7
         co_flags                         = 2
@@ -741,10 +666,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -74.737870, -24.339650, 68.036440
+        wp_0_pos                         = -74.737869, -24.339649, 68.036438
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_49]
         clsid                            = 7
         co_flags                         = 2
@@ -756,6 +681,82 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -70.603160, -20.145880, 64.540440
+        wp_0_pos                         = -70.603157, -20.145880, 64.540443
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -47.935989, -20.553181, 71.065857
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -70.785606, -16.019440, 64.448967
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_home_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -84.029137, -15.937580, 104.344597
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_home_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -113.965897, -28.483179, 81.994904
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = lx8_smart_terrain_home_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -55.126900, -22.013439, 87.926521
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 

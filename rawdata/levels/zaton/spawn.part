@@ -66636,9 +66636,9 @@ cfg = scripts\zaton\zat_info_daet_1.ltx"
 [object_317]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0317
-        position                         = 429.698090, 30.400761, -420.993591
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = point_na_zaton
+        position                         = 440.195343, 30.860395, -420.384064
+        rotation                         = 0.000000, 0.357173, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -66646,11 +66646,11 @@ cfg = scripts\zaton\zat_info_daet_1.ltx"
 [object_317_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0317"
+        000003                           = "point_na_zaton"
         000004                           = 0
         000005                           = 254
-        000006                           = 429.698090, 30.400761, -420.993591
-        000007                           = 0.000000, 0.000000, 0.000000
+        000006                           = 440.195343, 30.860395, -420.384064
+        000007                           = 0.000000, 0.357173, 0.000000
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -66674,9 +66674,9 @@ cfg = scripts\zaton\zat_info_daet_1.ltx"
 [object_318]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0318
+        name                             = zaton_actor_start_graph_point_from_stancia
         position                         = -313.348999, 19.238701, 589.754028
-        rotation                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, -2.792512, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -66684,11 +66684,11 @@ cfg = scripts\zaton\zat_info_daet_1.ltx"
 [object_318_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0318"
+        000003                           = "zaton_actor_start_graph_point_from_stancia"
         000004                           = 0
         000005                           = 254
         000006                           = -313.348999, 19.238701, 589.754028
-        000007                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, -2.792512, -0.000000
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -76756,7 +76756,7 @@ cfg = scripts\camp.ltx"
 [object_501_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0050"
         000004                           = 0
         000005                           = 254
         000006                           = -447.109985, -6.130000, 183.639999
@@ -76805,7 +76805,7 @@ drug_antidot"
 [object_502_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0049"
         000004                           = 0
         000005                           = 254
         000006                           = 377.121613, 37.794960, -7.221374
@@ -76850,7 +76850,7 @@ drug_antidot"
 [object_503_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0048"
         000004                           = 0
         000005                           = 254
         000006                           = 513.893127, 9.531120, 313.451508
@@ -76895,7 +76895,7 @@ drug_antidot"
 [object_504_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0047"
         000004                           = 0
         000005                           = 254
         000006                           = 426.700012, -7.670000, 186.199997
@@ -76940,7 +76940,7 @@ drug_antidot"
 [object_505_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0046"
         000004                           = 0
         000005                           = 254
         000006                           = 384.979004, -7.700000, 262.043488
@@ -76985,7 +76985,7 @@ drug_antidot"
 [object_506_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0045"
         000004                           = 0
         000005                           = 254
         000006                           = 425.079987, 36.549999, -39.840000
@@ -77030,7 +77030,7 @@ drug_antidot"
 [object_507_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0044"
         000004                           = 0
         000005                           = 254
         000006                           = 431.043610, 35.460831, 49.139999
@@ -77075,7 +77075,7 @@ drug_antidot"
 [object_508_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0043"
         000004                           = 0
         000005                           = 254
         000006                           = 375.842712, 34.314831, -22.020000
@@ -77120,7 +77120,7 @@ drug_antidot"
 [object_509_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0042"
         000004                           = 0
         000005                           = 254
         000006                           = 422.858307, 8.545202, -295.701508
@@ -77203,7 +77203,7 @@ drug_antidot"
 [object_510_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0041"
         000004                           = 0
         000005                           = 254
         000006                           = 313.429291, 40.337471, -421.548187
@@ -77248,7 +77248,7 @@ drug_antidot"
 [object_511_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0040"
         000004                           = 0
         000005                           = 254
         000006                           = 290.776703, 30.845900, -398.899994
@@ -77293,7 +77293,7 @@ drug_antidot"
 [object_512_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0039"
         000004                           = 0
         000005                           = 254
         000006                           = -147.500000, 23.580000, -427.869995
@@ -77338,7 +77338,7 @@ drug_antidot"
 [object_513_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0038"
         000004                           = 0
         000005                           = 254
         000006                           = -141.050003, 26.180000, -414.850006
@@ -77383,7 +77383,7 @@ drug_antidot"
 [object_514_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0037"
         000004                           = 0
         000005                           = 254
         000006                           = 522.986206, 7.855704, -287.621613
@@ -77428,7 +77428,7 @@ drug_antidot"
 [object_515_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0036"
         000004                           = 0
         000005                           = 254
         000006                           = -29.935560, 0.857593, -182.820206
@@ -77473,7 +77473,7 @@ drug_antidot"
 [object_516_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0035"
         000004                           = 0
         000005                           = 254
         000006                           = -0.247000, 5.206000, 34.787998
@@ -77518,7 +77518,7 @@ drug_antidot"
 [object_517_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0034"
         000004                           = 0
         000005                           = 254
         000006                           = -168.869400, 23.829510, -174.843002
@@ -77563,7 +77563,7 @@ drug_antidot"
 [object_518_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0033"
         000004                           = 0
         000005                           = 254
         000006                           = -107.828201, 6.146282, 291.355286
@@ -77608,7 +77608,7 @@ drug_antidot"
 [object_519_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0032"
         000004                           = 0
         000005                           = 254
         000006                           = 27.297701, -1.247432, 610.422180
@@ -77691,7 +77691,7 @@ drug_antidot"
 [object_520_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0031"
         000004                           = 0
         000005                           = 254
         000006                           = -292.956696, 16.995750, 564.978577
@@ -77736,7 +77736,7 @@ drug_antidot"
 [object_521_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0030"
         000004                           = 0
         000005                           = 254
         000006                           = -313.138092, 14.282800, 428.020294
@@ -77781,7 +77781,7 @@ drug_antidot"
 [object_522_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0029"
         000004                           = 0
         000005                           = 254
         000006                           = -263.612396, 5.931864, 302.659393
@@ -77826,7 +77826,7 @@ drug_antidot"
 [object_523_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0028"
         000004                           = 0
         000005                           = 254
         000006                           = -425.487305, 17.941231, 463.810303
@@ -77871,7 +77871,7 @@ drug_antidot"
 [object_524_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0027"
         000004                           = 0
         000005                           = 254
         000006                           = -344.769012, 41.193001, -288.661011
@@ -77916,7 +77916,7 @@ drug_antidot"
 [object_525_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0026"
         000004                           = 0
         000005                           = 254
         000006                           = 188.938004, -6.187000, -46.197701
@@ -77961,7 +77961,7 @@ drug_antidot"
 [object_526_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0025"
         000004                           = 0
         000005                           = 254
         000006                           = -185.182999, 10.084000, 76.739998
@@ -78006,7 +78006,7 @@ drug_antidot"
 [object_527_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0024"
         000004                           = 0
         000005                           = 254
         000006                           = -349.130005, 18.129999, 341.609985
@@ -78051,7 +78051,7 @@ drug_antidot"
 [object_528_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0023"
         000004                           = 0
         000005                           = 254
         000006                           = 164.998993, 10.180000, 535.681030
@@ -78096,7 +78096,7 @@ drug_antidot"
 [object_529_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0022"
         000004                           = 0
         000005                           = 254
         000006                           = -427.855408, 40.713501, -391.031403
@@ -78179,7 +78179,7 @@ drug_antidot"
 [object_530_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0021"
         000004                           = 0
         000005                           = 254
         000006                           = -164.964493, 14.992710, 142.682907
@@ -78224,7 +78224,7 @@ drug_antidot"
 [object_531_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0020"
         000004                           = 0
         000005                           = 254
         000006                           = -178.862396, 10.464510, -129.496307
@@ -78269,7 +78269,7 @@ drug_antidot"
 [object_532_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0019"
         000004                           = 0
         000005                           = 254
         000006                           = -162.816895, 7.436202, 102.910301
@@ -78314,7 +78314,7 @@ drug_antidot"
 [object_533_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0018"
         000004                           = 0
         000005                           = 254
         000006                           = -427.451294, 36.198002, -399.278015
@@ -78359,7 +78359,7 @@ drug_antidot"
 [object_534_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0017"
         000004                           = 0
         000005                           = 254
         000006                           = -149.440598, 16.720739, -160.087006
@@ -78404,7 +78404,7 @@ drug_antidot"
 [object_535_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0016"
         000004                           = 0
         000005                           = 254
         000006                           = 20.309151, -2.471284, 177.693497
@@ -78449,7 +78449,7 @@ drug_antidot"
 [object_536_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0015"
         000004                           = 0
         000005                           = 254
         000006                           = 233.436996, 8.494000, -17.813999
@@ -78494,7 +78494,7 @@ drug_antidot"
 [object_537_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0014"
         000004                           = 0
         000005                           = 254
         000006                           = 168.405396, 15.246660, -264.329987
@@ -78539,7 +78539,7 @@ drug_antidot"
 [object_538_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0013"
         000004                           = 0
         000005                           = 254
         000006                           = 399.119995, 35.400002, -427.500000
@@ -78584,7 +78584,7 @@ drug_antidot"
 [object_539_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0012"
         000004                           = 0
         000005                           = 254
         000006                           = 212.893402, 20.483130, 17.642740
@@ -78667,7 +78667,7 @@ drug_antidot"
 [object_540_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0010"
         000004                           = 0
         000005                           = 254
         000006                           = -404.829010, 11.670310, 3.873393
@@ -78712,7 +78712,7 @@ drug_antidot"
 [object_541_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0011"
         000004                           = 0
         000005                           = 254
         000006                           = -430.943390, 2.885748, 5.854202
@@ -78757,7 +78757,7 @@ drug_antidot"
 [object_542_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0009"
         000004                           = 0
         000005                           = 254
         000006                           = -523.190979, 6.394830, 97.616112
@@ -78802,7 +78802,7 @@ drug_antidot"
 [object_543_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0008"
         000004                           = 0
         000005                           = 254
         000006                           = 31.542000, 5.930000, 365.950012
@@ -78847,7 +78847,7 @@ drug_antidot"
 [object_544_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0007"
         000004                           = 0
         000005                           = 254
         000006                           = -119.186096, 24.537399, -383.635986
@@ -78892,7 +78892,7 @@ drug_antidot"
 [object_545_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0006"
         000004                           = 0
         000005                           = 254
         000006                           = -390.522705, 6.880474, -26.298550
@@ -78937,7 +78937,7 @@ drug_antidot"
 [object_546_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0005"
         000004                           = 0
         000005                           = 254
         000006                           = 435.566498, 32.194801, -217.295898
@@ -78982,7 +78982,7 @@ drug_antidot"
 [object_547_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0004"
         000004                           = 0
         000005                           = 254
         000006                           = -395.358002, 10.078000, -31.240000
@@ -79027,7 +79027,7 @@ drug_antidot"
 [object_548_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0003"
         000004                           = 0
         000005                           = 254
         000006                           = 356.840912, -7.431560, 389.252899
@@ -79072,7 +79072,7 @@ drug_antidot"
 [object_549_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0002"
         000004                           = 0
         000005                           = 254
         000006                           = 413.575012, -5.760654, 232.079300
@@ -79155,7 +79155,7 @@ drug_antidot"
 [object_550_spawndata]
         000001                           = 1
         000002                           = "inventory_box"
-        000003                           = "level_prefix_inventory_box_0000"
+        000003                           = "level_prefix_inventory_box_0001"
         000004                           = 0
         000005                           = 254
         000006                           = -43.995850, 28.726460, 352.818604

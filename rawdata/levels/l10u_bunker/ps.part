@@ -1,48 +1,45 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 3
-         version                            = 0
-
+        objects_count                    = 3
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps
-         position                           = 16.210258, -32.595001, 23.781754
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = static\static_lava_02
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 16.210258, -32.595001, 23.781754
+        ref_name                         = static\static_lava_02
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_1]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0000
-         position                           = 9.979990, -33.351078, 24.416826
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = static\static_lava_02
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = 9.979990, -33.351078, 24.416826
+        ref_name                         = static\static_lava_02
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_2]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0001
-         position                           = 13.626643, -32.522427, 28.448469
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = static\static_lava_02
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = 13.626643, -32.522427, 28.448469
+        ref_name                         = static\static_lava_02
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

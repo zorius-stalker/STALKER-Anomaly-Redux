@@ -1,228 +1,210 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 18
-         version                            = 0
-
+        objects_count                    = 18
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps
-         position                           = -75.835983, 1.175157, 58.679451
-         rotation                           = -0.027470, 0.000169, 0.006170
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = explosions\gas_light
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = -75.835983, 1.175157, 58.679451
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.027470, 0.000169, 0.006170
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_1]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0000
-         position                           = -154.644058, 3.186491, -28.010893
-         rotation                           = 0.000000, -0.000000, 0.000002
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = explosions\gas_light
-         version                            = 19
-
-[object_2]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0001
-         position                           = 202.901947, -7.543456, -121.115608
-         rotation                           = -0.008703, -0.000029, -0.003306
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = explosions\gas_light
-         version                            = 19
-
-[object_3]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0002
-         position                           = -116.423820, -6.108536, -59.096958
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
-[object_4]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0003
-         position                           = -121.524521, -5.970522, -56.001186
-         rotation                           = 0.000000, -0.000000, 0.497272
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
-[object_5]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0004
-         position                           = -109.894028, -5.516554, -55.527905
-         rotation                           = 0.338213, 0.039459, -0.118428
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
-[object_6]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0005
-         position                           = 226.492889, -4.823892, 61.931461
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_teleport
-         version                            = 19
-
-[object_7]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0006
-         position                           = -126.803230, -6.249418, -43.182209
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
-[object_8]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0007
-         position                           = -131.335449, -6.249418, -42.656231
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
-[object_9]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0008
-         position                           = -113.748581, -6.108536, -57.817814
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = -154.644058, 3.186491, -28.010893
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, 0.000002
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_10]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0009
-         position                           = -118.996803, -6.210244, -57.764103
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0009
+        position                         = -118.996803, -6.210244, -57.764103
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_11]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0010
-         position                           = -109.550812, -5.736512, -57.730431
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_acidic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0010
+        position                         = -109.550812, -5.736512, -57.730431
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_12]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0011
-         position                           = 211.443588, -6.821285, -100.784081
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0011
+        position                         = 211.443588, -6.821285, -100.784081
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_13]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0012
-         position                           = 215.781143, -6.999132, -95.021500
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0012
+        position                         = 215.781143, -6.999132, -95.021500
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_14]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0013
-         position                           = 224.726868, -6.969877, -94.389717
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0013
+        position                         = 224.726868, -6.969877, -94.389717
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_15]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0014
-         position                           = 228.844208, -6.920208, -100.720490
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0014
+        position                         = 228.844208, -6.920208, -100.720490
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_16]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0015
-         position                           = 224.840439, -6.946690, -107.664925
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0015
+        position                         = 224.840439, -6.946690, -107.664925
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_17]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0016
-         position                           = 216.270828, -7.021622, -107.879654
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = zones\zone_psychic_idle
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0016
+        position                         = 216.270828, -7.021622, -107.879654
+        ref_name                         = zones\zone_psychic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = 202.901947, -7.543456, -121.115608
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.008703, -0.000029, -0.003306
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = -116.423820, -6.108536, -59.096958
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = -121.524521, -5.970522, -56.001186
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, 0.497272
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0004
+        position                         = -109.894028, -5.516554, -55.527905
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.338213, 0.039459, -0.118428
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0005
+        position                         = 226.492889, -4.823892, 61.931461
+        ref_name                         = anomaly2\anomaly_teleport
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0006
+        position                         = -126.803230, -6.249418, -43.182209
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0007
+        position                         = -131.335449, -6.249418, -42.656231
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0008
+        position                         = -113.748581, -6.108536, -57.817814
+        ref_name                         = zones\zone_acidic_idle
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

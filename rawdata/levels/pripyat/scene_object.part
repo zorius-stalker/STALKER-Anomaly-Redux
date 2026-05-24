@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 6004
+        objects_count                    = 6005
         version                          = 0
  
 [modif]
@@ -61209,6 +61209,17 @@
         reference_name                   = levels\pripyat\pripyat_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6004]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = 185.539993, -27.724037, -259.485809
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 0.000000, -0.000000
+        scale                            = 1.000000, 27.680000, 1.000000
         version                          = 18
  
 [object_601]

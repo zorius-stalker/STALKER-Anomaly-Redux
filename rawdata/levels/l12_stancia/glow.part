@@ -1,97 +1,91 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         flags                              = 0
-         glow_tool_version                  = 0
-         objects_count                      = 6
-
+        flags                            = 0
+        glow_tool_version                = 0
+        objects_count                    = 6
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow
-         position                           = -103.143402, 0.699999, 224.980301
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\fx_volume1
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow
+        position                         = -103.143402, 0.699999, 224.980301
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\fx_volume1
+        version                          = 18
+ 
 [object_1]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow_0000
-         position                           = 370.664307, -2.636260, 36.931759
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\glow_red2
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0000
+        position                         = 370.664307, -2.636260, 36.931759
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_red2
+        version                          = 18
+ 
 [object_2]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow_0001
-         position                           = 375.419800, 4.423504, 10.864890
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\glow_red2
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0001
+        position                         = 375.419800, 4.423504, 10.864890
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_red2
+        version                          = 18
+ 
 [object_3]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow_0002
-         position                           = 375.420197, 4.631742, 19.210600
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\glow_red2
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0002
+        position                         = 375.420197, 4.631742, 19.210600
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_red2
+        version                          = 18
+ 
 [object_4]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow_0003
-         position                           = 373.832214, 4.726424, 25.711769
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\glow_red2
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0003
+        position                         = 373.832214, 4.726424, 25.711769
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_red2
+        version                          = 18
+ 
 [object_5]
-         clsid                              = 1
-         co_flags                           = 2
-         flags                              = 0
-         name                               = glow_0004
-         position                           = 362.305908, 4.582904, 41.329472
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         version                            = 18
-         radius                             = 0.500000
-         shader_name                        = effects\glow
-         texture_name                       = glow\glow_red2
-         flags                              = 0
-
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0004
+        position                         = 362.305908, 4.582904, 41.329472
+        radius                           = 0.500000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_red2
+        version                          = 18
+ 

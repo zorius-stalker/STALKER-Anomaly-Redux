@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1254
+        objects_count                    = 1255
         version                          = 0
  
 [modif]
@@ -6101,6 +6101,21 @@
         wp_9_pos                         = 38.586380, -0.386299, 411.198700
         wp_9_selected                    = off
         wp_count                         = 18
+ 
+[object_1254]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = cop_pripyat_space_restrictor_to_soc_pripyat_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -263.114594, -0.506817, -148.076645
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_126]
         clsid                            = 7

@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 2314
+        objects_count                    = 2315
         version                          = 0
  
 [modif]
@@ -28824,9 +28824,9 @@
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front_left"
+        000041                           = "crouch_front"
         000042                           = 1
-        000043                           = "crouch_front"
+        000043                           = "crouch_front_left"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
@@ -30955,7 +30955,9 @@
         000035                           = 0
         000036                           = 0
         000037                           = "animpoint_sit_normal"
-        000038                           = 0
+        000038                           = 1
+        000039                           = "animpoint_sit_normal"
+        000040                           = 1
         fl                               = 0
         name                             = smart_cover
  
@@ -93645,6 +93647,44 @@ ignore_static"
         fl                               = 0
         name                             = zone_mine_thermal_average
  
+[object_2314]
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = jup_graph_point
+        position                         = 487.387726, -4.510950, 486.285431
+        rotation                         = 0.000000, 2.356182, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_2314_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "jup_graph_point"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 487.387726, -4.510950, 486.285431
+        000007                           = 0.000000, 2.356182, -0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
 [object_231_spawndata]
         000001                           = 1
         000002                           = "graph_point"
@@ -98578,9 +98618,9 @@ ignore_static"
 [object_349]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0349
-        position                         = 435.191010, 27.675070, -162.579102
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = jup_actor_start_graph_point_from_soc_pripyat
+        position                         = 436.094971, 27.675072, -159.779678
+        rotation                         = -0.000000, 1.744832, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -98588,11 +98628,11 @@ ignore_static"
 [object_349_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0349"
+        000003                           = "jup_actor_start_graph_point_from_soc_pripyat"
         000004                           = 0
         000005                           = 254
-        000006                           = 435.191010, 27.675070, -162.579102
-        000007                           = 0.000000, 0.000000, 0.000000
+        000006                           = 436.094971, 27.675072, -159.779678
+        000007                           = -0.000000, 1.744832, 0.000001
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -98654,9 +98694,9 @@ ignore_static"
 [object_350]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0350
+        name                             = jupiter_actor_start_graph_point_from_red_forest
         position                         = -110.280800, 26.916901, -492.514099
-        rotation                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.436330, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -98664,11 +98704,11 @@ ignore_static"
 [object_350_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0350"
+        000003                           = "jupiter_actor_start_graph_point_from_red_forest"
         000004                           = 0
         000005                           = 254
         000006                           = -110.280800, 26.916901, -492.514099
-        000007                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, 0.436330, -0.000000
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -98768,7 +98808,7 @@ ignore_static"
 [object_353]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0353
+        name                             = jup_actor_spawn_graph_point_from_jupiter_ug
         position                         = 423.710999, 9.955383, -91.837967
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -98778,7 +98818,7 @@ ignore_static"
 [object_353_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0353"
+        000003                           = "jup_actor_spawn_graph_point_from_jupiter_ug"
         000004                           = 0
         000005                           = 254
         000006                           = 423.710999, 9.955383, -91.837967

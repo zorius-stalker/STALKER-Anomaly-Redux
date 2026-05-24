@@ -1,15 +1,15 @@
 [guid]
         guid_g0                          = 6148914691236517205
         guid_g1                          = 6148914691236517205
-
+ 
 [main]
         objects_count                    = 62
         version                          = 0
-
+ 
 [modif]
-        name                             = 
+        name                             =
         time                             = 0
-
+ 
 [object_0]
         clsid                            = 7
         co_flags                         = 2
@@ -21,10 +21,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 97.932490, 10.284700, -20.842970
+        wp_0_pos                         = 97.932487, 10.284700, -20.842970
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_1]
         clsid                            = 7
         co_flags                         = 2
@@ -36,140 +36,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 99.778520, 10.284700, -13.081010
+        wp_0_pos                         = 99.778519, 10.284700, -13.081010
         wp_0_selected                    = off
         wp_count                         = 1
-
-[object_2]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = brain_snork_jump_3
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 96.929920, 10.284700, -16.956360
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_3]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = und_way_if_reject_to_yan1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = 143.898200, 35.770020, -12.871360
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = name01
-        wp_1_pos                         = 143.612000, 35.770920, -17.243710
-        wp_1_selected                    = off
-        wp_count                         = 2
-
-[object_4]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = und_way_if_reject_to_yan2
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = -129.540500, 21.565260, -24.888280
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = name01
-        wp_1_pos                         = -129.200500, 21.687560, -27.389940
-        wp_1_selected                    = off
-        wp_count                         = 2
-
-[object_5]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = x162_st_burer_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = -91.033510, 21.577220, -31.654300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_6]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = x162_st_burer_home_2
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = -25.457720, 3.355312, -7.257544
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_7]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = x162_st_burer_walker_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -88.086540, 21.577220, -14.622700
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_8]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = x162_st_burer_walker_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -89.321390, 21.577270, -16.186960
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_9]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = x162_st_burer_walker_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -89.210430, 21.577270, -26.359250
-        wp_0_selected                    = off
-        wp_count                         = 1
-
+ 
 [object_10]
         clsid                            = 7
         co_flags                         = 2
@@ -181,10 +51,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -88.392580, 21.706100, -28.598850
+        wp_0_pos                         = -88.392578, 21.706100, -28.598850
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_11]
         clsid                            = 7
         co_flags                         = 2
@@ -196,10 +66,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -97.904210, 21.565170, -29.989660
+        wp_0_pos                         = -97.904213, 21.565170, -29.989660
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_12]
         clsid                            = 7
         co_flags                         = 2
@@ -211,10 +81,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -98.700130, 21.565200, -26.017500
+        wp_0_pos                         = -98.700127, 21.565201, -26.017500
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_13]
         clsid                            = 7
         co_flags                         = 2
@@ -226,10 +96,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = -101.601400, 21.565180, -32.042490
+        wp_0_pos                         = -101.601402, 21.565180, -32.042488
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_14]
         clsid                            = 7
         co_flags                         = 2
@@ -241,10 +111,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -102.723700, 21.565230, -34.701810
+        wp_0_pos                         = -102.723701, 21.565229, -34.701809
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_15]
         clsid                            = 7
         co_flags                         = 2
@@ -256,10 +126,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -116.168500, 21.565220, -29.245260
+        wp_0_pos                         = -116.168503, 21.565220, -29.245260
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_16]
         clsid                            = 7
         co_flags                         = 2
@@ -271,10 +141,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -117.722300, 21.565230, -28.205640
+        wp_0_pos                         = -117.722298, 21.565229, -28.205641
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_17]
         clsid                            = 7
         co_flags                         = 2
@@ -286,10 +156,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -111.558200, 21.565230, -34.342350
+        wp_0_pos                         = -111.558197, 21.565229, -34.342350
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_18]
         clsid                            = 7
         co_flags                         = 2
@@ -301,10 +171,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -112.456200, 21.565230, -34.543670
+        wp_0_pos                         = -112.456200, 21.565229, -34.543671
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_19]
         clsid                            = 7
         co_flags                         = 2
@@ -316,10 +186,25 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 36.411420, 5.626534, -12.288740
+        wp_0_pos                         = 36.411419, 5.626534, -12.288740
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = brain_snork_jump_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 96.929916, 10.284700, -16.956360
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_20]
         clsid                            = 7
         co_flags                         = 2
@@ -334,7 +219,7 @@
         wp_0_pos                         = 9.178814, 5.598879, 12.445950
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_21]
         clsid                            = 7
         co_flags                         = 2
@@ -346,10 +231,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = 71.482400, 5.585562, -13.172230
+        wp_0_pos                         = 71.482399, 5.585562, -13.172230
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_22]
         clsid                            = 7
         co_flags                         = 2
@@ -361,10 +246,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 69.021130, 5.585570, -13.282260
+        wp_0_pos                         = 69.021133, 5.585570, -13.282260
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_23]
         clsid                            = 7
         co_flags                         = 2
@@ -379,7 +264,7 @@
         wp_0_pos                         = 50.319210, 5.585510, -9.679701
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_24]
         clsid                            = 7
         co_flags                         = 2
@@ -394,7 +279,7 @@
         wp_0_pos                         = 49.557980, 5.585520, -8.429502
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_25]
         clsid                            = 7
         co_flags                         = 2
@@ -406,10 +291,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = 39.578900, 5.585887, 7.207423
+        wp_0_pos                         = 39.578899, 5.585887, 7.207423
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_26]
         clsid                            = 7
         co_flags                         = 2
@@ -421,10 +306,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 37.774400, 5.585612, 3.221737
+        wp_0_pos                         = 37.774399, 5.585612, 3.221737
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_27]
         clsid                            = 7
         co_flags                         = 2
@@ -436,10 +321,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=sit
-        wp_0_pos                         = 43.736990, 5.585586, 5.155803
+        wp_0_pos                         = 43.736992, 5.585586, 5.155803
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_28]
         clsid                            = 7
         co_flags                         = 2
@@ -451,10 +336,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 46.186500, 5.705536, 3.425438
+        wp_0_pos                         = 46.186501, 5.705536, 3.425438
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_29]
         clsid                            = 7
         co_flags                         = 2
@@ -466,10 +351,30 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 37.054690, 5.607488, -4.905762
+        wp_0_pos                         = 37.054691, 5.607488, -4.905762
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_yan1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 143.898193, 35.770020, -12.871360
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 143.612000, 35.770920, -17.243710
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
 [object_30]
         clsid                            = 7
         co_flags                         = 2
@@ -481,10 +386,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 36.253840, 5.595757, -7.588439
+        wp_0_pos                         = 36.253841, 5.595757, -7.588439
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_31]
         clsid                            = 7
         co_flags                         = 2
@@ -499,7 +404,7 @@
         wp_0_pos                         = 46.349640, 5.638036, -6.043129
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_32]
         clsid                            = 7
         co_flags                         = 2
@@ -514,7 +419,7 @@
         wp_0_pos                         = 44.113220, 5.716760, -4.782884
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_33]
         clsid                            = 7
         co_flags                         = 2
@@ -526,10 +431,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = -38.017440, 3.355946, -8.709370
+        wp_0_pos                         = -38.017441, 3.355946, -8.709370
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_34]
         clsid                            = 7
         co_flags                         = 2
@@ -541,10 +446,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = -58.890880, 3.355195, -17.282930
+        wp_0_pos                         = -58.890881, 3.355195, -17.282930
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_35]
         clsid                            = 7
         co_flags                         = 2
@@ -556,10 +461,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = -54.409490, 19.068690, 1.191931
+        wp_0_pos                         = -54.409489, 19.068689, 1.191931
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_36]
         clsid                            = 7
         co_flags                         = 2
@@ -571,10 +476,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 121.669800, 30.647300, -15.364400
+        wp_0_pos                         = 121.669800, 30.647301, -15.364400
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_37]
         clsid                            = 7
         co_flags                         = 2
@@ -586,10 +491,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 98.375540, 5.642960, -26.721510
+        wp_0_pos                         = 98.375542, 5.642960, -26.721510
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_38]
         clsid                            = 7
         co_flags                         = 2
@@ -604,7 +509,7 @@
         wp_0_pos                         = 72.394440, 5.585561, -11.106280
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_39]
         clsid                            = 7
         co_flags                         = 2
@@ -616,10 +521,30 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 96.434100, 5.506924, -14.750740
+        wp_0_pos                         = 96.434097, 5.506924, -14.750740
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = und_way_if_reject_to_yan2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -129.540497, 21.565260, -24.888281
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = -129.200500, 21.687559, -27.389940
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
 [object_40]
         clsid                            = 7
         co_flags                         = 2
@@ -634,7 +559,7 @@
         wp_0_pos                         = 42.283340, 5.585592, 14.777600
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_41]
         clsid                            = 7
         co_flags                         = 2
@@ -649,7 +574,7 @@
         wp_0_pos                         = -64.871460, 3.355522, -19.036970
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_42]
         clsid                            = 7
         co_flags                         = 2
@@ -661,10 +586,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -127.397800, 21.565250, -30.817360
+        wp_0_pos                         = -127.397797, 21.565250, -30.817360
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_43]
         clsid                            = 7
         co_flags                         = 2
@@ -676,10 +601,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -121.943000, 21.565230, -30.364540
+        wp_0_pos                         = -121.943001, 21.565229, -30.364540
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_44]
         clsid                            = 7
         co_flags                         = 2
@@ -691,10 +616,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 93.419470, 5.585617, -34.060050
+        wp_0_pos                         = 93.419472, 5.585617, -34.060051
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_45]
         clsid                            = 7
         co_flags                         = 2
@@ -706,10 +631,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 139.619700, 30.647300, -17.706670
+        wp_0_pos                         = 139.619705, 30.647301, -17.706671
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_46]
         clsid                            = 7
         co_flags                         = 2
@@ -721,10 +646,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 84.994800, 5.572301, -14.178960
+        wp_0_pos                         = 84.994797, 5.572301, -14.178960
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_47]
         clsid                            = 7
         co_flags                         = 2
@@ -739,7 +664,7 @@
         wp_0_pos                         = -25.321070, 3.355306, -10.784350
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_48]
         clsid                            = 7
         co_flags                         = 2
@@ -751,10 +676,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -38.820420, 11.453260, -17.217670
+        wp_0_pos                         = -38.820419, 11.453260, -17.217670
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_49]
         clsid                            = 7
         co_flags                         = 2
@@ -766,10 +691,25 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -43.864370, -4.231900, -2.178750
+        wp_0_pos                         = -43.864368, -4.231900, -2.178750
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x162_st_burer_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -91.033508, 21.577221, -31.654301
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_50]
         clsid                            = 7
         co_flags                         = 2
@@ -789,14 +729,14 @@
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp01
-        wp_1_pos                         = 78.109890, 10.176690, -14.728120
+        wp_1_pos                         = 78.109894, 10.176690, -14.728120
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = 77.999150, 10.176690, -10.161950
+        wp_2_pos                         = 77.999153, 10.176690, -10.161950
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
 [object_51]
         clsid                            = 7
         co_flags                         = 2
@@ -814,18 +754,18 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp01
-        wp_0_pos                         = -42.883790, 3.468350, -5.105182
+        wp_0_pos                         = -42.883789, 3.468350, -5.105182
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp02
-        wp_1_pos                         = -52.447270, 3.468316, -15.453750
+        wp_1_pos                         = -52.447269, 3.468316, -15.453750
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = name00
-        wp_2_pos                         = -39.568660, 3.468367, -17.871890
+        wp_2_pos                         = -39.568661, 3.468367, -17.871889
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
 [object_52]
         clsid                            = 7
         co_flags                         = 2
@@ -847,14 +787,14 @@
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp03
-        wp_1_pos                         = -43.699430, 11.565610, -4.502491
+        wp_1_pos                         = -43.699429, 11.565610, -4.502491
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = name00
-        wp_2_pos                         = -40.204750, 11.565680, -18.538390
+        wp_2_pos                         = -40.204750, 11.565680, -18.538389
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
 [object_53]
         clsid                            = 7
         co_flags                         = 2
@@ -872,18 +812,18 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = -90.972950, 21.577220, -29.593790
+        wp_0_pos                         = -90.972954, 21.577221, -29.593790
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = name01
-        wp_1_pos                         = -92.754810, 21.577240, -19.330600
+        wp_1_pos                         = -92.754807, 21.577240, -19.330601
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = name02
-        wp_2_pos                         = -90.242440, 21.647890, -16.567330
+        wp_2_pos                         = -90.242439, 21.647890, -16.567329
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
 [object_54]
         clsid                            = 7
         co_flags                         = 2
@@ -905,22 +845,22 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name05
-        wp_0_pos                         = -72.622860, 21.581500, -13.810020
+        wp_0_pos                         = -72.622864, 21.581499, -13.810020
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = name06
-        wp_1_pos                         = -89.378750, 21.577220, -13.733580
+        wp_1_pos                         = -89.378754, 21.577221, -13.733580
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = name07
-        wp_2_pos                         = -89.326350, 21.580410, -10.513850
+        wp_2_pos                         = -89.326347, 21.580410, -10.513850
         wp_2_selected                    = off
         wp_3_flags                       = 0
         wp_3_name                        = name08
         wp_3_pos                         = -72.786240, 21.580320, -9.840797
         wp_3_selected                    = off
         wp_count                         = 4
-
+ 
 [object_55]
         clsid                            = 7
         co_flags                         = 2
@@ -932,10 +872,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 133.981900, 30.707740, -13.516130
+        wp_0_pos                         = 133.981903, 30.707741, -13.516130
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_56]
         clsid                            = 7
         co_flags                         = 2
@@ -947,10 +887,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 130.048300, 30.647290, -13.926410
+        wp_0_pos                         = 130.048294, 30.647289, -13.926410
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_57]
         clsid                            = 7
         co_flags                         = 2
@@ -962,10 +902,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 133.362000, 30.707740, -14.236570
+        wp_0_pos                         = 133.362000, 30.707741, -14.236570
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_58]
         clsid                            = 7
         co_flags                         = 2
@@ -977,10 +917,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 128.396800, 30.647290, -17.034550
+        wp_0_pos                         = 128.396805, 30.647289, -17.034550
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_59]
         clsid                            = 7
         co_flags                         = 2
@@ -998,7 +938,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 39.159610, 5.585604, 6.661372
+        wp_0_pos                         = 39.159611, 5.585604, 6.661372
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = name01
@@ -1006,10 +946,25 @@
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = name02
-        wp_2_pos                         = 41.875390, 5.619060, 8.378060
+        wp_2_pos                         = 41.875389, 5.619060, 8.378060
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x162_st_burer_home_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = -25.457720, 3.355312, -7.257544
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_60]
         clsid                            = 7
         co_flags                         = 2
@@ -1021,10 +976,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 38.825870, 5.585606, 5.333352
+        wp_0_pos                         = 38.825871, 5.585606, 5.333352
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_61]
         clsid                            = 7
         co_flags                         = 2
@@ -1039,3 +994,49 @@
         wp_0_pos                         = -7.458884, 3.345518, 9.015439
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x162_st_burer_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=sit
+        wp_0_pos                         = -88.086540, 21.577221, -14.622700
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x162_st_burer_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -89.321388, 21.577271, -16.186960
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = x162_st_burer_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -89.210426, 21.577271, -26.359249
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 

@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1397
+        objects_count                    = 1401
         version                          = 0
  
 [modif]
@@ -8903,6 +8903,51 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_1397]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jupiter_space_restrictor_to_soc_pripyat_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 467.058838, 27.675076, -161.148254
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_1398]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jupiter_space_restrictor_to_red_forest_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -111.216049, 39.919170, -515.315857
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_1399]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jupiter_space_restrictor_to_jupiter_ug_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 466.051453, 44.710579, -216.518875
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
 [object_14]
         clsid                            = 7
         co_flags                         = 2
@@ -8931,6 +8976,21 @@
         wp_0_name                        = "wp00|sig=path_end"
         wp_0_pos                         = -348.997314, -0.000002, -348.894287
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1400]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jup_space_restrictor_to_zaton_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 477.382721, -6.448875, 520.012451
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_141]

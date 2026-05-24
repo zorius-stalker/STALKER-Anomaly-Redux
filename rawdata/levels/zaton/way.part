@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1484
+        objects_count                    = 1486
         version                          = 0
  
 [modif]
@@ -11195,6 +11195,36 @@
         wp_1_pos                         = -312.561798, 19.062990, 584.448730
         wp_1_selected                    = off
         wp_count                         = 2
+ 
+[object_1484]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = zaton_space_restrictor_to_jupiter_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 429.858856, 28.604397, -434.879517
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_1485]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = zaton_space_restrictor_to_stancia_1_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -328.358154, 21.055691, 647.265991
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_149]
         clsid                            = 7

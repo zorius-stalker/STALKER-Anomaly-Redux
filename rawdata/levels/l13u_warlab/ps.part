@@ -1,24 +1,23 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 1
-         version                            = 0
-
+        objects_count                    = 1
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps
-         position                           = 6.986593, -9.520041, -4.102608
-         rotation                           = 1.165502, -2.610722, -0.263621
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = industrial_particles\exhaust_isparenie_blue_down
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 6.986593, -9.520041, -4.102608
+        ref_name                         = industrial_particles\exhaust_isparenie_blue_down
+        rotation                         = 1.165502, -2.610722, -0.263621
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

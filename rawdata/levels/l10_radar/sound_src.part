@@ -1,78 +1,75 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 3
-         version                            = 0
-
+        objects_count                    = 3
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             =
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 5
-         co_flags                           = 2
-         flags                              = 0
-         name                               = sound_src
-         position                           = 707.270691, 2.945561, -468.141083
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         active_time                        = 0.000000, 0.000000
-         flags                              = 1
-         freq                               = 1.000000
-         max_ai_dist                        = 30.000000
-         max_dist                           = 30.000000
-         min_dist                           = 1.000000
-         play_time                          = 0.000000, 0.000000
-         random_pause                       = 0.000000, 0.000000
-         snd_name                           = ambient\wind1
-         snd_position                       = 707.270691, 2.945561, -468.141083
-         snd_type                           = 0
-         version                            = 20
-         volume                             = 1.000000
-
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 25.000000
+        max_dist                         = 100.000000
+        min_dist                         = 10.000000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = 707.270691, 2.945561, -468.141083
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\wind1
+        snd_position                     = 707.270691, 2.945561, -468.141083
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
 [object_1]
-         clsid                              = 5
-         co_flags                           = 2
-         flags                              = 0
-         name                               = sound_src_0000
-         position                           = 472.901489, 6.907740, 249.602478
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         active_time                        = 0.000000, 0.000000
-         flags                              = 1
-         freq                               = 1.030000
-         max_ai_dist                        = 30.000000
-         max_dist                           = 30.000000
-         min_dist                           = 1.000000
-         play_time                          = 0.000000, 0.000000
-         random_pause                       = 0.000000, 0.000000
-         snd_name                           = ambient\wind1
-         snd_position                       = 472.901489, 6.907740, 249.602478
-         snd_type                           = 0
-         version                            = 20
-         volume                             = 1.000000
-
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.030000
+        max_ai_dist                      = 25.000000
+        max_dist                         = 100.000000
+        min_dist                         = 10.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = 472.901489, 6.907740, 249.602478
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\wind1
+        snd_position                     = 472.901489, 6.907740, 249.602478
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
 [object_2]
-         clsid                              = 5
-         co_flags                           = 2
-         flags                              = 0
-         name                               = sound_src_0001
-         position                           = 65.340981, 69.625999, -251.915100
-         rotation                           = 0.000000, 0.000000, 0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         active_time                        = 0.000000, 0.000000
-         flags                              = 1
-         freq                               = 0.970000
-         max_ai_dist                        = 30.000000
-         max_dist                           = 30.000000
-         min_dist                           = 1.000000
-         play_time                          = 0.000000, 0.000000
-         random_pause                       = 0.000000, 0.000000
-         snd_name                           = ambient\wind1
-         snd_position                       = 65.340981, 69.625999, -251.915100
-         snd_type                           = 0
-         version                            = 20
-         volume                             = 1.000000
-
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 0.970000
+        max_ai_dist                      = 25.000000
+        max_dist                         = 100.000000
+        min_dist                         = 10.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = 65.340981, 69.625999, -251.915100
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\wind1
+        snd_position                     = 65.340981, 69.625999, -251.915100
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
