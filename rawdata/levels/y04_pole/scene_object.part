@@ -13,11 +13,11 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 1019
+        objects_count                    = 1030
         version                          = 0
  
 [modif]
-        name                             = "unknown"
+        name                             =
         time                             = 0
  
 [object_0]
@@ -284,6 +284,17 @@
         scale                            = 0.834294, 0.834294, 0.834294
         version                          = 18
  
+[object_1019]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_alder_big01
+        position                         = -107.147278, -19.394438, -35.544151
+        reference_name                   = trees\anomaly_trees\atp_alder_big01
+        rotation                         = 0.000000, 1.221380, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
 [object_102]
         clsid                            = 2
         co_flags                         = 0
@@ -293,6 +304,116 @@
         reference_name                   = levels\meadow\meadow_stuff
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1020]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\fireplace\fireplace_2
+        position                         = -120.436821, -19.264111, -24.509315
+        reference_name                   = statics\fireplace\fireplace_2
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1021]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\fireplace\fireplace_2_00
+        position                         = -109.934105, -19.394096, -37.122978
+        reference_name                   = statics\fireplace\fireplace_2
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1022]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_branch_1_05
+        position                         = -128.899979, -19.396172, -31.670803
+        reference_name                   = trees\new_trees\trees_branch_1_05
+        rotation                         = 0.000000, -2.007118, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1023]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_rostki_1_sux_01
+        position                         = -126.614258, -19.394512, -36.573738
+        reference_name                   = trees\new_trees\trees_rostki_1_sux_01
+        rotation                         = 0.000000, 1.308990, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1024]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_rostki_2_03
+        position                         = -131.377121, -19.309814, -17.131386
+        reference_name                   = trees\new_trees\trees_rostki_2_03
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.840000, 0.840000, 0.840000
+        version                          = 18
+ 
+[object_1025]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_rostki_3_04
+        position                         = -130.416336, -19.306684, -14.638543
+        reference_name                   = trees\new_trees\trees_rostki_3_04
+        rotation                         = 0.000000, -1.221724, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1026]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_poplar_low01
+        position                         = -107.680954, -18.500990, -14.489322
+        reference_name                   = trees\anomaly_trees\atp_poplar_low01
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1027]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_poplar_low04
+        position                         = -107.762688, -18.723640, -18.638039
+        reference_name                   = trees\anomaly_trees\atp_poplar_low04
+        rotation                         = 0.000000, -1.047537, -0.000000
+        scale                            = 0.810000, 0.810000, 0.810000
+        version                          = 18
+ 
+[object_1028]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_3_02_0012_00
+        position                         = -126.318733, -19.321541, -9.772306
+        reference_name                   = trees\new_trees\bush_3_02
+        rotation                         = -0.008638, 2.474946, 0.003822
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1029]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_3_02_0012_00_00
+        position                         = -128.187057, -19.315189, -12.113114
+        reference_name                   = trees\new_trees\bush_3_02
+        rotation                         = -0.009424, 2.125869, 0.000637
+        scale                            = 0.740000, 0.740000, 0.740000
         version                          = 18
  
 [object_103]
@@ -1612,7 +1733,7 @@
         position                         = -132.972305, -19.363628, -29.695696
         reference_name                   = trees\new_trees\bush_3_02
         rotation                         = -0.008638, 2.474946, 0.003822
-        scale                            = 0.932963, 1.068416, 1.098556
+        scale                            = 0.839667, 0.961574, 0.988700
         version                          = 18
  
 [object_211]
