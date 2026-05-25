@@ -11,11 +11,11 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 191
+        objects_count                    = 197
         version                          = 0
  
 [modif]
-        name                             = "unknown"
+        name                             =
         time                             = 0
  
 [object_0]
@@ -1149,6 +1149,72 @@
         reference_name                   = statics\fake_object\fake_ladders
         rotation                         = -0.000000, -1.570796, -0.000000
         scale                            = 1.000000, 20.000000, 1.000000
+        version                          = 18
+ 
+[object_191]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = 68.357994, 0.291403, 116.917831
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000072, -2.443461, -0.000020
+        scale                            = 0.578654, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_192]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_01
+        position                         = 68.481941, 3.299083, 116.747673
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.052360, -2.443461, -0.000020
+        scale                            = 0.578654, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_193]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_02
+        position                         = 5.285237, 0.395318, -21.670000
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.658054, -0.000000
+        scale                            = 0.648550, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_194]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_03
+        position                         = 5.085311, 3.269562, -21.708466
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.658054, -0.000000
+        scale                            = 0.648550, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_195]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_04
+        position                         = 7.376914, 0.395318, -33.612293
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.780236, -0.000000
+        scale                            = 0.648550, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_196]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_05
+        position                         = 7.182637, 3.295620, -33.599228
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.034907, 1.780236, -0.000000
+        scale                            = 0.648550, 1.000000, 1.000000
         version                          = 18
  
 [object_2]

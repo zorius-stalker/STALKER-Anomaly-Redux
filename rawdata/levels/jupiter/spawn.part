@@ -28824,9 +28824,9 @@
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front"
+        000041                           = "crouch_front_left"
         000042                           = 1
-        000043                           = "crouch_front_left"
+        000043                           = "crouch_front"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1

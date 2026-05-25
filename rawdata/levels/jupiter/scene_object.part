@@ -75515,7 +75515,7 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = statics\fake_object\fake_ladders_33_00
+        name                             = statics\fake_object\fake_ladders_37
         position                         = 406.178284, 3.801518, 332.207886
         reference_name                   = statics\fake_object\fake_ladders
         rotation                         = 0.000000, 2.705261, -0.000002
@@ -75537,7 +75537,7 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = statics\fake_object\fake_ladders_34_00
+        name                             = statics\fake_object\fake_ladders_38
         position                         = 302.742981, 28.688570, -130.700104
         reference_name                   = statics\fake_object\fake_ladders
         rotation                         = 0.052360, 1.912183, 0.087266
