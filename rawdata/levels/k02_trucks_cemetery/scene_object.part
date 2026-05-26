@@ -11,11 +11,11 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 4731
+        objects_count                    = 4747
         version                          = 0
  
 [modif]
-        name                             = "unknown"
+        name                             =
         time                             = 0
  
 [object_0]
@@ -45616,19 +45616,19 @@
 [object_4729]
         000001                           = 3
         000002                           = "terrain_poligon2_S"
-        000003                           = "levels\bar_grass"
+        000003                           = "levels\truckscemetery_grass"
         000004                           = "default"
         000005                           = "default"
         000006                           = "terrain\terrain_poligon2"
         000007                           = "Texture"
         000008                           = "terrain_poligon2_S1"
-        000009                           = "levels\bar_grass"
+        000009                           = "levels\truckscemetery"
         000010                           = "default"
         000011                           = "default"
         000012                           = "terrain\terrain_poligon2"
         000013                           = "Texture"
         000014                           = "terrain_poligon2_S2"
-        000015                           = "levels\bar_asphalt"
+        000015                           = "levels\truckscemetery_asfalt"
         000016                           = "default"
         000017                           = "default"
         000018                           = "terrain\terrain_poligon2"
@@ -45665,6 +45665,105 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_4731]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = 228.478973, 11.170150, 297.670013
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 0.760081, 4.700000, 1.000000
+        version                          = 18
+ 
+[object_4732]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = 225.509995, 11.178703, 296.437286
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 0.748907, 2.000000, 1.000000
+        version                          = 18
+ 
+[object_4733]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_01
+        position                         = 224.637329, 7.754819, 296.866943
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 0.717048, 3.500000, 1.000000
+        version                          = 18
+ 
+[object_4734]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_02
+        position                         = -64.013367, 2.486966, 16.775270
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.087267, -2.007129, 0.000000
+        scale                            = 1.000000, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_4735]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_13
+        position                         = -57.437191, 2.173404, 13.769585
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.052360, 1.134464, -0.017453
+        scale                            = 1.000000, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_4736]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_03
+        position                         = -181.397568, 4.261355, -113.617432
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.052360, 0.000000, 0.139626
+        scale                            = 1.000000, 13.900000, 1.000000
+        version                          = 18
+ 
+[object_4737]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_04
+        position                         = 20.037415, 11.642302, 312.102264
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.331613, 0.000000, 0.244346
+        scale                            = 1.000000, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_4738]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_14
+        position                         = 19.512091, 9.465044, 319.033997
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.331613, 3.141593, -0.244346
+        scale                            = 1.000000, 3.000000, 1.000000
+        version                          = 18
+ 
+[object_4739]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_05
+        position                         = 266.571228, 14.935149, -284.950012
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.122173, -1.570797, 0.000000
+        scale                            = 1.000000, 3.000000, 1.000000
+        version                          = 18
+ 
 [object_474]
         clsid                            = 2
         co_flags                         = 2
@@ -45674,6 +45773,83 @@
         reference_name                   = levels\k02_trucks_cemetery\k02_trucks_cemetery_part0474
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4740]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_06
+        position                         = 74.682098, 8.138199, 263.207214
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 0.226893, -0.000000
+        scale                            = 1.000000, 11.500000, 1.000000
+        version                          = 18
+ 
+[object_4741]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_07
+        position                         = 200.139999, 5.936511, -271.950012
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 11.300000, 1.000000
+        version                          = 18
+ 
+[object_4742]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_08
+        position                         = 105.150002, 5.667781, -144.229996
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.254621, 15.400000, 1.000000
+        version                          = 18
+ 
+[object_4743]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_09
+        position                         = -66.464149, 1.524946, 109.785149
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.034907, 3.176500, -0.034907
+        scale                            = 1.000000, 3.200000, 1.000000
+        version                          = 18
+ 
+[object_4744]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_10
+        position                         = -65.954796, 1.641518, 49.455257
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.017453, 0.610862, -0.000000
+        scale                            = 1.000000, 3.150000, 1.000000
+        version                          = 18
+ 
+[object_4745]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_11
+        position                         = -72.790787, 3.007915, 153.533218
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 2.024582, -0.000000
+        scale                            = 1.000000, 3.300000, 1.000000
+        version                          = 18
+ 
+[object_4746]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_12
+        position                         = -93.027695, 2.306286, 71.632370
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = -0.017453, -0.523599, 0.034907
+        scale                            = 1.000000, 3.200000, 1.000000
         version                          = 18
  
 [object_475]
