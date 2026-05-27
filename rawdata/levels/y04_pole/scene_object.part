@@ -1,11 +1,13 @@
 [appendrandom]
-        AppendRandomMaxRotation          = 0.000000, 6.806785, 0.000000
+        AppendRandomMaxRotation          = 0.000000, 6.283186, 0.000000
         AppendRandomMaxScale             = 1.250000, 1.000000, 1.000000
         AppendRandomMinRotation          = 0.000000, 0.000000, 0.000000
         AppendRandomMinScale             = 0.750000, 0.001000, 1.000000
-        AppendRandomObjects_size         = 2
-        object_name_0                    = trees\anomaly_trees\atp_poplar_high_sux_01
-        object_name_1                    = trees\anomaly_trees\atp_poplar_high_sux_02
+        AppendRandomObjects_size         = 4
+        object_name_0                    = levels\l01_escape\l01_escape_lod0011
+        object_name_1                    = levels\l01_escape\l01_escape_lod0012
+        object_name_2                    = trees\atp_trees\atp_poplar_high_01
+        object_name_3                    = trees\atp_trees\atp_poplar_high_02
  
 [guid]
         guid_g0                          = 6148914691236517205
@@ -13,7 +15,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 1030
+        objects_count                    = 1055
         version                          = 0
  
 [modif]
@@ -70,7 +72,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_10
         position                         = 29.339293, 0.592426, 248.364410
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 1.352549, 0.000000
         scale                            = 1.057855, 1.057855, 1.057855
         version                          = 18
@@ -81,7 +83,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_13
         position                         = 49.879356, 0.496721, 222.973312
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.669108, 0.000000
         scale                            = 0.774812, 0.774812, 0.774812
         version                          = 18
@@ -92,7 +94,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_11
         position                         = 47.808792, 0.453186, 238.763885
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 6.602376, 0.000000
         scale                            = 1.015481, 1.015481, 1.015481
         version                          = 18
@@ -103,7 +105,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_14
         position                         = 61.763474, 0.519485, 242.597687
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 2.532887, 0.000000
         scale                            = 0.774979, 0.774979, 0.774979
         version                          = 18
@@ -114,7 +116,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_12
         position                         = 80.430161, 0.488272, 246.955811
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 0.414012, 0.000000
         scale                            = 1.142239, 1.142239, 1.142239
         version                          = 18
@@ -125,7 +127,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_13
         position                         = 91.253952, 1.027649, 248.392899
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 3.299006, 0.000000
         scale                            = 0.969932, 0.969932, 0.969932
         version                          = 18
@@ -147,7 +149,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_15
         position                         = 98.337448, 1.609528, 257.930145
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 4.242737, 0.000000
         scale                            = 0.776734, 0.776734, 0.776734
         version                          = 18
@@ -158,7 +160,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_16
         position                         = 70.823586, 0.918652, 254.775238
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 2.632599, 0.000000
         scale                            = 0.892109, 0.892109, 0.892109
         version                          = 18
@@ -169,7 +171,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_17
         position                         = 53.209690, 0.844622, 251.896179
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 2.662721, 0.000000
         scale                            = 0.765519, 0.765519, 0.765519
         version                          = 18
@@ -202,7 +204,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_18
         position                         = -113.624596, 1.505006, 329.740417
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 4.579264, 0.000000
         scale                            = 0.755112, 0.755112, 0.755112
         version                          = 18
@@ -213,7 +215,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_19
         position                         = -147.720703, -0.214574, 178.102493
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 1.579809, 0.000000
         scale                            = 0.524089, 0.524089, 0.524089
         version                          = 18
@@ -224,7 +226,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_14
         position                         = -149.222122, 0.207657, 170.901535
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 1.262393, 0.000000
         scale                            = 0.882496, 0.882496, 0.882496
         version                          = 18
@@ -235,7 +237,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_20
         position                         = -128.184250, -0.029093, 177.605164
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 5.364495, 0.000000
         scale                            = 0.719514, 0.719514, 0.719514
         version                          = 18
@@ -246,7 +248,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_21
         position                         = -123.310966, 0.090329, 170.098419
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 5.489965, 0.000000
         scale                            = 0.495515, 0.495515, 0.495514
         version                          = 18
@@ -257,7 +259,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_22
         position                         = -107.633194, 0.138602, 164.228531
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 3.219445, 0.000000
         scale                            = 0.566776, 0.566776, 0.566776
         version                          = 18
@@ -268,7 +270,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_23
         position                         = 24.054499, 0.277005, 115.657166
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.104490, 0.000000
         scale                            = 0.635138, 0.635138, 0.635138
         version                          = 18
@@ -279,7 +281,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_15
         position                         = 23.691095, 0.186854, 122.487885
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 1.871674, 0.000000
         scale                            = 0.834294, 0.834294, 0.834294
         version                          = 18
@@ -291,7 +293,7 @@
         name                             = trees\anomaly_trees\atp_alder_big01
         position                         = -107.147278, -19.394438, -35.544151
         reference_name                   = trees\anomaly_trees\atp_alder_big01
-        rotation                         = 0.000000, 1.221380, -0.000000
+        rotation                         = 0.000000, -0.960270, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -354,21 +356,21 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = trees\new_trees\trees_rostki_2_03
-        position                         = -131.377121, -19.309814, -17.131386
-        reference_name                   = trees\new_trees\trees_rostki_2_03
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 0.840000, 0.840000, 0.840000
+        name                             = trees\new_trees\trees_rostki_3_04
+        position                         = -119.131454, -18.791565, -11.460106
+        reference_name                   = trees\new_trees\trees_rostki_3_04
+        rotation                         = 0.000000, -1.221724, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_1025]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = trees\new_trees\trees_rostki_3_04
-        position                         = -130.416336, -19.306684, -14.638543
-        reference_name                   = trees\new_trees\trees_rostki_3_04
-        rotation                         = 0.000000, -1.221724, -0.000000
+        name                             = trees\anomaly_trees\atp_poplar_low01
+        position                         = -107.741165, -18.500990, -14.685530
+        reference_name                   = trees\anomaly_trees\atp_poplar_low01
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -376,25 +378,14 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = trees\anomaly_trees\atp_poplar_low01
-        position                         = -107.680954, -18.500990, -14.489322
-        reference_name                   = trees\anomaly_trees\atp_poplar_low01
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_1027]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_low04
-        position                         = -107.762688, -18.723640, -18.638039
+        position                         = -109.175697, -18.671053, -15.382411
         reference_name                   = trees\anomaly_trees\atp_poplar_low04
         rotation                         = 0.000000, -1.047537, -0.000000
         scale                            = 0.810000, 0.810000, 0.810000
         version                          = 18
  
-[object_1028]
+[object_1027]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -405,7 +396,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_1029]
+[object_1028]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -414,6 +405,17 @@
         reference_name                   = trees\new_trees\bush_3_02
         rotation                         = -0.009424, 2.125869, 0.000637
         scale                            = 0.740000, 0.740000, 0.740000
+        version                          = 18
+ 
+[object_1029]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_spruce_low_01
+        position                         = -130.225311, -19.308687, -14.729211
+        reference_name                   = trees\anomaly_trees\atp_spruce_low_01
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_103]
@@ -427,6 +429,116 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_1030]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\buildings\building_average\farm\farm_dairy
+        position                         = -7.169878, -40.093006, -229.246552
+        reference_name                   = statics\buildings\building_average\farm\farm_dairy
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1031]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\buildings\building_average\farm\farm_03\farm_03_all
+        position                         = -26.208759, -38.421028, -189.914917
+        reference_name                   = statics\buildings\building_average\farm\farm_03\farm_03_all
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1032]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\buildings\building_average\farm\farm_01\farm_01_all
+        position                         = -66.110176, -39.289940, -206.699554
+        reference_name                   = statics\buildings\building_average\farm\farm_01\farm_01_all
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1033]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010
+        position                         = -141.850571, -22.892000, -81.312988
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, 6.267462, 0.000000
+        scale                            = 0.852206, 0.852206, 0.852206
+        version                          = 18
+ 
+[object_1034]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015
+        position                         = -141.000977, -21.053469, -58.700958
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 1.138632, 0.000000
+        scale                            = 0.847812, 0.847812, 0.847812
+        version                          = 18
+ 
+[object_1035]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015_00
+        position                         = -132.048340, -21.680017, -69.378387
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 2.398453, 0.000000
+        scale                            = 0.810411, 0.810411, 0.810411
+        version                          = 18
+ 
+[object_1036]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0005
+        position                         = -157.342880, -21.473114, -62.013390
+        reference_name                   = levels\l01_escape\l01_escape_lod0005
+        rotation                         = 0.000000, 4.845418, 0.000000
+        scale                            = 1.190519, 1.190519, 1.190519
+        version                          = 18
+ 
+[object_1037]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033
+        position                         = -181.728409, -20.808649, -64.269470
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 2.678988, 0.000000
+        scale                            = 0.980674, 0.980674, 0.980674
+        version                          = 18
+ 
+[object_1038]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015_01
+        position                         = -189.312393, -20.031342, -59.430756
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 1.498553, 0.000000
+        scale                            = 0.796373, 0.796373, 0.796373
+        version                          = 18
+ 
+[object_1039]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010_00
+        position                         = -205.690796, -19.471039, -59.604546
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, 5.384821, 0.000000
+        scale                            = 0.995445, 0.995445, 0.995445
+        version                          = 18
+ 
 [object_104]
         clsid                            = 2
         co_flags                         = 0
@@ -438,6 +550,116 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_1040]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_00
+        position                         = -189.828873, -21.311935, -71.814842
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 4.750500, 0.000000
+        scale                            = 1.204955, 1.204955, 1.204955
+        version                          = 18
+ 
+[object_1041]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0005_00
+        position                         = -190.971268, -22.891552, -87.843620
+        reference_name                   = levels\l01_escape\l01_escape_lod0005
+        rotation                         = 0.000000, 3.473614, 0.000000
+        scale                            = 1.011086, 1.011086, 1.011086
+        version                          = 18
+ 
+[object_1042]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010_01
+        position                         = -204.462311, -18.128601, -35.431999
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, 0.151102, 0.000000
+        scale                            = 1.026681, 1.026681, 1.026681
+        version                          = 18
+ 
+[object_1043]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_01
+        position                         = -170.354767, -18.894590, -27.500916
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 5.007258, 0.000000
+        scale                            = 0.947470, 0.947470, 0.947470
+        version                          = 18
+ 
+[object_1044]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_02
+        position                         = -175.989975, -20.250031, -41.175327
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 4.096429, 0.000000
+        scale                            = 1.134289, 1.134289, 1.134289
+        version                          = 18
+ 
+[object_1045]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015_02
+        position                         = -181.754730, -19.836685, -39.960304
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 4.384827, 0.000000
+        scale                            = 0.968131, 0.968131, 0.968131
+        version                          = 18
+ 
+[object_1046]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010_02
+        position                         = -213.603485, -17.814419, -35.658741
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, 1.855407, 0.000000
+        scale                            = 1.187178, 1.187178, 1.187178
+        version                          = 18
+ 
+[object_1047]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0002
+        position                         = -189.299072, -17.641266, -24.064442
+        reference_name                   = levels\l01_escape\l01_escape_lod0002
+        rotation                         = 0.000000, 0.899899, 0.000000
+        scale                            = 1.208998, 1.208998, 1.208998
+        version                          = 18
+ 
+[object_1048]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0002_00
+        position                         = -157.327408, -18.161083, -5.274122
+        reference_name                   = levels\l01_escape\l01_escape_lod0002
+        rotation                         = 0.000000, 5.113490, 0.000000
+        scale                            = 1.157102, 1.157102, 1.157102
+        version                          = 18
+ 
+[object_1049]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_03
+        position                         = -110.980324, -20.861252, -52.422520
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 1.611688, 0.000000
+        scale                            = 0.854007, 0.854007, 0.854007
+        version                          = 18
+ 
 [object_105]
         clsid                            = 2
         co_flags                         = 0
@@ -446,6 +668,61 @@
         position                         = -118.941002, -19.428101, -26.396999
         reference_name                   = statics\buildings\building_small\village\hata_01
         rotation                         = 0.000000, -3.316126, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1050]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_04
+        position                         = -105.466415, -20.981064, -56.779354
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, 5.496805, 0.000000
+        scale                            = 1.172391, 1.172391, 1.172391
+        version                          = 18
+ 
+[object_1051]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010_03
+        position                         = -154.183365, -22.043137, -71.440735
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, 1.090310, 0.000000
+        scale                            = 0.927953, 0.927953, 0.927953
+        version                          = 18
+ 
+[object_1052]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015_03
+        position                         = -143.878937, -19.292027, -31.624760
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 2.828248, -0.000000
+        scale                            = 1.023171, 1.023171, 1.023171
+        version                          = 18
+ 
+[object_1053]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0011
+        position                         = -278.960754, -0.021729, 107.711655
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1054]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0012
+        position                         = -265.502502, -0.008635, 109.786819
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -2753,9 +3030,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_topol_02
-        position                         = -152.931396, 0.765900, 167.539658
+        position                         = -153.551056, 0.456353, 170.085602
         reference_name                   = trees\new_trees\bush_big_topol_02
-        rotation                         = -0.091265, -2.113625, 0.117222
+        rotation                         = 0.181637, -2.122215, -0.059760
         scale                            = 1.179370, 1.182617, 0.990887
         version                          = 18
  
@@ -3028,7 +3305,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_2_01_0000
-        position                         = -119.200546, -19.391006, -12.974442
+        position                         = -119.320618, -19.391006, -13.885350
         reference_name                   = trees\new_trees\bush_2_01
         rotation                         = 0.000109, 0.509872, 0.000083
         scale                            = 0.818531, 1.012336, 1.053304
@@ -3754,10 +4031,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_01_0015
-        position                         = -152.320541, 0.604029, 166.852554
+        position                         = -153.435181, 0.000000, 162.505676
         reference_name                   = trees\new_trees\bush_3_01
-        rotation                         = -0.098787, 2.882823, -0.197219
-        scale                            = 1.167138, 1.198230, 1.176977
+        rotation                         = 0.000000, 2.882823, -0.000000
+        scale                            = 0.968724, 0.994531, 0.976891
         version                          = 18
  
 [object_378]
@@ -10520,7 +10797,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01
         position                         = -48.687119, 0.929936, 95.443451
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 4.116228, 0.000000
         scale                            = 1.042306, 1.042306, 1.042306
         version                          = 18
@@ -10530,8 +10807,8 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02
-        position                         = -58.686718, 1.100801, 111.648560
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        position                         = -58.686714, 1.100801, 111.648560
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.547168, 0.000000
         scale                            = 1.056024, 1.056024, 1.056024
         version                          = 18
@@ -10575,7 +10852,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_00
         position                         = -23.120001, 4.238337, 219.415283
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 5.915403, 0.000000
         scale                            = 1.122158, 1.122158, 1.122158
         version                          = 18
@@ -10586,7 +10863,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_01
         position                         = -32.221638, 5.488697, 234.230515
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.540106, 0.000000
         scale                            = 1.070490, 1.070490, 1.070490
         version                          = 18
@@ -10596,7 +10873,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_02_02
-        position                         = -17.041706, 5.219908, 249.559448
+        position                         = -17.041706, 5.219908, 249.559464
         reference_name                   = trees\anomaly_trees\atp_poplar_high_02
         rotation                         = 0.000000, 3.051181, 0.000000
         scale                            = 0.899373, 0.899373, 0.899373
@@ -10608,7 +10885,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_02
         position                         = -25.853737, 5.579243, 273.632721
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 1.039080, 0.000000
         scale                            = 1.118999, 1.118999, 1.118999
         version                          = 18
@@ -10685,7 +10962,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_03
         position                         = -4.971014, -0.003851, 73.964172
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 3.381684, 0.000000
         scale                            = 1.004631, 1.004631, 1.004631
         version                          = 18
@@ -10695,7 +10972,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_02_06
-        position                         = 18.533760, 0.266064, 75.705948
+        position                         = 18.533760, 0.266064, 75.705940
         reference_name                   = trees\anomaly_trees\atp_poplar_high_02
         rotation                         = 0.000000, 3.622239, 0.000000
         scale                            = 0.947592, 0.947592, 0.947592
@@ -10729,7 +11006,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_00
         position                         = -3.829679, 0.401466, 191.472351
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 6.505364, 0.000000
         scale                            = 0.838290, 0.838290, 0.838290
         version                          = 18
@@ -10740,7 +11017,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_04
         position                         = -5.666985, 0.536261, 205.898636
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 5.059336, 0.000000
         scale                            = 1.055994, 1.055994, 1.055994
         version                          = 18
@@ -10828,7 +11105,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_01
         position                         = -154.599426, 0.032078, 115.795769
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 0.929397, 0.000000
         scale                            = 0.783082, 0.783082, 0.783082
         version                          = 18
@@ -10839,7 +11116,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_02
         position                         = -164.168961, 0.629143, 127.758820
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 2.057595, 0.000000
         scale                            = 0.862781, 0.862781, 0.862781
         version                          = 18
@@ -10850,7 +11127,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_03
         position                         = -192.902710, 0.026354, 122.809258
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 5.500144, 0.000000
         scale                            = 0.892125, 0.892125, 0.892125
         version                          = 18
@@ -10904,7 +11181,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_01_09
-        position                         = -188.862808, -0.490152, 79.090950
+        position                         = -188.862823, -0.490152, 79.090950
         reference_name                   = trees\anomaly_trees\atp_poplar_high_01
         rotation                         = 0.000000, 0.644388, 0.000000
         scale                            = 1.195769, 1.195769, 1.195769
@@ -10916,7 +11193,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_05
         position                         = -199.900818, -2.487974, 75.775665
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.851497, 0.000000
         scale                            = 0.790056, 0.790056, 0.790056
         version                          = 18
@@ -10927,7 +11204,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_06
         position                         = -188.007034, -0.000010, 155.172470
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 2.289840, 0.000000
         scale                            = 0.949301, 0.949301, 0.949301
         version                          = 18
@@ -10960,7 +11237,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_04
         position                         = -172.915375, 0.114754, 226.604950
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 1.641090, 0.000000
         scale                            = 0.877567, 0.877567, 0.877567
         version                          = 18
@@ -11026,7 +11303,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_05
         position                         = -111.983513, 2.677395, 303.800598
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 3.608528, 0.000000
         scale                            = 0.821383, 0.821383, 0.821383
         version                          = 18
@@ -11048,7 +11325,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_07
         position                         = -71.344688, 4.870771, 308.128754
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.581652, 0.000000
         scale                            = 1.223952, 1.223952, 1.223952
         version                          = 18
@@ -11059,7 +11336,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_06
         position                         = -46.306572, 4.546776, 307.733398
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 0.988185, 0.000000
         scale                            = 1.059992, 1.059992, 1.059992
         version                          = 18
@@ -11125,7 +11402,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_08
         position                         = -127.444946, 1.353519, 315.084625
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.776298, 0.000000
         scale                            = 0.905568, 0.905568, 0.905568
         version                          = 18
@@ -11147,7 +11424,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_07
         position                         = -166.779678, 0.616926, 281.177185
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 6.026540, 0.000000
         scale                            = 0.847827, 0.847827, 0.847827
         version                          = 18
@@ -11158,7 +11435,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_09
         position                         = -174.024597, 0.729824, 262.387939
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 4.470412, 0.000000
         scale                            = 0.977729, 0.977729, 0.977729
         version                          = 18
@@ -11202,7 +11479,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_10
         position                         = -202.680191, -0.000008, 167.727814
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 2.650672, 0.000000
         scale                            = 0.785462, 0.785462, 0.785462
         version                          = 18
@@ -11224,7 +11501,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_08
         position                         = -208.686661, 0.021473, 124.296120
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 4.659034, 0.000000
         scale                            = 1.167859, 1.167859, 1.167859
         version                          = 18
@@ -11267,7 +11544,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_01_15
-        position                         = -4.718187, 4.701361, 325.118256
+        position                         = -4.718187, 4.701361, 325.118225
         reference_name                   = trees\anomaly_trees\atp_poplar_high_01
         rotation                         = 0.000000, 0.337774, 0.000000
         scale                            = 0.880100, 0.880100, 0.880100
@@ -11323,7 +11600,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_01_09
         position                         = 16.275578, 0.772633, 221.306519
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_01
+        reference_name                   = levels\l01_escape\l01_escape_lod0011
         rotation                         = 0.000000, 4.457325, 0.000000
         scale                            = 1.093822, 1.093822, 1.093822
         version                          = 18
@@ -11334,7 +11611,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_11
         position                         = 25.520569, 0.743423, 214.765610
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.515801, 0.000000
         scale                            = 0.927541, 0.927541, 0.927541
         version                          = 18
@@ -11345,7 +11622,7 @@
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_sux_02_12
         position                         = 23.857491, 0.632206, 230.914246
-        reference_name                   = trees\anomaly_trees\atp_poplar_high_sux_02
+        reference_name                   = levels\l01_escape\l01_escape_lod0012
         rotation                         = 0.000000, 0.971151, 0.000000
         scale                            = 0.783921, 0.783921, 0.783921
         version                          = 18
