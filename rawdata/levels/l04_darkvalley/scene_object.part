@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 5469
+        objects_count                    = 5472
         version                          = 0
  
 [modif]
@@ -54655,6 +54655,17 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_5469]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = -18.884447, -3.040055, -23.538380
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 0.800132, 3.200000, 1.000000
+        version                          = 18
+ 
 [object_547]
         clsid                            = 2
         co_flags                         = 2
@@ -54664,6 +54675,28 @@
         reference_name                   = levels\l04_darkvalley\l04_darkvalley_part0547
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5470]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = 116.339729, 1.729045, -62.072628
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 6.400000, 1.000000
+        version                          = 18
+ 
+[object_5471]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00_00
+        position                         = 126.866562, 1.729042, -74.809128
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 6.400000, 1.000000
         version                          = 18
  
 [object_548]

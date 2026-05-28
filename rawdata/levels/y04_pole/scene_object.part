@@ -3,11 +3,13 @@
         AppendRandomMaxScale             = 1.250000, 1.000000, 1.000000
         AppendRandomMinRotation          = 0.000000, 0.000000, 0.000000
         AppendRandomMinScale             = 0.750000, 0.001000, 1.000000
-        AppendRandomObjects_size         = 4
-        object_name_0                    = levels\l01_escape\l01_escape_lod0011
-        object_name_1                    = levels\l01_escape\l01_escape_lod0012
-        object_name_2                    = trees\atp_trees\atp_poplar_high_01
-        object_name_3                    = trees\atp_trees\atp_poplar_high_02
+        AppendRandomObjects_size         = 6
+        object_name_0                    = levels\l01_escape\l01_escape_lod0002
+        object_name_1                    = levels\l01_escape\l01_escape_lod0005
+        object_name_2                    = levels\l01_escape\l01_escape_lod0010
+        object_name_3                    = levels\l01_escape\l01_escape_lod0015
+        object_name_4                    = levels\l01_escape\l01_escape_lod0033
+        object_name_5                    = levels\l01_escape\l01_escape_lod0137
  
 [guid]
         guid_g0                          = 6148914691236517205
@@ -15,7 +17,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 1055
+        objects_count                    = 1065
         version                          = 0
  
 [modif]
@@ -434,9 +436,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\buildings\building_average\farm\farm_dairy
-        position                         = -7.169878, -40.093006, -229.246552
+        position                         = -5.800000, -40.430000, -216.160004
         reference_name                   = statics\buildings\building_average\farm\farm_dairy
-        rotation                         = 0.000000, 1.570796, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -445,9 +447,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\buildings\building_average\farm\farm_03\farm_03_all
-        position                         = -26.208759, -38.421028, -189.914917
+        position                         = -25.750669, -40.142971, -251.284683
         reference_name                   = statics\buildings\building_average\farm\farm_03\farm_03_all
-        rotation                         = 0.000000, 3.141593, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -456,7 +458,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\buildings\building_average\farm\farm_01\farm_01_all
-        position                         = -66.110176, -39.289940, -206.699554
+        position                         = -66.110176, -39.000000, -219.832687
         reference_name                   = statics\buildings\building_average\farm\farm_01\farm_01_all
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -726,6 +728,61 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_1055]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0005_01
+        position                         = -16.176401, -39.641235, -241.535172
+        reference_name                   = levels\l01_escape\l01_escape_lod0005
+        rotation                         = 0.000000, 0.896848, 0.000000
+        scale                            = 1.113948, 1.113948, 1.113948
+        version                          = 18
+ 
+[object_1056]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0010_04
+        position                         = -21.564882, -39.613892, -235.944885
+        reference_name                   = levels\l01_escape\l01_escape_lod0010
+        rotation                         = 0.000000, -0.825027, 0.000000
+        scale                            = 1.103282, 1.103282, 1.103282
+        version                          = 18
+ 
+[object_1057]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0033_05
+        position                         = -15.791002, -39.842506, -229.538239
+        reference_name                   = levels\l01_escape\l01_escape_lod0033
+        rotation                         = 0.000000, -0.326995, 0.000000
+        scale                            = 0.887486, 0.887486, 0.887486
+        version                          = 18
+ 
+[object_1058]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0137
+        position                         = -14.144537, -40.350231, -207.169098
+        reference_name                   = levels\l01_escape\l01_escape_lod0137
+        rotation                         = 0.000000, -2.388179, 0.000000
+        scale                            = 1.211241, 1.211241, 1.211241
+        version                          = 18
+ 
+[object_1059]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0005_02
+        position                         = -9.516002, -39.853447, -195.834518
+        reference_name                   = levels\l01_escape\l01_escape_lod0005
+        rotation                         = 0.000000, -0.634805, 0.000000
+        scale                            = 0.870273, 0.870273, 0.870273
+        version                          = 18
+ 
 [object_106]
         clsid                            = 2
         co_flags                         = 0
@@ -734,6 +791,61 @@
         position                         = -150.289993, -19.370001, -26.590000
         reference_name                   = statics\buildings\building_small\village\hata_03
         rotation                         = 0.000000, -0.174533, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1060]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0015_04
+        position                         = 1.984425, -40.430000, -203.604874
+        reference_name                   = levels\l01_escape\l01_escape_lod0015
+        rotation                         = 0.000000, 1.079380, -0.000000
+        scale                            = 1.137936, 1.137936, 1.137936
+        version                          = 18
+ 
+[object_1061]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\l01_escape\l01_escape_lod0137_00
+        position                         = 2.767042, -40.475266, -218.927628
+        reference_name                   = levels\l01_escape\l01_escape_lod0137
+        rotation                         = 0.000000, 1.955074, 0.000000
+        scale                            = 0.769288, 0.769288, 0.769288
+        version                          = 18
+ 
+[object_1062]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_cherry_big02
+        position                         = 11.803176, -39.408371, -206.196716
+        reference_name                   = trees\anomaly_trees\atp_cherry_big02
+        rotation                         = 0.000000, 0.023625, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1063]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_cherry_big01
+        position                         = -20.460159, -39.799637, -218.297836
+        reference_name                   = trees\anomaly_trees\atp_cherry_big01
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1064]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\anomaly_trees\atp_cherry_pack
+        position                         = 3.619341, -39.751278, -255.869034
+        reference_name                   = trees\anomaly_trees\atp_cherry_pack
+        rotation                         = 0.000000, -1.221724, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1534,10 +1646,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_sux_01_0014
-        position                         = -1.846779, -37.528465, -189.088684
+        position                         = -11.875902, -40.055183, -198.101059
         reference_name                   = trees\new_trees\bush_1_sux_01
-        rotation                         = 0.121520, -1.051083, 0.107090
-        scale                            = 2.291431, 2.291432, 2.291431
+        rotation                         = -0.011984, -1.038378, 0.094458
+        scale                            = 1.283201, 1.283202, 1.283201
         version                          = 18
  
 [object_173]
@@ -1710,10 +1822,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_02_0008
-        position                         = -14.223680, -39.666813, -242.751953
+        position                         = 6.017831, -40.504234, -225.066940
         reference_name                   = trees\new_trees\bush_1_02
         rotation                         = -0.021862, -1.760698, -0.021252
-        scale                            = 1.858527, 1.858527, 1.858527
+        scale                            = 1.616918, 1.616918, 1.616918
         version                          = 18
  
 [object_188]
@@ -5571,9 +5683,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_topol_01_0014
-        position                         = -34.504841, -39.426353, -232.813492
+        position                         = -19.503918, -39.721199, -237.173615
         reference_name                   = trees\new_trees\bush_big_topol_01
-        rotation                         = 0.003310, 0.894629, 0.019386
+        rotation                         = 0.027406, 2.203614, -0.000111
         scale                            = 1.320000, 1.320000, 1.320000
         version                          = 18
  

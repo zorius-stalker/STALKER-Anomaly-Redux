@@ -69,7 +69,7 @@
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = -115.468300, 0.436513, 77.514511
+        wp_2_pos                         = -115.468292, 0.436513, 77.514511
         wp_2_selected                    = off
         wp_count                         = 3
  
@@ -219,7 +219,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -122.278900, -20.971300, -63.698669
+        wp_0_pos                         = -122.278908, -20.971300, -63.698669
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -362,7 +362,7 @@
         wp_5_selected                    = off
         wp_6_flags                       = 0
         wp_6_name                        = wp06
-        wp_6_pos                         = -45.114120, 1.652773, 135.622696
+        wp_6_pos                         = -45.114120, 1.652773, 135.622681
         wp_6_selected                    = off
         wp_7_flags                       = 0
         wp_7_name                        = wp07
@@ -886,7 +886,7 @@
         wp_14_selected                   = off
         wp_15_flags                      = 0
         wp_15_name                       = wp15
-        wp_15_pos                        = 48.294899, 0.405389, 194.566696
+        wp_15_pos                        = 48.294899, 0.405389, 194.566711
         wp_15_selected                   = off
         wp_16_flags                      = 0
         wp_16_name                       = wp16
@@ -934,7 +934,7 @@
         wp_4_selected                    = off
         wp_5_flags                       = 0
         wp_5_name                        = wp05
-        wp_5_pos                         = 96.167084, 0.400000, 187.807800
+        wp_5_pos                         = 96.167084, 0.400000, 187.807816
         wp_5_selected                    = off
         wp_6_flags                       = 0
         wp_6_name                        = wp06
