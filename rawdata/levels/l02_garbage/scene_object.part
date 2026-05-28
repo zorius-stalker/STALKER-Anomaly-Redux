@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 5392
+        objects_count                    = 5394
         version                          = 0
  
 [modif]
@@ -53718,6 +53718,28 @@
         reference_name                   = levels\l02_garbage\l02_garbage_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5392]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = -111.134109, 10.544806, -1.727012
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.141863, 2.200000, 1.000000
+        version                          = 18
+ 
+[object_5393]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = -111.134109, 10.544806, 21.838318
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.141863, 2.200000, 1.000000
         version                          = 18
  
 [object_54]

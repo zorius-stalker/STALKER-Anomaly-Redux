@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 3392
+        objects_count                    = 3395
         version                          = 0
  
 [modif]
@@ -1911,9 +1911,40 @@
         version                          = 18
  
 [object_1152]
+        000001                           = 5
+        000002                           = "crete_walls_02_S"
+        000003                           = "default"
+        000004                           = "default"
+        000005                           = "default"
+        000006                           = "crete\crete_walls_02"
+        000007                           = "Texture"
+        000008                           = "mtl_floor_plate_02_S"
+        000009                           = "default"
+        000010                           = "default"
+        000011                           = "default"
+        000012                           = "mtl\mtl_floor_plate_02"
+        000013                           = "Texture"
+        000014                           = "mtl_walls9a_S"
+        000015                           = "default"
+        000016                           = "default"
+        000017                           = "default"
+        000018                           = "mtl\mtl_walls9a"
+        000019                           = "Texture"
+        000020                           = "prop_fake_kollision_S"
+        000021                           = "def_shaders\def_trans_v"
+        000022                           = "def_shaders\def_kolizion_vertex"
+        000023                           = "materials\fake_ladders"
+        000024                           = "prop\prop_fake_ladder"
+        000025                           = "Texture"
+        000026                           = "roof_schiffer_01_S"
+        000027                           = "default"
+        000028                           = "default"
+        000029                           = "default"
+        000030                           = "roof\roof_schiffer_01"
+        000031                           = "Texture"
         clsid                            = 2
         co_flags                         = 2
-        flags                            = 0
+        flags                            = 1
         name                             = levels\l03_agroprom\l03_agroprom_part1152
         position                         = 0.000000, 0.000000, 0.000000
         reference_name                   = levels\l03_agroprom\l03_agroprom_part1152
@@ -29276,6 +29307,39 @@
         reference_name                   = levels\l03_agroprom\l03_agroprom_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3392]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = -128.828018, 3.829373, -206.589996
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 12.000000, 1.000000
+        version                          = 18
+ 
+[object_3393]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00
+        position                         = -128.149429, 14.999800, -203.685837
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 5.500000, 1.000000
+        version                          = 18
+ 
+[object_3394]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders_00_00
+        position                         = -149.640121, 15.177974, -203.685837
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 5.500000, 1.000000
         version                          = 18
  
 [object_34]

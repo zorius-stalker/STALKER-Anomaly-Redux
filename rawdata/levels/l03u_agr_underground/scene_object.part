@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 239
+        objects_count                    = 235
         version                          = 0
  
 [modif]
@@ -1688,50 +1688,6 @@
         reference_name                   = levels\l03u_agr_underground\l03u_agr_underground_sound_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_235]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\fake_object\fake_ladders
-        position                         = 35.060688, 10.843143, 32.234547
-        reference_name                   = statics\fake_object\fake_ladders
-        rotation                         = 0.000000, 1.570796, -0.000000
-        scale                            = 1.000000, 10.000000, 1.000000
-        version                          = 18
- 
-[object_236]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\fake_object\fake_ladders_00
-        position                         = -14.832450, 4.268284, 6.840010
-        reference_name                   = statics\fake_object\fake_ladders
-        rotation                         = 0.012944, -0.392699, 0.000746
-        scale                            = 1.000000, 5.000000, 1.000000
-        version                          = 18
- 
-[object_237]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\fake_object\fake_ladders_01
-        position                         = 38.483730, 1.784547, 157.963272
-        reference_name                   = statics\fake_object\fake_ladders
-        rotation                         = 0.000000, -2.181650, -0.000000
-        scale                            = 1.000000, 8.000000, 1.000000
-        version                          = 18
- 
-[object_238]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\fake_object\fake_ladders_02
-        position                         = 76.741890, 4.327290, 185.398575
-        reference_name                   = statics\fake_object\fake_ladders
-        rotation                         = -0.010424, -1.570788, -0.017550
-        scale                            = 1.000000, 5.000000, 1.000000
         version                          = 18
  
 [object_24]
