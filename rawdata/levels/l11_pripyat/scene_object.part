@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 4657
+        objects_count                    = 4658
         version                          = 0
  
 [modif]
@@ -44731,6 +44731,17 @@
         reference_name                   = levels\l11_pripyat\l11_pripyat_sound_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4657]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = -95.008965, -0.113074, -38.569618
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 0.752979, 6.850000, 1.000000
         version                          = 18
  
 [object_466]

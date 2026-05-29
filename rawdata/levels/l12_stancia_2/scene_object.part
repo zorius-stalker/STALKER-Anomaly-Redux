@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 2537
+        objects_count                    = 2538
         version                          = 0
  
 [modif]
@@ -18826,6 +18826,17 @@
         reference_name                   = levels\l12_stancia_2\l12_stancia_2_occ
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2537]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = 435.431091, 0.000253, 193.201599
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.173309, 11.300000, 1.000000
         version                          = 18
  
 [object_254]

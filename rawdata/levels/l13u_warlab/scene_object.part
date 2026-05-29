@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 191
+        objects_count                    = 192
         version                          = 0
  
 [modif]
@@ -1149,6 +1149,17 @@
         reference_name                   = levels\l13u_warlab\l13u_warlab_part0190
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_191]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_ladders
+        position                         = -36.136677, -11.701909, -38.968174
+        reference_name                   = statics\fake_object\fake_ladders
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.142166, 3.500000, 1.000000
         version                          = 18
  
 [object_2]
