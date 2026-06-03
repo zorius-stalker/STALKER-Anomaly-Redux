@@ -14,9 +14,9 @@
 [object_0]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0001
-        position                         = -18.606895, -34.573410, -5.135208
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = start_actor_02
+        position                         = 36.417290, -34.998241, 19.186649
+        rotation                         = 0.000000, 3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -24,11 +24,11 @@
 [object_0_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0001"
+        000003                           = "start_actor_02"
         000004                           = 0
         000005                           = 254
-        000006                           = -18.606895, -34.573410, -5.135208
-        000007                           = 0.000000, 0.000000, 0.000000
+        000006                           = 36.417290, -34.998241, 19.186649
+        000007                           = 0.000000, 3.141593, 0.000000
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -40,8 +40,8 @@
         000016                           = 0
         000017                           = 0
         000018                           = 0
-        000019                           = "graph_point_0063"
-        000020                           = "l12u_sarcofag"
+        000019                           = ""
+        000020                           = ""
         000021                           = 0
         000022                           = 0
         000023                           = 0
@@ -52,9 +52,9 @@
 [object_1]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0002
-        position                         = -17.835201, -34.573410, -7.009167
-        rotation                         = 0.000000, 0.000000, -0.000000
+        name                             = graph_point_0001
+        position                         = -18.898939, -34.573410, -2.939534
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -62,14 +62,110 @@
 [object_10]
         clsid                            = 6
         co_flags                         = 2
-        name                             = graph_point_0011
-        position                         = -36.027939, -34.481640, -12.766000
+        name                             = graph_point_0010
+        position                         = -36.166771, -34.481602, -36.736580
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
  
 [object_100]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = mon_physic_destroyable_object_0002
+        position                         = -18.912291, -34.481640, -35.998131
+        rotation                         = 0.001393, -0.261798, 0.000373
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_100_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "mon_physic_destroyable_object_0002"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -18.912291, -34.481640, -35.998131
+        000007                           = 0.001393, -0.261798, 0.000373
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\box\box_wood_01"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = ""
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_101]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = mon_physic_destroyable_object_0003
+        position                         = -35.744259, -34.481640, -23.836679
+        rotation                         = -0.000001, 0.000000, 0.000002
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_101_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "mon_physic_destroyable_object_0003"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -35.744259, -34.481640, -23.836679
+        000007                           = -0.000001, 0.000000, 0.000002
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\box\box_wood_01"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = ""
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_102]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0004
@@ -79,7 +175,7 @@
         type                             = 2
         version                          = 23
  
-[object_100_spawndata]
+[object_102_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0004"
@@ -117,7 +213,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_101]
+[object_103]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0005
@@ -127,7 +223,7 @@
         type                             = 2
         version                          = 23
  
-[object_101_spawndata]
+[object_103_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0005"
@@ -165,7 +261,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_102]
+[object_104]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0007
@@ -175,7 +271,7 @@
         type                             = 2
         version                          = 23
  
-[object_102_spawndata]
+[object_104_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0007"
@@ -213,7 +309,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_103]
+[object_105]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0008
@@ -223,7 +319,7 @@
         type                             = 2
         version                          = 23
  
-[object_103_spawndata]
+[object_105_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0008"
@@ -261,7 +357,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_104]
+[object_106]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0009
@@ -271,7 +367,7 @@
         type                             = 2
         version                          = 23
  
-[object_104_spawndata]
+[object_106_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0009"
@@ -309,7 +405,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_105]
+[object_107]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0010
@@ -319,7 +415,7 @@
         type                             = 2
         version                          = 23
  
-[object_105_spawndata]
+[object_107_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0010"
@@ -357,7 +453,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_106]
+[object_108]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0011
@@ -367,7 +463,7 @@
         type                             = 2
         version                          = 23
  
-[object_106_spawndata]
+[object_108_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0011"
@@ -405,7 +501,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_107]
+[object_109]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0012
@@ -415,7 +511,7 @@
         type                             = 2
         version                          = 23
  
-[object_107_spawndata]
+[object_109_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0012"
@@ -453,7 +549,45 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_108]
+[object_10_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0010"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -36.166771, -34.481602, -36.736580
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_11]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0011
+        position                         = -36.027939, -34.481640, -12.766000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_110]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0013
@@ -463,7 +597,7 @@
         type                             = 2
         version                          = 23
  
-[object_108_spawndata]
+[object_110_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0013"
@@ -501,7 +635,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_109]
+[object_111]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0014
@@ -511,7 +645,7 @@
         type                             = 2
         version                          = 23
  
-[object_109_spawndata]
+[object_111_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0014"
@@ -549,45 +683,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_10_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0011"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -36.027939, -34.481640, -12.766000
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_11]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0012
-        position                         = -31.175341, -34.493500, -17.625340
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_110]
+[object_112]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0015
@@ -597,7 +693,7 @@
         type                             = 2
         version                          = 23
  
-[object_110_spawndata]
+[object_112_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0015"
@@ -635,7 +731,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_111]
+[object_113]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0016
@@ -645,7 +741,7 @@
         type                             = 2
         version                          = 23
  
-[object_111_spawndata]
+[object_113_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0016"
@@ -683,7 +779,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_112]
+[object_114]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0017
@@ -693,7 +789,7 @@
         type                             = 2
         version                          = 23
  
-[object_112_spawndata]
+[object_114_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0017"
@@ -731,7 +827,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_113]
+[object_115]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0018
@@ -741,7 +837,7 @@
         type                             = 2
         version                          = 23
  
-[object_113_spawndata]
+[object_115_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0018"
@@ -779,7 +875,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_114]
+[object_116]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0019
@@ -789,7 +885,7 @@
         type                             = 2
         version                          = 23
  
-[object_114_spawndata]
+[object_116_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0019"
@@ -827,7 +923,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_115]
+[object_117]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0020
@@ -837,7 +933,7 @@
         type                             = 2
         version                          = 23
  
-[object_115_spawndata]
+[object_117_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0020"
@@ -875,7 +971,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_116]
+[object_118]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0021
@@ -885,7 +981,7 @@
         type                             = 2
         version                          = 23
  
-[object_116_spawndata]
+[object_118_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0021"
@@ -923,7 +1019,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_117]
+[object_119]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0022
@@ -933,7 +1029,7 @@
         type                             = 2
         version                          = 23
  
-[object_117_spawndata]
+[object_119_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0022"
@@ -971,7 +1067,45 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_118]
+[object_11_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0011"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -36.027939, -34.481640, -12.766000
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_12]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0012
+        position                         = -31.175341, -34.493500, -17.625340
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_120]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0024
@@ -981,7 +1115,7 @@
         type                             = 2
         version                          = 23
  
-[object_118_spawndata]
+[object_120_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0024"
@@ -1019,7 +1153,7 @@
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_119]
+[object_121]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0025
@@ -1029,7 +1163,7 @@
         type                             = 2
         version                          = 23
  
-[object_119_spawndata]
+[object_121_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0025"
@@ -1068,45 +1202,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_11_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0012"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -31.175341, -34.493500, -17.625340
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_12]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0013
-        position                         = 36.376331, -34.481640, 13.956810
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_120]
+[object_122]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0026
@@ -1116,7 +1212,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_120_spawndata]
+[object_122_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0026"
@@ -1155,7 +1251,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_121]
+[object_123]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0027
@@ -1165,7 +1261,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_121_spawndata]
+[object_123_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0027"
@@ -1203,7 +1299,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_122]
+[object_124]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0028
@@ -1213,7 +1309,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_122_spawndata]
+[object_124_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0028"
@@ -1251,7 +1347,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_123]
+[object_125]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0029
@@ -1261,7 +1357,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_123_spawndata]
+[object_125_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0029"
@@ -1299,7 +1395,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_124]
+[object_126]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0030
@@ -1309,7 +1405,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_124_spawndata]
+[object_126_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0030"
@@ -1347,7 +1443,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_125]
+[object_127]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0031
@@ -1357,7 +1453,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_125_spawndata]
+[object_127_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0031"
@@ -1395,7 +1491,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_126]
+[object_128]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0032
@@ -1405,7 +1501,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_126_spawndata]
+[object_128_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0032"
@@ -1443,7 +1539,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_127]
+[object_129]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0033
@@ -1453,7 +1549,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_127_spawndata]
+[object_129_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0033"
@@ -1491,7 +1587,45 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_128]
+[object_12_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0012"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -31.175341, -34.493500, -17.625340
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_13]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0013
+        position                         = 36.376331, -34.481640, 13.956810
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_130]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0034
@@ -1501,7 +1635,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_128_spawndata]
+[object_130_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0034"
@@ -1539,7 +1673,7 @@ community = big_box_dungeons"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_129]
+[object_131]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0000
@@ -1549,7 +1683,7 @@ community = big_box_dungeons"
         type                             = 2
         version                          = 23
  
-[object_129_spawndata]
+[object_131_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0000"
@@ -1588,45 +1722,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_12_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0013"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 36.376331, -34.481640, 13.956810
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_13]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0014
-        position                         = 0.113160, -34.483601, 13.244770
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_130]
+[object_132]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0001
@@ -1636,7 +1732,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_130_spawndata]
+[object_132_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0001"
@@ -1675,7 +1771,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_131]
+[object_133]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0002
@@ -1685,7 +1781,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_131_spawndata]
+[object_133_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0002"
@@ -1724,7 +1820,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_132]
+[object_134]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0003
@@ -1734,7 +1830,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_132_spawndata]
+[object_134_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0003"
@@ -1773,7 +1869,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_133]
+[object_135]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0004
@@ -1783,7 +1879,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_133_spawndata]
+[object_135_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0004"
@@ -1822,7 +1918,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_134]
+[object_136]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_surprise_box_0005
@@ -1832,7 +1928,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_134_spawndata]
+[object_136_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_surprise_box_0005"
@@ -1871,7 +1967,7 @@ community = small_box_generic"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_135]
+[object_137]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_door_from_monolith_control
@@ -1881,7 +1977,7 @@ community = small_box_generic"
         type                             = 2
         version                          = 23
  
-[object_135_spawndata]
+[object_137_spawndata]
         000001                           = 1
         000002                           = "physic_object"
         000003                           = "mon_door_from_monolith_control"
@@ -1922,7 +2018,7 @@ ignore_static"
         fl                               = 0
         name                             = physic_object
  
-[object_136]
+[object_138]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_door_from_monolith_control_0000
@@ -1932,7 +2028,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_136_spawndata]
+[object_138_spawndata]
         000001                           = 1
         000002                           = "physic_object"
         000003                           = "mon_door_from_monolith_control_0000"
@@ -1974,7 +2070,7 @@ ignore_ragdoll"
         fl                               = 0
         name                             = physic_object
  
-[object_137]
+[object_139]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -1985,7 +2081,7 @@ ignore_ragdoll"
         type                             = 2
         version                          = 23
  
-[object_137_attached_0]
+[object_139_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -1999,7 +2095,7 @@ ignore_ragdoll"
         shapes_count                     = 1
         version                          = 2
  
-[object_137_spawndata]
+[object_139_spawndata]
         000001                           = 1
         000002                           = "smart_terrain"
         000003                           = "sar_monolith_guard"
@@ -2042,7 +2138,45 @@ cfg = scripts\monolith_control\smart\sar_monolith_guard.ltx"
         fl                               = 0
         name                             = smart_terrain
  
-[object_138]
+[object_13_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0013"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 36.376331, -34.481640, 13.956810
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_14]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0014
+        position                         = 0.113160, -34.483601, 13.244770
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_140]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2053,7 +2187,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_guard.ltx"
         type                             = 2
         version                          = 23
  
-[object_138_attached_0]
+[object_140_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2067,7 +2201,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_guard.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_138_spawndata]
+[object_140_spawndata]
         000001                           = 1
         000002                           = "smart_terrain"
         000003                           = "sar_monolith_zombies"
@@ -2110,7 +2244,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         fl                               = 0
         name                             = smart_terrain
  
-[object_139]
+[object_141]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2121,7 +2255,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         type                             = 2
         version                          = 23
  
-[object_139_attached_0]
+[object_141_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2137,7 +2271,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_139_spawndata]
+[object_141_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_close_door_restr"
@@ -2174,45 +2308,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_13_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0014"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 0.113160, -34.483601, 13.244770
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_14]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0015
-        position                         = -17.156710, -34.471809, 27.930010
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_140]
+[object_142]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2223,7 +2319,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         type                             = 2
         version                          = 23
  
-[object_140_attached_0]
+[object_142_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2239,7 +2335,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_140_spawndata]
+[object_142_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_contorol_room_restr"
@@ -2276,7 +2372,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_141]
+[object_143]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2287,7 +2383,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         type                             = 2
         version                          = 23
  
-[object_141_attached_0]
+[object_143_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2303,7 +2399,7 @@ cfg = scripts\monolith_control\smart\sar_monolith_zombies.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_141_spawndata]
+[object_143_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_enter_command_center"
@@ -2341,7 +2437,7 @@ cfg = scripts\monolith_control\mon_enter_command_center.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_142]
+[object_144]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2352,7 +2448,7 @@ cfg = scripts\monolith_control\mon_enter_command_center.ltx"
         type                             = 2
         version                          = 23
  
-[object_142_attached_0]
+[object_144_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2368,7 +2464,7 @@ cfg = scripts\monolith_control\mon_enter_command_center.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_142_spawndata]
+[object_144_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_enter_monolith_control"
@@ -2406,7 +2502,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_143]
+[object_145]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2417,7 +2513,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_143_attached_0]
+[object_145_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2433,7 +2529,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_143_spawndata]
+[object_145_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_entrance_left_restr"
@@ -2470,7 +2566,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_144]
+[object_146]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2481,7 +2577,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_144_attached_0]
+[object_146_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2497,7 +2593,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_144_spawndata]
+[object_146_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_entrance_post_restr"
@@ -2534,7 +2630,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_145]
+[object_147]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2545,7 +2641,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_145_attached_0]
+[object_147_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2561,7 +2657,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_145_spawndata]
+[object_147_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_entrance_right_restr"
@@ -2598,7 +2694,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_146]
+[object_148]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2609,7 +2705,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_146_attached_0]
+[object_148_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2625,7 +2721,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_146_spawndata]
+[object_148_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_guard_offline_restr"
@@ -2662,7 +2758,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_147]
+[object_149]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2673,7 +2769,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_147_attached_0]
+[object_149_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2689,7 +2785,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_147_spawndata]
+[object_149_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_guard_restr"
@@ -2726,7 +2822,45 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_148]
+[object_14_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0014"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.113160, -34.483601, 13.244770
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_15]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0015
+        position                         = -17.156710, -34.471809, 27.930010
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_150]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2737,7 +2871,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_148_attached_0]
+[object_150_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2753,7 +2887,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_148_spawndata]
+[object_150_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_long_hall_restr"
@@ -2790,7 +2924,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_149]
+[object_151]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2801,7 +2935,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_149_attached_0]
+[object_151_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2817,7 +2951,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_149_spawndata]
+[object_151_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_monolith_proektor_restr"
@@ -2854,45 +2988,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_14_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0015"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -17.156710, -34.471809, 27.930010
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_15]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0016
-        position                         = -35.873638, -34.481640, 13.885780
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_150]
+[object_152]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2903,7 +2999,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         type                             = 2
         version                          = 23
  
-[object_150_attached_0]
+[object_152_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2917,7 +3013,7 @@ cfg = scripts\monolith_control\mon_enter_monolith_control.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_150_spawndata]
+[object_152_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_space_restrictor"
@@ -2953,7 +3049,7 @@ cfg = scripts\monolith_control\mon_space_restrictor.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_151]
+[object_153]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -2964,7 +3060,7 @@ cfg = scripts\monolith_control\mon_space_restrictor.ltx"
         type                             = 2
         version                          = 23
  
-[object_151_attached_0]
+[object_153_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -2978,7 +3074,7 @@ cfg = scripts\monolith_control\mon_space_restrictor.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_151_spawndata]
+[object_153_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_space_restrictor_0000"
@@ -3014,7 +3110,7 @@ cfg = scripts\monolith_control\sar_monolith_gen_main.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_152]
+[object_154]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -3025,7 +3121,7 @@ cfg = scripts\monolith_control\sar_monolith_gen_main.ltx"
         type                             = 2
         version                          = 23
  
-[object_152_attached_0]
+[object_154_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -3039,7 +3135,7 @@ cfg = scripts\monolith_control\sar_monolith_gen_main.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_152_spawndata]
+[object_154_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "mon_spawner"
@@ -3075,7 +3171,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_153]
+[object_155]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -3086,7 +3182,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_153_attached_0]
+[object_155_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -3102,7 +3198,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_153_spawndata]
+[object_155_spawndata]
         000001                           = 1
         000002                           = "space_restrictor"
         000003                           = "sar_monolith_combat"
@@ -3139,83 +3235,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = space_restrictor
  
-[object_154]
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = start_actor_01
-        position                         = -13.994597, -34.569969, -7.779060
-        rotation                         = 0.001410, -1.570787, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_154_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "start_actor_01"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -13.994597, -34.569969, -7.779060
-        000007                           = 0.001410, -1.570787, -0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_155]
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = start_actor_02
-        position                         = 36.567841, -34.732891, 17.915085
-        rotation                         = -0.000000, 2.792167, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_155_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "start_actor_02"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 36.567841, -34.732891, 17.915085
-        000007                           = -0.000000, 2.792167, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
 [object_15_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0015"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -17.156710, -34.471809, 27.930010
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_16]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0016
+        position                         = -35.873638, -34.481640, 13.885780
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_16_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0016"
@@ -3243,7 +3301,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_16]
+[object_17]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0017
+        position                         = -15.868790, -34.572609, -7.838584
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_17_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0017"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -15.868790, -34.572609, -7.838584
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_18]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0018
@@ -3253,7 +3349,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_16_spawndata]
+[object_18_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0018"
@@ -3281,7 +3377,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_17]
+[object_19]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0019
@@ -3291,7 +3387,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_17_spawndata]
+[object_19_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0019"
@@ -3319,7 +3415,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_18]
+[object_1_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0001"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -18.898939, -34.573410, -2.939534
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = "graph_point_0063"
+        000020                           = "l12u_sarcofag"
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_2]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = start_actor_01
+        position                         = -18.212700, -34.573410, -4.929626
+        rotation                         = 0.000000, -2.705591, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_20]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0020
@@ -3329,7 +3463,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_18_spawndata]
+[object_20_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0020"
@@ -3357,7 +3491,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_19]
+[object_21]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0021
@@ -3367,7 +3501,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_19_spawndata]
+[object_21_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0021"
@@ -3395,45 +3529,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_1_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0002"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -17.835201, -34.573410, -7.009167
-        000007                           = 0.000000, 0.000000, -0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_2]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0003
-        position                         = 36.534580, -32.119122, 24.458860
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_20]
+[object_22]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0022
@@ -3443,7 +3539,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_20_spawndata]
+[object_22_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0022"
@@ -3471,7 +3567,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_21]
+[object_23]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0023
@@ -3481,7 +3577,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_21_spawndata]
+[object_23_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0023"
@@ -3509,7 +3605,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_22]
+[object_24]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0024
@@ -3519,7 +3615,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_22_spawndata]
+[object_24_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0024"
@@ -3547,7 +3643,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_23]
+[object_25]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0025
@@ -3557,7 +3653,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_23_spawndata]
+[object_25_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0025"
@@ -3585,7 +3681,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_24]
+[object_26]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0026
@@ -3595,7 +3691,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_24_spawndata]
+[object_26_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0026"
@@ -3623,7 +3719,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_25]
+[object_27]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0027
@@ -3633,7 +3729,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_25_spawndata]
+[object_27_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0027"
@@ -3661,7 +3757,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_26]
+[object_28]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0028
@@ -3671,7 +3767,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_26_spawndata]
+[object_28_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0028"
@@ -3699,7 +3795,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_27]
+[object_29]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0029
@@ -3709,7 +3805,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_27_spawndata]
+[object_29_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0029"
@@ -3737,7 +3833,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_28]
+[object_2_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "start_actor_01"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -18.212700, -34.573410, -4.929626
+        000007                           = 0.000000, -2.705591, -0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_3]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0003
+        position                         = 36.534580, -32.119122, 24.458860
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_30]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0030
@@ -3747,7 +3881,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_28_spawndata]
+[object_30_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0030"
@@ -3775,7 +3909,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_29]
+[object_31]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0031
@@ -3785,7 +3919,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_29_spawndata]
+[object_31_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0031"
@@ -3813,45 +3947,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_2_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0003"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 36.534580, -32.119122, 24.458860
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = "graph_point_0265"
-        000020                           = "l12_stancia_2"
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_3]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0004
-        position                         = -17.850075, -34.573410, -5.703009
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_30]
+[object_32]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0032
@@ -3861,7 +3957,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_30_spawndata]
+[object_32_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0032"
@@ -3889,7 +3985,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_31]
+[object_33]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0033
@@ -3899,7 +3995,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_31_spawndata]
+[object_33_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0033"
@@ -3927,7 +4023,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_32]
+[object_34]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0034
@@ -3937,7 +4033,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_32_spawndata]
+[object_34_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0034"
@@ -3965,7 +4061,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_33]
+[object_35]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0035
@@ -3975,7 +4071,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_33_spawndata]
+[object_35_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0035"
@@ -4003,7 +4099,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_34]
+[object_36]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0036
@@ -4013,7 +4109,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_34_spawndata]
+[object_36_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0036"
@@ -4041,7 +4137,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_35]
+[object_37]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0037
@@ -4051,7 +4147,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_35_spawndata]
+[object_37_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0037"
@@ -4079,7 +4175,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_36]
+[object_38]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0038
@@ -4089,7 +4185,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_36_spawndata]
+[object_38_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0038"
@@ -4117,7 +4213,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_37]
+[object_39]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0039
@@ -4127,7 +4223,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_37_spawndata]
+[object_39_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0039"
@@ -4155,7 +4251,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_38]
+[object_3_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0003"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 36.534580, -32.119122, 24.458860
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = "graph_point_0265"
+        000020                           = "l12_stancia_2"
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_4]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0004
+        position                         = -18.203119, -34.573410, -3.452257
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_40]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0040
@@ -4165,7 +4299,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_38_spawndata]
+[object_40_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0040"
@@ -4193,7 +4327,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_39]
+[object_41]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0041
@@ -4203,7 +4337,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_39_spawndata]
+[object_41_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0041"
@@ -4231,45 +4365,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_3_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0004"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -17.850075, -34.573410, -5.703009
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_4]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0005
-        position                         = 0.064898, -34.481640, -13.386360
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_40]
+[object_42]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0042
@@ -4279,7 +4375,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_40_spawndata]
+[object_42_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0042"
@@ -4307,7 +4403,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_41]
+[object_43]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0043
@@ -4317,7 +4413,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_41_spawndata]
+[object_43_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0043"
@@ -4345,7 +4441,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_42]
+[object_44]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0044
@@ -4355,7 +4451,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_42_spawndata]
+[object_44_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0044"
@@ -4383,7 +4479,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_43]
+[object_45]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0045
@@ -4393,7 +4489,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_43_spawndata]
+[object_45_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0045"
@@ -4421,7 +4517,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_44]
+[object_46]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0046
@@ -4431,7 +4527,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_44_spawndata]
+[object_46_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0046"
@@ -4459,7 +4555,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_45]
+[object_47]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0047
@@ -4469,7 +4565,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_45_spawndata]
+[object_47_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0047"
@@ -4497,7 +4593,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_46]
+[object_48]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0048
@@ -4507,7 +4603,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_46_spawndata]
+[object_48_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0048"
@@ -4535,7 +4631,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_47]
+[object_49]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0049
@@ -4545,7 +4641,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_47_spawndata]
+[object_49_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0049"
@@ -4573,7 +4669,45 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_48]
+[object_4_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0004"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -18.203119, -34.573410, -3.452257
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_5]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0005
+        position                         = 0.064898, -34.481640, -13.386360
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_50]
         clsid                            = 6
         co_flags                         = 2
         name                             = graph_point_0050
@@ -4583,7 +4717,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_48_spawndata]
+[object_50_spawndata]
         000001                           = 1
         000002                           = "graph_point"
         000003                           = "graph_point_0050"
@@ -4611,7 +4745,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = graph_point
  
-[object_49]
+[object_51]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_explosive_fuelcan
@@ -4621,7 +4755,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_49_spawndata]
+[object_51_spawndata]
         000001                           = 1
         000002                           = "explosive_fuelcan"
         000003                           = "mon_explosive_fuelcan"
@@ -4655,45 +4789,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         fl                               = 0
         name                             = explosive_fuelcan
  
-[object_4_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0005"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 0.064898, -34.481640, -13.386360
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_5]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0006
-        position                         = 0.776955, -34.481640, -36.631809
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_50]
+[object_52]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -4704,7 +4800,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         type                             = 2
         version                          = 23
  
-[object_50_attached_0]
+[object_52_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -4720,7 +4816,7 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_50_spawndata]
+[object_52_spawndata]
         000001                           = 1
         000002                           = "level_changer"
         000003                           = "exit_to_sarcofag_01"
@@ -4770,7 +4866,7 @@ path = con_way_if_reject_to_sar"
         fl                               = 0
         name                             = level_changer
  
-[object_51]
+[object_53]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -4781,7 +4877,7 @@ path = con_way_if_reject_to_sar"
         type                             = 2
         version                          = 23
  
-[object_51_attached_0]
+[object_53_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -4797,7 +4893,7 @@ path = con_way_if_reject_to_sar"
         shapes_count                     = 1
         version                          = 2
  
-[object_51_spawndata]
+[object_53_spawndata]
         000001                           = 1
         000002                           = "level_changer"
         000003                           = "exit_to_stancia2_01"
@@ -4847,7 +4943,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = level_changer
  
-[object_52]
+[object_54]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0000
@@ -4857,7 +4953,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_52_spawndata]
+[object_54_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0000"
@@ -4913,7 +5009,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_53]
+[object_55]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0001
@@ -4923,7 +5019,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_53_spawndata]
+[object_55_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0001"
@@ -4979,7 +5075,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_54]
+[object_56]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0002
@@ -4989,7 +5085,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_54_spawndata]
+[object_56_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0002"
@@ -5045,7 +5141,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_55]
+[object_57]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0003
@@ -5055,7 +5151,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_55_spawndata]
+[object_57_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0003"
@@ -5111,7 +5207,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_56]
+[object_58]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0004
@@ -5121,7 +5217,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_56_spawndata]
+[object_58_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0004"
@@ -5177,7 +5273,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_57]
+[object_59]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0005
@@ -5187,7 +5283,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_57_spawndata]
+[object_59_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0005"
@@ -5243,7 +5339,45 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_58]
+[object_5_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0005"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.064898, -34.481640, -13.386360
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_6]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0006
+        position                         = 0.776955, -34.481640, -36.631809
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_60]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0006
@@ -5253,7 +5387,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_58_spawndata]
+[object_60_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0006"
@@ -5309,7 +5443,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_59]
+[object_61]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0007
@@ -5319,7 +5453,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_59_spawndata]
+[object_61_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0007"
@@ -5375,45 +5509,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_5_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0006"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 0.776955, -34.481640, -36.631809
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_6]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0007
-        position                         = 36.823132, -34.481640, -13.379210
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_60]
+[object_62]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0008
@@ -5423,7 +5519,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_60_spawndata]
+[object_62_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0008"
@@ -5479,7 +5575,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_61]
+[object_63]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0009
@@ -5489,7 +5585,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_61_spawndata]
+[object_63_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0009"
@@ -5545,7 +5641,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_62]
+[object_64]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0010
@@ -5555,7 +5651,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_62_spawndata]
+[object_64_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0010"
@@ -5611,7 +5707,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_63]
+[object_65]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0011
@@ -5621,7 +5717,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_63_spawndata]
+[object_65_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0011"
@@ -5677,7 +5773,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_64]
+[object_66]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0012
@@ -5687,7 +5783,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_64_spawndata]
+[object_66_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0012"
@@ -5743,7 +5839,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_65]
+[object_67]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0013
@@ -5753,7 +5849,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_65_spawndata]
+[object_67_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0013"
@@ -5809,7 +5905,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_66]
+[object_68]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0014
@@ -5819,7 +5915,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_66_spawndata]
+[object_68_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0014"
@@ -5875,7 +5971,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_67]
+[object_69]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0015
@@ -5885,7 +5981,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_67_spawndata]
+[object_69_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0015"
@@ -5941,7 +6037,45 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_68]
+[object_6_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0006"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.776955, -34.481640, -36.631809
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_7]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0007
+        position                         = 36.823132, -34.481640, -13.379210
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_70]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0016
@@ -5951,7 +6085,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_68_spawndata]
+[object_70_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0016"
@@ -6007,7 +6141,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_69]
+[object_71]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0017
@@ -6017,7 +6151,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_69_spawndata]
+[object_71_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0017"
@@ -6073,45 +6207,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_6_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0007"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 36.823132, -34.481640, -13.379210
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_7]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0008
-        position                         = 36.502331, -34.481640, -36.499630
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_70]
+[object_72]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0018
@@ -6121,7 +6217,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_70_spawndata]
+[object_72_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0018"
@@ -6177,7 +6273,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_71]
+[object_73]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0019
@@ -6187,7 +6283,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_71_spawndata]
+[object_73_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0019"
@@ -6243,7 +6339,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_72]
+[object_74]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0020
@@ -6253,7 +6349,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_72_spawndata]
+[object_74_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0020"
@@ -6309,7 +6405,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_73]
+[object_75]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0021
@@ -6319,7 +6415,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_73_spawndata]
+[object_75_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0021"
@@ -6375,7 +6471,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_74]
+[object_76]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0022
@@ -6385,7 +6481,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_74_spawndata]
+[object_76_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0022"
@@ -6441,7 +6537,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_75]
+[object_77]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0023
@@ -6451,7 +6547,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_75_spawndata]
+[object_77_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0023"
@@ -6507,7 +6603,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_76]
+[object_78]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0024
@@ -6517,7 +6613,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_76_spawndata]
+[object_78_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0024"
@@ -6573,7 +6669,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_77]
+[object_79]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0025
@@ -6583,7 +6679,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_77_spawndata]
+[object_79_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0025"
@@ -6639,7 +6735,45 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_78]
+[object_7_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0007"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 36.823132, -34.481640, -13.379210
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_8]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0008
+        position                         = 36.502331, -34.481640, -36.499630
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_80]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0026
@@ -6649,7 +6783,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_78_spawndata]
+[object_80_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0026"
@@ -6705,7 +6839,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_79]
+[object_81]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0027
@@ -6715,7 +6849,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_79_spawndata]
+[object_81_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0027"
@@ -6771,45 +6905,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_7_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0008"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 36.502331, -34.481640, -36.499630
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_8]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0009
-        position                         = 20.625919, -34.435219, -18.368971
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_80]
+[object_82]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_alarm_glass_0028
@@ -6819,7 +6915,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_80_spawndata]
+[object_82_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_alarm_glass_0028"
@@ -6875,7 +6971,7 @@ path = con_way_if_reject_to_st2"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_81]
+[object_83]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0000
@@ -6885,7 +6981,7 @@ path = con_way_if_reject_to_st2"
         type                             = 2
         version                          = 23
  
-[object_81_spawndata]
+[object_83_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0000"
@@ -6942,7 +7038,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_82]
+[object_84]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0001
@@ -6952,7 +7048,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_82_spawndata]
+[object_84_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0001"
@@ -7009,7 +7105,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_83]
+[object_85]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0002
@@ -7019,7 +7115,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_83_spawndata]
+[object_85_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0002"
@@ -7076,7 +7172,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_84]
+[object_86]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0003
@@ -7086,7 +7182,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_84_spawndata]
+[object_86_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0003"
@@ -7143,7 +7239,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_85]
+[object_87]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0004
@@ -7153,7 +7249,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_85_spawndata]
+[object_87_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0004"
@@ -7210,7 +7306,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_86]
+[object_88]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0005
@@ -7220,7 +7316,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_86_spawndata]
+[object_88_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0005"
@@ -7277,7 +7373,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_87]
+[object_89]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0006
@@ -7287,7 +7383,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_87_spawndata]
+[object_89_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0006"
@@ -7344,7 +7440,45 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_88]
+[object_8_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0008"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 36.502331, -34.481640, -36.499630
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_9]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0009
+        position                         = 20.625919, -34.435219, -18.368971
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_90]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0007
@@ -7354,7 +7488,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_88_spawndata]
+[object_90_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0007"
@@ -7411,7 +7545,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_89]
+[object_91]
         clsid                            = 6
         co_flags                         = 2
         name                             = light_galogen_1_0008
@@ -7421,7 +7555,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_89_spawndata]
+[object_91_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "light_galogen_1_0008"
@@ -7478,45 +7612,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_8_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0009"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 20.625919, -34.435219, -18.368971
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_9]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0010
-        position                         = -36.166771, -34.481602, -36.736580
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_90]
+[object_92]
         clsid                            = 6
         co_flags                         = 2
         name                             = lights_white_glass_0000
@@ -7526,7 +7622,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_90_spawndata]
+[object_92_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "lights_white_glass_0000"
@@ -7583,7 +7679,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_91]
+[object_93]
         clsid                            = 6
         co_flags                         = 2
         name                             = lights_white_glass_0001
@@ -7593,7 +7689,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_91_spawndata]
+[object_93_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "lights_white_glass_0001"
@@ -7650,7 +7746,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_92]
+[object_94]
         clsid                            = 6
         co_flags                         = 2
         name                             = lights_white_glass_0003
@@ -7660,7 +7756,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_92_spawndata]
+[object_94_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "lights_white_glass_0003"
@@ -7717,7 +7813,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_93]
+[object_95]
         clsid                            = 6
         co_flags                         = 2
         name                             = oso_lights_hanging_lamp
@@ -7727,7 +7823,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_93_spawndata]
+[object_95_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "oso_lights_hanging_lamp"
@@ -7783,7 +7879,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_94]
+[object_96]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_main_story_7_mon_con_documents
@@ -7793,7 +7889,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_94_spawndata]
+[object_96_spawndata]
         000001                           = 1
         000002                           = "main_story_7_mon_con_documents"
         000003                           = "mon_main_story_7_mon_con_documents"
@@ -7827,7 +7923,7 @@ ignore_static"
         fl                               = 0
         name                             = main_story_7_mon_con_documents
  
-[object_95]
+[object_97]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object
@@ -7837,7 +7933,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_95_spawndata]
+[object_97_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object"
@@ -7875,7 +7971,7 @@ ignore_static"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_96]
+[object_98]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0000
@@ -7885,7 +7981,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_96_spawndata]
+[object_98_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0000"
@@ -7923,7 +8019,7 @@ ignore_static"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_97]
+[object_99]
         clsid                            = 6
         co_flags                         = 2
         name                             = mon_physic_destroyable_object_0001
@@ -7933,7 +8029,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_97_spawndata]
+[object_99_spawndata]
         000001                           = 1
         000002                           = "physic_destroyable_object"
         000003                           = "mon_physic_destroyable_object_0001"
@@ -7971,109 +8067,13 @@ ignore_static"
         fl                               = 0
         name                             = physic_destroyable_object
  
-[object_98]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = mon_physic_destroyable_object_0002
-        position                         = -18.912291, -34.481640, -35.998131
-        rotation                         = 0.001393, -0.261798, 0.000373
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_98_spawndata]
-        000001                           = 1
-        000002                           = "physic_destroyable_object"
-        000003                           = "mon_physic_destroyable_object_0002"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -18.912291, -34.481640, -35.998131
-        000007                           = 0.001393, -0.261798, 0.000373
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -198
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\box\box_wood_01"
-        000028                           = 0
-        000029                           = "$editor"
-        000030                           = 0
-        000031                           = 65535
-        000032                           = 3
-        000033                           = 10.000000
-        000034                           = ""
-        fl                               = 0
-        name                             = physic_destroyable_object
- 
-[object_99]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = mon_physic_destroyable_object_0003
-        position                         = -35.744259, -34.481640, -23.836679
-        rotation                         = -0.000001, 0.000000, 0.000002
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_99_spawndata]
-        000001                           = 1
-        000002                           = "physic_destroyable_object"
-        000003                           = "mon_physic_destroyable_object_0003"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -35.744259, -34.481640, -23.836679
-        000007                           = -0.000001, 0.000000, 0.000002
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -198
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\box\box_wood_01"
-        000028                           = 0
-        000029                           = "$editor"
-        000030                           = 0
-        000031                           = 65535
-        000032                           = 3
-        000033                           = 10.000000
-        000034                           = ""
-        fl                               = 0
-        name                             = physic_destroyable_object
- 
 [object_9_spawndata]
         000001                           = 1
         000002                           = "graph_point"
-        000003                           = "graph_point_0010"
+        000003                           = "graph_point_0009"
         000004                           = 0
         000005                           = 254
-        000006                           = -36.166771, -34.481602, -36.736580
+        000006                           = 20.625919, -34.435219, -18.368971
         000007                           = 0.000000, 0.000000, 0.000000
         000008                           = 0
         000009                           = 65535

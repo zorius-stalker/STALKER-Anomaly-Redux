@@ -1,16 +1,16 @@
 [guid]
         guid_g0                          = 6148914691236517205
         guid_g1                          = 6148914691236517205
-
+ 
 [main]
         flags                            = 0
         objects_count                    = 4
         version                          = 0
-
+ 
 [modif]
-        name                             = 
+        name                             =
         time                             = 0
-
+ 
 [object_0]
         clsid                            = 6
         co_flags                         = 2
@@ -20,7 +20,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
-
+ 
 [object_0_spawndata]
         000001                           = 1
         000002                           = "graph_point"
@@ -48,7 +48,7 @@
         000024                           = 0
         fl                               = 0
         name                             = graph_point
-
+ 
 [object_1]
         clsid                            = 6
         co_flags                         = 2
@@ -58,7 +58,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
-
+ 
 [object_1_spawndata]
         000001                           = 1
         000002                           = "graph_point"
@@ -78,7 +78,7 @@
         000016                           = 0
         000017                           = 0
         000018                           = 0
-        000019                           = "graph_point_0357"
+        000019                           = "mar_graph_point_0349"
         000020                           = "k00_marsh"
         000021                           = 0
         000022                           = 0
@@ -86,7 +86,7 @@
         000024                           = 0
         fl                               = 0
         name                             = graph_point
-
+ 
 [object_2]
         clsid                            = 6
         co_flags                         = 2
@@ -96,7 +96,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
-
+ 
 [object_2_spawndata]
         000001                           = 1
         000002                           = "actor"
@@ -153,7 +153,7 @@
         000052                           = 1
         fl                               = 0
         name                             = actor
-
+ 
 [object_3]
         attached_count                   = 1
         clsid                            = 6
@@ -164,7 +164,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
-
+ 
 [object_3_attached_0]
         clsid                            = 4
         co_flags                         = 2
@@ -178,7 +178,7 @@
         shape_type_0                     = 0
         shapes_count                     = 1
         version                          = 2
-
+ 
 [object_3_spawndata]
         000001                           = 1
         000002                           = "level_changer"
@@ -225,3 +225,4 @@
         000043                           = 26
         fl                               = 0
         name                             = level_changer
+ 

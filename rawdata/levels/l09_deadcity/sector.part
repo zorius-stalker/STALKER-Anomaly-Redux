@@ -4,7 +4,7 @@
  
 [main]
         flags                            = -2147483648
-        objects_count                    = 466
+        objects_count                    = 439
         version                          = 0
  
 [modif]
@@ -3277,14 +3277,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object50
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object462
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0298
+        name                             = sector_0326
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_295]
@@ -3292,14 +3292,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object48
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object461
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0299
+        name                             = sector_0327
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 255, 0
         version                          = 18
  
 [object_296]
@@ -3307,14 +3307,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object46
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object460
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0300
+        name                             = sector_0328
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
+        sector_color                     = 127, 255, 127, 0
         version                          = 18
  
 [object_297]
@@ -3322,14 +3322,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object45
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object459
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0301
+        name                             = sector_0329
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 255, 255, 0, 0
         version                          = 18
  
 [object_298]
@@ -3337,14 +3337,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object44
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object458
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0302
+        name                             = sector_0330
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
+        sector_color                     = 255, 255, 0, 0
         version                          = 18
  
 [object_299]
@@ -3352,14 +3352,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object43
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object457
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0303
+        name                             = sector_0331
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
+        sector_color                     = 255, 255, 0, 0
         version                          = 18
  
 [object_3]
@@ -3397,14 +3397,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object42
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object456
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0304
+        name                             = sector_0332
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
+        sector_color                     = 0, 0, 127, 0
         version                          = 18
  
 [object_301]
@@ -3412,14 +3412,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object41
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object455
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0305
+        name                             = sector_0333
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 127, 255, 0, 0
         version                          = 18
  
 [object_302]
@@ -3427,14 +3427,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object40
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object454
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0306
+        name                             = sector_0334
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 127, 0
+        sector_color                     = 255, 0, 255, 0
         version                          = 18
  
 [object_303]
@@ -3442,14 +3442,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object39
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object453
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0307
+        name                             = sector_0335
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
+        sector_color                     = 0, 255, 255, 0
         version                          = 18
  
 [object_304]
@@ -3457,14 +3457,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object38
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object452
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0308
+        name                             = sector_0336
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 0, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_305]
@@ -3472,14 +3472,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object37
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object451
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0309
+        name                             = sector_0337
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_306]
@@ -3487,10 +3487,10 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object36
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object450
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0310
+        name                             = sector_0338
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -3502,14 +3502,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object35
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object449
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0311
+        name                             = sector_0339
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 255, 0, 127, 0
         version                          = 18
  
 [object_308]
@@ -3517,14 +3517,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object34
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object448
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0312
+        name                             = sector_0340
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 127, 0
+        sector_color                     = 0, 255, 0, 0
         version                          = 18
  
 [object_309]
@@ -3532,14 +3532,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object33
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object447
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0313
+        name                             = sector_0341
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 0, 127, 255, 0
         version                          = 18
  
 [object_31]
@@ -3562,14 +3562,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object32
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object446
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0314
+        name                             = sector_0342
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 127, 255, 0, 0
         version                          = 18
  
 [object_311]
@@ -3577,14 +3577,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object31
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object445
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0315
+        name                             = sector_0343
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
+        sector_color                     = 0, 255, 0, 0
         version                          = 18
  
 [object_312]
@@ -3592,14 +3592,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object30
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object444
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0316
+        name                             = sector_0344
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_313]
@@ -3607,14 +3607,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object29
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object443
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0317
+        name                             = sector_0345
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 127, 255, 255, 0
         version                          = 18
  
 [object_314]
@@ -3622,14 +3622,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object28
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object442
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0318
+        name                             = sector_0346
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 0, 255, 255, 0
         version                          = 18
  
 [object_315]
@@ -3637,14 +3637,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object27
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object441
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0319
+        name                             = sector_0347
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 127, 0, 127, 0
         version                          = 18
  
 [object_316]
@@ -3652,14 +3652,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object26
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object440
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0320
+        name                             = sector_0348
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
+        sector_color                     = 127, 0, 127, 0
         version                          = 18
  
 [object_317]
@@ -3667,14 +3667,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object25
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object439
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0321
+        name                             = sector_0349
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_318]
@@ -3682,10 +3682,10 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = !Object08
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object438
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0322
+        name                             = sector_0350
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -3697,14 +3697,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = !Object06
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object437
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0323
+        name                             = sector_0351
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_32]
@@ -3727,14 +3727,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object49
-        item_object_name_0000            = rainbow\sity\kpss
+        item_mesh_name_0000              = Object436
+        item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0324
+        name                             = sector_0352
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_321]
@@ -3742,14 +3742,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object462
+        item_mesh_name_0000              = Object435
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0326
+        name                             = sector_0353
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 127, 127, 255, 0
         version                          = 18
  
 [object_322]
@@ -3757,14 +3757,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object461
+        item_mesh_name_0000              = Object434
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0327
+        name                             = sector_0354
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
+        sector_color                     = 255, 127, 0, 0
         version                          = 18
  
 [object_323]
@@ -3772,14 +3772,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object460
+        item_mesh_name_0000              = Object433
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0328
+        name                             = sector_0355
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 127, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_324]
@@ -3787,14 +3787,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object459
+        item_mesh_name_0000              = Object432
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0329
+        name                             = sector_0356
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 0, 0
+        sector_color                     = 127, 0, 255, 0
         version                          = 18
  
 [object_325]
@@ -3802,14 +3802,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object458
+        item_mesh_name_0000              = Object431
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0330
+        name                             = sector_0357
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 0, 0
+        sector_color                     = 0, 0, 127, 0
         version                          = 18
  
 [object_326]
@@ -3817,14 +3817,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object457
+        item_mesh_name_0000              = Object430
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0331
+        name                             = sector_0358
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 0, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_327]
@@ -3832,14 +3832,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object456
+        item_mesh_name_0000              = Object429
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0332
+        name                             = sector_0359
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_328]
@@ -3847,14 +3847,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object455
+        item_mesh_name_0000              = Object428
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0333
+        name                             = sector_0360
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 127, 127, 0, 0
         version                          = 18
  
 [object_329]
@@ -3862,14 +3862,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object454
+        item_mesh_name_0000              = Object427
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0334
+        name                             = sector_0361
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_33]
@@ -3892,14 +3892,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object453
+        item_mesh_name_0000              = Object426
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0335
+        name                             = sector_0362
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 255, 0
+        sector_color                     = 127, 0, 255, 0
         version                          = 18
  
 [object_331]
@@ -3907,14 +3907,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object452
+        item_mesh_name_0000              = Object425
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0336
+        name                             = sector_0363
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_332]
@@ -3922,14 +3922,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object451
+        item_mesh_name_0000              = Object424
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0337
+        name                             = sector_0364
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_333]
@@ -3937,14 +3937,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object450
+        item_mesh_name_0000              = Object423
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0338
+        name                             = sector_0365
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_334]
@@ -3952,14 +3952,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object449
+        item_mesh_name_0000              = Object422
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0339
+        name                             = sector_0366
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 127, 0
+        sector_color                     = 127, 255, 127, 0
         version                          = 18
  
 [object_335]
@@ -3967,14 +3967,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object448
+        item_mesh_name_0000              = Object421
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0340
+        name                             = sector_0367
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 0, 0
+        sector_color                     = 127, 127, 0, 0
         version                          = 18
  
 [object_336]
@@ -3982,14 +3982,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object447
+        item_mesh_name_0000              = Object419
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0341
+        name                             = sector_0368
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
+        sector_color                     = 0, 0, 127, 0
         version                          = 18
  
 [object_337]
@@ -3997,14 +3997,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object446
+        item_mesh_name_0000              = Object418
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0342
+        name                             = sector_0369
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_338]
@@ -4012,14 +4012,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object445
+        item_mesh_name_0000              = Object417
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0343
+        name                             = sector_0370
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 0, 0
+        sector_color                     = 255, 127, 0, 0
         version                          = 18
  
 [object_339]
@@ -4027,14 +4027,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object444
+        item_mesh_name_0000              = Object416
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0344
+        name                             = sector_0371
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_34]
@@ -4057,14 +4057,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object443
+        item_mesh_name_0000              = Object415
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0345
+        name                             = sector_0372
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 255, 0
+        sector_color                     = 0, 127, 0, 0
         version                          = 18
  
 [object_341]
@@ -4072,14 +4072,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object442
+        item_mesh_name_0000              = Object414
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0346
+        name                             = sector_0373
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 255, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_342]
@@ -4087,14 +4087,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object441
+        item_mesh_name_0000              = Object413
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0347
+        name                             = sector_0374
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 127, 0
+        sector_color                     = 0, 0, 127, 0
         version                          = 18
  
 [object_343]
@@ -4102,14 +4102,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object440
+        item_mesh_name_0000              = Object412
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0348
+        name                             = sector_0375
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 127, 0
+        sector_color                     = 127, 255, 0, 0
         version                          = 18
  
 [object_344]
@@ -4117,14 +4117,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object439
+        item_mesh_name_0000              = Object411
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0349
+        name                             = sector_0376
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 127, 255, 255, 0
         version                          = 18
  
 [object_345]
@@ -4132,14 +4132,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object438
+        item_mesh_name_0000              = Object410
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0350
+        name                             = sector_0377
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_346]
@@ -4147,14 +4147,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object437
+        item_mesh_name_0000              = Object409
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0351
+        name                             = sector_0378
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_347]
@@ -4162,14 +4162,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object436
+        item_mesh_name_0000              = Object408
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0352
+        name                             = sector_0379
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 127, 255, 255, 0
         version                          = 18
  
 [object_348]
@@ -4177,14 +4177,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object435
+        item_mesh_name_0000              = Object407
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0353
+        name                             = sector_0380
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 255, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_349]
@@ -4192,14 +4192,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object434
+        item_mesh_name_0000              = Object406
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0354
+        name                             = sector_0381
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
+        sector_color                     = 255, 255, 0, 0
         version                          = 18
  
 [object_35]
@@ -4222,14 +4222,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object433
+        item_mesh_name_0000              = Object405
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0355
+        name                             = sector_0382
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
+        sector_color                     = 255, 0, 255, 0
         version                          = 18
  
 [object_351]
@@ -4237,14 +4237,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object432
+        item_mesh_name_0000              = Object404
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0356
+        name                             = sector_0383
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 255, 0
+        sector_color                     = 127, 255, 0, 0
         version                          = 18
  
 [object_352]
@@ -4252,14 +4252,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object431
+        item_mesh_name_0000              = Object403
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0357
+        name                             = sector_0384
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_353]
@@ -4267,14 +4267,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object430
+        item_mesh_name_0000              = Object402
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0358
+        name                             = sector_0385
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
+        sector_color                     = 127, 0, 127, 0
         version                          = 18
  
 [object_354]
@@ -4282,10 +4282,10 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object429
+        item_mesh_name_0000              = Object401
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0359
+        name                             = sector_0386
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -4297,14 +4297,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object428
+        item_mesh_name_0000              = Object400
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0360
+        name                             = sector_0387
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_356]
@@ -4312,14 +4312,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object427
+        item_mesh_name_0000              = Object399
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0361
+        name                             = sector_0388
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 0, 127, 0, 0
         version                          = 18
  
 [object_357]
@@ -4327,14 +4327,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object426
+        item_mesh_name_0000              = Object398
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0362
+        name                             = sector_0389
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 255, 0
+        sector_color                     = 0, 127, 0, 0
         version                          = 18
  
 [object_358]
@@ -4342,14 +4342,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object425
+        item_mesh_name_0000              = Object397
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0363
+        name                             = sector_0390
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_359]
@@ -4357,14 +4357,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object424
+        item_mesh_name_0000              = Object396
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0364
+        name                             = sector_0391
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 127, 0, 127, 0
         version                          = 18
  
 [object_36]
@@ -4387,14 +4387,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object423
+        item_mesh_name_0000              = Object395
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0365
+        name                             = sector_0392
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_361]
@@ -4402,10 +4402,10 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object422
+        item_mesh_name_0000              = Object394
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0366
+        name                             = sector_0393
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -4417,14 +4417,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object421
+        item_mesh_name_0000              = Object393
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0367
+        name                             = sector_0394
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_363]
@@ -4432,14 +4432,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object419
+        item_mesh_name_0000              = Object392
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0368
+        name                             = sector_0395
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_364]
@@ -4447,14 +4447,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object418
+        item_mesh_name_0000              = Object391
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0369
+        name                             = sector_0396
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 127, 127, 255, 0
         version                          = 18
  
 [object_365]
@@ -4462,10 +4462,10 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object417
+        item_mesh_name_0000              = Object390
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0370
+        name                             = sector_0397
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -4477,14 +4477,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object416
+        item_mesh_name_0000              = Object389
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0371
+        name                             = sector_0398
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_367]
@@ -4492,14 +4492,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object415
+        item_mesh_name_0000              = Object388
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0372
+        name                             = sector_0399
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 127, 0, 255, 0
         version                          = 18
  
 [object_368]
@@ -4507,14 +4507,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object414
+        item_mesh_name_0000              = Object387
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0373
+        name                             = sector_0400
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_369]
@@ -4522,14 +4522,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object413
+        item_mesh_name_0000              = Object386
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0374
+        name                             = sector_0401
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_37]
@@ -4552,14 +4552,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object412
+        item_mesh_name_0000              = Object385
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0375
+        name                             = sector_0402
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 127, 255, 255, 0
         version                          = 18
  
 [object_371]
@@ -4567,14 +4567,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object411
+        item_mesh_name_0000              = Object384
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0376
+        name                             = sector_0403
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 255, 0
+        sector_color                     = 255, 0, 255, 0
         version                          = 18
  
 [object_372]
@@ -4582,14 +4582,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object410
+        item_mesh_name_0000              = Object383
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0377
+        name                             = sector_0404
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_373]
@@ -4597,14 +4597,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object409
+        item_mesh_name_0000              = Object382
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0378
+        name                             = sector_0405
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 127, 127, 0, 0
         version                          = 18
  
 [object_374]
@@ -4612,14 +4612,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object408
+        item_mesh_name_0000              = Object381
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0379
+        name                             = sector_0406
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 255, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_375]
@@ -4627,14 +4627,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object407
+        item_mesh_name_0000              = Object380
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0380
+        name                             = sector_0407
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_376]
@@ -4642,14 +4642,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object406
+        item_mesh_name_0000              = Object379
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0381
+        name                             = sector_0408
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 0, 0
+        sector_color                     = 0, 255, 0, 0
         version                          = 18
  
 [object_377]
@@ -4657,14 +4657,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object405
+        item_mesh_name_0000              = !!!!Object125
         item_object_name_0000            = rainbow\sity\d33
         items_count                      = 1
-        name                             = sector_0382
+        name                             = sector_0410
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
+        sector_color                     = 127, 255, 127, 0
         version                          = 18
  
 [object_378]
@@ -4672,14 +4672,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object404
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object52
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0383
+        name                             = sector_0411
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
+        sector_color                     = 0, 127, 127, 0
         version                          = 18
  
 [object_379]
@@ -4687,14 +4687,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object403
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object58
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0384
+        name                             = sector_0412
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_38]
@@ -4717,14 +4717,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object402
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object59
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0385
+        name                             = sector_0413
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 127, 0
+        sector_color                     = 127, 0, 255, 0
         version                          = 18
  
 [object_381]
@@ -4732,14 +4732,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object401
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object60
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0386
+        name                             = sector_0414
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 255, 0, 127, 0
         version                          = 18
  
 [object_382]
@@ -4747,14 +4747,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object400
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object61
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0387
+        name                             = sector_0415
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 255, 127, 127, 0
         version                          = 18
  
 [object_383]
@@ -4762,14 +4762,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object399
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = t
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0388
+        name                             = sector_0416
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 127, 255, 255, 0
         version                          = 18
  
 [object_384]
@@ -4777,14 +4777,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object398
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object53
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0389
+        name                             = sector_0417
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
+        sector_color                     = 255, 255, 127, 0
         version                          = 18
  
 [object_385]
@@ -4792,14 +4792,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object397
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object54
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0390
+        name                             = sector_0418
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 255, 127, 0, 0
         version                          = 18
  
 [object_386]
@@ -4807,14 +4807,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object396
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object55
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0391
+        name                             = sector_0419
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 127, 0
+        sector_color                     = 255, 127, 0, 0
         version                          = 18
  
 [object_387]
@@ -4822,14 +4822,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object395
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object56
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0392
+        name                             = sector_0420
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 0, 255, 255, 0
         version                          = 18
  
 [object_388]
@@ -4837,14 +4837,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object394
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object57
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0393
+        name                             = sector_0421
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 127, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_389]
@@ -4852,14 +4852,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object393
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = D2_1
+        item_object_name_0000            = rainbow\sity\d2
         items_count                      = 1
-        name                             = sector_0394
+        name                             = sector_0422
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
+        sector_color                     = 255, 127, 255, 0
         version                          = 18
  
 [object_39]
@@ -4882,14 +4882,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object392
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object290
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0395
+        name                             = sector_0427
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 255, 0
         version                          = 18
  
 [object_391]
@@ -4897,14 +4897,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object391
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object289
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0396
+        name                             = sector_0428
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 255, 0
+        sector_color                     = 0, 255, 127, 0
         version                          = 18
  
 [object_392]
@@ -4912,14 +4912,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object390
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object288
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0397
+        name                             = sector_0429
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
+        sector_color                     = 255, 0, 255, 0
         version                          = 18
  
 [object_393]
@@ -4927,14 +4927,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object389
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object287
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0398
+        name                             = sector_0430
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
+        sector_color                     = 0, 127, 255, 0
         version                          = 18
  
 [object_394]
@@ -4942,14 +4942,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object388
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object286
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0399
+        name                             = sector_0431
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 255, 0
+        sector_color                     = 0, 0, 127, 0
         version                          = 18
  
 [object_395]
@@ -4957,14 +4957,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object387
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = escape_house_2_s09
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0400
+        name                             = sector_0432
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
+        sector_color                     = 0, 0, 255, 0
         version                          = 18
  
 [object_396]
@@ -4972,14 +4972,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object386
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = escape_house_2_s08
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0401
+        name                             = sector_0433
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
+        sector_color                     = 127, 127, 255, 0
         version                          = 18
  
 [object_397]
@@ -4987,14 +4987,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object385
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object285
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0402
+        name                             = sector_0434
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 255, 0
+        sector_color                     = 255, 127, 0, 0
         version                          = 18
  
 [object_398]
@@ -5002,14 +5002,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object384
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object29
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0403
+        name                             = sector_0436
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
+        sector_color                     = 127, 255, 0, 0
         version                          = 18
  
 [object_399]
@@ -5017,14 +5017,14 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object383
-        item_object_name_0000            = rainbow\sity\d33
+        item_mesh_name_0000              = Object34
+        item_object_name_0000            = iov\deadcity\deadcity_house_1
         items_count                      = 1
-        name                             = sector_0404
+        name                             = sector_0437
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
+        sector_color                     = 255, 255, 0, 0
         version                          = 18
  
 [object_4]
@@ -5062,441 +5062,6 @@
         clsid                            = 8
         co_flags                         = 0
         default                          = off
-        item_mesh_name_0000              = Object382
-        item_object_name_0000            = rainbow\sity\d33
-        items_count                      = 1
-        name                             = sector_0405
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
-        version                          = 18
- 
-[object_401]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object381
-        item_object_name_0000            = rainbow\sity\d33
-        items_count                      = 1
-        name                             = sector_0406
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
-        version                          = 18
- 
-[object_402]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object380
-        item_object_name_0000            = rainbow\sity\d33
-        items_count                      = 1
-        name                             = sector_0407
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
-        version                          = 18
- 
-[object_403]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object379
-        item_object_name_0000            = rainbow\sity\d33
-        items_count                      = 1
-        name                             = sector_0408
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 0, 0
-        version                          = 18
- 
-[object_404]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = !!!!Object125
-        item_object_name_0000            = rainbow\sity\d33
-        items_count                      = 1
-        name                             = sector_0410
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 127, 0
-        version                          = 18
- 
-[object_405]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object52
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0411
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 127, 0
-        version                          = 18
- 
-[object_406]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object58
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0412
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
-        version                          = 18
- 
-[object_407]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object59
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0413
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 0, 255, 0
-        version                          = 18
- 
-[object_408]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object60
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0414
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 127, 0
-        version                          = 18
- 
-[object_409]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object61
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0415
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 127, 0
-        version                          = 18
- 
-[object_41]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object337
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0041
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
-        version                          = 18
- 
-[object_410]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = t
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0416
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 255, 0
-        version                          = 18
- 
-[object_411]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object53
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0417
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
-        version                          = 18
- 
-[object_412]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object54
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0418
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
-        version                          = 18
- 
-[object_413]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object55
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0419
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
-        version                          = 18
- 
-[object_414]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object56
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0420
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 255, 0
-        version                          = 18
- 
-[object_415]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object57
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0421
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
-        version                          = 18
- 
-[object_416]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = D2_1
-        item_object_name_0000            = rainbow\sity\d2
-        items_count                      = 1
-        name                             = sector_0422
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 255, 0
-        version                          = 18
- 
-[object_417]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object290
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0427
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
-        version                          = 18
- 
-[object_418]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object289
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0428
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 255, 127, 0
-        version                          = 18
- 
-[object_419]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object288
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0429
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
-        version                          = 18
- 
-[object_42]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object335
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0042
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 0, 0
-        version                          = 18
- 
-[object_420]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object287
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0430
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
-        version                          = 18
- 
-[object_421]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object286
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0431
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 127, 0
-        version                          = 18
- 
-[object_422]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = escape_house_2_s09
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0432
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 0, 255, 0
-        version                          = 18
- 
-[object_423]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = escape_house_2_s08
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0433
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 255, 0
-        version                          = 18
- 
-[object_424]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object285
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0434
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 127, 0, 0
-        version                          = 18
- 
-[object_425]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object29
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0436
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 255, 0, 0
-        version                          = 18
- 
-[object_426]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object34
-        item_object_name_0000            = iov\deadcity\deadcity_house_1
-        items_count                      = 1
-        name                             = sector_0437
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 0, 0
-        version                          = 18
- 
-[object_427]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
         item_mesh_name_0000              = !!!!!Object23
         item_mesh_name_0001              = 3234
         item_mesh_name_0002              = Object49
@@ -5511,7 +5076,7 @@
         sector_color                     = 0, 127, 0, 0
         version                          = 18
  
-[object_428]
+[object_401]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5526,7 +5091,7 @@
         sector_color                     = 127, 127, 255, 0
         version                          = 18
  
-[object_429]
+[object_402]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5541,22 +5106,7 @@
         sector_color                     = 127, 0, 127, 0
         version                          = 18
  
-[object_43]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object334
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0043
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 255, 127, 0
-        version                          = 18
- 
-[object_430]
+[object_403]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5571,7 +5121,7 @@
         sector_color                     = 127, 255, 127, 0
         version                          = 18
  
-[object_431]
+[object_404]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5586,7 +5136,7 @@
         sector_color                     = 0, 0, 127, 0
         version                          = 18
  
-[object_432]
+[object_405]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5601,7 +5151,7 @@
         sector_color                     = 0, 255, 0, 0
         version                          = 18
  
-[object_433]
+[object_406]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5616,7 +5166,7 @@
         sector_color                     = 0, 127, 127, 0
         version                          = 18
  
-[object_434]
+[object_407]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5637,7 +5187,7 @@
         sector_color                     = 88, 247, 9, 0
         version                          = 18
  
-[object_435]
+[object_408]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5660,7 +5210,7 @@
         sector_color                     = 247, 176, 12, 0
         version                          = 18
  
-[object_436]
+[object_409]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5683,7 +5233,22 @@
         sector_color                     = 11, 7, 245, 0
         version                          = 18
  
-[object_437]
+[object_41]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object337
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0041
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 127, 255, 0, 0
+        version                          = 18
+ 
+[object_410]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5702,7 +5267,7 @@
         sector_color                     = 11, 244, 225, 0
         version                          = 18
  
-[object_438]
+[object_411]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5717,7 +5282,7 @@
         sector_color                     = 8, 75, 244, 0
         version                          = 18
  
-[object_439]
+[object_412]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5732,22 +5297,7 @@
         sector_color                     = 255, 127, 127, 0
         version                          = 18
  
-[object_44]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object333
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0044
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 255, 0, 255, 0
-        version                          = 18
- 
-[object_440]
+[object_413]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5762,7 +5312,7 @@
         sector_color                     = 0, 0, 255, 0
         version                          = 18
  
-[object_441]
+[object_414]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5777,7 +5327,7 @@
         sector_color                     = 255, 0, 127, 0
         version                          = 18
  
-[object_442]
+[object_415]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5792,7 +5342,7 @@
         sector_color                     = 127, 255, 127, 0
         version                          = 18
  
-[object_443]
+[object_416]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5807,7 +5357,7 @@
         sector_color                     = 127, 127, 0, 0
         version                          = 18
  
-[object_444]
+[object_417]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5822,7 +5372,7 @@
         sector_color                     = 255, 0, 255, 0
         version                          = 18
  
-[object_445]
+[object_418]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5837,7 +5387,7 @@
         sector_color                     = 255, 127, 0, 0
         version                          = 18
  
-[object_446]
+[object_419]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5852,7 +5402,22 @@
         sector_color                     = 127, 0, 255, 0
         version                          = 18
  
-[object_447]
+[object_42]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object335
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0042
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 127, 0, 0
+        version                          = 18
+ 
+[object_420]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5867,7 +5432,7 @@
         sector_color                     = 0, 127, 0, 0
         version                          = 18
  
-[object_448]
+[object_421]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5882,7 +5447,7 @@
         sector_color                     = 0, 255, 127, 0
         version                          = 18
  
-[object_449]
+[object_422]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5897,22 +5462,7 @@
         sector_color                     = 127, 127, 0, 0
         version                          = 18
  
-[object_45]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object332
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0045
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 127, 127, 0, 0
-        version                          = 18
- 
-[object_450]
+[object_423]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5927,7 +5477,7 @@
         sector_color                     = 255, 127, 127, 0
         version                          = 18
  
-[object_451]
+[object_424]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5942,7 +5492,7 @@
         sector_color                     = 127, 0, 127, 0
         version                          = 18
  
-[object_452]
+[object_425]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5957,7 +5507,7 @@
         sector_color                     = 255, 255, 0, 0
         version                          = 18
  
-[object_453]
+[object_426]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5972,7 +5522,7 @@
         sector_color                     = 255, 127, 127, 0
         version                          = 18
  
-[object_454]
+[object_427]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -5987,7 +5537,7 @@
         sector_color                     = 0, 0, 255, 0
         version                          = 18
  
-[object_455]
+[object_428]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6002,7 +5552,7 @@
         sector_color                     = 255, 0, 127, 0
         version                          = 18
  
-[object_456]
+[object_429]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6017,7 +5567,22 @@
         sector_color                     = 0, 0, 127, 0
         version                          = 18
  
-[object_457]
+[object_43]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object334
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0043
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 255, 255, 127, 0
+        version                          = 18
+ 
+[object_430]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6032,7 +5597,7 @@
         sector_color                     = 0, 0, 127, 0
         version                          = 18
  
-[object_458]
+[object_431]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6047,7 +5612,7 @@
         sector_color                     = 255, 0, 127, 0
         version                          = 18
  
-[object_459]
+[object_432]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6062,22 +5627,7 @@
         sector_color                     = 127, 255, 127, 0
         version                          = 18
  
-[object_46]
-        change_map_to_idx                = 255
-        clsid                            = 8
-        co_flags                         = 0
-        default                          = off
-        item_mesh_name_0000              = Object331
-        item_object_name_0000            = rainbow\sity\d31
-        items_count                      = 1
-        name                             = sector_0046
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        sector_color                     = 0, 127, 255, 0
-        version                          = 18
- 
-[object_460]
+[object_433]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6092,7 +5642,7 @@
         sector_color                     = 127, 255, 255, 0
         version                          = 18
  
-[object_461]
+[object_434]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6107,7 +5657,7 @@
         sector_color                     = 0, 255, 255, 0
         version                          = 18
  
-[object_462]
+[object_435]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6122,7 +5672,7 @@
         sector_color                     = 0, 255, 0, 0
         version                          = 18
  
-[object_463]
+[object_436]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6137,7 +5687,7 @@
         sector_color                     = 127, 127, 0, 0
         version                          = 18
  
-[object_464]
+[object_437]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6152,7 +5702,7 @@
         sector_color                     = 255, 0, 127, 0
         version                          = 18
  
-[object_465]
+[object_438]
         change_map_to_idx                = 255
         clsid                            = 8
         co_flags                         = 0
@@ -6166,11 +5716,11 @@
         item_mesh_name_0006              = Lenin
         item_mesh_name_0007              = Selmag
         item_mesh_name_0008              = Shape08
-        item_mesh_name_0009              = Box02
-        item_mesh_name_0010              = Object07
-        item_mesh_name_0011              = !Object19
-        item_mesh_name_0012              = Doma
-        item_mesh_name_0013              = terrain
+        item_mesh_name_0009              = Object07
+        item_mesh_name_0010              = !Object19
+        item_mesh_name_0011              = Doma
+        item_mesh_name_0012              = terrain
+        item_mesh_name_0013              = Box01
         item_mesh_name_0014              = Box01
         item_mesh_name_0015              = Box01
         item_mesh_name_0016              = Box01
@@ -6257,44 +5807,44 @@
         item_mesh_name_0097              = Box01
         item_mesh_name_0098              = Box01
         item_mesh_name_0099              = Box01
-        item_mesh_name_0100              = Box01
-        item_mesh_name_0101              = zabory
-        item_mesh_name_0102              = Bordur
-        item_mesh_name_0103              = Ostanovki
-        item_mesh_name_0104              = Stolby
-        item_mesh_name_0105              = Voda
-        item_mesh_name_0106              = Object38
-        item_mesh_name_0107              = escape_house_05
-        item_mesh_name_0108              = escape_house_06
-        item_mesh_name_0109              = deadcity_house_1
-        item_mesh_name_0110              = Object21
-        item_mesh_name_0111              = razvalina2
-        item_mesh_name_0112              = Fake
-        item_mesh_name_0113              = escape_house_04
-        item_mesh_name_0114              = escape_house_03
-        item_mesh_name_0115              = Garage
-        item_mesh_name_0116              = Object295
-        item_mesh_name_0117              = Object41
-        item_mesh_name_0118              = 776uyyt
-        item_mesh_name_0119              = Object81
-        item_mesh_name_0120              = Box02
-        item_mesh_name_0121              = Object69
-        item_mesh_name_0122              = Object67
-        item_mesh_name_0123              = Object68
-        item_mesh_name_0124              = Object66
-        item_mesh_name_0125              = Object64
-        item_mesh_name_0126              = Object63
-        item_mesh_name_0127              = Object56
-        item_mesh_name_0128              = Object300
-        item_mesh_name_0129              = Object299
-        item_mesh_name_0130              = Object55
-        item_mesh_name_0131              = Object61
-        item_mesh_name_0132              = Object60
-        item_mesh_name_0133              = Object59
-        item_mesh_name_0134              = Object51
-        item_mesh_name_0135              = Object05
-        item_mesh_name_0136              = deadcity_shop
-        item_mesh_name_0137              = Object58
+        item_mesh_name_0100              = zabory
+        item_mesh_name_0101              = Bordur
+        item_mesh_name_0102              = Ostanovki
+        item_mesh_name_0103              = Stolby
+        item_mesh_name_0104              = Voda
+        item_mesh_name_0105              = Object38
+        item_mesh_name_0106              = escape_house_05
+        item_mesh_name_0107              = escape_house_06
+        item_mesh_name_0108              = deadcity_house_1
+        item_mesh_name_0109              = Object21
+        item_mesh_name_0110              = razvalina2
+        item_mesh_name_0111              = Fake
+        item_mesh_name_0112              = escape_house_04
+        item_mesh_name_0113              = escape_house_03
+        item_mesh_name_0114              = Garage
+        item_mesh_name_0115              = Object295
+        item_mesh_name_0116              = Object41
+        item_mesh_name_0117              = 776uyyt
+        item_mesh_name_0118              = Object81
+        item_mesh_name_0119              = Box02
+        item_mesh_name_0120              = Object69
+        item_mesh_name_0121              = Object67
+        item_mesh_name_0122              = Object68
+        item_mesh_name_0123              = Object66
+        item_mesh_name_0124              = Object64
+        item_mesh_name_0125              = Object63
+        item_mesh_name_0126              = Object56
+        item_mesh_name_0127              = Object300
+        item_mesh_name_0128              = Object299
+        item_mesh_name_0129              = Object55
+        item_mesh_name_0130              = Object61
+        item_mesh_name_0131              = Object60
+        item_mesh_name_0132              = Object59
+        item_mesh_name_0133              = Object51
+        item_mesh_name_0134              = Object05
+        item_mesh_name_0135              = deadcity_shop
+        item_mesh_name_0136              = Object58
+        item_mesh_name_0137              = lamppost03
         item_mesh_name_0138              = lamppost03
         item_mesh_name_0139              = lamppost03
         item_mesh_name_0140              = lamppost03
@@ -6310,9 +5860,8 @@
         item_mesh_name_0150              = lamppost03
         item_mesh_name_0151              = lamppost03
         item_mesh_name_0152              = lamppost03
-        item_mesh_name_0153              = lamppost03
-        item_mesh_name_0154              = dead_city_truba
-        item_mesh_name_0155              = 565
+        item_mesh_name_0153              = dead_city_truba
+        item_mesh_name_0154              = 565
         item_object_name_0000            = rainbow\sity\d1
         item_object_name_0001            = rainbow\sity\d2
         item_object_name_0002            = rainbow\sity\d3
@@ -6322,116 +5871,116 @@
         item_object_name_0006            = rainbow\sity\lenin
         item_object_name_0007            = rainbow\sity\selmag
         item_object_name_0008            = rainbow\sity\selmag
-        item_object_name_0009            = rainbow\sity\kpss
-        item_object_name_0010            = rainbow\sity\podzemka
-        item_object_name_0011            = rainbow\sity\school
-        item_object_name_0012            = rainbow\sity\doma
-        item_object_name_0013            = rainbow\sity\terrain
-        item_object_name_0014            = dach\stolbik0000
-        item_object_name_0015            = dach\stolbik0001
-        item_object_name_0016            = dach\stolbik0002
-        item_object_name_0017            = dach\stolbik0003
-        item_object_name_0018            = dach\stolbik0004
-        item_object_name_0019            = dach\stolbik0005
-        item_object_name_0020            = dach\stolbik0006
-        item_object_name_0021            = dach\stolbik0007
-        item_object_name_0022            = dach\stolbik0008
-        item_object_name_0023            = dach\stolbik0009
-        item_object_name_0024            = dach\stolbik0010
-        item_object_name_0025            = dach\stolbik0011
-        item_object_name_0026            = dach\stolbik0012
-        item_object_name_0027            = dach\stolbik0020
-        item_object_name_0028            = dach\stolbik0021
-        item_object_name_0029            = dach\stolbik0022
-        item_object_name_0030            = dach\stolbik0023
-        item_object_name_0031            = dach\stolbik0024
-        item_object_name_0032            = dach\stolbik0025
-        item_object_name_0033            = dach\stolbik0026
-        item_object_name_0034            = dach\stolbik0027
-        item_object_name_0035            = dach\stolbik0028
-        item_object_name_0036            = dach\stolbik0029
-        item_object_name_0037            = dach\stolbik0030
-        item_object_name_0038            = dach\stolbik0031
-        item_object_name_0039            = dach\stolbik0032
-        item_object_name_0040            = dach\stolbik0033
-        item_object_name_0041            = dach\stolbik0034
-        item_object_name_0042            = dach\stolbik0035
-        item_object_name_0043            = dach\stolbik0036
-        item_object_name_0044            = dach\stolbik0037
-        item_object_name_0045            = dach\stolbik0038
-        item_object_name_0046            = dach\stolbik0039
-        item_object_name_0047            = dach\stolbik0040
-        item_object_name_0048            = dach\stolbik0041
-        item_object_name_0049            = dach\stolbik0042
-        item_object_name_0050            = dach\stolbik0043
-        item_object_name_0051            = dach\stolbik0044
-        item_object_name_0052            = dach\stolbik0045
-        item_object_name_0053            = dach\stolbik0046
-        item_object_name_0054            = dach\stolbik0047
-        item_object_name_0055            = dach\stolbik0048
-        item_object_name_0056            = dach\stolbik0049
-        item_object_name_0057            = dach\stolbik0050
-        item_object_name_0058            = dach\stolbik0051
-        item_object_name_0059            = dach\stolbik0052
-        item_object_name_0060            = dach\stolbik0053
-        item_object_name_0061            = dach\stolbik0054
-        item_object_name_0062            = dach\stolbik0055
-        item_object_name_0063            = dach\stolbik0056
-        item_object_name_0064            = dach\stolbik0057
-        item_object_name_0065            = dach\stolbik0058
-        item_object_name_0066            = dach\stolbik0059
-        item_object_name_0067            = dach\stolbik0060
-        item_object_name_0068            = dach\stolbik0061
-        item_object_name_0069            = dach\stolbik0074
-        item_object_name_0070            = dach\stolbik0075
-        item_object_name_0071            = dach\stolbik0076
-        item_object_name_0072            = dach\stolbik0077
-        item_object_name_0073            = dach\stolbik0078
-        item_object_name_0074            = dach\stolbik0079
-        item_object_name_0075            = dach\stolbik0080
-        item_object_name_0076            = dach\stolbik0081
-        item_object_name_0077            = dach\stolbik0082
-        item_object_name_0078            = dach\stolbik0083
-        item_object_name_0079            = dach\stolbik0084
-        item_object_name_0080            = dach\stolbik0085
-        item_object_name_0081            = dach\stolbik0086
-        item_object_name_0082            = dach\stolbik0087
-        item_object_name_0083            = dach\stolbik0088
-        item_object_name_0084            = dach\stolbik0089
-        item_object_name_0085            = dach\stolbik0090
-        item_object_name_0086            = dach\stolbik0091
-        item_object_name_0087            = dach\stolbik0092
-        item_object_name_0088            = dach\stolbik0093
-        item_object_name_0089            = dach\stolbik0094
-        item_object_name_0090            = dach\stolbik0095
-        item_object_name_0091            = dach\stolbik0096
-        item_object_name_0092            = dach\stolbik0097
-        item_object_name_0093            = dach\stolbik0098
-        item_object_name_0094            = dach\stolbik0099
-        item_object_name_0095            = dach\stolbik0100
-        item_object_name_0096            = dach\stolbik0101
-        item_object_name_0097            = dach\stolbik0102
-        item_object_name_0098            = dach\stolbik0103
-        item_object_name_0099            = dach\stolbik0104
-        item_object_name_0100            = dach\stolbik0105
-        item_object_name_0101            = rainbow\sity\zabory
-        item_object_name_0102            = rainbow\sity\bordur
-        item_object_name_0103            = rainbow\sity\ostanovki
-        item_object_name_0104            = rainbow\sity\stolby
-        item_object_name_0105            = rainbow\sity\voda
+        item_object_name_0009            = rainbow\sity\podzemka
+        item_object_name_0010            = rainbow\sity\school
+        item_object_name_0011            = rainbow\sity\doma
+        item_object_name_0012            = rainbow\sity\terrain
+        item_object_name_0013            = dach\stolbik0000
+        item_object_name_0014            = dach\stolbik0001
+        item_object_name_0015            = dach\stolbik0002
+        item_object_name_0016            = dach\stolbik0003
+        item_object_name_0017            = dach\stolbik0004
+        item_object_name_0018            = dach\stolbik0005
+        item_object_name_0019            = dach\stolbik0006
+        item_object_name_0020            = dach\stolbik0007
+        item_object_name_0021            = dach\stolbik0008
+        item_object_name_0022            = dach\stolbik0009
+        item_object_name_0023            = dach\stolbik0010
+        item_object_name_0024            = dach\stolbik0011
+        item_object_name_0025            = dach\stolbik0012
+        item_object_name_0026            = dach\stolbik0020
+        item_object_name_0027            = dach\stolbik0021
+        item_object_name_0028            = dach\stolbik0022
+        item_object_name_0029            = dach\stolbik0023
+        item_object_name_0030            = dach\stolbik0024
+        item_object_name_0031            = dach\stolbik0025
+        item_object_name_0032            = dach\stolbik0026
+        item_object_name_0033            = dach\stolbik0027
+        item_object_name_0034            = dach\stolbik0028
+        item_object_name_0035            = dach\stolbik0029
+        item_object_name_0036            = dach\stolbik0030
+        item_object_name_0037            = dach\stolbik0031
+        item_object_name_0038            = dach\stolbik0032
+        item_object_name_0039            = dach\stolbik0033
+        item_object_name_0040            = dach\stolbik0034
+        item_object_name_0041            = dach\stolbik0035
+        item_object_name_0042            = dach\stolbik0036
+        item_object_name_0043            = dach\stolbik0037
+        item_object_name_0044            = dach\stolbik0038
+        item_object_name_0045            = dach\stolbik0039
+        item_object_name_0046            = dach\stolbik0040
+        item_object_name_0047            = dach\stolbik0041
+        item_object_name_0048            = dach\stolbik0042
+        item_object_name_0049            = dach\stolbik0043
+        item_object_name_0050            = dach\stolbik0044
+        item_object_name_0051            = dach\stolbik0045
+        item_object_name_0052            = dach\stolbik0046
+        item_object_name_0053            = dach\stolbik0047
+        item_object_name_0054            = dach\stolbik0048
+        item_object_name_0055            = dach\stolbik0049
+        item_object_name_0056            = dach\stolbik0050
+        item_object_name_0057            = dach\stolbik0051
+        item_object_name_0058            = dach\stolbik0052
+        item_object_name_0059            = dach\stolbik0053
+        item_object_name_0060            = dach\stolbik0054
+        item_object_name_0061            = dach\stolbik0055
+        item_object_name_0062            = dach\stolbik0056
+        item_object_name_0063            = dach\stolbik0057
+        item_object_name_0064            = dach\stolbik0058
+        item_object_name_0065            = dach\stolbik0059
+        item_object_name_0066            = dach\stolbik0060
+        item_object_name_0067            = dach\stolbik0061
+        item_object_name_0068            = dach\stolbik0074
+        item_object_name_0069            = dach\stolbik0075
+        item_object_name_0070            = dach\stolbik0076
+        item_object_name_0071            = dach\stolbik0077
+        item_object_name_0072            = dach\stolbik0078
+        item_object_name_0073            = dach\stolbik0079
+        item_object_name_0074            = dach\stolbik0080
+        item_object_name_0075            = dach\stolbik0081
+        item_object_name_0076            = dach\stolbik0082
+        item_object_name_0077            = dach\stolbik0083
+        item_object_name_0078            = dach\stolbik0084
+        item_object_name_0079            = dach\stolbik0085
+        item_object_name_0080            = dach\stolbik0086
+        item_object_name_0081            = dach\stolbik0087
+        item_object_name_0082            = dach\stolbik0088
+        item_object_name_0083            = dach\stolbik0089
+        item_object_name_0084            = dach\stolbik0090
+        item_object_name_0085            = dach\stolbik0091
+        item_object_name_0086            = dach\stolbik0092
+        item_object_name_0087            = dach\stolbik0093
+        item_object_name_0088            = dach\stolbik0094
+        item_object_name_0089            = dach\stolbik0095
+        item_object_name_0090            = dach\stolbik0096
+        item_object_name_0091            = dach\stolbik0097
+        item_object_name_0092            = dach\stolbik0098
+        item_object_name_0093            = dach\stolbik0099
+        item_object_name_0094            = dach\stolbik0100
+        item_object_name_0095            = dach\stolbik0101
+        item_object_name_0096            = dach\stolbik0102
+        item_object_name_0097            = dach\stolbik0103
+        item_object_name_0098            = dach\stolbik0104
+        item_object_name_0099            = dach\stolbik0105
+        item_object_name_0100            = rainbow\sity\zabory
+        item_object_name_0101            = rainbow\sity\bordur
+        item_object_name_0102            = rainbow\sity\ostanovki
+        item_object_name_0103            = rainbow\sity\stolby
+        item_object_name_0104            = rainbow\sity\voda
+        item_object_name_0105            = iov\deadcity\deadcity_house_1
         item_object_name_0106            = iov\deadcity\deadcity_house_1
         item_object_name_0107            = iov\deadcity\deadcity_house_1
         item_object_name_0108            = iov\deadcity\deadcity_house_1
         item_object_name_0109            = iov\deadcity\deadcity_house_1
         item_object_name_0110            = iov\deadcity\deadcity_house_1
-        item_object_name_0111            = iov\deadcity\deadcity_house_1
-        item_object_name_0112            = rainbow\sity\fake
+        item_object_name_0111            = rainbow\sity\fake
+        item_object_name_0112            = iov\deadcity\deadcity_house_2
         item_object_name_0113            = iov\deadcity\deadcity_house_2
-        item_object_name_0114            = iov\deadcity\deadcity_house_2
-        item_object_name_0115            = rainbow\sity\garage
+        item_object_name_0114            = rainbow\sity\garage
+        item_object_name_0115            = iov\deadcity\dead_city_dom_doski
         item_object_name_0116            = iov\deadcity\dead_city_dom_doski
-        item_object_name_0117            = iov\deadcity\dead_city_dom_doski
-        item_object_name_0118            = iov\deadcity\dead_city_skladrazvalina
+        item_object_name_0117            = iov\deadcity\dead_city_skladrazvalina
+        item_object_name_0118            = iov\deadcity\deadcity_shop
         item_object_name_0119            = iov\deadcity\deadcity_shop
         item_object_name_0120            = iov\deadcity\deadcity_shop
         item_object_name_0121            = iov\deadcity\deadcity_shop
@@ -6450,31 +5999,75 @@
         item_object_name_0134            = iov\deadcity\deadcity_shop
         item_object_name_0135            = iov\deadcity\deadcity_shop
         item_object_name_0136            = iov\deadcity\deadcity_shop
-        item_object_name_0137            = iov\deadcity\deadcity_shop
-        item_object_name_0138            = iov\lampost
-        item_object_name_0139            = iov\lampost_0000
-        item_object_name_0140            = iov\lampost_0001
-        item_object_name_0141            = iov\lampost_0002
-        item_object_name_0142            = iov\lampost_0003
-        item_object_name_0143            = iov\lampost_0004
-        item_object_name_0144            = iov\lampost_0005
-        item_object_name_0145            = iov\lampost_0006
-        item_object_name_0146            = iov\lampost_0007
-        item_object_name_0147            = iov\lampost_0008
-        item_object_name_0148            = iov\lampost_0009
-        item_object_name_0149            = iov\lampost_0010
-        item_object_name_0150            = iov\lampost_0011
-        item_object_name_0151            = iov\lampost_0012
-        item_object_name_0152            = iov\lampost_0013
-        item_object_name_0153            = iov\lampost_0014
-        item_object_name_0154            = iov\deadcity\dead_city_truba
-        item_object_name_0155            = iov\prop\vorota
-        items_count                      = 156
+        item_object_name_0137            = iov\lampost
+        item_object_name_0138            = iov\lampost_0000
+        item_object_name_0139            = iov\lampost_0001
+        item_object_name_0140            = iov\lampost_0002
+        item_object_name_0141            = iov\lampost_0003
+        item_object_name_0142            = iov\lampost_0004
+        item_object_name_0143            = iov\lampost_0005
+        item_object_name_0144            = iov\lampost_0006
+        item_object_name_0145            = iov\lampost_0007
+        item_object_name_0146            = iov\lampost_0008
+        item_object_name_0147            = iov\lampost_0009
+        item_object_name_0148            = iov\lampost_0010
+        item_object_name_0149            = iov\lampost_0011
+        item_object_name_0150            = iov\lampost_0012
+        item_object_name_0151            = iov\lampost_0013
+        item_object_name_0152            = iov\lampost_0014
+        item_object_name_0153            = iov\deadcity\dead_city_truba
+        item_object_name_0154            = iov\prop\vorota
+        items_count                      = 155
         name                             = Sector_DEFAULT
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         sector_color                     = 255, 0, 0, 0
+        version                          = 18
+ 
+[object_44]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object333
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0044
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 255, 0, 255, 0
+        version                          = 18
+ 
+[object_45]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object332
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0045
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 127, 127, 0, 0
+        version                          = 18
+ 
+[object_46]
+        change_map_to_idx                = 255
+        clsid                            = 8
+        co_flags                         = 0
+        default                          = off
+        item_mesh_name_0000              = Object331
+        item_object_name_0000            = rainbow\sity\d31
+        items_count                      = 1
+        name                             = sector_0046
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        sector_color                     = 0, 127, 255, 0
         version                          = 18
  
 [object_47]
