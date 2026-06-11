@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 722
+        objects_count                    = 724
         version                          = 0
  
 [modif]
@@ -13657,6 +13657,41 @@
         wp_7_pos                         = 261.855988, -8.172243, -113.222801
         wp_7_selected                    = off
         wp_count                         = 8
+ 
+[object_722]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = gar_space_restrictor_to_pol_1_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 125.933029, 1.492707, -218.242752
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_723]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = gar_level_changer_to_pol_1_reject_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 117.626617, -0.523157, -201.022827
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = name01
+        wp_1_pos                         = 115.998108, -0.329588, -198.779663
+        wp_1_selected                    = off
+        wp_count                         = 2
  
 [object_73]
         clsid                            = 7

@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 758
+        objects_count                    = 760
         version                          = 0
  
 [modif]
@@ -1190,11 +1190,11 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = name00
-        wp_0_pos                         = 27.576679, 16.519119, 681.452881
+        wp_0_pos                         = 13.939330, 16.435974, 684.275085
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = name01
-        wp_1_pos                         = 30.173170, 16.519119, 679.275818
+        wp_1_pos                         = 14.472655, 16.341476, 679.753601
         wp_1_selected                    = off
         wp_count                         = 2
  
@@ -15368,6 +15368,41 @@
         wp_0_pos                         = -137.559402, -30.136841, -370.728790
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_758]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = esc_space_restrictor_to_pol_2_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 30.395065, 22.285969, 710.698547
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_759]
+        clsid                            = 7
+        co_flags                         = 0
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = esc_level_changer_to_pol_2_reject_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 25.921896, 16.519125, 683.244446
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp_00
+        wp_1_pos                         = 29.315071, 16.519125, 679.696655
+        wp_1_selected                    = on
+        wp_count                         = 2
  
 [object_76]
         clsid                            = 7

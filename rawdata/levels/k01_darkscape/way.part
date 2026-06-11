@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 233
+        objects_count                    = 237
         version                          = 0
  
 [modif]
@@ -4464,6 +4464,76 @@
         wp_0_pos                         = -172.466995, 3.967495, -166.047699
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_233]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = ds_space_restrictor_to_pol_1_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -425.354553, 58.314648, 512.899231
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_234]
+        clsid                            = 7
+        co_flags                         = 0
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = ds_space_restrictor_to_pol_1_reject_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -429.732330, 3.566857, 547.295166
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp_00
+        wp_1_pos                         = -422.311829, 3.854441, 549.555176
+        wp_1_selected                    = on
+        wp_count                         = 2
+ 
+[object_235]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = ds_space_restrictor_to_pol_2_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 349.903381, 28.376070, 344.726013
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_236]
+        clsid                            = 7
+        co_flags                         = 0
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = ds_space_restrictor_to_pol_2_reject_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 348.033478, 20.117405, 285.545349
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp_00
+        wp_1_pos                         = 353.565613, 20.117403, 285.794006
+        wp_1_selected                    = off
+        wp_count                         = 2
  
 [object_24]
         clsid                            = 7
