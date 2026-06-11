@@ -138,16 +138,44 @@ function msg_box_ui:OnMsgCancel()
 	if not (pos or point) then
 		return
 	end
+	SendScriptCallback("on_level_change_cancel")
+
 
 	local p = pos and str_explode(pos,",")
 	pos = p and vector():set(tonumber(p[1]) or 0,tonumber(p[2]) or 0,tonumber(p[3]) or 0)
 
-	db.actor:set_actor_position(pos or point and point:point(0) or db.actor:position())
-	if (pos and p[4]) then
-		db.actor:set_actor_direction(tonumber(p[4]) or 0)
-		return
+	local car = db.actor:get_attached_vehicle()
+	if (car) then
+		car:force_set_position(pos or point and point:point(0) or db.actor:position())
+	else
+		-- Determine final position (use last point of patrol path if available)
+		local final_pos = pos or (point and point:point(0)) or db.actor:position()
+		db.actor:set_actor_position(final_pos)
+
+		-- Handle direction
+		if (pos and p[4]) then
+			-- Manual reject config with explicit direction
+			db.actor:set_actor_direction(tonumber(p[4]) or 0)
+			printdbg("OWA LEVEL CHANGE: Using reject pos from ini section")
+			return
+		elseif (point and point:count() >= 2) then
+			-- Calculate direction from patrol path geometry (first point to last point)
+			local first_point = point:point(0)
+			local last_point = point:point(point:count() - 1)
+			local dir_vec = vector():set(last_point.x - first_point.x, 0, last_point.z - first_point.z)
+			local direction = math.atan2(dir_vec.x, dir_vec.z)
+			db.actor:set_actor_direction(direction)
+			printdbg("OWA LEVEL CHANGE: Calculated direction from reject path geometry")
+
+		else
+			-- Fallback: turn 180 degrees from current facing
+			db.actor:set_actor_direction(device().cam_dir:getH() + math.pi)
+			printdbg("OWA LEVEL CHANGE: Fallback to 180 degree actor rotation")
+
+		end
 	end
-	db.actor:set_actor_direction(-device().cam_dir:getH())
+
+
 end
 
 function msg_box_ui:InitControls()

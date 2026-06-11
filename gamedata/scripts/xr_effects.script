@@ -379,14 +379,6 @@ end
 --< MLR >
 
 
---< LTTZ >
-function spawn_strelok_notes()
-     local pos = vector():set( 43.601459503174, 1.3544018268585, 75.227851867676 )
-     local se_obj = alife_create( "strelok_notes", pos, 3762, 3630 )
-     if ( not se_obj ) then
-          printe("!ERROR: unable to spawn strelok_notes" )
-     end
-end
 
 function spawn_wpn_gauss_quest() -- not used
      -- Potential locations for quest item:
