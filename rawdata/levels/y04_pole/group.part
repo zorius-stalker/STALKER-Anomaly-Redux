@@ -3,10 +3,396 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 0
+        objects_count                    = 4
         version                          = 0
  
 [modif]
         name                             =
         time                             = 0
+ 
+[object_0]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 3
+        name                             = group_00
+        position                         = -147.229904, -19.027761, -28.981771
+        ref_name                         =
+        rotation                         = 0.000000, -1.745329, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_0_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\cabinet_village_140x210_ph
+        position                         = -147.229904, -19.027761, -28.981771
+        reference_name                   = statics\shkaf\cabinet_village_140x210_ph
+        rotation                         = 0.000000, -1.745329, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_0_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = cabinet_village_140x210_ph_door_l_0001
+        position                         = -147.659668, -17.975000, -28.229113
+        rotation                         = 0.000000, -1.745320, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_0_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "cabinet_village_140x210_ph_door_l_0001"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -147.659668, -17.975000, -28.229113
+        000007                           = 0.000000, -1.745320, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[logic]
+cfg = scripts\door_wood_large_unlocked.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\cabinet_village_140x210_ph_door_l"
+        000028                           = 0
+        000029                           = ""
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_0_ingroup_2]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = cabinet_village_140x210_ph_door_r_0001
+        position                         = -147.892960, -17.975019, -29.552279
+        rotation                         = 0.000000, -1.745320, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_0_ingroup_2_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "cabinet_village_140x210_ph_door_r_0001"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -147.892960, -17.975019, -29.552279
+        000007                           = 0.000000, -1.745320, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[logic]
+cfg = scripts\door_wood_large_unlocked.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\cabinet_village_140x210_ph_door_r"
+        000028                           = 0
+        000029                           = ""
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_1]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 3
+        name                             = doors\wooden_closet_with_usable_doors
+        position                         = -188.961990, -17.279440, -16.702971
+        ref_name                         = doors\wooden_closet_with_usable_doors
+        rotation                         = 0.000000, -1.745665, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\cabinet_village_140x210_ph_00
+        position                         = -188.962158, -17.279440, -16.702961
+        reference_name                   = statics\shkaf\cabinet_village_140x210_ph
+        rotation                         = 0.000000, -1.745664, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_cabinet_village_140x210_ph_door_l_0001_00
+        position                         = -189.391647, -16.226643, -15.950154
+        rotation                         = 0.000000, -1.745655, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "y04_pole_cabinet_village_140x210_ph_door_l_0001_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -189.391647, -16.226643, -15.950154
+        000007                           = 0.000000, -1.745655, -0.000001
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[logic]
+cfg = scripts\door_wood_large_unlocked.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\cabinet_village_140x210_ph_door_l"
+        000028                           = 0
+        000029                           = ""
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_1_ingroup_2]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_cabinet_village_140x210_ph_door_r_0001_00
+        position                         = -189.625549, -16.226889, -17.273220
+        rotation                         = 0.000000, -1.745655, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1_ingroup_2_spawndata]
+        000001                           = 1
+        000002                           = "physic_destroyable_object"
+        000003                           = "y04_pole_cabinet_village_140x210_ph_door_r_0001_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -189.625549, -16.226889, -17.273220
+        000007                           = 0.000000, -1.745655, -0.000001
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[logic]
+cfg = scripts\door_wood_large_unlocked.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\cabinet_village_140x210_ph_door_r"
+        000028                           = 0
+        000029                           = ""
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = physic_destroyable_object
+ 
+[object_2]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\jup_b202_snag_treasure
+        position                         = -40.656242, -39.795757, -250.401215
+        ref_name                         = equipment\jup_b202_snag_treasure
+        rotation                         = 0.000000, 0.523596, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\jup_b202_snag_treasure
+        position                         = -40.656181, -39.795757, -250.401321
+        reference_name                   = dynamics\equipment_cache\equipment_seif_02
+        rotation                         = 0.000000, 0.523596, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_2_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_jup_b202_snag_treasure
+        position                         = -40.656181, -39.795757, -250.401321
+        rotation                         = 0.000000, 0.523596, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_2_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_jup_b202_snag_treasure"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -40.656181, -39.795757, -250.401321
+        000007                           = 0.000000, 0.523596, -0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -197
+        000024                           = "[story_object]
+story_id = jup_b202_snag_treasure
+
+[logic]
+cfg = scripts\jupiter\jup_b202_snag_treasure.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_seif_02_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_3]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 2
+        name                             = group_01
+        position                         = -9.210731, -35.157059, -256.170929
+        ref_name                         =
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_instrument_case_01_00
+        position                         = -9.210731, -35.157059, -256.170929
+        reference_name                   = dynamics\equipment_cache\equipment_instrument_case_01
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_level_prefix_inventory_box_0000_00_02
+        position                         = -9.210731, -35.157059, -256.170929
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_3_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_level_prefix_inventory_box_0000_00_02"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -9.210731, -35.157059, -256.170929
+        000007                           = 0.000000, 1.570796, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_instrument_case_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
  
