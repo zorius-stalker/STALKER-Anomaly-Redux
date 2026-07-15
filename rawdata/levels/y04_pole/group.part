@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 4
+        objects_count                    = 13
         version                          = 0
  
 [modif]
@@ -144,6 +144,644 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         rotation                         = 0.000000, -1.745665, -0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
+ 
+[object_10]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 2
+        name                             = group_02_00
+        position                         = -42.509140, -33.871418, -225.526672
+        ref_name                         =
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_10_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street\lamppost_small_01_wall_00
+        position                         = -42.509140, -33.871418, -225.526672
+        reference_name                   = statics\street\lamppost_small_01_wall
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_10_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 64
+        name                             = y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00
+        position                         = -41.159466, -31.602186, -225.531754
+        rotation                         = 0.030545, -3.050871, -2.817702
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_10_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -41.159466, -31.602186, -225.531754
+        000007                           = 0.030545, -3.050871, -2.817702
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -70
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_wire_1_glass"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -1
+        000033                           = 1.000000
+        000034                           = "light\light_omni_white_idle"
+        000035                           = 10.000000
+        000036                           = 62
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 1.000000
+        000042                           = 0.500000
+        000043                           = ""
+        000044                           = ""
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_lamp"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_11]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_instrument_case_01_00
+        position                         = -197.257492, -11.549843, -16.527468
+        ref_name                         = equipment\equipment_instrument_case_01
+        rotation                         = 0.000000, 1.308990, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_11_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_instrument_case_01_02
+        position                         = -197.257492, -11.549843, -16.527468
+        reference_name                   = dynamics\equipment_cache\equipment_instrument_case_01
+        rotation                         = 0.000000, 1.308991, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_11_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_04
+        position                         = -197.257492, -11.549843, -16.527468
+        rotation                         = 0.000000, 1.308991, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_11_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_04"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -197.257492, -11.549843, -16.527468
+        000007                           = 0.000000, 1.308991, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_instrument_case_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_12]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 16
+        name                             = group_02
+        position                         = -0.486800, -18.204327, -99.474998
+        ref_name                         =
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_galogen_1_0003_02_01
+        position                         = -0.486800, -18.204327, -99.474998
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12_ingroup_1]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_galogen_1_box_0003_02_00
+        position                         = -0.490885, -18.194317, -99.474998
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12_ingroup_10]
+        anim_ref_name                    =
+        attenuation0                     = 0.200000
+        attenuation1                     = 0.600000
+        attenuation2                     = 1.000000
+        brightness                       = 0.400000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = 0.000592, 0.000411, -0.090597
+        fuzzy_point_2                    = 0.000993, 0.017920, -0.006477
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_1m_ambient_0010_02_00_00
+        position                         = -0.578615, -18.665335, -99.200386
+        range                            = 1.500000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_11]
+        anim_ref_name                    =
+        attenuation0                     = 0.200000
+        attenuation1                     = 0.600000
+        attenuation2                     = 1.000000
+        brightness                       = 0.400000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = 0.000592, 0.000411, -0.090597
+        fuzzy_point_2                    = 0.000993, 0.017920, -0.006477
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_1m_ambient_0011_02_00_00
+        position                         = -0.578535, -18.665091, -99.915535
+        range                            = 1.500000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_12]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.200000
+        attenuation2                     = 0.050000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = -0.251777, -0.115531, 0.037097
+        fuzzy_point_2                    = -0.129369, 0.102349, 0.210451
+        fuzzy_point_3                    = -0.007836, -0.009886, 0.002373
+        fuzzy_point_4                    = -0.108512, 0.009418, -0.052575
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.300000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_8m_ambient_0004_02_00_00
+        position                         = -0.579600, -20.549671, -99.579475
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_13]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.400000
+        attenuation2                     = 0.200000
+        brightness                       = 1.200000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.733333, 0.800000, 0.913726, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = -0.011263, -0.018529, 0.021787
+        fuzzy_point_2                    = 0.034149, 0.088892, -0.118067
+        fuzzy_point_3                    = 0.053085, -0.017956, 0.125800
+        fuzzy_point_4                    = -0.186735, 0.021017, 0.059028
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.200000
+        light_control                    = 0
+        light_flags                      = 17
+        name                             = light_galogen_8m_lightmap_0004_02_00_00
+        position                         = -0.579149, -18.472403, -99.576790
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_14]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_01
+        position                         = -0.583159, -18.204327, -99.474998
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_12_ingroup_14_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_01"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -0.583159, -18.204327, -99.474998
+        000007                           = 0.000000, 0.000000, -9.424778
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_galogen_1_glass"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -1
+        000033                           = 0.700000
+        000034                           = "light\light_galogen_idle"
+        000035                           = 10.000000
+        000036                           = 26
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 3.000000
+        000042                           = 0.500000
+        000043                           = ""
+        000044                           = ""
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_12_ingroup_15]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_00_00
+        position                         = -0.486800, -18.204327, -99.474998
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_12_ingroup_15_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_00_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -0.486800, -18.204327, -99.474998
+        000007                           = 0.000000, 0.000000, -9.424778
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_galogen_1_glass"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -1
+        000033                           = 0.700000
+        000034                           = "light\light_galogen_idle"
+        000035                           = 10.000000
+        000036                           = 26
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 3.000000
+        000042                           = 0.500000
+        000043                           = ""
+        000044                           = ""
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_12_ingroup_2]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_galogen_1_nolight_0008_02_00
+        position                         = -0.391300, -18.204327, -99.475060
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12_ingroup_3]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_galogen_1_0003_02_00_00
+        position                         = -0.583147, -18.204327, -99.474998
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_12_ingroup_4]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.400000
+        attenuation2                     = 0.100000
+        brightness                       = 0.700000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.733333, 0.800000, 0.913726, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 2
+        name                             = light_galogen_8m_dinamic_0004_02_01
+        position                         = -0.386826, -18.728403, -99.576790
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_5]
+        anim_ref_name                    =
+        attenuation0                     = 0.200000
+        attenuation1                     = 0.600000
+        attenuation2                     = 1.000000
+        brightness                       = 0.400000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = 0.000592, 0.000411, -0.090597
+        fuzzy_point_2                    = 0.000993, 0.017920, -0.006477
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_1m_ambient_0010_02_01
+        position                         = -0.486800, -18.665335, -99.200386
+        range                            = 1.500000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_6]
+        anim_ref_name                    =
+        attenuation0                     = 0.200000
+        attenuation1                     = 0.600000
+        attenuation2                     = 1.000000
+        brightness                       = 0.400000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = 0.000592, 0.000411, -0.090597
+        fuzzy_point_2                    = 0.000993, 0.017920, -0.006477
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_1m_ambient_0011_02_01
+        position                         = -0.486800, -18.665091, -99.915535
+        range                            = 1.500000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_7]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.200000
+        attenuation2                     = 0.050000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = -0.251777, -0.115531, 0.037097
+        fuzzy_point_2                    = -0.129369, 0.102349, 0.210451
+        fuzzy_point_3                    = -0.007836, -0.009886, 0.002373
+        fuzzy_point_4                    = -0.108512, 0.009418, -0.052575
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.300000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_galogen_8m_ambient_0004_02_01
+        position                         = -0.486800, -20.549671, -99.579475
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_8]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.400000
+        attenuation2                     = 0.200000
+        brightness                       = 1.200000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.733333, 0.800000, 0.913726, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.000000, 0.000000, 0.000000
+        fuzzy_point_1                    = -0.011263, -0.018529, 0.021787
+        fuzzy_point_2                    = 0.034149, 0.088892, -0.118067
+        fuzzy_point_3                    = 0.053085, -0.017956, 0.125800
+        fuzzy_point_4                    = -0.186735, 0.021017, 0.059028
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.200000
+        light_control                    = 0
+        light_flags                      = 17
+        name                             = light_galogen_8m_lightmap_0004_02_01
+        position                         = -0.486800, -18.472403, -99.576790
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12_ingroup_9]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.400000
+        attenuation2                     = 0.100000
+        brightness                       = 0.700000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.733333, 0.800000, 0.913726, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 2
+        name                             = light_galogen_8m_dinamic_0004_02_00_00
+        position                         = -0.579149, -18.728403, -99.576790
+        range                            = 10.000000
+        rotation                         = 0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
  
 [object_1_ingroup_0]
         clsid                            = 2
@@ -389,6 +1027,843 @@ cfg = scripts\jupiter\jup_b202_snag_treasure.ltx"
         000025                           = -1
         000026                           = -1
         000027                           = "dynamics\equipment_cache\equipment_instrument_case_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_4]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 8
+        name                             = spawns\camp_fireplace_preset
+        position                         = 3.410527, -40.430004, -211.229248
+        ref_name                         = spawns\camp_fireplace_preset
+        rotation                         = -0.000000, -0.000000, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\fireplace\fireplace_2_07
+        position                         = 3.410527, -40.430004, -211.229248
+        reference_name                   = statics\fireplace\fireplace_2
+        rotation                         = 0.000000, 0.000000, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_4_ingroup_1]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_campfire_1_00
+        position                         = 3.410527, -39.980003, -211.229248
+        rotation                         = -0.007771, -0.000099, 0.011020
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_1_attached_0]
+        clsid                            = 4
+        co_flags                         = 2
+        name                             = shape_0007
+        position                         = 3.410527, -39.980003, -211.229248
+        rotation                         = -0.007771, -0.000099, 0.011020
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_center_1                   = 0.000000, 0.558000, 0.000000
+        shape_radius_0                   = 0.387240
+        shape_radius_1                   = 0.674519
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shape_type_1                     = 0
+        shapes_count                     = 2
+        version                          = 2
+ 
+[object_4_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "campfire"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_campfire_1_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 3.410527, -39.980003, -211.229248
+        000007                           = -0.007771, -0.000099, 0.011020
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 2
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 0.387240
+        000031                           = 0
+        000032                           = 0.000000, 0.558000, 0.000000
+        000033                           = 0.674519
+        000034                           = 3
+        000035                           = 0.000000
+        000036                           = -1
+        000037                           = 0
+        000038                           = 0
+        000039                           = 0
+        000040                           = 30.000000
+        000041                           = 32
+        000042                           = 4
+        fl                               = 0
+        name                             = campfire
+ 
+[object_4_ingroup_2]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_1
+        position                         = 5.431586, -40.428898, -210.253754
+        rotation                         = 0.013334, 2.055034, -0.000915
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_2_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 5.431586, -40.428898, -210.253754
+        rotation                         = 0.013334, 2.055034, -0.000915
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_2_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_1"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 5.431586, -40.428898, -210.253754
+        000007                           = 0.013334, 2.055034, -0.000915
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 2.000000
+        000031                           = "animpoint_sit_ass"
+        000032                           = 30.000000
+        000033                           = 15.000000
+        000034                           = 10.000000
+        000035                           = 0
+        000036                           = 0
+        000037                           = "animpoint_sit_ass"
+        000038                           = 1
+        000039                           = "animpoint_sit_ass"
+        000040                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_4_ingroup_3]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_2
+        position                         = 4.781566, -40.428898, -212.992035
+        rotation                         = -0.037735, 0.686856, -0.052500
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_3_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 4.781566, -40.428898, -212.992035
+        rotation                         = -0.037735, 0.686856, -0.052500
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_3_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_2"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 4.781566, -40.428898, -212.992035
+        000007                           = -0.037735, 0.686856, -0.052500
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 2.000000
+        000031                           = "animpoint_sit_ass"
+        000032                           = 30.000000
+        000033                           = 15.000000
+        000034                           = 10.000000
+        000035                           = 0
+        000036                           = 0
+        000037                           = "animpoint_sit_ass"
+        000038                           = 1
+        000039                           = "animpoint_sit_ass"
+        000040                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_4_ingroup_4]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_camp
+        position                         = 3.410527, -40.430004, -211.229248
+        rotation                         = 0.000000, 0.000000, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_4_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 3.410527, -40.430004, -211.229248
+        rotation                         = 0.000000, 0.000000, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 5.844800
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_4_spawndata]
+        000001                           = 1
+        000002                           = "camp_zone"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_camp"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 3.410527, -40.430004, -211.229248
+        000007                           = 0.000000, 0.000000, -0.000001
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = "[camp]
+cfg = scripts\camp.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 5.844800
+        000031                           = 3
+        fl                               = 0
+        name                             = camp_zone
+ 
+[object_4_ingroup_5]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_5
+        position                         = 2.036886, -40.428902, -212.459946
+        rotation                         = -0.011985, -0.868965, 0.039073
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_5_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 2.036886, -40.428902, -212.459946
+        rotation                         = -0.011985, -0.868965, 0.039073
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_5_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_5"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 2.036886, -40.428902, -212.459946
+        000007                           = -0.011985, -0.868965, 0.039073
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 2.000000
+        000031                           = "animpoint_sit_ass"
+        000032                           = 30.000000
+        000033                           = 15.000000
+        000034                           = 10.000000
+        000035                           = 0
+        000036                           = 0
+        000037                           = "animpoint_sit_ass"
+        000038                           = 1
+        000039                           = "animpoint_sit_ass"
+        000040                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_4_ingroup_6]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_3
+        position                         = 1.530595, -40.428902, -209.887222
+        rotation                         = -0.070845, -2.194357, 0.049528
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_6_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 1.530595, -40.428902, -209.887222
+        rotation                         = -0.070845, -2.194357, 0.049528
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_6_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_3"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 1.530595, -40.428902, -209.887222
+        000007                           = -0.070845, -2.194357, 0.049528
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 2.000000
+        000031                           = "animpoint_sit_ass"
+        000032                           = 30.000000
+        000033                           = 15.000000
+        000034                           = 10.000000
+        000035                           = 0
+        000036                           = 0
+        000037                           = "animpoint_sit_ass"
+        000038                           = 1
+        000039                           = "animpoint_sit_ass"
+        000040                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_4_ingroup_7]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_4
+        position                         = 4.366525, -40.428898, -208.558228
+        rotation                         = -0.014786, 2.777747, -0.042864
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_4_ingroup_7_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = _00
+        position                         = 4.366525, -40.428898, -208.558228
+        rotation                         = -0.014786, 2.777747, -0.042864
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_4_ingroup_7_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_4"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 4.366525, -40.428898, -208.558228
+        000007                           = -0.014786, 2.777747, -0.042864
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 2.000000
+        000031                           = "animpoint_sit_ass"
+        000032                           = 30.000000
+        000033                           = 15.000000
+        000034                           = 10.000000
+        000035                           = 0
+        000036                           = 0
+        000037                           = "animpoint_sit_ass"
+        000038                           = 1
+        000039                           = "animpoint_sit_ass"
+        000040                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_5]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_instrument_case_01
+        position                         = 205.421234, 9.401955, 174.612656
+        ref_name                         = equipment\equipment_instrument_case_01
+        rotation                         = 0.000000, -1.396256, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_instrument_case_01_01
+        position                         = 205.421204, 9.401955, 174.612656
+        reference_name                   = dynamics\equipment_cache\equipment_instrument_case_01
+        rotation                         = 0.000000, -1.396256, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_5_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00
+        position                         = 205.421204, 9.401955, 174.612656
+        rotation                         = 0.000000, -1.396256, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_5_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 205.421204, 9.401955, 174.612656
+        000007                           = 0.000000, -1.396256, -0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_instrument_case_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_6]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_rucksack_01
+        position                         = 134.689240, -16.942835, -213.363556
+        ref_name                         = equipment\equipment_rucksack_01
+        rotation                         = -0.104905, -0.012325, -0.117170
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_rucksack_01
+        position                         = 134.689240, -16.942835, -213.363556
+        reference_name                   = dynamics\equipment_cache\equipment_rucksack_01
+        rotation                         = -0.104905, -0.012325, -0.117170
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_6_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_00
+        position                         = 134.689240, -16.942835, -213.363556
+        rotation                         = -0.104905, -0.012325, -0.117170
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_6_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 134.689240, -16.942835, -213.363556
+        000007                           = -0.104905, -0.012325, -0.117170
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_rucksack_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_7]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_rucksack_01_00
+        position                         = 16.775305, 4.851849, 41.450111
+        ref_name                         = equipment\equipment_rucksack_01
+        rotation                         = 0.269901, -0.075364, 0.275957
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_7_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_rucksack_01_00
+        position                         = 16.775305, 4.851849, 41.450111
+        reference_name                   = dynamics\equipment_cache\equipment_rucksack_01
+        rotation                         = 0.269901, -0.075364, 0.275957
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_7_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_01
+        position                         = 16.775305, 4.851849, 41.450111
+        rotation                         = 0.269901, -0.075364, 0.275957
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_7_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_01"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 16.775305, 4.851849, 41.450111
+        000007                           = 0.269901, -0.075364, 0.275957
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_rucksack_01_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_8]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_rucksack_02
+        position                         = -118.295815, 5.501681, 97.643410
+        ref_name                         = equipment\equipment_rucksack_02
+        rotation                         = 0.127881, -0.012800, 0.100037
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_8_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_rucksack_02_00
+        position                         = -118.295815, 5.501681, 97.643410
+        reference_name                   = dynamics\equipment_cache\equipment_rucksack_02
+        rotation                         = 0.127881, -0.012800, 0.100037
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_8_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_02
+        position                         = -118.295815, 5.501681, 97.643410
+        rotation                         = 0.127881, -0.012800, 0.100037
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_8_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_02"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -118.295815, 5.501681, 97.643410
+        000007                           = 0.127881, -0.012800, 0.100037
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_rucksack_02_case"
+        000028                           = 0
+        000029                           = 1
+        000030                           = 0
+        000031                           = "inventory_box_use"
+        fl                               = 0
+        name                             = inventory_box
+ 
+[object_9]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 2
+        name                             = equipment\equipment_rucksack_02_00
+        position                         = -20.835377, -10.605053, -54.300541
+        ref_name                         = equipment\equipment_rucksack_02
+        rotation                         = -0.243923, -0.015641, -0.064677
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_9_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_rucksack_02_01
+        position                         = -20.835377, -10.605053, -54.300541
+        reference_name                   = dynamics\equipment_cache\equipment_rucksack_02
+        rotation                         = -0.243923, -0.015641, -0.064677
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_9_ingroup_1]
+        clsid                            = 6
+        co_flags                         = 66
+        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_03
+        position                         = -20.835377, -10.605053, -54.300541
+        rotation                         = -0.243923, -0.015641, -0.064677
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_9_ingroup_1_spawndata]
+        000001                           = 1
+        000002                           = "inventory_box"
+        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_03"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -20.835377, -10.605053, -54.300541
+        000007                           = -0.243923, -0.015641, -0.064677
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipment_cache\equipment_rucksack_02_case"
         000028                           = 0
         000029                           = 1
         000030                           = 0

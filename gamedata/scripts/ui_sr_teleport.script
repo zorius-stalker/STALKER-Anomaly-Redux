@@ -1,6 +1,8 @@
 -- basic dynamic msg_box
 -- alundaio
 
+AddScriptCallback("on_level_change_cancel")
+
 local ini = ini_file("sr_teleport_sections.ltx")
 
 class "msg_box_ui" (CUIScriptWnd)
