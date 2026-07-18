@@ -1,0 +1,169 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        flags                            = 0
+        glow_tool_version                = 0
+        objects_count                    = 12
+ 
+[modif]
+        name                             =
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow
+        position                         = 48.101978, 4.002453, 126.905083
+        radius                           = 0.700000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_1]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0000
+        position                         = 4.400943, 4.016760, 133.606171
+        radius                           = 0.700000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_10]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0009
+        position                         = 85.049774, 9.618122, 195.783707
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_11]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0010
+        position                         = 247.466583, -0.669584, 38.319103
+        radius                           = 0.700000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_2]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0001
+        position                         = 67.727348, 4.570013, 167.659485
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_04
+        version                          = 18
+ 
+[object_3]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0002
+        position                         = 70.426109, 8.030013, 151.514008
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_04
+        version                          = 18
+ 
+[object_4]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0003
+        position                         = 68.423141, 11.490014, 163.144409
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_04
+        version                          = 18
+ 
+[object_5]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0004
+        position                         = 70.424385, 11.490013, 151.964157
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_04
+        version                          = 18
+ 
+[object_6]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0005
+        position                         = 71.027374, 11.403822, 148.462296
+        radius                           = 0.700000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_7]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0006
+        position                         = 60.868309, 2.571875, 168.284912
+        radius                           = 0.700000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_8]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0007
+        position                         = 23.387991, 9.613524, 184.940781
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_9]
+        clsid                            = 1
+        co_flags                         = 2
+        flags                            = 0
+        name                             = glow_0008
+        position                         = 54.787937, 9.619035, 190.441406
+        radius                           = 1.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 

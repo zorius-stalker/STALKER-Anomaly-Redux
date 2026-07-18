@@ -1,0 +1,365 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[lcontrols]
+        $hemi                            = 1
+        $static                          = 0
+        $sun                             = 2
+ 
+[main]
+        flags                            = 0
+        lcontrol_last_idx                = 3
+        objects_count                    = 15
+        sun_shadow_dir                   = -0.436332, 5.096362
+        version                          = 0
+ 
+[modif]
+        name                             =
+        time                             = 0
+ 
+[object_0]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.500000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.800000, 0.552157, 0.282353, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0000
+        position                         = -109.555412, -18.327221, -36.677608
+        range                            = 5.000000
+        rotation                         = -0.000000, -0.000710, 1.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0001
+        position                         = 47.974556, 4.012630, 126.882675
+        range                            = 12.000000
+        rotation                         = -0.173663, -0.000000, 0.984805
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_10]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.929412, 0.917647, 0.843137, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0010
+        position                         = 54.789261, 9.251859, 190.447998
+        range                            = 15.000000
+        rotation                         = -0.245045, 0.022504, 0.969251
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_11]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.929412, 0.917647, 0.843137, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0011
+        position                         = 85.050934, 9.250896, 195.790146
+        range                            = 15.000000
+        rotation                         = -0.245045, 0.022504, 0.969251
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_12]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.500000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.800000, 0.552157, 0.282353, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0012
+        position                         = -129.093094, 0.783233, 170.843063
+        range                            = 5.000000
+        rotation                         = -0.000000, 0.000000, 1.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_13]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.500000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.800000, 0.552157, 0.282353, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0013
+        position                         = 149.365692, 0.986730, 41.178562
+        range                            = 5.000000
+        rotation                         = -0.000000, 0.000000, 1.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_14]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.050000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0014
+        position                         = 247.466583, -0.669584, 37.919106
+        range                            = 12.000000
+        rotation                         = 1.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_2]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0002
+        position                         = 4.444692, 4.006598, 133.484406
+        range                            = 12.000000
+        rotation                         = 0.938004, -0.059864, 0.341415
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_3]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.513333, 0.560000, 0.639608, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0003
+        position                         = 67.828232, 4.335914, 167.673492
+        range                            = 8.000000
+        rotation                         = -0.984809, -0.000000, -0.173639
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_4]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.513333, 0.560000, 0.639608, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0004
+        position                         = 70.526688, 7.795940, 151.528244
+        range                            = 8.000000
+        rotation                         = -0.984809, 0.000000, -0.173639
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_5]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.513333, 0.560000, 0.639608, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0005
+        position                         = 68.524033, 11.255915, 163.158432
+        range                            = 8.000000
+        rotation                         = -0.984808, 0.000000, -0.173648
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_6]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.513333, 0.560000, 0.639608, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0006
+        position                         = 70.525284, 11.255914, 151.978180
+        range                            = 8.000000
+        rotation                         = -0.984808, 0.000000, -0.173648
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_7]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0007
+        position                         = 71.049789, 11.393722, 148.334869
+        range                            = 4.000000
+        rotation                         = 0.984808, 0.000004, 0.173649
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_8]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.050000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0008
+        position                         = 60.798847, 2.571875, 168.678833
+        range                            = 12.000000
+        rotation                         = 0.984808, 0.000000, 0.173649
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_9]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.929412, 0.917647, 0.843137, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 3
+        name                             = light_0009
+        position                         = 23.389286, 9.246367, 184.947189
+        range                            = 15.000000
+        rotation                         = -0.245045, 0.022504, 0.969251
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 

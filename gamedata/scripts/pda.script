@@ -416,7 +416,8 @@ function fill_primary_objects()
 		"zat_a2_sr_sleep_id",
 		"jup_a6_sr_sleep_id",
 	    "pri_a16_sr_sleep_id",
-	    "pol_secret_sleep_id"
+	    "pol_secret_sleep_id",
+	    "pol_farm_sleep_id"
 }
 	for i=1,#sleep_zones_tbl do
 		local obj_id = get_story_object_id(sleep_zones_tbl[i])

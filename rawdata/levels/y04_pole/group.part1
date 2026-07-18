@@ -5400,7 +5400,7 @@ ignore_static
         co_flags                         = 3
         ingroup_count                    = 1
         name                             = light_preset\light_abajour_2_hirez_00
-        position                         = 246.601456, 7.749973, 55.317715
+        position                         = 246.601456, 7.749973, 51.936169
         ref_name                         = light_preset\light_abajour_2_hirez
         rotation                         = -0.000000, -0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -5410,8 +5410,8 @@ ignore_static
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_light_abajour_2_hirez_00
-        position                         = 246.601456, 7.749973, 55.317715
-        rotation                         = -0.000000, 0.000001, 3.141593
+        position                         = 246.601456, 7.749973, 51.936169
+        rotation                         = 0.000000, 0.000001, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -5422,8 +5422,8 @@ ignore_static
         000003                           = "y04_pole_item_light_abajour_2_hirez_00"
         000004                           = 0
         000005                           = 254
-        000006                           = 246.601456, 7.749973, 55.317715
-        000007                           = -0.000000, 0.000001, 3.141593
+        000006                           = 246.601456, 7.749973, 51.936169
+        000007                           = 0.000000, 0.000001, 3.141593
         000008                           = 0
         000009                           = 65535
         000010                           = 65535

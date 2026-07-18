@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 1847
+        objects_count                    = 1848
         version                          = 0
  
 [modif]
@@ -61018,6 +61018,58 @@ cfg = scripts\zaton\zat_info_daet_1.ltx"
         000040                           = 0
         fl                               = 0
         name                             = zone_teleport
+ 
+[object_1847]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = zat_a23_enter_door
+        position                         = -424.399994, 36.119999, -394.335114
+        rotation                         = 0.000000, 3.137978, -0.000002
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1847_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "zat_a23_enter_door"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -424.399994, 36.119999, -394.335114
+        000007                           = 0.000000, 3.137978, -0.000002
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+
+[animated_object]
+cfg = scripts\zaton\zat_a23_enter_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
  
 [object_184_spawndata]
         000001                           = 1

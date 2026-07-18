@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 585
+        objects_count                    = 584
         version                          = 0
  
 [modif]
@@ -30967,50 +30967,6 @@ cfg = scripts\agroprom_underground\level_prefix_space_restrictor_0000.ltx"
         000042                           = 0
         fl                               = 0
         name                             = zone_witches_galantine_strong
- 
-[object_584]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = agr_ug_main_story_1_quest_strelok_notes
-        position                         = 43.692532, 1.357913, 72.271416
-        rotation                         = -0.003072, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_584_spawndata]
-        000001                           = 1
-        000002                           = "strelok_notes"
-        000003                           = "agr_ug_main_story_1_quest_strelok_notes"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 43.692532, 1.357913, 72.271416
-        000007                           = -0.003072, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\equipments\quest\notes_writing_book_1"
-        000028                           = 0
-        000029                           = 1.000000
-        000030                           = 0
-        fl                               = 0
-        name                             = strelok_notes
  
 [object_58_spawndata]
         000001                           = 1

@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 71
+        objects_count                    = 107
         version                          = 0
  
 [modif]
@@ -74,6 +74,111 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_100]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -223.883621, -16.307760, -17.934830
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_101]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -223.737686, -16.307760, -19.130770
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_102]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -229.684387, -16.307205, -15.554610
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_103]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -229.475266, -16.307446, -14.677942
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_104]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -228.528442, -16.307760, -19.189295
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_105]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_5_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -228.987747, -16.307760, -20.299896
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_106]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = way_00
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 70.052063, -1.328750, 157.111496
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
 [object_11]
         clsid                            = 7
         co_flags                         = 2
@@ -85,7 +190,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -190.175293, -17.279440, -15.408180
+        wp_0_pos                         = -190.398209, -17.279440, -15.348677
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -205,7 +310,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -150.398895, -19.029530, -23.434280
+        wp_0_pos                         = -149.736450, -19.027380, -23.774736
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -255,7 +360,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -146.807297, -19.029770, -23.531700
+        wp_0_pos                         = -146.957718, -19.027691, -23.817858
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -270,7 +375,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -171.164001, -20.214621, -46.399151
+        wp_0_pos                         = -171.576035, -20.281519, -46.198387
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -614,7 +719,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 70.624474, 1.869999, 149.746094
+        wp_0_pos                         = 65.626877, 1.870000, 159.316055
         wp_0_selected                    = off
         wp_10_flags                      = 0
         wp_10_name                       = wp10
@@ -959,7 +1064,7 @@
         version                          = 19
         wp_0_flags                       = 2
         wp_0_name                        = wp
-        wp_0_pos                         = -130.522308, -19.633881, -41.794762
+        wp_0_pos                         = -214.275284, -16.999151, -28.586487
         wp_0_selected                    = off
         wp_1_flags                       = 1
         wp_1_name                        = wp_00
@@ -1356,7 +1461,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -34.508339, -39.795757, -254.500381
+        wp_0_pos                         = -34.201660, -39.795757, -253.339111
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -1539,6 +1644,141 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_71]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_6_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 47.669231, 5.760057, 296.277618
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_72]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -48.333496, -38.897472, -223.255722
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_73]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -29.243956, -39.795757, -254.254730
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_74]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -29.951292, -39.795757, -251.523544
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_75]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -12.970189, -39.795757, -253.239258
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_76]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -7.437559, -39.819725, -251.637863
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_77]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -43.897850, -38.897472, -225.097748
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_78]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -61.664032, -38.897472, -222.486893
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_79]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -57.379463, -38.897472, -218.880539
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_8]
         clsid                            = 7
         co_flags                         = 2
@@ -1554,6 +1794,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_80]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -69.255150, -38.897137, -201.371689
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_81]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_3_1_surge_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -67.673645, -38.897408, -197.412399
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_82]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -168.679413, 0.012209, 190.246399
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_83]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -167.185760, 0.012210, 188.972733
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_84]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -169.296265, 0.012210, 186.526794
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_85]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -168.076630, 0.012209, 186.813614
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_86]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -164.950943, 0.012209, 188.160706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_87]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -162.841446, 0.012210, 186.951843
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_88]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 245.598419, -0.000026, 73.622711
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_89]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 244.365936, -0.000026, 75.416290
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_9]
         clsid                            = 7
         co_flags                         = 2
@@ -1566,6 +1956,156 @@
         wp_0_flags                       = 0
         wp_0_name                        = wp00
         wp_0_pos                         = -197.171997, -18.818640, -49.952641
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_90]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 239.343018, -0.000026, 73.405273
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_91]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 240.632034, -0.000027, 75.688995
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_92]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 252.415527, -0.000025, 28.904819
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_93]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 252.527328, -0.000024, 32.070728
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_94]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 244.286697, -2.499072, 36.355942
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_95]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 246.471542, -2.500026, 35.069721
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_96]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 241.964828, -0.000025, 36.273605
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_97]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 240.190445, -0.000025, 36.291851
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_98]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 242.976074, -0.000025, 43.828068
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_99]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_2_3_surge_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 239.723129, -0.000025, 42.718792
         wp_0_selected                    = off
         wp_count                         = 1
  
