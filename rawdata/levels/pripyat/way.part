@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1255
+        objects_count                    = 1269
         version                          = 0
  
 [modif]
@@ -6117,6 +6117,81 @@
         wp_0_selected                    = on
         wp_count                         = 1
  
+[object_1255]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 61.282299, 8.711746, -131.714600
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1256]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 60.871811, 8.790030, -130.974319
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1257]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 62.028221, 12.633086, -131.468033
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1258]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 60.886120, 12.632928, -131.597183
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1259]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 61.779259, 16.527534, -130.923248
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_126]
         clsid                            = 7
         co_flags                         = 2
@@ -6129,6 +6204,151 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00|a=hide"
         wp_0_pos                         = 187.229202, -0.448417, 27.851940
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1260]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 61.611385, 16.527534, -130.892517
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1261]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 59.415371, 16.526220, -130.356003
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 49.182262, 16.571039, -143.390274
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_1262]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        name                             = pri_b35_military_camper_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=walk
+        wp_0_pos                         = 58.939228, 16.527534, -129.775314
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01|a=walk
+        wp_1_pos                         = 50.366497, 16.566971, -142.121109
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_1263]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 45.989517, 16.597630, -136.359955
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1264]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_camper_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 46.210770, 16.557751, -136.703705
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1265]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_merc_grifon_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=guard_chasovoy
+        wp_0_pos                         = 46.328930, 16.541800, -140.158401
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1266]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_merc_grifon_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 44.572380, 16.540440, -139.871094
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1267]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_merc_trader_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=sit_ass
+        wp_0_pos                         = 47.152161, 16.543159, -140.295197
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1268]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_b35_military_merc_trader_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = 47.232620, 16.589750, -141.771606
         wp_0_selected                    = off
         wp_count                         = 1
  
