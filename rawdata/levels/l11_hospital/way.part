@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 262
+        objects_count                    = 263
         version                          = 0
  
 [modif]
@@ -3171,6 +3171,21 @@
         wp_0_flags                       = 2
         wp_0_name                        = name00
         wp_0_pos                         = -93.184120, 32.230888, 613.911621
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_262]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = kat_crow_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -92.564873, 32.152145, 802.677307
         wp_0_selected                    = off
         wp_count                         = 1
  

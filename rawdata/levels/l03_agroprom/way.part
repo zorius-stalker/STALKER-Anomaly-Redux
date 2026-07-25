@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 660
+        objects_count                    = 654
         version                          = 0
  
 [modif]
@@ -11945,36 +11945,6 @@
 [object_646]
         clsid                            = 7
         co_flags                         = 2
-        name                             = duty_base_technic_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = name00
-        wp_0_pos                         = -130.929092, 5.000061, -198.181793
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_647]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = duty_base_technic_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = name00
-        wp_0_pos                         = -163.658295, -0.200207, -214.230896
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_648]
-        clsid                            = 7
-        co_flags                         = 2
         link_wp_0_0                      = 1.000000, 1.000000
         link_wp_1_0                      = 2.000000, 1.000000
         link_wp_2_0                      = 3.000000, 1.000000
@@ -12017,7 +11987,7 @@
         wp_6_selected                    = off
         wp_count                         = 7
  
-[object_649]
+[object_647]
         clsid                            = 7
         co_flags                         = 2
         link_wp_0_0                      = 1.000000, 1.000000
@@ -12072,6 +12042,36 @@
         wp_8_selected                    = off
         wp_count                         = 9
  
+[object_648]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jump_mob
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 74.979599, 2.292211, -251.002808
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_649]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 5.598974, -0.225642, 26.491409
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_65]
         clsid                            = 7
         co_flags                         = 2
@@ -12090,96 +12090,6 @@
 [object_650]
         clsid                            = 7
         co_flags                         = 2
-        name                             = jump_mob
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = 74.979599, 2.292211, -251.002808
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_651]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = shooting_look_way
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -178.764603, -0.200202, -140.341400
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_652]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = shooting_look_way_back
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -181.203201, 0.558057, -131.748596
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_653]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = shooting_stand_way
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -180.332108, -0.200202, -140.352600
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_654]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = shooting_stand_way_back
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -181.977493, 0.558057, -131.756302
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_655]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = spawn_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = name00
-        wp_0_pos                         = 5.598974, -0.225642, 26.491409
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_656]
-        clsid                            = 7
-        co_flags                         = 2
         name                             = spawn_player_army
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
@@ -12192,7 +12102,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_657]
+[object_651]
         clsid                            = 7
         co_flags                         = 2
         name                             = yan_smart_terrain_6_2_kamp_1
@@ -12207,7 +12117,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_658]
+[object_652]
         clsid                            = 7
         co_flags                         = 0
         name                             = agr_space_restrictor_to_agr_ug_2_drop
@@ -12222,7 +12132,7 @@
         wp_0_selected                    = on
         wp_count                         = 1
  
-[object_659]
+[object_653]
         clsid                            = 7
         co_flags                         = 0
         name                             = agr_space_restrictor_to_agr_ug_5_drop

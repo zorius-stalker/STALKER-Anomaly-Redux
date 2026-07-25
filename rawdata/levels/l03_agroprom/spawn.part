@@ -26486,7 +26486,9 @@ controled_bones = whell    // ?????? ????????? ?? ?????? ???? ?????? (??????? ??
         000035                           = 0
         000036                           = 0
         000037                           = "animpoint_stay_table"
-        000038                           = 0
+        000038                           = 1
+        000039                           = "animpoint_stay_table"
+        000040                           = 1
         fl                               = 0
         name                             = smart_cover
  
