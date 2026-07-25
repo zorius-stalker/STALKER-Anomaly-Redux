@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 260
+        objects_count                    = 261
         version                          = 0
  
 [modif]
@@ -11330,6 +11330,50 @@ ignore_static"
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
+ 
+[object_260]
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = pas_b400_main_story_6_jup_ug_documents
+        position                         = 36.602299, 12.134100, 1.685200
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_260_spawndata]
+        000001                           = 1
+        000002                           = "main_story_6_jup_ug_documents"
+        000003                           = "pas_b400_main_story_6_jup_ug_documents"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 36.602299, 12.134100, 1.685200
+        000007                           = 0.000000, -0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -241
+        000024                           = "[ph_heavy]"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipments\quest\notes_writing_book_1"
+        000028                           = 0
+        000029                           = 1.000000
+        000030                           = 0
+        fl                               = 0
+        name                             = main_story_6_jup_ug_documents
  
 [object_26_spawndata]
         000001                           = 1
