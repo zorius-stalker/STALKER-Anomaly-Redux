@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 354
+        objects_count                    = 355
         version                          = 0
  
 [modif]
@@ -15124,6 +15124,50 @@ cfg = scripts\labx8\lx8_sr_tushkano_raid.ltx"
         000040                           = 0
         fl                               = 0
         name                             = zone_mine_gravitational_weak
+ 
+[object_354]
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = labx8_main_story_5_lab_x8_documents
+        position                         = -58.755402, -16.653219, 100.169296
+        rotation                         = -0.000687, -0.000001, -0.000878
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_354_spawndata]
+        000001                           = 1
+        000002                           = "main_story_5_lab_x8_documents"
+        000003                           = "labx8_main_story_5_lab_x8_documents"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -58.755402, -16.653219, 100.169296
+        000007                           = -0.000687, -0.000001, -0.000878
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = "[ph_heavy]"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\equipments\quest\notes_document_case_3"
+        000028                           = 0
+        000029                           = 1.000000
+        000030                           = 0
+        fl                               = 0
+        name                             = main_story_5_lab_x8_documents
  
 [object_35_spawndata]
         000001                           = 1
