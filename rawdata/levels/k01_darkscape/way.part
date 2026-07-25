@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 237
+        objects_count                    = 250
         version                          = 0
  
 [modif]
@@ -4535,6 +4535,61 @@
         wp_1_selected                    = off
         wp_count                         = 2
  
+[object_237]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_ht_actor_cam_position_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 328.414307, 20.116541, 285.512207
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_238]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=search|t=5000|sigtm=cut_anim_end_1
+        wp_0_pos                         = 277.209595, -0.519319, -191.781906
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_239]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        name                             = ds2_domik_st_ht_cut_scene_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 285.556305, -0.688713, -188.317307
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 282.136810, -0.519879, -188.287598
+        wp_1_selected                    = off
+        wp_2_flags                       = 1
+        wp_2_name                        = wp02
+        wp_2_pos                         = 280.723389, -0.519721, -189.695801
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
 [object_24]
         clsid                            = 7
         co_flags                         = 2
@@ -4547,6 +4602,161 @@
         wp_0_flags                       = 0
         wp_0_name                        = wp00
         wp_0_pos                         = 274.090515, -0.519320, -188.528000
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_240]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_end_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 277.209595, -0.519319, -191.781906
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_241]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_end_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 280.723389, -0.519721, -189.695801
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_242]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_end_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 251.990295, -0.517644, -184.784500
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_243]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_end_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 254.111603, -0.519320, -188.291397
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_244]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_cut_scene_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 2
+        wp_0_name                        = wp00|a=search|t=5000|sigtm=cut_anim_end_2
+        wp_0_pos                         = 251.990295, -0.517644, -184.784500
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_245]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = ds2_domik_st_ht_cut_scene_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 258.280914, -0.519320, -188.304901
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 254.111603, -0.519320, -188.291397
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_246]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_monolog_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 266.672791, -0.686145, -198.804504
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_247]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_monolog_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 265.286804, -0.667422, -199.494705
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_248]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_monolog_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 244.453201, -0.699190, -172.160400
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_249]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = ds2_domik_st_ht_monolog_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 243.635101, -0.638634, -170.824005
         wp_0_selected                    = off
         wp_count                         = 1
  
