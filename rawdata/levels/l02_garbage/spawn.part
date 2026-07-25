@@ -14398,7 +14398,9 @@ ignore_static"
         000021                           = 1
         000022                           = -1
         000023                           = -198
-        000024                           = ""
+        000024                           = "[logic]
+cfg = scripts\garbage\gar_smart_terrain_3_5_radio.ltx
+END"
         000025                           = -1
         000026                           = -1
         000027                           = "dynamics\el_tehnika\disel_generator"

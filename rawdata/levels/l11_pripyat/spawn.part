@@ -11418,7 +11418,9 @@ community = small_box_generic"
         000021                           = 1
         000022                           = -1
         000023                           = -198
-        000024                           = ""
+        000024                           = "[logic]
+cfg = scripts\pripyat\pri_monolith_radio.ltx
+END"
         000025                           = -1
         000026                           = -1
         000027                           = "dynamics\weapons\wpn_sig550\wpn_sig550"
