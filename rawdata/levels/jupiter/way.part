@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1401
+        objects_count                    = 1407
         version                          = 0
  
 [modif]
@@ -8754,7 +8754,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 370.081207, 27.543530, -363.707306
+        wp_0_pos                         = 369.663239, 27.544361, -363.210968
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -8859,7 +8859,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 352.484802, 27.542891, -365.971802
+        wp_0_pos                         = 352.019104, 27.544361, -366.174103
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -8980,6 +8980,96 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
         wp_0_pos                         = 379.092499, 27.543461, -359.061798
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1401]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 364.104797, 27.543320, -377.985687
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1402]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 356.066498, 27.543610, -375.926697
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1403]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 334.158813, 27.542999, -385.824188
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1404]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 343.115509, 27.542040, -379.800415
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1405]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 352.764191, 27.538750, -399.738495
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1406]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_army_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 366.668213, 27.543221, -398.056305
         wp_0_selected                    = off
         wp_count                         = 1
  
