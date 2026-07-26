@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 783
+        objects_count                    = 785
         version                          = 0
  
 [modif]
@@ -15655,6 +15655,36 @@
         wp_9_pos                         = 151.501694, 5.834500, -266.914795
         wp_9_selected                    = off
         wp_count                         = 16
+ 
+[object_783]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = val_smart_terrain_1_2_leader_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 155.346100, 5.830525, -269.448608
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_784]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = val_smart_terrain_1_2_leader_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 155.310303, 5.830525, -270.445404
+        wp_0_selected                    = off
+        wp_count                         = 1
  
 [object_79]
         clsid                            = 7
