@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 336
+        objects_count                    = 334
         version                          = 0
  
 [modif]
@@ -12569,9 +12569,9 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
-        name                             = sar_zone_mine_gravitational_strong
-        position                         = 97.085320, 59.904331, 50.852928
-        rotation                         = 0.175522, -0.009271, 0.053043
+        name                             = sar_zone_mine_gravitational_strong_0001
+        position                         = 21.228920, 59.241051, -4.006901
+        rotation                         = -0.000686, -0.000321, -0.436994
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -12580,8 +12580,8 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
-        position                         = 97.085320, 59.904331, 50.852928
-        rotation                         = 0.175522, -0.009271, 0.053043
+        position                         = 21.228920, 59.241051, -4.006901
+        rotation                         = -0.000686, -0.000321, -0.436994
         scale                            = 1.000000, 1.000000, 1.000000
         shape_center_0                   = 0.000000, 0.000000, 0.000000
         shape_radius_0                   = 4.000000
@@ -12593,11 +12593,11 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
 [object_308_spawndata]
         000001                           = 1
         000002                           = "zone_mine_gravitational_strong"
-        000003                           = "sar_zone_mine_gravitational_strong"
+        000003                           = "sar_zone_mine_gravitational_strong_0001"
         000004                           = 0
         000005                           = 254
-        000006                           = 97.085320, 59.904331, 50.852928
-        000007                           = 0.175522, -0.009271, 0.053043
+        000006                           = 21.228920, 59.241051, -4.006901
+        000007                           = -0.000686, -0.000321, -0.436994
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -12638,9 +12638,9 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
-        name                             = sar_zone_mine_gravitational_strong_0000
-        position                         = 67.806580, 57.817211, 51.059189
-        rotation                         = -0.050023, -0.001975, -0.039474
+        name                             = sar_zone_mine_gravitational_strong_0002
+        position                         = 25.108311, 59.669781, -6.725718
+        rotation                         = 0.223736, 0.030472, -0.136527
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -12649,11 +12649,11 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
-        position                         = 67.806580, 57.817211, 51.059189
-        rotation                         = -0.050023, -0.001975, -0.039474
+        position                         = 25.108311, 59.669781, -6.725718
+        rotation                         = 0.223736, 0.030472, -0.136527
         scale                            = 1.000000, 1.000000, 1.000000
         shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 3.200000
+        shape_radius_0                   = 4.000000
         shape_type                       = 0
         shape_type_0                     = 0
         shapes_count                     = 1
@@ -12662,11 +12662,11 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
 [object_309_spawndata]
         000001                           = 1
         000002                           = "zone_mine_gravitational_strong"
-        000003                           = "sar_zone_mine_gravitational_strong_0000"
+        000003                           = "sar_zone_mine_gravitational_strong_0002"
         000004                           = 0
         000005                           = 254
-        000006                           = 67.806580, 57.817211, 51.059189
-        000007                           = -0.050023, -0.001975, -0.039474
+        000006                           = 25.108311, 59.669781, -6.725718
+        000007                           = 0.223736, 0.030472, -0.136527
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -12689,7 +12689,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         000027                           = 1
         000028                           = 0
         000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 3.200000
+        000030                           = 4.000000
         000031                           = 0
         000032                           = 0.000000
         000033                           = -1
@@ -12745,144 +12745,6 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
-        name                             = sar_zone_mine_gravitational_strong_0001
-        position                         = 21.228920, 59.241051, -4.006901
-        rotation                         = -0.000686, -0.000321, -0.436994
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_310_attached_0]
-        clsid                            = 4
-        co_flags                         = 2
-        name                             = shape
-        position                         = 21.228920, 59.241051, -4.006901
-        rotation                         = -0.000686, -0.000321, -0.436994
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 4.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_310_spawndata]
-        000001                           = 1
-        000002                           = "zone_mine_gravitational_strong"
-        000003                           = "sar_zone_mine_gravitational_strong_0001"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 21.228920, 59.241051, -4.006901
-        000007                           = -0.000686, -0.000321, -0.436994
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 4.000000
-        000031                           = 0
-        000032                           = 0.000000
-        000033                           = -1
-        000034                           = 0
-        000035                           = 0
-        000036                           = 0
-        000037                           = 30.000000
-        000038                           = 32
-        000039                           = 0
-        000040                           = 0
-        fl                               = 0
-        name                             = zone_mine_gravitational_strong
- 
-[object_311]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = sar_zone_mine_gravitational_strong_0002
-        position                         = 25.108311, 59.669781, -6.725718
-        rotation                         = 0.223736, 0.030472, -0.136527
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_311_attached_0]
-        clsid                            = 4
-        co_flags                         = 2
-        name                             = shape
-        position                         = 25.108311, 59.669781, -6.725718
-        rotation                         = 0.223736, 0.030472, -0.136527
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 4.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_311_spawndata]
-        000001                           = 1
-        000002                           = "zone_mine_gravitational_strong"
-        000003                           = "sar_zone_mine_gravitational_strong_0002"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 25.108311, 59.669781, -6.725718
-        000007                           = 0.223736, 0.030472, -0.136527
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 4.000000
-        000031                           = 0
-        000032                           = 0.000000
-        000033                           = -1
-        000034                           = 0
-        000035                           = 0
-        000036                           = 0
-        000037                           = 30.000000
-        000038                           = 32
-        000039                           = 0
-        000040                           = 0
-        fl                               = 0
-        name                             = zone_mine_gravitational_strong
- 
-[object_312]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 2
         name                             = sar_zone_mine_gravitational_weak
         position                         = 44.900002, 56.000000, 44.939999
         rotation                         = 0.000000, 0.000000, 0.000000
@@ -12890,7 +12752,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_312_attached_0]
+[object_310_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -12904,7 +12766,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_312_spawndata]
+[object_310_spawndata]
         000001                           = 1
         000002                           = "zone_mine_gravitational_weak"
         000003                           = "sar_zone_mine_gravitational_weak"
@@ -12948,7 +12810,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_gravitational_weak
  
-[object_313]
+[object_311]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -12959,7 +12821,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_313_attached_0]
+[object_311_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -12973,7 +12835,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_313_spawndata]
+[object_311_spawndata]
         000001                           = 1
         000002                           = "zone_mine_gravitational_weak"
         000003                           = "sar_zone_mine_gravitational_weak_0000"
@@ -13017,7 +12879,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_gravitational_weak
  
-[object_314]
+[object_312]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13028,7 +12890,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_314_attached_0]
+[object_312_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13042,7 +12904,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_314_spawndata]
+[object_312_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong"
@@ -13086,7 +12948,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_315]
+[object_313]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13097,7 +12959,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_315_attached_0]
+[object_313_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13111,7 +12973,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_315_spawndata]
+[object_313_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0000"
@@ -13155,7 +13017,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_316]
+[object_314]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13166,7 +13028,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_316_attached_0]
+[object_314_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13180,7 +13042,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_316_spawndata]
+[object_314_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0001"
@@ -13224,7 +13086,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_317]
+[object_315]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13235,7 +13097,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_317_attached_0]
+[object_315_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13249,7 +13111,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_317_spawndata]
+[object_315_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0002"
@@ -13293,7 +13155,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_318]
+[object_316]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13304,7 +13166,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_318_attached_0]
+[object_316_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13318,7 +13180,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_318_spawndata]
+[object_316_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0003"
@@ -13362,7 +13224,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_319]
+[object_317]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13373,7 +13235,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_319_attached_0]
+[object_317_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13387,7 +13249,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_319_spawndata]
+[object_317_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0004"
@@ -13395,6 +13257,144 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         000005                           = 254
         000006                           = 17.685900, 49.421570, -8.479285
         000007                           = -0.341160, 0.866431, -1.847806
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 0.600000
+        000031                           = 0
+        000032                           = 0.000000
+        000033                           = -1
+        000034                           = 0
+        000035                           = 0
+        000036                           = 0
+        000037                           = 30.000000
+        000038                           = 32
+        000039                           = 0
+        000040                           = 0
+        fl                               = 0
+        name                             = zone_mine_thermal_strong
+ 
+[object_318]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = sar_zone_mine_thermal_strong_0005
+        position                         = 18.406420, 49.275181, -8.934570
+        rotation                         = -0.341090, 0.866575, -1.847677
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_318_attached_0]
+        clsid                            = 4
+        co_flags                         = 2
+        name                             = shape
+        position                         = 18.406420, 49.275181, -8.934570
+        rotation                         = -0.341090, 0.866575, -1.847677
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 0.600000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_318_spawndata]
+        000001                           = 1
+        000002                           = "zone_mine_thermal_strong"
+        000003                           = "sar_zone_mine_thermal_strong_0005"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 18.406420, 49.275181, -8.934570
+        000007                           = -0.341090, 0.866575, -1.847677
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 0.600000
+        000031                           = 0
+        000032                           = 0.000000
+        000033                           = -1
+        000034                           = 0
+        000035                           = 0
+        000036                           = 0
+        000037                           = 30.000000
+        000038                           = 32
+        000039                           = 0
+        000040                           = 0
+        fl                               = 0
+        name                             = zone_mine_thermal_strong
+ 
+[object_319]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = sar_zone_mine_thermal_strong_0006
+        position                         = 0.000000, 49.290001, -9.350000
+        rotation                         = -0.194056, -0.076750, -0.379454
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_319_attached_0]
+        clsid                            = 4
+        co_flags                         = 2
+        name                             = shape
+        position                         = 0.000000, 49.290001, -9.350000
+        rotation                         = -0.194056, -0.076750, -0.379454
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 0.600000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_319_spawndata]
+        000001                           = 1
+        000002                           = "zone_mine_thermal_strong"
+        000003                           = "sar_zone_mine_thermal_strong_0006"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.000000, 49.290001, -9.350000
+        000007                           = -0.194056, -0.076750, -0.379454
         000008                           = 0
         000009                           = 65535
         000010                           = 65535
@@ -13473,9 +13473,9 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
-        name                             = sar_zone_mine_thermal_strong_0005
-        position                         = 18.406420, 49.275181, -8.934570
-        rotation                         = -0.341090, 0.866575, -1.847677
+        name                             = sar_zone_mine_thermal_strong_0007
+        position                         = 19.041941, 49.962860, -9.601765
+        rotation                         = -0.341321, 0.866639, -1.847814
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -13484,8 +13484,8 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
-        position                         = 18.406420, 49.275181, -8.934570
-        rotation                         = -0.341090, 0.866575, -1.847677
+        position                         = 19.041941, 49.962860, -9.601765
+        rotation                         = -0.341321, 0.866639, -1.847814
         scale                            = 1.000000, 1.000000, 1.000000
         shape_center_0                   = 0.000000, 0.000000, 0.000000
         shape_radius_0                   = 0.600000
@@ -13495,144 +13495,6 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         version                          = 2
  
 [object_320_spawndata]
-        000001                           = 1
-        000002                           = "zone_mine_thermal_strong"
-        000003                           = "sar_zone_mine_thermal_strong_0005"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 18.406420, 49.275181, -8.934570
-        000007                           = -0.341090, 0.866575, -1.847677
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 0.600000
-        000031                           = 0
-        000032                           = 0.000000
-        000033                           = -1
-        000034                           = 0
-        000035                           = 0
-        000036                           = 0
-        000037                           = 30.000000
-        000038                           = 32
-        000039                           = 0
-        000040                           = 0
-        fl                               = 0
-        name                             = zone_mine_thermal_strong
- 
-[object_321]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = sar_zone_mine_thermal_strong_0006
-        position                         = 0.000000, 49.290001, -9.350000
-        rotation                         = -0.194056, -0.076750, -0.379454
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_321_attached_0]
-        clsid                            = 4
-        co_flags                         = 2
-        name                             = shape
-        position                         = 0.000000, 49.290001, -9.350000
-        rotation                         = -0.194056, -0.076750, -0.379454
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 0.600000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_321_spawndata]
-        000001                           = 1
-        000002                           = "zone_mine_thermal_strong"
-        000003                           = "sar_zone_mine_thermal_strong_0006"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 0.000000, 49.290001, -9.350000
-        000007                           = -0.194056, -0.076750, -0.379454
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 0.600000
-        000031                           = 0
-        000032                           = 0.000000
-        000033                           = -1
-        000034                           = 0
-        000035                           = 0
-        000036                           = 0
-        000037                           = 30.000000
-        000038                           = 32
-        000039                           = 0
-        000040                           = 0
-        fl                               = 0
-        name                             = zone_mine_thermal_strong
- 
-[object_322]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = sar_zone_mine_thermal_strong_0007
-        position                         = 19.041941, 49.962860, -9.601765
-        rotation                         = -0.341321, 0.866639, -1.847814
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_322_attached_0]
-        clsid                            = 4
-        co_flags                         = 2
-        name                             = shape
-        position                         = 19.041941, 49.962860, -9.601765
-        rotation                         = -0.341321, 0.866639, -1.847814
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 0.600000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_322_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0007"
@@ -13676,7 +13538,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_323]
+[object_321]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13687,7 +13549,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_323_attached_0]
+[object_321_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13701,7 +13563,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_323_spawndata]
+[object_321_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0008"
@@ -13745,7 +13607,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_324]
+[object_322]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13756,7 +13618,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_324_attached_0]
+[object_322_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13770,7 +13632,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_324_spawndata]
+[object_322_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0009"
@@ -13814,7 +13676,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_325]
+[object_323]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13825,7 +13687,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_325_attached_0]
+[object_323_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13839,7 +13701,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_325_spawndata]
+[object_323_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0010"
@@ -13883,7 +13745,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_326]
+[object_324]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13894,7 +13756,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_326_attached_0]
+[object_324_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13908,7 +13770,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_326_spawndata]
+[object_324_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0011"
@@ -13952,7 +13814,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_327]
+[object_325]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -13963,7 +13825,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_327_attached_0]
+[object_325_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -13977,7 +13839,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_327_spawndata]
+[object_325_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0012"
@@ -14021,7 +13883,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_328]
+[object_326]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14032,7 +13894,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_328_attached_0]
+[object_326_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14046,7 +13908,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_328_spawndata]
+[object_326_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0013"
@@ -14090,7 +13952,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_329]
+[object_327]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14101,7 +13963,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_329_attached_0]
+[object_327_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14115,7 +13977,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_329_spawndata]
+[object_327_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0014"
@@ -14159,45 +14021,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_32_spawndata]
-        000001                           = 1
-        000002                           = "graph_point"
-        000003                           = "graph_point_0032"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 66.156151, 5.039885, 6.860797
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 0
-        000018                           = 0
-        000019                           = ""
-        000020                           = ""
-        000021                           = 0
-        000022                           = 0
-        000023                           = 0
-        000024                           = 0
-        fl                               = 0
-        name                             = graph_point
- 
-[object_33]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = graph_point_0033
-        position                         = 60.812351, 7.365136, 6.292372
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_330]
+[object_328]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14208,7 +14032,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_330_attached_0]
+[object_328_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14222,7 +14046,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_330_spawndata]
+[object_328_spawndata]
         000001                           = 1
         000002                           = "zone_mine_thermal_strong"
         000003                           = "sar_zone_mine_thermal_strong_0015"
@@ -14266,7 +14090,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         fl                               = 0
         name                             = zone_mine_thermal_strong
  
-[object_331]
+[object_329]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14277,7 +14101,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         type                             = 2
         version                          = 23
  
-[object_331_attached_0]
+[object_329_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14291,7 +14115,7 @@ cfg = scripts\sarcofag\sar_monolith_noise.ltx"
         shapes_count                     = 1
         version                          = 2
  
-[object_331_spawndata]
+[object_329_spawndata]
         000001                           = 1
         000002                           = "zone_monolith"
         000003                           = "sar_zone_monolith"
@@ -14336,7 +14160,45 @@ story_id = sar_zone_monolith"
         fl                               = 0
         name                             = zone_monolith
  
-[object_332]
+[object_32_spawndata]
+        000001                           = 1
+        000002                           = "graph_point"
+        000003                           = "graph_point_0032"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 66.156151, 5.039885, 6.860797
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 0
+        000018                           = 0
+        000019                           = ""
+        000020                           = ""
+        000021                           = 0
+        000022                           = 0
+        000023                           = 0
+        000024                           = 0
+        fl                               = 0
+        name                             = graph_point
+ 
+[object_33]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = graph_point_0033
+        position                         = 60.812351, 7.365136, 6.292372
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_330]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14347,7 +14209,7 @@ story_id = sar_zone_monolith"
         type                             = 2
         version                          = 23
  
-[object_332_attached_0]
+[object_330_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14361,7 +14223,7 @@ story_id = sar_zone_monolith"
         shapes_count                     = 1
         version                          = 2
  
-[object_332_spawndata]
+[object_330_spawndata]
         000001                           = 1
         000002                           = "zone_radioactive_average"
         000003                           = "sar_zone_radioactive_killing"
@@ -14405,7 +14267,7 @@ story_id = sar_zone_monolith"
         fl                               = 0
         name                             = zone_radioactive_average
  
-[object_333]
+[object_331]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14416,7 +14278,7 @@ story_id = sar_zone_monolith"
         type                             = 2
         version                          = 23
  
-[object_333_attached_0]
+[object_331_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14432,7 +14294,7 @@ story_id = sar_zone_monolith"
         shapes_count                     = 1
         version                          = 2
  
-[object_333_spawndata]
+[object_331_spawndata]
         000001                           = 1
         000002                           = "zone_radioactive_average"
         000003                           = "sar_zone_radioactive_strong"
@@ -14478,7 +14340,7 @@ story_id = sar_zone_monolith"
         fl                               = 0
         name                             = zone_radioactive_average
  
-[object_334]
+[object_332]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14489,7 +14351,7 @@ story_id = sar_zone_monolith"
         type                             = 2
         version                          = 23
  
-[object_334_attached_0]
+[object_332_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14505,7 +14367,7 @@ story_id = sar_zone_monolith"
         shapes_count                     = 1
         version                          = 2
  
-[object_334_spawndata]
+[object_332_spawndata]
         000001                           = 1
         000002                           = "zone_radioactive_weak"
         000003                           = "sar_zone_radioactive_average"
@@ -14551,7 +14413,7 @@ story_id = sar_zone_monolith"
         fl                               = 0
         name                             = zone_radioactive_weak
  
-[object_335]
+[object_333]
         attached_count                   = 1
         clsid                            = 6
         co_flags                         = 2
@@ -14562,7 +14424,7 @@ story_id = sar_zone_monolith"
         type                             = 2
         version                          = 23
  
-[object_335_attached_0]
+[object_333_attached_0]
         clsid                            = 4
         co_flags                         = 2
         name                             = shape
@@ -14578,7 +14440,7 @@ story_id = sar_zone_monolith"
         shapes_count                     = 1
         version                          = 2
  
-[object_335_spawndata]
+[object_333_spawndata]
         000001                           = 1
         000002                           = "zone_radioactive_weak"
         000003                           = "sar_zone_radioactive_weak"
