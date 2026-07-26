@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 382
+        objects_count                    = 384
         version                          = 0
  
 [modif]
@@ -8856,6 +8856,36 @@
         wp_0_name                        = wp
         wp_0_pos                         = 368.138336, -8.034190, 36.060776
         wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_382]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes_smart_terran_soldier_ht_commander_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 287.228088, -0.000950, -218.860306
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_383]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes_smart_terran_soldier_ht_commander_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 287.219604, -0.000950, -219.859406
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_39]
