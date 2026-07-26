@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1408
+        objects_count                    = 1409
         version                          = 0
  
 [modif]
@@ -9102,6 +9102,35 @@
         wp_2_selected                    = off
         wp_count                         = 3
  
+[object_1408]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = jup_a6_duty_leader_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -55.198147, 3.488694, 179.111481
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = -57.436569, 3.503694, 179.948547
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = -54.887665, 3.488694, 176.867950
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
 [object_141]
         clsid                            = 7
         co_flags                         = 2
@@ -10410,7 +10439,7 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
         wp_0_pos                         = -55.592690, 3.503694, 179.130005
-        wp_0_selected                    = off
+        wp_0_selected                    = on
         wp_1_flags                       = 2
         wp_1_name                        = "wp01"
         wp_1_pos                         = -56.849789, 3.503694, 179.573593
@@ -10418,7 +10447,7 @@
         wp_2_flags                       = 4
         wp_2_name                        = "wp02"
         wp_2_pos                         = -54.960442, 3.488694, 177.727097
-        wp_2_selected                    = off
+        wp_2_selected                    = on
         wp_count                         = 3
  
 [object_203]
@@ -18678,7 +18707,7 @@
         wp_5_selected                    = off
         wp_6_flags                       = 64
         wp_6_name                        = "wp06"
-        wp_6_pos                         = 114.011200, 19.369400, -381.708710
+        wp_6_pos                         = 113.256813, 17.450703, -380.615295
         wp_6_selected                    = off
         wp_7_flags                       = 128
         wp_7_name                        = "wp07"
@@ -22938,7 +22967,7 @@
         wp_1_selected                    = off
         wp_2_flags                       = 4
         wp_2_name                        = "wp02"
-        wp_2_pos                         = 417.691986, 9.974358, -79.091507
+        wp_2_pos                         = 418.342529, 9.955384, -79.220573
         wp_2_selected                    = off
         wp_3_flags                       = 8
         wp_3_name                        = "wp03"
