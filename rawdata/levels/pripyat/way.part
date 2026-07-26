@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1283
+        objects_count                    = 1286
         version                          = 0
  
 [modif]
@@ -6611,6 +6611,51 @@
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
         wp_0_pos                         = 45.586208, 16.567490, -140.752396
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1283]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a17_gorobez_idle_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 228.353867, 4.449273, 0.574080
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1284]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a17_gorobez_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 225.202805, 4.448091, 3.199907
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1285]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a17_gorobez_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 224.435867, 4.449311, 3.760335
         wp_0_selected                    = off
         wp_count                         = 1
  
