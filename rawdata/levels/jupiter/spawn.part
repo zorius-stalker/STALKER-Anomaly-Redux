@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 2315
+        objects_count                    = 2316
         version                          = 0
  
 [modif]
@@ -93679,6 +93679,71 @@ ignore_static"
         000034                           = "link"
         fl                               = 0
         name                             = jup_b219_gate
+ 
+[object_2315]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = jup_b8_smart_terrain_ht_cut_scene_1_restr
+        position                         = 384.235687, 27.552999, -357.778687
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_2315_attached_0]
+        clsid                            = 4
+        co_flags                         = 2
+        name                             = shape
+        position                         = 384.235687, 27.552999, -357.778687
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_matrix_c_0                 = 0.000000, 0.000000, 0.000000
+        shape_matrix_i_0                 = 4.000000, 0.000000, 0.000000
+        shape_matrix_j_0                 = 0.000000, 5.000000, 0.000000
+        shape_matrix_k_0                 = 0.000000, 0.000000, 4.000000
+        shape_type                       = 0
+        shape_type_0                     = 1
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_2315_spawndata]
+        000001                           = 1
+        000002                           = "space_restrictor"
+        000003                           = "jup_b8_smart_terrain_ht_cut_scene_1_restr"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 384.235687, 27.552999, -357.778687
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = "[logic]
+cfg = scripts\jupiter\jup_b8_hidden_threat_sr_1_logic.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 1
+        000029                           = 4.000000, 0.000000, 0.000000
+        000030                           = 0.000000, 5.000000, 0.000000
+        000031                           = 0.000000, 0.000000, 4.000000
+        000032                           = 0.000000, 0.000000, 0.000000
+        000033                           = 3
+        fl                               = 0
+        name                             = space_restrictor
  
 [object_231_spawndata]
         000001                           = 1
