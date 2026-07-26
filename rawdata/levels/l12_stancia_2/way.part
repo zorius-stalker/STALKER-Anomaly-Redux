@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 480
+        objects_count                    = 498
         version                          = 0
  
 [modif]
@@ -8089,6 +8089,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_480]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 7.699757, 4.257839, 139.280701
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_481]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.087238, 4.296237, 141.375397
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_482]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 21.698481, 4.655525, 137.852203
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_483]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 21.722679, 4.646122, 139.316299
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_484]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 6.322468, 4.146421, 148.370300
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_485]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 7.693943, 4.175449, 148.371704
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_486]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.849270, 4.819295, 159.285706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_487]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 16.849010, 4.599781, 161.080902
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_488]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.849270, 4.819295, 159.285706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_489]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 12.588520, 4.385167, 161.013504
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_49]
         clsid                            = 7
         co_flags                         = 2
@@ -8103,6 +8253,165 @@
         wp_0_pos                         = 176.695404, 70.374153, 132.818405
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_490]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.849270, 4.819295, 159.285706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_491]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 12.568110, 4.336526, 156.810394
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_492]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 14.849270, 4.819295, 159.285706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_493]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 16.824080, 4.516734, 156.773895
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_494]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_patrol_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 2
+        wp_0_name                        = wp00|a=guard
+        wp_0_pos                         = 40.634251, 4.991235, 143.489807
+        wp_0_selected                    = off
+        wp_1_flags                       = 4
+        wp_1_name                        = wp01|a=binocular
+        wp_1_pos                         = 41.842411, 4.880517, 162.226196
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_495]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        name                             = aes2_monolith_camp1_isg_patrol_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 40.601742, 4.992270, 151.870102
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 40.597610, 5.003953, 146.292206
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = wp02
+        wp_2_pos                         = 40.633030, 4.914142, 160.955795
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_496]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = aes2_monolith_camp1_isg_patrol_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 8
+        wp_0_name                        = wp00|a=guard
+        wp_0_pos                         = 9.759766, 4.456378, 178.442200
+        wp_0_selected                    = off
+        wp_1_flags                       = 16
+        wp_1_name                        = wp01|t=3000|a=guard
+        wp_1_pos                         = 9.857041, 4.650935, 191.003998
+        wp_1_selected                    = off
+        wp_2_flags                       = 32
+        wp_2_name                        = wp02|a=guard
+        wp_2_pos                         = 23.107010, 5.052215, 190.404800
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_497]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        name                             = aes2_monolith_camp1_isg_patrol_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 15.427790, 5.137855, 184.076096
+        wp_0_selected                    = off
+        wp_1_flags                       = 8
+        wp_1_name                        = wp01
+        wp_1_pos                         = 11.205330, 4.634183, 180.624405
+        wp_1_selected                    = off
+        wp_2_flags                       = 16
+        wp_2_name                        = wp02
+        wp_2_pos                         = 11.254550, 4.792365, 189.699997
+        wp_2_selected                    = off
+        wp_3_flags                       = 32
+        wp_3_name                        = wp03
+        wp_3_pos                         = 21.684370, 5.112795, 189.620804
+        wp_3_selected                    = off
+        wp_count                         = 4
  
 [object_5]
         clsid                            = 7
