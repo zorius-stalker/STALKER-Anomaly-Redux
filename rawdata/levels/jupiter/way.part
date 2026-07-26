@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1407
+        objects_count                    = 1408
         version                          = 0
  
 [modif]
@@ -9072,6 +9072,35 @@
         wp_0_pos                         = 366.668213, 27.543221, -398.056305
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_1407]
+        clsid                            = 7
+        co_flags                         = 0
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 1.000000, 1.000000
+        link_wp_2_1                      = 0.000000, 1.000000
+        name                             = jup_a6_freedom_leader_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -42.884422, 3.502874, 219.759262
+        wp_0_selected                    = off
+        wp_1_flags                       = 4
+        wp_1_name                        = wp01
+        wp_1_pos                         = -46.152130, 3.488277, 219.789658
+        wp_1_selected                    = off
+        wp_2_flags                       = 2
+        wp_2_name                        = wp02
+        wp_2_pos                         = -41.830566, 3.488235, 217.155136
+        wp_2_selected                    = off
+        wp_count                         = 3
  
 [object_141]
         clsid                            = 7
@@ -26672,7 +26701,7 @@
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = "wp01"
-        wp_1_pos                         = -200.172394, -3.947220, 55.642422
+        wp_1_pos                         = -197.526230, -3.988451, 54.683372
         wp_1_selected                    = off
         wp_2_flags                       = 4
         wp_2_name                        = "wp02"
