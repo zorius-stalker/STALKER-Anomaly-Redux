@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 654
+        objects_count                    = 656
         version                          = 0
  
 [modif]
@@ -12145,6 +12145,36 @@
         wp_0_name                        = wp
         wp_0_pos                         = -122.937302, -3.984398, -141.436920
         wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_654]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_smart_terrain_1_6_near_2_degtyarev_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -146.294098, 9.999968, -203.007706
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_655]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = agr_smart_terrain_1_6_near_2_degtyarev_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -146.298004, 9.999918, -204.382996
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_66]
