@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 6
+        objects_count                    = 5
         version                          = 0
  
 [modif]
@@ -328,508 +328,6 @@ cfg = scripts\door_wood_large_unlocked.ltx"
 [object_3]
         clsid                            = 0
         co_flags                         = 0
-        ingroup_count                    = 8
-        name                             = spawns\camp_fireplace_preset
-        position                         = 3.410527, -40.430004, -211.229248
-        ref_name                         = spawns\camp_fireplace_preset
-        rotation                         = -0.000000, -0.000000, -0.000001
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_3_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 3
-        flags                            = 0
-        name                             = statics\fireplace\fireplace_2_07
-        position                         = 3.410527, -40.430004, -211.229248
-        reference_name                   = statics\fireplace\fireplace_2
-        rotation                         = 0.000000, 0.000000, -0.000001
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_3_ingroup_1]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_campfire_1_00
-        position                         = 3.410527, -39.980003, -211.229248
-        rotation                         = -0.007771, -0.000099, 0.011020
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_1_attached_0]
-        clsid                            = 4
-        co_flags                         = 2
-        name                             = shape_0007
-        position                         = 3.410527, -39.980003, -211.229248
-        rotation                         = -0.007771, -0.000099, 0.011020
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_center_1                   = 0.000000, 0.558000, 0.000000
-        shape_radius_0                   = 0.387240
-        shape_radius_1                   = 0.674519
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shape_type_1                     = 0
-        shapes_count                     = 2
-        version                          = 2
- 
-[object_3_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "campfire"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_campfire_1_00"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 3.410527, -39.980003, -211.229248
-        000007                           = -0.007771, -0.000099, 0.011020
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 2
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 0.387240
-        000031                           = 0
-        000032                           = 0.000000, 0.558000, 0.000000
-        000033                           = 0.674519
-        000034                           = 3
-        000035                           = 0.000000
-        000036                           = -1
-        000037                           = 0
-        000038                           = 0
-        000039                           = 0
-        000040                           = 30.000000
-        000041                           = 32
-        000042                           = 4
-        fl                               = 0
-        name                             = campfire
- 
-[object_3_ingroup_2]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_1
-        position                         = 5.431586, -40.428898, -210.253754
-        rotation                         = 0.013334, 2.055034, -0.000915
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_2_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 5.431586, -40.428898, -210.253754
-        rotation                         = 0.013334, 2.055034, -0.000915
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 2.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_2_spawndata]
-        000001                           = 1
-        000002                           = "smart_cover"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_1"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 5.431586, -40.428898, -210.253754
-        000007                           = 0.013334, 2.055034, -0.000915
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 2.000000
-        000031                           = "animpoint_sit_ass"
-        000032                           = 30.000000
-        000033                           = 15.000000
-        000034                           = 10.000000
-        000035                           = 0
-        000036                           = 0
-        000037                           = "animpoint_sit_ass"
-        000038                           = 1
-        000039                           = "animpoint_sit_ass"
-        000040                           = 1
-        fl                               = 0
-        name                             = smart_cover
- 
-[object_3_ingroup_3]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_2
-        position                         = 4.421630, -40.428898, -213.543945
-        rotation                         = -0.037735, 0.686856, -0.052500
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_3_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 4.421630, -40.428898, -213.543945
-        rotation                         = -0.037735, 0.686856, -0.052500
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 2.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_3_spawndata]
-        000001                           = 1
-        000002                           = "smart_cover"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_2"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 4.421630, -40.428898, -213.543945
-        000007                           = -0.037735, 0.686856, -0.052500
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 2.000000
-        000031                           = "animpoint_sit_ass"
-        000032                           = 30.000000
-        000033                           = 15.000000
-        000034                           = 10.000000
-        000035                           = 0
-        000036                           = 0
-        000037                           = "animpoint_sit_ass"
-        000038                           = 1
-        000039                           = "animpoint_sit_ass"
-        000040                           = 1
-        fl                               = 0
-        name                             = smart_cover
- 
-[object_3_ingroup_4]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_camp
-        position                         = 3.410527, -40.430004, -211.229248
-        rotation                         = 0.000000, 0.000000, -0.000001
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_4_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 3.410527, -40.430004, -211.229248
-        rotation                         = 0.000000, 0.000000, -0.000001
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 5.844800
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_4_spawndata]
-        000001                           = 1
-        000002                           = "camp_zone"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_camp"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 3.410527, -40.430004, -211.229248
-        000007                           = 0.000000, 0.000000, -0.000001
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -194
-        000024                           = "[camp]
-cfg = scripts\camp.ltx"
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 5.844800
-        000031                           = 3
-        fl                               = 0
-        name                             = camp_zone
- 
-[object_3_ingroup_5]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_5
-        position                         = 2.036886, -40.428902, -212.459946
-        rotation                         = -0.011985, -0.868965, 0.039073
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_5_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 2.036886, -40.428902, -212.459946
-        rotation                         = -0.011985, -0.868965, 0.039073
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 2.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_5_spawndata]
-        000001                           = 1
-        000002                           = "smart_cover"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_5"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 2.036886, -40.428902, -212.459946
-        000007                           = -0.011985, -0.868965, 0.039073
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 2.000000
-        000031                           = "animpoint_sit_ass"
-        000032                           = 30.000000
-        000033                           = 15.000000
-        000034                           = 10.000000
-        000035                           = 0
-        000036                           = 0
-        000037                           = "animpoint_sit_ass"
-        000038                           = 1
-        000039                           = "animpoint_sit_ass"
-        000040                           = 1
-        fl                               = 0
-        name                             = smart_cover
- 
-[object_3_ingroup_6]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_3
-        position                         = 1.530595, -40.428902, -209.887222
-        rotation                         = -0.070845, -2.194357, 0.049528
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_6_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 1.530595, -40.428902, -209.887222
-        rotation                         = -0.070845, -2.194357, 0.049528
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 2.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_6_spawndata]
-        000001                           = 1
-        000002                           = "smart_cover"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_3"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 1.530595, -40.428902, -209.887222
-        000007                           = -0.070845, -2.194357, 0.049528
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 2.000000
-        000031                           = "animpoint_sit_ass"
-        000032                           = 30.000000
-        000033                           = 15.000000
-        000034                           = 10.000000
-        000035                           = 0
-        000036                           = 0
-        000037                           = "animpoint_sit_ass"
-        000038                           = 1
-        000039                           = "animpoint_sit_ass"
-        000040                           = 1
-        fl                               = 0
-        name                             = smart_cover
- 
-[object_3_ingroup_7]
-        attached_count                   = 1
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_smart_terrain_name_animpoint_4
-        position                         = 4.366525, -40.428898, -208.558228
-        rotation                         = -0.014786, 2.777747, -0.042864
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_3_ingroup_7_attached_0]
-        clsid                            = 4
-        co_flags                         = 0
-        name                             = _00
-        position                         = 4.366525, -40.428898, -208.558228
-        rotation                         = -0.014786, 2.777747, -0.042864
-        scale                            = 1.000000, 1.000000, 1.000000
-        shape_center_0                   = 0.000000, 0.000000, 0.000000
-        shape_radius_0                   = 2.000000
-        shape_type                       = 0
-        shape_type_0                     = 0
-        shapes_count                     = 1
-        version                          = 2
- 
-[object_3_ingroup_7_spawndata]
-        000001                           = 1
-        000002                           = "smart_cover"
-        000003                           = "y04_pole_item_level_prefix_smart_terrain_name_animpoint_4"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 4.366525, -40.428898, -208.558228
-        000007                           = -0.014786, 2.777747, -0.042864
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = 1
-        000028                           = 0
-        000029                           = 0.000000, 0.000000, 0.000000
-        000030                           = 2.000000
-        000031                           = "animpoint_sit_ass"
-        000032                           = 30.000000
-        000033                           = 15.000000
-        000034                           = 10.000000
-        000035                           = 0
-        000036                           = 0
-        000037                           = "animpoint_sit_ass"
-        000038                           = 1
-        000039                           = "animpoint_sit_ass"
-        000040                           = 1
-        fl                               = 0
-        name                             = smart_cover
- 
-[object_4]
-        clsid                            = 0
-        co_flags                         = 0
         ingroup_count                    = 2
         name                             = group_02_00
         position                         = -42.509140, -33.871418, -225.526672
@@ -838,7 +336,7 @@ cfg = scripts\camp.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_4_ingroup_0]
+[object_3_ingroup_0]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -849,7 +347,7 @@ cfg = scripts\camp.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_4_ingroup_1]
+[object_3_ingroup_1]
         clsid                            = 6
         co_flags                         = 64
         name                             = y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00
@@ -859,7 +357,7 @@ cfg = scripts\camp.ltx"
         type                             = 2
         version                          = 23
  
-[object_4_ingroup_1_spawndata]
+[object_3_ingroup_1_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00"
@@ -915,7 +413,7 @@ cfg = scripts\camp.ltx"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_5]
+[object_4]
         clsid                            = 0
         co_flags                         = 0
         ingroup_count                    = 16
@@ -926,7 +424,7 @@ cfg = scripts\camp.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_5_ingroup_0]
+[object_4_ingroup_0]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -937,7 +435,7 @@ cfg = scripts\camp.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_5_ingroup_1]
+[object_4_ingroup_1]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -948,7 +446,7 @@ cfg = scripts\camp.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_5_ingroup_10]
+[object_4_ingroup_10]
         anim_ref_name                    =
         attenuation0                     = 0.200000
         attenuation1                     = 0.600000
@@ -978,7 +476,7 @@ cfg = scripts\camp.ltx"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_11]
+[object_4_ingroup_11]
         anim_ref_name                    =
         attenuation0                     = 0.200000
         attenuation1                     = 0.600000
@@ -1008,7 +506,7 @@ cfg = scripts\camp.ltx"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_12]
+[object_4_ingroup_12]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 0.200000
@@ -1040,7 +538,7 @@ cfg = scripts\camp.ltx"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_13]
+[object_4_ingroup_13]
         anim_ref_name                    =
         attenuation0                     = 0.600000
         attenuation1                     = 0.400000
@@ -1072,7 +570,7 @@ cfg = scripts\camp.ltx"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_14]
+[object_4_ingroup_14]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_01
@@ -1082,7 +580,7 @@ cfg = scripts\camp.ltx"
         type                             = 2
         version                          = 23
  
-[object_5_ingroup_14_spawndata]
+[object_4_ingroup_14_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_01"
@@ -1139,7 +637,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_5_ingroup_15]
+[object_4_ingroup_15]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_00_00
@@ -1149,7 +647,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_5_ingroup_15_spawndata]
+[object_4_ingroup_15_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_level_prefix_y04_pole_item_level_prefix_light_galogen_1_glass_0004_02_00_00"
@@ -1206,7 +704,7 @@ ignore_static"
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_5_ingroup_2]
+[object_4_ingroup_2]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -1217,7 +715,7 @@ ignore_static"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_5_ingroup_3]
+[object_4_ingroup_3]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -1228,7 +726,7 @@ ignore_static"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_5_ingroup_4]
+[object_4_ingroup_4]
         anim_ref_name                    =
         attenuation0                     = 0.500000
         attenuation1                     = 0.400000
@@ -1251,7 +749,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_5]
+[object_4_ingroup_5]
         anim_ref_name                    =
         attenuation0                     = 0.200000
         attenuation1                     = 0.600000
@@ -1281,7 +779,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_6]
+[object_4_ingroup_6]
         anim_ref_name                    =
         attenuation0                     = 0.200000
         attenuation1                     = 0.600000
@@ -1311,7 +809,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_7]
+[object_4_ingroup_7]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 0.200000
@@ -1343,7 +841,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_8]
+[object_4_ingroup_8]
         anim_ref_name                    =
         attenuation0                     = 0.600000
         attenuation1                     = 0.400000
@@ -1375,7 +873,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_5_ingroup_9]
+[object_4_ingroup_9]
         anim_ref_name                    =
         attenuation0                     = 0.500000
         attenuation1                     = 0.400000

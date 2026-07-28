@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 107
+        objects_count                    = 112
         version                          = 0
  
 [modif]
@@ -179,6 +179,72 @@
         wp_0_selected                    = on
         wp_count                         = 1
  
+[object_107]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_1_3_patrol_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -94.019287, 0.148498, 134.829544
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_108]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_4_0                      = 0.000000, 1.000000
+        name                             = pol_smart_terrain_1_3_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -172.881332, -0.000008, 193.867737
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -159.996765, 0.014633, 172.019318
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = -144.780502, -0.162048, 193.996902
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = -139.998383, 0.013454, 152.588806
+        wp_3_selected                    = off
+        wp_4_flags                       = 8
+        wp_4_name                        = wp04
+        wp_4_pos                         = -168.089447, 0.000000, 155.013153
+        wp_4_selected                    = off
+        wp_count                         = 5
+ 
+[object_109]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_smart_terrain_1_3_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 8
+        wp_0_name                        = wp00|a=binocular
+        wp_0_pos                         = -171.551727, 0.002054, 146.587387
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
 [object_11]
         clsid                            = 7
         co_flags                         = 2
@@ -192,6 +258,36 @@
         wp_0_name                        = wp00
         wp_0_pos                         = -190.398209, -17.279440, -15.348677
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_110]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_sleeper_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -35.644524, -39.746014, -247.399170
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_111]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_sleeper_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -62.333961, -38.326355, -221.218948
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_12]
@@ -1760,7 +1856,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -61.664032, -38.897472, -222.486893
+        wp_0_pos                         = -62.664722, -38.897472, -225.675476
         wp_0_selected                    = off
         wp_count                         = 1
  
