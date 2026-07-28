@@ -1,16 +1,21 @@
 [smart_terrain]
 squad_id = 2
-max_population = 2
+max_population = 3
 respawn_params = respawn@pol_smart_terrain_1_1
 arrive_dist = 30
 respawn_idle = 86400
 
 [respawn@pol_smart_terrain_1_1]
 spawn_stalker
+spawn_stalker_1_1
 
 [spawn_stalker]
 spawn_squads = stalker_sim_squad_novice
 spawn_num = 1
+
+[spawn_stalker_1_1]
+spawn_squads = pol_smart_terrain_1_1_squad
+spawn_num = {!squad_name_exist(pol_smart_terrain_1_1_squad)} 2, 0
 
 [exclusive]
 pol_smart_terrain_1_1_camp_work_1 = pole\pol_smart_terrain_1_1_smart_logic.ltx
