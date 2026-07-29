@@ -16,7 +16,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3399
+        objects_count                    = 3401
         version                          = 0
  
 [modif]
@@ -29299,9 +29299,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\bed\bed_village_00
-        position                         = -62.535282, -38.897472, -221.150116
+        position                         = -63.160019, -38.897472, -221.671310
         reference_name                   = statics\bed\bed_village
-        rotation                         = 0.000000, 0.000000, -0.000000
+        rotation                         = 0.000000, 1.570796, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -29310,10 +29310,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\bed\matras_2_02_01
-        position                         = -63.848988, -38.376385, -221.020538
+        position                         = -63.216091, -38.376385, -223.002640
         reference_name                   = statics\bed\matras_2_02
-        rotation                         = -0.000000, 0.000000, -0.002210
-        scale                            = 1.000000, 1.000000, 1.000000
+        rotation                         = -0.000000, 1.570796, -0.002210
+        scale                            = 0.950000, 0.950000, 0.950000
         version                          = 18
  
 [object_3395]
@@ -29321,7 +29321,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stul\bricks_2
-        position                         = -60.922455, -38.897472, -221.056229
+        position                         = -62.040733, -38.897472, -221.537430
         reference_name                   = statics\stul\bricks_2
         rotation                         = 0.000000, -1.920542, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -29360,6 +29360,17 @@
         scale                            = 0.398400, 0.398400, 0.398400
         version                          = 18
  
+[object_3399]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\bed\mat01_00
+        position                         = 0.663667, -24.885162, -98.003937
+        reference_name                   = statics\bed\mat01
+        rotation                         = -0.021052, 0.000020, 0.000960
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
 [object_34]
         clsid                            = 2
         co_flags                         = 2
@@ -29380,6 +29391,17 @@
         reference_name                   = trees\new_trees\bush_2_01
         rotation                         = -0.003272, -2.721986, 0.028809
         scale                            = 0.842274, 0.948662, 0.860536
+        version                          = 18
+ 
+[object_3400]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil\int_pallet_01b_00
+        position                         = -132.955017, -0.293791, 170.866577
+        reference_name                   = statics\nastil\int_pallet_01b
+        rotation                         = -0.006218, -1.221776, -0.017069
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_341]
