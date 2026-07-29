@@ -1,3 +1,13 @@
+[beh@general]
+combat_ignore_cond = {=is_warfare} false, {=actor_true_enemy =check_enemy_name(actor)} false, true
+combat_ignore_keep_when_attacked = {=is_warfare} false, true
+gather_items_enabled = false
+help_wounded_enabled = false
+corpse_detection_enabled = false
+invulnerable = {=is_warfare} false, {!actor_true_enemy} true, false
+meet = no_meet
+use_camp = false
+
 [logic@pol_smart_terrain_3_1_camp_work_1]
 active = animpoint@pol_smart_terrain_3_1_camp_work_1
 suitable = {!surge_started} true
@@ -6,6 +16,15 @@ suitable = {!surge_started} true
 cover_name = pol_smart_terrain_3_1_animpoint_1
 turn_on_campfire = true
 use_camp = true
+on_info = {=is_heavy_rain} animpoint@pol_smart_terrain_3_1_camp_work_1_rain
+
+[animpoint@pol_smart_terrain_3_1_camp_work_1_rain]
+cover_name = pol_smart_terrain_3_1_animpoint_1_rain
+turn_on_campfire = true
+use_camp = true
+suitable = {=surge_started} true
+on_info = {!is_rain} animpoint@pol_smart_terrain_3_1_camp_work_1
+
 
 [logic@pol_smart_terrain_3_1_camp_work_2]
 active = animpoint@pol_smart_terrain_3_1_camp_work_2
@@ -15,6 +34,15 @@ suitable = {!surge_started} true
 cover_name = pol_smart_terrain_3_1_animpoint_2
 turn_on_campfire = true
 use_camp = true
+on_info = {=is_heavy_rain} animpoint@pol_smart_terrain_3_1_camp_work_2_rain
+
+[animpoint@pol_smart_terrain_3_1_camp_work_2_rain]
+cover_name = pol_smart_terrain_3_1_animpoint_2_rain
+turn_on_campfire = true
+use_camp = true
+suitable = {=surge_started} true
+on_info = {!is_rain} animpoint@pol_smart_terrain_3_1_camp_work_2
+
 
 [logic@pol_smart_terrain_3_1_camp_work_3]
 active = animpoint@pol_smart_terrain_3_1_camp_work_3
@@ -24,6 +52,15 @@ suitable = {!surge_started} true
 cover_name = pol_smart_terrain_3_1_animpoint_3
 turn_on_campfire = true
 use_camp = true
+on_info = {=is_heavy_rain} animpoint@pol_smart_terrain_3_1_camp_work_3_rain
+
+[animpoint@pol_smart_terrain_3_1_camp_work_3_rain]
+cover_name = pol_smart_terrain_3_1_animpoint_3_rain
+turn_on_campfire = true
+use_camp = true
+suitable = {=surge_started} true
+on_info = {!is_rain} animpoint@pol_smart_terrain_3_1_camp_work_3
+
 
 [logic@pol_smart_terrain_3_1_camp_work_4]
 active = animpoint@pol_smart_terrain_3_1_camp_work_4
@@ -57,15 +94,39 @@ suitable = {!surge_started} true
 [walker@guard_1]
 path_walk = guard_1_walk
 path_look = guard_1_look
+on_info = {=is_night} sleeper@sleeper_1
+on_info2 = {=is_heavy_rain} walker@guard_1_rain
+
+[walker@guard_1_rain]
+path_walk = guard_1_rain_walk
+path_look = guard_1_rain_look
+on_info = {=is_night} sleeper@sleeper_1
+on_info2 = {!is_heavy_rain} walker@guard_1
+
+[sleeper@sleeper_1]:beh@general
+path_main = sleeper_1
+on_info = {!is_night} walker@guard_1
 
 
 [logic@guard_2]
 active = walker@guard_2
 suitable = {!surge_started} true
+suitable = {!is_squad_commander} true
 
 [walker@guard_2]
 path_walk = guard_2_walk
 path_look = guard_2_look
+on_info = {=is_rain} animpoint@guard_2_rain
+on_info2 = {=is_night} sleeper@sleeper_3
+
+[sleeper@sleeper_3]:beh@general
+path_main = sleeper_3
+on_info = {!is_night} walker@guard_2
+
+
+[animpoint@guard_2_rain]
+cover_name = pol_smart_terrain_3_1_guard_2_walk_rain
+on_info = {!is_rain} walker@guard_2
 
 
 [logic@walker_1]
@@ -75,3 +136,15 @@ suitable = {!surge_started} true
 [walker@walker_1]
 path_walk = walker_1_walk
 path_look = walker_1_look
+on_info = {=is_night} sleeper@sleeper_2
+on_info2 = {=is_heavy_rain} walker@walker_1_rain
+
+[walker@walker_1_rain]
+path_walk = walker_1_rain_walk
+path_look = walker_1_rain_look
+on_info = {=is_night} sleeper@sleeper_2
+on_info2 = {!is_heavy_rain} walker@walker_1
+
+[sleeper@sleeper_2]:beh@general
+path_main = sleeper_2
+on_info = {!is_night} walker@walker_1

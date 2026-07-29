@@ -1671,6 +1671,37 @@
 		<text>Sawmill</text>
 	</string>
 
+<!-- Meadow -->
+
+	<string id="st_pol_sim_1_name">
+		<text>Factory Yard</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_1_name">
+		<text>Village</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_2_anomaly_spot_name">
+		<text>Canteen</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_3_name">
+		<text>Old Car Park</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_1_name">
+		<text>Factory Administration</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_2_name">
+		<text>Factory Workshops</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_3_name">
+		<text>Factory Backyard</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_6_name">
+		<text>Antenna</text>
+	</string>
+	<string id="st_pol_smart_terrain_3_1_name">
+		<text>Dairy Farm</text>
+	</string>
+
+
 <!-- Missing Smarts -->
 
 	<string id="st_esc_smart_terrain_9_10_name">
@@ -1687,28 +1718,6 @@
 		<text>Agroprom. Makeshift Camp</text>
 	</string>	
 
-	<string id="st_pol_sim_1_name">
-		<text>Meadow. Factory Yard</text>
-	</string>
-	<string id="st_pol_smart_terrain_1_1_name">
-		<text>Meadow. Village</text>
-	</string>
-	<string id="st_pol_smart_terrain_1_2_name">
-		<text>Meadow. Canteen ¹14</text>
-	</string>
-	<string id="st_pol_smart_terrain_1_3_name">
-		<text>Meadow. Old Car Park</text>
-	</string>
-	<string id="st_pol_smart_terrain_2_1_name">
-		<text>Meadow. Factory Administration</text>
-	</string>
-	<string id="st_pol_smart_terrain_2_2_name">
-		<text>Meadow. Factory Workshops</text>
-	</string>
-	<string id="st_pol_smart_terrain_3_1_name">
-		<text>Dairy Farm</text>
-	</string>
-	
 	<string id="st_val_smart_terrain_5_8_name">
 		<text>Dark Valley. Field Camp</text>
 	</string>	

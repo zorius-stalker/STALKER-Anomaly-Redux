@@ -266,7 +266,15 @@ local primary_objects_tbl = {
 	  {target="trc_sim_13_anomal_zone_spot",				    hint="st_trc_sim_13_anomal_zone_spot_name"},
 	
 	-- POLE
-      {target="pol_smart_terrain_1_2_anomaly_spot",		        hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
+      {target="pol_smart_terrain_1_2_anomaly_spot",		hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
+      {target="pol_smart_terrain_3_1_spot",		        hint="st_pol_smart_terrain_3_1_name"},
+      {target="pol_smart_terrain_1_1_spot",		        hint="st_pol_smart_terrain_1_1_name"},
+      {target="pol_smart_terrain_2_1_spot",		        hint="st_pol_smart_terrain_2_1_name"},
+      {target="pol_smart_terrain_2_2_spot",		        hint="st_pol_smart_terrain_2_2_name"},
+      {target="pol_smart_terrain_2_3_spot",		        hint="st_pol_smart_terrain_2_3_name"},
+      {target="pol_smart_terrain_2_6_spot",		        hint="st_pol_smart_terrain_2_6_name"},
+      {target="pol_smart_terrain_1_3_spot",		        hint="st_pol_smart_terrain_1_3_name"},
+      {target="pol_sim_1_spot",		      			hint="st_pol_sim_1_name"},
 
 	-- MLR
       {target="dasc_treesucker_state_spot",	                    hint="st_dasc_treesucker_state_name"},
@@ -378,8 +386,7 @@ local primary_objects_tbl = {
       {target="pri_b304_spot",		                            hint="st_pri_bath_name_land"},
       {target="pri_a18_spot",			                        hint="st_pri_a18_name_land"},
       {target="pri_anomal_vulkan_spot",	                        hint="st_pri_b307_name_land"},
-      {target="pri_anomal_loza_spot",		                    hint="st_pri_b302_name_land"},
-      {target="pol_smart_terrain_3_1_spot",		        hint="st_pol_smart_terrain_3_1_name"}
+      {target="pri_anomal_loza_spot",		                    hint="st_pri_b302_name_land"}
 }
 
 function fill_primary_objects()
