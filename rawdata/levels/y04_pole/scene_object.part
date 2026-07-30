@@ -16,7 +16,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3401
+        objects_count                    = 3421
         version                          = 0
  
 [modif]
@@ -29404,6 +29404,105 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_3401]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street_trash\trash\1_01
+        position                         = -168.127274, -36.042854, -192.712280
+        reference_name                   = statics\street_trash\trash\1_01
+        rotation                         = 0.073147, -0.003259, 0.044565
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3402]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street_trash\trash\musor_tresh_01
+        position                         = -222.394623, -33.902576, -202.044754
+        reference_name                   = statics\street_trash\trash\musor_tresh_01
+        rotation                         = 0.139986, -0.289972, 0.128773
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3403]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street_trash\trash_metall_12
+        position                         = -169.627975, -35.878586, -191.303757
+        reference_name                   = statics\street_trash\trash_metall_12
+        rotation                         = -0.159680, -0.012524, -0.253487
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3404]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street_trash\trash_metall_7
+        position                         = -167.147552, -35.826267, -193.092209
+        reference_name                   = statics\street_trash\trash_metall_7
+        rotation                         = 0.346296, -0.142954, 0.401082
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3405]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\kucha_hlama
+        position                         = -102.509766, -37.891979, -185.781281
+        reference_name                   = statics\nastil_musor\kucha_hlama
+        rotation                         = 0.094363, -0.001286, 0.013651
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3406]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\kucha_hlama2
+        position                         = -17.826527, -34.011269, -305.215393
+        reference_name                   = statics\nastil_musor\kucha_hlama2
+        rotation                         = -0.171763, 0.016952, 0.098867
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3407]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\nasip_01
+        position                         = 14.645364, -40.106640, -250.175720
+        reference_name                   = statics\nastil_musor\nasip_01
+        rotation                         = -0.028522, -0.698566, -0.027245
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3408]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\nasip_02
+        position                         = 10.214436, -40.570107, -220.798492
+        reference_name                   = statics\nastil_musor\nasip_02
+        rotation                         = 0.049866, 0.001395, -0.027974
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3409]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\nasip_musor
+        position                         = 172.084412, -21.872726, -221.925583
+        reference_name                   = statics\nastil_musor\nasip_musor
+        rotation                         = -0.135046, -0.002487, -0.018471
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
 [object_341]
         clsid                            = 2
         co_flags                         = 0
@@ -29415,6 +29514,116 @@
         scale                            = 0.827088, 0.992914, 1.116770
         version                          = 18
  
+[object_3410]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\snou_nasip_01s
+        position                         = -28.139448, -39.287708, -201.776291
+        reference_name                   = statics\nastil_musor\snou_nasip_01s
+        rotation                         = 0.041048, -0.000439, 0.010690
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3411]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\ugol_kucha_02
+        position                         = -181.475815, -24.038406, -103.224754
+        reference_name                   = statics\nastil_musor\ugol_kucha_02
+        rotation                         = 0.094203, 0.001319, -0.014017
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3412]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\kucha_hlama_00
+        position                         = -209.965668, -22.883759, -87.338242
+        reference_name                   = statics\nastil_musor\kucha_hlama
+        rotation                         = 0.000708, 0.010364, 0.068206
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3413]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\briks_block\kirpich_1_00
+        position                         = -115.162682, -24.107893, -103.938995
+        reference_name                   = statics\briks_block\kirpich_1
+        rotation                         = 0.002649, 0.000000, -0.000003
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3414]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\briks_block\brik_block
+        position                         = -82.951614, -35.002388, -205.112701
+        reference_name                   = statics\briks_block\brik_block
+        rotation                         = 0.089303, 1.323753, -0.339017
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3415]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\barrel\bochka_wood_open
+        position                         = 16.646051, -39.774025, -250.932480
+        reference_name                   = statics\barrel\bochka_wood_open
+        rotation                         = -0.017394, -0.386342, 0.408980
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3416]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\industrial\equipment\devices_small\dev_device_07
+        position                         = 10.414878, -40.363590, -219.927536
+        reference_name                   = statics\industrial\equipment\devices_small\dev_device_07
+        rotation                         = -0.293070, -0.109757, -0.063921
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3417]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trash\trash_metal\garbage_21_00
+        position                         = 169.320038, -21.612047, -221.830063
+        reference_name                   = statics\trash\trash_metal\garbage_21
+        rotation                         = -0.022596, -0.006400, -0.276018
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3418]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trash\trash_dumpster\musorniy_bak_2
+        position                         = -231.144348, -22.423691, -83.747597
+        reference_name                   = statics\trash\trash_dumpster\musorniy_bak_2
+        rotation                         = 0.103696, -0.006288, 0.060671
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3419]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trash\trash_dumpster\musorniy_bak_4
+        position                         = -28.342627, -38.860588, -201.319855
+        reference_name                   = statics\trash\trash_dumpster\musorniy_bak_4
+        rotation                         = -0.046760, 0.009379, 0.110753
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
 [object_342]
         clsid                            = 2
         co_flags                         = 0
@@ -29424,6 +29633,17 @@
         reference_name                   = trees\new_trees\bush_big_01
         rotation                         = 0.107955, 1.025114, -0.072665
         scale                            = 1.068380, 0.830812, 0.946098
+        version                          = 18
+ 
+[object_3420]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trash\trash_dumpster\musorniy_bak_7
+        position                         = -208.055145, -22.660460, -87.072159
+        reference_name                   = statics\trash\trash_dumpster\musorniy_bak_7
+        rotation                         = -0.186788, 0.030434, 0.162490
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_343]
