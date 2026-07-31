@@ -10251,7 +10251,11 @@ ignore_static"
         000022                           = -1
         000023                           = -198
         000024                           = "[collide]
-ignore_static"
+ignore_static
+
+[logic]
+cfg = scripts\yantar\yan_bunker_radio.ltx
+END"
         000025                           = -1
         000026                           = -1
         000027                           = "dynamics\anomaly\anomaly_studen_up_01"
