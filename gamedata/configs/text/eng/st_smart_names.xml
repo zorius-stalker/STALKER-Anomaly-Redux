@@ -1682,6 +1682,9 @@
 	<string id="st_pol_smart_terrain_1_2_anomaly_spot_name">
 		<text>Canteen</text>
 	</string>
+	<string id="st_pol_smart_terrain_1_2_transformator_anomaly_spot_name">
+		<text>Transformator</text>
+	</string>
 	<string id="st_pol_smart_terrain_1_3_name">
 		<text>Old Car Park</text>
 	</string>

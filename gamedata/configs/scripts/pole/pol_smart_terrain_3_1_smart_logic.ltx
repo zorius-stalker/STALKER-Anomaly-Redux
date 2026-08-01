@@ -1,13 +1,3 @@
-[beh@general]
-combat_ignore_cond = {=is_warfare} false, {=actor_true_enemy =check_enemy_name(actor)} false, true
-combat_ignore_keep_when_attacked = {=is_warfare} false, true
-gather_items_enabled = false
-help_wounded_enabled = false
-corpse_detection_enabled = false
-invulnerable = {=is_warfare} false, {!actor_true_enemy} true, false
-meet = no_meet
-use_camp = false
-
 [logic@pol_smart_terrain_3_1_camp_work_1]
 active = animpoint@pol_smart_terrain_3_1_camp_work_1
 suitable = {!surge_started} true
@@ -103,7 +93,7 @@ path_look = guard_1_rain_look
 on_info = {=is_night} sleeper@sleeper_1
 on_info2 = {!is_heavy_rain} walker@guard_1
 
-[sleeper@sleeper_1]:beh@general
+[sleeper@sleeper_1]
 path_main = sleeper_1
 on_info = {!is_night} walker@guard_1
 
@@ -119,7 +109,22 @@ path_look = guard_2_look
 on_info = {=is_rain} animpoint@guard_2_rain
 on_info2 = {=is_night} sleeper@sleeper_3
 
-[sleeper@sleeper_3]:beh@general
+[logic@guard_3]
+active = walker@guard_3
+suitable = {!surge_started} true
+
+[walker@guard_3]
+path_walk = guard_3_walk
+path_look = guard_3_look
+
+[logic@guard_4]
+active = walker@guard_4
+
+[walker@guard_4]
+path_walk = guard_4_walk
+path_look = guard_4_look
+
+[sleeper@sleeper_3]
 path_main = sleeper_3
 on_info = {!is_night} walker@guard_2
 
@@ -145,6 +150,6 @@ path_look = walker_1_rain_look
 on_info = {=is_night} sleeper@sleeper_2
 on_info2 = {!is_heavy_rain} walker@walker_1
 
-[sleeper@sleeper_2]:beh@general
+[sleeper@sleeper_2]
 path_main = sleeper_2
 on_info = {!is_night} walker@walker_1
