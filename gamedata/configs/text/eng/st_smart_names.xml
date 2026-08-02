@@ -1677,7 +1677,7 @@
 		<text>Factory Yard</text>
 	</string>
 	<string id="st_pol_smart_terrain_1_1_name">
-		<text>Village</text>
+		<text>Village Center</text>
 	</string>
 	<string id="st_pol_smart_terrain_1_2_anomaly_spot_name">
 		<text>Canteen</text>
@@ -1702,6 +1702,15 @@
 	</string>
 	<string id="st_pol_smart_terrain_3_1_name">
 		<text>Dairy Farm</text>
+	</string>
+	<string id="st_pol_smart_terrain_3_2_name">
+		<text>Darkscape Watchpost</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_4_name">
+		<text>Abandoned Ecologist Station</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_4_name">
+		<text>Village Far End</text>
 	</string>
 
 

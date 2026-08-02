@@ -276,6 +276,9 @@ local primary_objects_tbl = {
       {target="pol_smart_terrain_2_6_spot",		        hint="st_pol_smart_terrain_2_6_name"},
       {target="pol_smart_terrain_1_3_spot",		        hint="st_pol_smart_terrain_1_3_name"},
       {target="pol_sim_1_spot",		      			hint="st_pol_sim_1_name"},
+      {target="pol_smart_terrain_3_2_spot",		        hint="st_pol_smart_terrain_3_2_name"},
+      {target="pol_smart_terrain_2_4_spot",		        hint="st_pol_smart_terrain_2_4_name"},
+      {target="pol_smart_terrain_1_4_spot",		        hint="st_pol_smart_terrain_1_4_name"},
 
 	-- MLR
       {target="dasc_treesucker_state_spot",	                    hint="st_dasc_treesucker_state_name"},
