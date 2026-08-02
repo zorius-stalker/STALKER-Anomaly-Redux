@@ -16,7 +16,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3466
+        objects_count                    = 3494
         version                          = 0
  
 [modif]
@@ -182,7 +182,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\ekskavator
-        position                         = -35.001656, 1.571646, 170.553284
+        position                         = -34.857864, 1.571646, 170.644958
         reference_name                   = statics\vehicles\cars\ekskavator
         rotation                         = 0.046383, 2.361867, -0.070142
         scale                            = 1.000000, 1.000000, 1.000000
@@ -14592,9 +14592,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_02_0009
-        position                         = -118.782509, 0.541109, 106.514107
+        position                         = -119.398056, 0.511581, 107.099594
         reference_name                   = trees\new_trees\bush_3_02
-        rotation                         = 0.030096, -3.001055, 0.017966
+        rotation                         = 0.030100, -3.001055, 0.017958
         scale                            = 0.918558, 1.063033, 1.089902
         version                          = 18
  
@@ -20807,10 +20807,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0006_40
-        position                         = -60.357929, 0.718298, 119.780663
+        position                         = -59.981804, 0.760360, 119.530960
         reference_name                   = levels\l01_escape\l01_escape_lod0006
-        rotation                         = -0.002636, -0.352309, -0.094862
-        scale                            = 1.221129, 1.221129, 1.221129
+        rotation                         = -0.002636, -0.352308, -0.094862
+        scale                            = 1.013537, 1.013537, 1.013537
         version                          = 18
  
 [object_27]
@@ -20840,7 +20840,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0008_56
-        position                         = -58.613163, 0.995261, 116.304268
+        position                         = -58.124371, 1.067874, 115.471405
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = 0.081016, -1.401737, -0.049472
         scale                            = 1.057062, 1.057062, 1.057062
@@ -22622,7 +22622,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_stone\stone_medium_1_03
-        position                         = -68.228111, -4.513332, 21.329557
+        position                         = -68.102074, -4.575784, 21.086838
         reference_name                   = trees\new_stone\stone_medium_1
         rotation                         = 0.211950, 0.325403, 0.099959
         scale                            = 1.198874, 1.198874, 1.198874
@@ -24811,7 +24811,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\cover\cover_wood_box_7_01
-        position                         = -57.328194, 0.637632, 130.714111
+        position                         = -57.100403, 0.659698, 130.499603
         reference_name                   = statics\cover\cover_wood_box_7
         rotation                         = -0.028865, 2.355976, 0.069544
         scale                            = 1.000000, 1.000000, 1.000000
@@ -24835,7 +24835,7 @@
         name                             = statics\cover\cover_concrete_1
         position                         = -60.168152, 0.000000, 165.230362
         reference_name                   = statics\cover\cover_concrete_1
-        rotation                         = 0.000000, 1.712412, -0.000000
+        rotation                         = 0.000000, 1.101550, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -24855,9 +24855,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\barrel\bochka_00
-        position                         = -62.692299, 0.000000, 143.337311
+        position                         = -62.310951, -0.167161, 143.452896
         reference_name                   = statics\barrel\bochka
-        rotation                         = 0.000000, -2.772563, -0.000000
+        rotation                         = 0.003304, -2.772709, 0.044208
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -26626,9 +26626,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\cover\cover_village_wood_2_00
-        position                         = -199.427948, -13.011782, 22.128321
+        position                         = -199.527298, -13.045430, 21.919857
         reference_name                   = statics\cover\cover_village_wood_2
-        rotation                         = 0.153623, 0.789480, -0.098691
+        rotation                         = 0.069377, -0.969313, 0.168807
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -28751,7 +28751,7 @@
         name                             = statics\army\army_towers\army_tower_07
         position                         = 52.965229, 5.398553, 293.228241
         reference_name                   = statics\army\army_towers\army_tower_07
-        rotation                         = 0.036601, 1.919942, 0.017638
+        rotation                         = 0.000000, 1.919942, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -29981,9 +29981,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\industrial\equipment\devices_small\dev_device_04
-        position                         = -175.854843, 0.030730, 96.574738
+        position                         = -175.916962, 0.030730, 96.380562
         reference_name                   = statics\industrial\equipment\devices_small\dev_device_04
-        rotation                         = 0.011387, -0.785500, 0.014775
+        rotation                         = 0.014823, -0.523702, 0.011325
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -30185,6 +30185,50 @@
         scale                            = 0.385585, 0.385585, 0.385585
         version                          = 18
  
+[object_3466]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack
+        position                         = -83.522346, 4.244864, 250.586380
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.018643, -0.523537, 0.001164
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3467]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_00
+        position                         = -35.655956, 3.839375, 285.502411
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.000000, -1.043424, 0.000000
+        scale                            = 0.910000, 0.910000, 0.910000
+        version                          = 18
+ 
+[object_3468]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_1_04_0012_00
+        position                         = -39.060608, 3.683146, 286.130157
+        reference_name                   = trees\new_trees\bush_1_04
+        rotation                         = -0.004103, 2.922669, 0.123322
+        scale                            = 0.997833, 0.890799, 1.030158
+        version                          = 18
+ 
+[object_3469]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_01
+        position                         = -132.435623, 2.418499, 240.047211
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.000000, 0.006544, 0.000000
+        scale                            = 0.920000, 0.920000, 0.920000
+        version                          = 18
+ 
 [object_347]
         clsid                            = 2
         co_flags                         = 0
@@ -30194,6 +30238,116 @@
         reference_name                   = trees\new_trees\bush_big_01
         rotation                         = 0.012279, -1.823234, -0.064396
         scale                            = 0.860353, 1.087423, 1.153209
+        version                          = 18
+ 
+[object_3470]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_sux_big_01_0000_00
+        position                         = -134.356384, 2.239938, 240.111710
+        reference_name                   = trees\new_trees\bush_sux_big_01
+        rotation                         = -0.089925, 1.500229, -0.075394
+        scale                            = 0.945280, 1.158617, 0.984515
+        version                          = 18
+ 
+[object_3471]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_02
+        position                         = -91.468132, -0.033679, 176.102753
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.002336, -3.055145, 0.000927
+        scale                            = 0.890000, 0.890000, 0.890000
+        version                          = 18
+ 
+[object_3472]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_03
+        position                         = -24.657398, 0.373835, 130.330811
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.000000, -0.786514, -0.000000
+        scale                            = 0.840000, 0.840000, 0.840000
+        version                          = 18
+ 
+[object_3473]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_04
+        position                         = -297.880127, 0.000000, 116.255463
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.000000, -0.087266, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3474]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_1_sux_01_0009_00
+        position                         = -300.030396, -0.047160, 113.750771
+        reference_name                   = trees\new_trees\bush_1_sux_01
+        rotation                         = 0.000105, -1.950295, 0.002907
+        scale                            = 1.085447, 0.977766, 0.900386
+        version                          = 18
+ 
+[object_3475]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_1_sux_01_0009_00_00
+        position                         = -291.912170, -0.037909, 112.511459
+        reference_name                   = trees\new_trees\bush_1_sux_01
+        rotation                         = 0.002249, -1.513969, 0.002538
+        scale                            = 1.237409, 1.114653, 1.026440
+        version                          = 18
+ 
+[object_3476]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_05
+        position                         = 190.606140, -19.104605, -275.355560
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.006181, -0.175432, -0.015775
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3477]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_green_pack_06
+        position                         = 194.420792, -18.963003, -256.897491
+        reference_name                   = trees\new_trees\trees_green_pack
+        rotation                         = 0.000000, 1.046174, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3478]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_heel_04_0154_00
+        position                         = 186.760071, -19.230688, -268.763000
+        reference_name                   = trees\new_trees\bush_heel_04
+        rotation                         = 0.020969, -1.638977, -0.035286
+        scale                            = 0.685544, 0.685544, 0.685544
+        version                          = 18
+ 
+[object_3479]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\meadow\tower_fake
+        position                         = 55.989883, 14.760000, 294.905426
+        reference_name                   = levels\meadow\tower_fake
+        rotation                         = 0.000000, 0.349066, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_348]
@@ -30207,6 +30361,116 @@
         scale                            = 0.981488, 0.815723, 1.005377
         version                          = 18
  
+[object_3480]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_02
+        position                         = -8.376487, -24.763529, -105.061653
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.942478, -3.141593, -0.000000
+        scale                            = 1.593466, 2.799995, 1.835507
+        version                          = 18
+ 
+[object_3481]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_02_00
+        position                         = -6.252821, -23.070583, -107.956993
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.942478, 0.000000, -0.000000
+        scale                            = 1.593466, 2.799995, 1.835507
+        version                          = 18
+ 
+[object_3482]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_03
+        position                         = -2.842809, -25.639938, -112.873268
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.134464, -0.000043, -0.000054
+        scale                            = 4.500000, 1.750213, 1.000000
+        version                          = 18
+ 
+[object_3483]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_03_00
+        position                         = -20.376175, -25.639938, -101.399712
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.134464, -1.570796, -0.000054
+        scale                            = 2.701084, 1.750212, 1.000000
+        version                          = 18
+ 
+[object_3484]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_04
+        position                         = 150.905380, -23.013285, -217.772049
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.862759, 0.783234, -0.000237
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3485]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_05
+        position                         = -7.856041, -39.860279, -230.716629
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.326450, -1.570706, 0.000000
+        scale                            = 0.406817, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3486]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_06
+        position                         = -227.715897, -33.467632, -197.074493
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.067682, -1.570782, 0.000006
+        scale                            = 1.569649, 1.379453, 1.000000
+        version                          = 18
+ 
+[object_3487]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_06_00
+        position                         = -226.152206, -32.823906, -197.074493
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.067682, -1.570782, 0.000006
+        scale                            = 1.569649, 0.283859, 1.000000
+        version                          = 18
+ 
+[object_3488]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_07
+        position                         = -124.727165, -32.307472, -151.377014
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.759218, -0.000000, -0.014089
+        scale                            = 1.300000, 4.100000, 1.000000
+        version                          = 18
+ 
+[object_3489]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_08
+        position                         = -122.337059, -23.450449, -99.442467
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.767945, 0.000000, 0.000000
+        scale                            = 1.400000, 5.000000, 1.000000
+        version                          = 18
+ 
 [object_349]
         clsid                            = 2
         co_flags                         = 0
@@ -30216,6 +30480,50 @@
         reference_name                   = trees\new_trees\bush_big_01
         rotation                         = -0.003071, -2.375050, 0.002987
         scale                            = 1.016938, 1.169262, 1.008136
+        version                          = 18
+ 
+[object_3490]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_09
+        position                         = -263.921326, -8.561627, 28.448959
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.750492, -1.204277, 0.000000
+        scale                            = 1.700000, 6.000000, 1.000000
+        version                          = 18
+ 
+[object_3491]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_09_00
+        position                         = -279.936707, -3.587348, 70.955643
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -0.767945, -1.570797, 0.000001
+        scale                            = 1.700000, 6.000000, 1.000000
+        version                          = 18
+ 
+[object_3492]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\fake_object\fake_10
+        position                         = -77.222710, 0.153761, 64.708603
+        reference_name                   = statics\fake_object\fake
+        rotation                         = -1.134464, 1.396256, -0.000000
+        scale                            = 2.800000, 2.000000, 1.000000
+        version                          = 18
+ 
+[object_3493]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\cover\cover_barrel_2
+        position                         = -99.643471, -17.995436, -19.230698
+        reference_name                   = statics\cover\cover_barrel_2
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_35]
@@ -30454,10 +30762,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_03_0017
-        position                         = -88.798042, 0.123873, 131.220749
+        position                         = -88.209061, 0.123873, 130.944031
         reference_name                   = trees\new_trees\bush_3_03
-        rotation                         = -0.010524, -1.529036, 0.000440
-        scale                            = 1.041829, 1.147032, 1.008527
+        rotation                         = -0.003149, -2.838044, -0.010052
+        scale                            = 0.895973, 0.986448, 0.867333
         version                          = 18
  
 [object_37]
@@ -31139,7 +31447,7 @@
         position                         = -261.632080, -18.606182, -48.475494
         reference_name                   = trees\new_trees\bush_1_sux_02
         rotation                         = -0.045218, -2.875710, 0.007791
-        scale                            = 0.844069, 1.083078, 1.052693
+        scale                            = 0.742781, 0.953109, 0.926370
         version                          = 18
  
 [object_425]
@@ -31323,9 +31631,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\traktor_1_0000
-        position                         = -131.129684, -0.372749, 187.590912
+        position                         = -130.874390, -0.372749, 187.205200
         reference_name                   = statics\vehicles\cars\traktor_1
-        rotation                         = -0.017895, -2.966702, 0.019376
+        rotation                         = -0.019516, -3.053968, 0.017743
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -31994,10 +32302,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_heel_03_0005
-        position                         = -30.795115, 0.700567, 161.223145
+        position                         = -31.272720, 0.622581, 159.963837
         reference_name                   = trees\new_trees\bush_heel_03
         rotation                         = -0.090072, -2.334792, 0.033183
-        scale                            = 0.804224, 0.849721, 0.907193
+        scale                            = 0.731844, 0.773246, 0.825546
         version                          = 18
  
 [object_496]
@@ -34502,9 +34810,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\gazon_0000
-        position                         = -60.436279, 0.239222, 133.926239
+        position                         = -60.506859, 0.242960, 133.790375
         reference_name                   = statics\vehicles\cars\gazon
-        rotation                         = -0.007921, 2.754083, 0.095659
+        rotation                         = 0.012351, 2.751968, 0.103966
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
