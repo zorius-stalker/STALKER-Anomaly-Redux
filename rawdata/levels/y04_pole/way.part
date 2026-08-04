@@ -742,6 +742,7 @@
         clsid                            = 7
         co_flags                         = 0
         link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
         name                             = pol_smart_terrain_3_1_guard_4_walk
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
