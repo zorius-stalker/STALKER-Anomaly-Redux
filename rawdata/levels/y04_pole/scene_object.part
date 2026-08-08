@@ -45,7 +45,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3735
+        objects_count                    = 3738
         version                          = 0
  
 [modif]
@@ -433,7 +433,7 @@
         name                             = levels\l01_escape\l01_escape_lod0005
         position                         = -157.342880, -21.473114, -62.013390
         reference_name                   = levels\l01_escape\l01_escape_lod0005
-        rotation                         = 0.000000, 4.845418, 0.000000
+        rotation                         = -0.064198, -1.494490, -0.037104
         scale                            = 1.190519, 1.190519, 1.190519
         version                          = 18
  
@@ -5095,7 +5095,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_02
-        position                         = -187.206818, -0.000010, 230.570511
+        position                         = -187.368881, -0.000010, 230.253830
         reference_name                   = trees\new_trees\bush_1_02
         rotation                         = 0.000000, 0.395204, -0.000000
         scale                            = 0.940922, 0.911148, 1.036067
@@ -6195,7 +6195,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_04_0004
-        position                         = -247.508255, 0.001949, 127.625832
+        position                         = -247.851334, 0.001862, 127.486656
         reference_name                   = trees\new_trees\bush_1_04
         rotation                         = -0.000234, 2.047736, 0.000001
         scale                            = 0.873720, 0.879641, 1.033821
@@ -6800,7 +6800,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_04_0008
-        position                         = 44.428902, 0.352276, 202.393539
+        position                         = 44.775429, 0.343402, 202.255417
         reference_name                   = trees\new_trees\bush_1_04
         rotation                         = 0.035251, 0.531764, -0.006664
         scale                            = 0.837489, 0.849367, 1.082296
@@ -7537,7 +7537,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_04_0013
-        position                         = -198.294754, -0.000010, 213.425430
+        position                         = -198.068726, -0.000009, 212.998535
         reference_name                   = trees\new_trees\bush_1_04
         rotation                         = 0.000000, 0.412462, -0.000000
         scale                            = 0.961931, 1.082431, 1.160436
@@ -9979,7 +9979,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_1_sux_01_0011
-        position                         = -220.503799, 0.004871, 136.081345
+        position                         = -219.924255, 0.005118, 135.731308
         reference_name                   = trees\new_trees\bush_1_sux_01
         rotation                         = 0.000173, 2.606696, 0.000361
         scale                            = 1.083492, 0.845228, 0.890835
@@ -11563,7 +11563,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_topol_01_0002
-        position                         = 88.366158, 0.361567, 212.781998
+        position                         = 88.229050, 0.364706, 212.938980
         reference_name                   = trees\new_trees\bush_big_topol_01
         rotation                         = -0.017170, 3.091951, -0.003895
         scale                            = 0.830348, 0.816443, 0.830714
@@ -12916,7 +12916,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_topol_01_0013
-        position                         = 90.962135, 2.004845, 266.002869
+        position                         = 91.233147, 2.031381, 266.157043
         reference_name                   = trees\new_trees\bush_big_topol_01
         rotation                         = 0.099591, 0.747676, -0.110530
         scale                            = 1.185168, 0.838539, 0.821766
@@ -14379,7 +14379,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_02_0010
-        position                         = -169.138428, 0.053856, 220.957993
+        position                         = -169.552109, 0.050509, 221.268875
         reference_name                   = trees\new_trees\bush_1_rotten_02
         rotation                         = 0.043384, -1.125546, 0.015364
         scale                            = 1.102780, 1.020771, 1.122080
@@ -14753,7 +14753,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_02_0013
-        position                         = -228.285919, -0.000006, 184.620834
+        position                         = -228.849930, -0.000008, 184.746277
         reference_name                   = trees\new_trees\bush_1_rotten_02
         rotation                         = 0.000000, 0.450812, -0.000000
         scale                            = 1.191345, 0.881948, 1.196008
@@ -15446,7 +15446,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0006
-        position                         = -224.280334, -33.227844, -191.540451
+        position                         = -224.283936, -33.258221, -191.749161
         reference_name                   = levels\l01_escape\l01_escape_lod0006
         rotation                         = -0.183654, -2.353413, 0.022968
         scale                            = 1.032876, 1.032876, 1.032876
@@ -15468,7 +15468,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0008
-        position                         = -238.504715, -32.741436, -198.283051
+        position                         = -238.428314, -32.735004, -198.283539
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = -0.010624, -2.482365, 0.114843
         scale                            = 1.042306, 1.042306, 1.042306
@@ -19549,7 +19549,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0055_31
-        position                         = 24.350031, 0.395833, 198.104401
+        position                         = 23.820887, 0.390151, 197.841324
         reference_name                   = levels\l01_escape\l01_escape_lod0055
         rotation                         = -0.030030, 2.835565, -0.015613
         scale                            = 1.039392, 1.039392, 1.039392
@@ -19560,7 +19560,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0017_30
-        position                         = 28.021534, 0.437702, 200.003494
+        position                         = 28.303764, 0.440280, 200.130295
         reference_name                   = levels\l01_escape\l01_escape_lod0017
         rotation                         = -0.016799, 2.263540, -0.029383
         scale                            = 0.790727, 0.790727, 0.790727
@@ -20011,7 +20011,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0021_51
-        position                         = 188.814087, 0.493741, 160.674805
+        position                         = 189.199936, 0.493797, 160.674805
         reference_name                   = levels\l01_escape\l01_escape_lod0021
         rotation                         = 0.048352, -0.700133, 0.040516
         scale                            = 1.053308, 1.053308, 1.053308
@@ -20099,7 +20099,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0008_48
-        position                         = 198.444290, 0.199995, 110.630692
+        position                         = 197.914612, 0.199995, 110.967453
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = -0.000000, -1.140549, -0.000000
         scale                            = 0.911077, 0.911077, 0.911077
@@ -20572,7 +20572,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0021_56
-        position                         = -12.751673, 0.439335, 157.502029
+        position                         = -12.751900, 0.443826, 157.686569
         reference_name                   = levels\l01_escape\l01_escape_lod0021
         rotation                         = 0.022659, 0.034696, -0.050238
         scale                            = 1.158750, 1.158750, 1.158750
@@ -20803,7 +20803,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0021_59
-        position                         = -49.872692, 4.160501, 230.378677
+        position                         = -50.434921, 4.188200, 230.898773
         reference_name                   = levels\l01_escape\l01_escape_lod0021
         rotation                         = -0.073968, 3.086373, 0.014338
         scale                            = 1.112301, 1.112301, 1.112301
@@ -20825,7 +20825,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0006_41
-        position                         = -56.085213, 3.667859, 224.804947
+        position                         = -55.640652, 3.655986, 224.515915
         reference_name                   = levels\l01_escape\l01_escape_lod0006
         rotation                         = -0.027474, 1.888912, -0.050692
         scale                            = 1.022973, 1.022973, 1.022973
@@ -20880,7 +20880,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0003_49
-        position                         = -87.874115, 2.866065, 223.714859
+        position                         = -87.488724, 2.907257, 224.095169
         reference_name                   = levels\l01_escape\l01_escape_lod0003
         rotation                         = -0.064731, 2.816783, 0.040317
         scale                            = 1.187040, 1.187040, 1.187040
@@ -20946,7 +20946,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0071_43
-        position                         = -75.036224, 4.585829, 296.099426
+        position                         = -74.720390, 4.602603, 296.539154
         reference_name                   = levels\l01_escape\l01_escape_lod0071
         rotation                         = -0.004919, 0.483036, -0.037121
         scale                            = 1.128018, 1.128018, 1.128018
@@ -21001,7 +21001,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0008_58
-        position                         = -117.909096, 3.559483, 254.379395
+        position                         = -117.909431, 3.593866, 254.877213
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = -0.058372, -2.691742, 0.037733
         scale                            = 0.821902, 0.821902, 0.821902
@@ -21012,7 +21012,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0046_58
-        position                         = -112.462517, 2.981216, 241.072540
+        position                         = -112.706253, 2.960417, 240.792023
         reference_name                   = levels\l01_escape\l01_escape_lod0046
         rotation                         = -0.042013, 1.897682, -0.038935
         scale                            = 0.776200, 0.776200, 0.776200
@@ -21155,7 +21155,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0006_43
-        position                         = -121.454094, 0.198849, 150.363403
+        position                         = -121.081757, 0.217410, 149.959106
         reference_name                   = levels\l01_escape\l01_escape_lod0006
         rotation                         = -0.045313, 0.157756, 0.007213
         scale                            = 1.126034, 1.126034, 1.126034
@@ -21265,7 +21265,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0008_61
-        position                         = -178.567886, -0.000008, 189.870117
+        position                         = -178.567886, -0.000008, 190.348816
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = 0.000000, -1.852721, -0.000000
         scale                            = 0.990562, 0.990562, 0.990562
@@ -21320,7 +21320,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\trees_zorius\l01_escape_lod0055_bushes_00_48
-        position                         = -184.838257, -0.000007, 164.109650
+        position                         = -184.399429, -0.000007, 163.843796
         reference_name                   = trees\trees_zorius\l01_escape_lod0055_bushes_00
         rotation                         = 0.000000, -2.810913, -0.000000
         scale                            = 0.940634, 0.940634, 0.940634
@@ -22772,10 +22772,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_stone\stone_smail_1_03
-        position                         = -230.141846, -0.000004, 157.694244
+        position                         = -229.999832, -0.000007, 157.865692
         reference_name                   = trees\new_stone\stone_smail_1
-        rotation                         = -0.000000, -1.434890, -0.000000
-        scale                            = 1.225425, 1.225425, 1.225425
+        rotation                         = 0.000000, -1.696688, -0.000000
+        scale                            = 1.164154, 1.164154, 1.164154
         version                          = 18
  
 [object_2858]
@@ -23091,10 +23091,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_stone\stone_5_01
-        position                         = 79.841522, 0.403316, 213.663513
+        position                         = 79.971733, 0.404441, 213.751160
         reference_name                   = trees\new_stone\stone_5
         rotation                         = 0.006076, -1.044198, 0.016697
-        scale                            = 1.354244, 1.354244, 1.354244
+        scale                            = 1.286532, 1.286532, 1.286532
         version                          = 18
  
 [object_2884]
@@ -23278,7 +23278,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_stone\stone_medium_3_04
-        position                         = -33.734856, 0.321542, 123.852119
+        position                         = -33.476448, 0.317283, 124.041451
         reference_name                   = trees\new_stone\stone_medium_3
         rotation                         = 0.017462, 1.980342, -0.016944
         scale                            = 1.130665, 1.130665, 1.130665
@@ -24777,7 +24777,7 @@
         position                         = -153.551056, 0.456353, 170.085602
         reference_name                   = trees\new_trees\bush_big_topol_02
         rotation                         = 0.181637, -2.122215, -0.059760
-        scale                            = 1.179370, 1.182617, 0.990887
+        scale                            = 1.073227, 1.076181, 0.901707
         version                          = 18
  
 [object_3020]
@@ -25511,9 +25511,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_kamish_hires_01_07
-        position                         = 15.438466, 0.016220, 259.257904
+        position                         = 10.593580, 0.215699, 252.704285
         reference_name                   = trees\new_trees\trees_kamish_hires_01
-        rotation                         = 0.000000, -1.570788, -0.000000
+        rotation                         = 0.000000, 3.054343, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -29537,7 +29537,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_01_0004
-        position                         = 7.423109, 0.325640, 174.434738
+        position                         = 7.270097, 0.342291, 174.170029
         reference_name                   = trees\new_trees\bush_big_01
         rotation                         = -0.036133, -2.320783, -0.064129
         scale                            = 1.001544, 0.916947, 1.126206
@@ -29900,10 +29900,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_big_01_0007
-        position                         = 185.904266, 0.063644, 142.121353
+        position                         = 186.182693, 0.062870, 141.939972
         reference_name                   = trees\new_trees\bush_big_01
         rotation                         = -0.003071, -2.375050, 0.002987
-        scale                            = 1.016938, 1.169262, 1.008136
+        scale                            = 0.955922, 1.099106, 0.947648
         version                          = 18
  
 [object_3440]
@@ -30109,7 +30109,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_sux_big_01_0000_00
-        position                         = -134.356384, 2.239938, 240.111710
+        position                         = -133.932526, 2.280141, 240.109009
         reference_name                   = trees\new_trees\bush_sux_big_01
         rotation                         = -0.089925, 1.500229, -0.075394
         scale                            = 0.945280, 1.158617, 0.984515
@@ -32320,7 +32320,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0015_11
-        position                         = -170.657135, 0.003891, 133.228561
+        position                         = -170.074722, 0.004146, 131.436371
         reference_name                   = levels\l01_escape\l01_escape_lod0015
         rotation                         = 0.000000, 0.412078, 0.000000
         scale                            = 0.824435, 0.824435, 0.824435
@@ -32342,10 +32342,10 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_3_03_0017
-        position                         = -88.209061, 0.123873, 130.944031
+        position                         = -88.453865, 0.120243, 130.502075
         reference_name                   = trees\new_trees\bush_1_rotten_02
         rotation                         = -0.003149, -2.838044, -0.010052
-        scale                            = 0.895973, 0.986448, 0.867333
+        scale                            = 0.788456, 0.868074, 0.763253
         version                          = 18
  
 [object_3640]
@@ -32485,7 +32485,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0033_14
-        position                         = -233.689987, -0.000006, 156.398972
+        position                         = -233.000031, -0.000007, 157.582260
         reference_name                   = levels\l01_escape\l01_escape_lod0033
         rotation                         = 0.000000, -0.490411, -0.000000
         scale                            = 1.243591, 1.243591, 1.243591
@@ -32496,7 +32496,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_04_05
-        position                         = -246.140106, 0.002316, 128.408112
+        position                         = -245.713196, 0.003253, 126.756149
         reference_name                   = trees\new_trees\trees_rostki_2_04
         rotation                         = 0.000000, 5.274755, 0.000000
         scale                            = 0.820269, 0.820269, 0.820269
@@ -32507,7 +32507,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_08
-        position                         = -220.535812, 0.004548, 138.955246
+        position                         = -221.157700, 0.004123, 137.895706
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, -2.764882, -0.000000
         scale                            = 1.216308, 1.216308, 1.216308
@@ -32518,7 +32518,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_05
-        position                         = -218.805527, -0.000006, 165.397629
+        position                         = -218.364899, -0.000007, 164.534393
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02
         rotation                         = 0.000000, 1.566818, 0.000000
         scale                            = 1.182188, 1.182188, 1.182188
@@ -32529,7 +32529,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0005_10
-        position                         = -226.354477, -0.000008, 183.224350
+        position                         = -226.020737, -0.000008, 183.503586
         reference_name                   = levels\l01_escape\l01_escape_lod0005
         rotation                         = 0.000000, 3.575435, 0.000000
         scale                            = 1.069788, 1.069788, 1.069788
@@ -32540,7 +32540,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_05_dry_06
-        position                         = -186.857407, -0.000007, 164.836914
+        position                         = -186.221008, -0.000007, 165.236862
         reference_name                   = trees\new_trees\trees_rostki_1_sux_05_dry
         rotation                         = 0.000000, 2.064226, 0.000000
         scale                            = 1.015831, 1.015831, 1.015831
@@ -32562,7 +32562,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_03_dead_03
-        position                         = -220.217697, -0.000008, 188.873886
+        position                         = -221.208710, -0.000008, 188.266754
         reference_name                   = trees\new_trees\trees_rostki_1_sux_03_dead
         rotation                         = 0.000000, 2.593841, -0.000000
         scale                            = 1.057337, 1.057337, 1.057337
@@ -32573,9 +32573,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_04_11
-        position                         = -197.976089, -0.000009, 216.214478
+        position                         = -197.407791, -0.000009, 215.001221
         reference_name                   = trees\new_trees\trees_rostki_1_sux_04
-        rotation                         = 0.000000, 4.862293, 0.000000
+        rotation                         = 0.000000, 2.418357, -0.000000
         scale                            = 0.886876, 0.886876, 0.886876
         version                          = 18
  
@@ -32606,7 +32606,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_01_03
-        position                         = -167.475296, 0.048427, 219.128128
+        position                         = -167.264191, 0.077188, 219.800201
         reference_name                   = trees\new_trees\trees_rostki_1_01
         rotation                         = 0.000000, 4.482429, 0.000000
         scale                            = 0.802507, 0.802507, 0.802507
@@ -32617,7 +32617,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_01_sux_07
-        position                         = -185.449707, -0.000010, 231.915359
+        position                         = -185.449707, -0.000010, 232.380524
         reference_name                   = trees\new_trees\trees_rostki_3_01_sux
         rotation                         = 0.000000, 4.010715, 0.000000
         scale                            = 1.140606, 1.140606, 1.140606
@@ -32628,7 +32628,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_4_01_04
-        position                         = -143.186737, 2.626777, 257.836639
+        position                         = -144.162964, 2.518335, 257.614166
         reference_name                   = trees\new_trees\trees_rostki_4_01
         rotation                         = 0.000000, 2.722324, 0.000000
         scale                            = 1.010033, 1.010033, 1.010033
@@ -32639,7 +32639,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_01_04
-        position                         = -137.362366, 2.162378, 243.125992
+        position                         = -137.900543, 2.185959, 244.206345
         reference_name                   = trees\new_trees\trees_rostki_1_01
         rotation                         = 0.000000, 1.673098, -0.000000
         scale                            = 0.857852, 0.857852, 0.857852
@@ -32650,7 +32650,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_09
-        position                         = -114.022621, 3.409873, 276.268433
+        position                         = -114.858238, 3.338505, 275.796356
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, 2.859923, -0.000000
         scale                            = 1.010445, 1.010445, 1.010445
@@ -32661,7 +32661,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_sux_02
-        position                         = -154.422012, 1.345299, 245.590210
+        position                         = -154.705154, 1.389268, 248.058716
         reference_name                   = trees\new_trees\trees_rostki_1_02_sux
         rotation                         = 0.000000, 0.360497, 0.000000
         scale                            = 0.995354, 0.995354, 0.995354
@@ -32672,7 +32672,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_10
-        position                         = -161.643295, 0.142992, 289.648224
+        position                         = -160.923553, 0.132985, 289.827087
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, 2.879754, 0.000000
         scale                            = 1.166730, 1.166730, 1.166730
@@ -32683,7 +32683,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_03_07
-        position                         = -129.085587, 0.402861, 212.289368
+        position                         = -135.440811, 0.188630, 211.235336
         reference_name                   = trees\new_trees\trees_rostki_1_sux_03
         rotation                         = 0.000000, 0.802105, 0.000000
         scale                            = 1.180479, 1.180479, 1.180479
@@ -32694,7 +32694,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0002_08
-        position                         = -117.293686, 3.436747, 252.525284
+        position                         = -118.330322, 3.443141, 252.747574
         reference_name                   = levels\l01_escape\l01_escape_lod0002
         rotation                         = 0.000000, 4.654624, 0.000000
         scale                            = 0.889454, 0.889454, 0.889454
@@ -32716,7 +32716,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_11
-        position                         = -113.738197, 3.021472, 242.561447
+        position                         = -111.209259, 3.033680, 241.434708
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, 1.915234, 0.000000
         scale                            = 0.841464, 0.841464, 0.841464
@@ -32727,7 +32727,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_05_08
-        position                         = -113.105011, 3.774295, 270.503235
+        position                         = -109.885452, 3.839289, 271.132202
         reference_name                   = trees\new_trees\trees_rostki_3_05
         rotation                         = 0.000000, 1.634890, 0.000000
         scale                            = 0.790162, 0.790162, 0.790162
@@ -32738,7 +32738,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_02_01
-        position                         = -88.973946, 2.629749, 220.182571
+        position                         = -90.279526, 2.666483, 222.526550
         reference_name                   = trees\new_trees\trees_rostki_3_02
         rotation                         = 0.000000, 4.623752, 0.000000
         scale                            = 1.223464, 1.223464, 1.223464
@@ -32749,7 +32749,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_06
-        position                         = -68.577820, 3.377230, 221.937744
+        position                         = -66.565704, 3.552682, 224.664246
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02
         rotation                         = 0.000000, 2.064993, 0.000000
         scale                            = 1.218322, 1.218322, 1.218322
@@ -32760,9 +32760,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_01_04
-        position                         = -47.646240, 3.949467, 226.570892
+        position                         = -48.265896, 4.093652, 228.811035
         reference_name                   = trees\new_trees\trees_rostki_2_01
-        rotation                         = 0.000000, 1.031634, 0.000000
+        rotation                         = 0.000000, 0.071708, -0.000000
         scale                            = 1.107585, 1.107585, 1.107585
         version                          = 18
  
@@ -32771,7 +32771,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0002_09
-        position                         = -57.441383, 3.820518, 227.641235
+        position                         = -57.492111, 3.741335, 226.351791
         reference_name                   = levels\l01_escape\l01_escape_lod0002
         rotation                         = 0.000000, 4.637366, 0.000000
         scale                            = 0.961753, 0.961753, 0.961753
@@ -32782,7 +32782,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_02_dry_01
-        position                         = -43.103161, 3.360677, 216.273575
+        position                         = -43.484093, 3.303590, 215.598724
         reference_name                   = trees\new_trees\trees_rostki_2_02_dry
         rotation                         = 0.000000, 0.450621, 0.000000
         scale                            = 0.996391, 0.996391, 0.996391
@@ -32793,9 +32793,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_05_07
-        position                         = -39.479065, 4.200809, 270.360992
+        position                         = -39.330517, 4.223620, 270.171814
         reference_name                   = trees\new_trees\trees_rostki_2_05
-        rotation                         = 0.000000, 1.899126, 0.000000
+        rotation                         = 0.000000, 1.723618, -0.000000
         scale                            = 0.941092, 0.941092, 0.941092
         version                          = 18
  
@@ -32804,7 +32804,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0015_12
-        position                         = -74.290543, 4.456240, 293.638306
+        position                         = -75.651909, 4.537421, 294.024933
         reference_name                   = levels\l01_escape\l01_escape_lod0015
         rotation                         = 0.000000, 5.856151, 0.000000
         scale                            = 0.860584, 0.860584, 0.860584
@@ -32837,7 +32837,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_05_09
-        position                         = -69.625137, 4.167214, 256.880920
+        position                         = -69.353058, 4.142061, 256.079651
         reference_name                   = trees\new_trees\trees_rostki_3_05
         rotation                         = 0.000000, 1.023388, 0.000000
         scale                            = 1.245895, 1.245895, 1.245895
@@ -32881,7 +32881,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_03_01
-        position                         = -31.496292, 4.475338, 291.793823
+        position                         = -31.496292, 4.473205, 291.886902
         reference_name                   = trees\new_trees\trees_rostki_1_03
         rotation                         = 0.000000, 5.179261, 0.000000
         scale                            = 1.163022, 1.163022, 1.163022
@@ -32892,9 +32892,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_05_08
-        position                         = 5.119382, 4.903580, 311.050110
+        position                         = 6.224512, 4.847596, 312.916351
         reference_name                   = trees\new_trees\trees_rostki_2_05
-        rotation                         = 0.000000, 4.525190, 0.000000
+        rotation                         = 0.000000, 1.033230, -0.000000
         scale                            = 0.874195, 0.874195, 0.874195
         version                          = 18
  
@@ -32903,7 +32903,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_02_02
-        position                         = -12.178410, 1.101820, 207.675003
+        position                         = -12.580743, 1.211134, 207.950943
         reference_name                   = trees\new_trees\trees_rostki_3_02
         rotation                         = 0.000000, 6.272256, 0.000000
         scale                            = 1.125729, 1.125729, 1.125729
@@ -32914,7 +32914,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_01_06
-        position                         = 19.989868, 0.347721, 246.653641
+        position                         = 18.907709, 0.414819, 245.689865
         reference_name                   = trees\new_trees\trees_rostki_2_01
         rotation                         = 0.000000, 0.835086, 0.000000
         scale                            = 0.844607, 0.844607, 0.844607
@@ -32925,7 +32925,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_03_03
-        position                         = 93.246468, 1.883554, 264.990356
+        position                         = 92.436195, 2.090180, 266.446167
         reference_name                   = trees\new_trees\trees_rostki_2_03
         rotation                         = 0.000000, 6.055191, 0.000000
         scale                            = 0.803072, 0.803072, 0.803072
@@ -32936,9 +32936,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_03_06
-        position                         = 24.251587, 0.488514, 200.233124
+        position                         = 26.286474, 0.411211, 198.904999
         reference_name                   = trees\new_trees\trees_rostki_3_03
-        rotation                         = 0.000000, 2.176402, 0.000000
+        rotation                         = 0.000000, -1.925099, -0.000000
         scale                            = 1.188643, 1.188643, 1.188643
         version                          = 18
  
@@ -32958,7 +32958,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_01_04
-        position                         = 50.493866, 0.318819, 202.460709
+        position                         = 43.506783, 0.384525, 203.017029
         reference_name                   = trees\new_trees\trees_rostki_3_01
         rotation                         = 0.000000, 4.245614, 0.000000
         scale                            = 1.015099, 1.015099, 1.015099
@@ -32969,7 +32969,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0033_15
-        position                         = 78.202614, 0.366161, 211.244965
+        position                         = 78.466675, 0.380147, 212.092026
         reference_name                   = levels\l01_escape\l01_escape_lod0033
         rotation                         = 0.000000, -1.751623, -0.000000
         scale                            = 0.851474, 0.851474, 0.851474
@@ -32980,7 +32980,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_03_04
-        position                         = 96.901466, 0.279064, 208.927475
+        position                         = 95.979408, 0.289678, 209.970840
         reference_name                   = trees\new_trees\trees_rostki_2_03
         rotation                         = 0.000000, 2.236037, 0.000000
         scale                            = 1.049249, 1.049249, 1.049249
@@ -32991,7 +32991,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_sux_03
-        position                         = 151.386963, 0.130762, 159.694412
+        position                         = 151.207047, 0.130695, 159.580490
         reference_name                   = trees\new_trees\trees_rostki_1_02_sux
         rotation                         = 0.000000, 6.222208, 0.000000
         scale                            = 1.192885, 1.192885, 1.192885
@@ -33002,7 +33002,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_02_dry_02
-        position                         = 186.638992, 0.234973, 156.582382
+        position                         = 186.885193, 0.499448, 160.769424
         reference_name                   = trees\new_trees\trees_rostki_2_02_dry
         rotation                         = 0.000000, 3.625483, 0.000000
         scale                            = 1.046014, 1.046014, 1.046014
@@ -33013,7 +33013,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_04_06
-        position                         = 181.328125, 0.052011, 139.429901
+        position                         = 181.482513, 0.054174, 139.933960
         reference_name                   = trees\new_trees\trees_rostki_2_04
         rotation                         = 0.000000, 2.804970, 0.000000
         scale                            = 1.078944, 1.078944, 1.078944
@@ -33024,7 +33024,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_03_05
-        position                         = 198.138443, 1.279864, 173.113464
+        position                         = 198.138443, 1.360987, 174.397903
         reference_name                   = trees\new_trees\trees_rostki_2_03
         rotation                         = 0.000000, 1.525399, 0.000000
         scale                            = 1.158154, 1.158154, 1.158154
@@ -33035,7 +33035,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_01_sux_08
-        position                         = 216.353516, 0.613760, 181.760269
+        position                         = 215.553085, 0.667700, 180.177231
         reference_name                   = trees\new_trees\trees_rostki_3_01_sux
         rotation                         = 0.000000, -0.852322, -0.000000
         scale                            = 0.997322, 0.997322, 0.997322
@@ -33057,9 +33057,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_04
-        position                         = 146.590668, 0.199997, 93.234093
+        position                         = 145.566589, 0.199996, 93.957443
         reference_name                   = trees\new_trees\trees_rostki_1_02
-        rotation                         = 0.000000, 1.728274, 0.000000
+        rotation                         = 0.000000, -2.024197, -0.000000
         scale                            = 0.966651, 0.966651, 0.966651
         version                          = 18
  
@@ -33112,7 +33112,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_sux_04
-        position                         = 218.669327, -0.000005, 124.823753
+        position                         = 218.446060, -0.000005, 124.370773
         reference_name                   = trees\new_trees\trees_rostki_1_02_sux
         rotation                         = 0.000000, 3.809950, 0.000000
         scale                            = 0.965125, 0.965125, 0.965125
@@ -33123,9 +33123,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_03_02
-        position                         = 199.979965, 0.199994, 108.740219
+        position                         = 199.979965, 0.199995, 110.360321
         reference_name                   = trees\new_trees\trees_rostki_1_03
-        rotation                         = 0.000000, 1.638945, -0.000000
+        rotation                         = 0.000000, -1.328729, -0.000000
         scale                            = 1.188765, 1.188765, 1.188765
         version                          = 18
  
@@ -33145,7 +33145,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_03_06
-        position                         = 110.483971, 0.000000, 28.142275
+        position                         = 110.645378, 0.004523, 28.023548
         reference_name                   = trees\new_trees\trees_rostki_2_03
         rotation                         = 0.000000, 5.885873, 0.000000
         scale                            = 0.911901, 0.911901, 0.911901
@@ -33156,7 +33156,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_01_06
-        position                         = 86.095657, 0.000000, 29.852652
+        position                         = 86.151001, 0.000000, 29.982685
         reference_name                   = trees\new_trees\trees_rostki_1_sux_01
         rotation                         = 0.000000, 0.318694, 0.000000
         scale                            = 0.992058, 0.992058, 0.992058
@@ -33167,7 +33167,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_sux_05
-        position                         = 95.014763, 0.000000, 53.702690
+        position                         = 95.160362, 0.026150, 53.907257
         reference_name                   = trees\new_trees\trees_rostki_1_02_sux
         rotation                         = 0.000000, 0.075434, -0.000000
         scale                            = 0.944311, 0.944311, 0.944311
@@ -33178,7 +33178,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_12
-        position                         = 49.697147, -0.008197, 78.792252
+        position                         = 49.697147, -0.008392, 78.376648
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, 5.275713, 0.000000
         scale                            = 1.190092, 1.190092, 1.190092
@@ -33189,7 +33189,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_02_04
-        position                         = 58.952038, 0.104248, 103.945755
+        position                         = 58.751312, 0.052426, 103.541489
         reference_name                   = trees\new_trees\trees_rostki_2_02
         rotation                         = 0.000000, 3.486078, 0.000000
         scale                            = 0.983070, 0.983070, 0.983070
@@ -33211,7 +33211,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_02_dry_03
-        position                         = 68.933952, 0.127246, 102.008713
+        position                         = 68.558640, 0.101641, 102.236694
         reference_name                   = trees\new_trees\trees_rostki_2_02_dry
         rotation                         = 0.000000, 4.724997, 0.000000
         scale                            = 0.844409, 0.844409, 0.844409
@@ -33222,7 +33222,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_05_09
-        position                         = 16.829018, 0.117966, 93.665077
+        position                         = 16.829018, 0.115774, 93.768822
         reference_name                   = trees\new_trees\trees_rostki_2_05
         rotation                         = 0.000000, -2.631356, -0.000000
         scale                            = 1.106120, 1.106120, 1.106120
@@ -33233,7 +33233,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_04_13
-        position                         = 28.784708, 0.223008, 107.162605
+        position                         = 28.572161, 0.030171, 107.162605
         reference_name                   = trees\new_trees\trees_rostki_1_sux_04
         rotation                         = 0.000000, 0.295684, 0.000000
         scale                            = 1.220458, 1.220458, 1.220458
@@ -33244,7 +33244,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_05_dry_07
-        position                         = 45.415287, 0.116470, 130.907623
+        position                         = 44.849468, 0.078171, 130.907623
         reference_name                   = trees\new_trees\trees_rostki_1_sux_05_dry
         rotation                         = 0.000000, 1.418592, 0.000000
         scale                            = 0.977699, 0.977699, 0.977699
@@ -33255,7 +33255,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_02_dead_13
-        position                         = 8.336327, 0.008952, 140.400009
+        position                         = 7.986601, 0.009917, 140.817078
         reference_name                   = trees\new_trees\trees_rostki_1_sux_02_dead
         rotation                         = 0.000000, 1.057712, 0.000000
         scale                            = 1.243683, 1.243683, 1.243683
@@ -33266,7 +33266,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = levels\l01_escape\l01_escape_lod0015_15
-        position                         = -12.613470, 0.378255, 154.898987
+        position                         = -12.613470, 0.386185, 155.208542
         reference_name                   = levels\l01_escape\l01_escape_lod0015
         rotation                         = 0.000000, 0.745921, 0.000000
         scale                            = 1.073954, 1.073954, 1.073954
@@ -33277,7 +33277,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_01_06
-        position                         = 2.153086, 0.367339, 173.252625
+        position                         = 5.663085, 0.296335, 174.322021
         reference_name                   = trees\new_trees\trees_rostki_3_01
         rotation                         = 0.000000, 3.996142, 0.000000
         scale                            = 0.764710, 0.764710, 0.764710
@@ -33299,7 +33299,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_04_14
-        position                         = -36.267799, 0.431764, 123.937469
+        position                         = -35.933750, 0.390851, 124.238663
         reference_name                   = trees\new_trees\trees_rostki_1_sux_04
         rotation                         = 0.000000, -0.029776, -0.000000
         scale                            = 0.930105, 0.930105, 0.930105
@@ -33310,9 +33310,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_4_04_06
-        position                         = -32.419537, 0.365269, 131.030624
+        position                         = -32.864491, 0.392087, 130.944458
         reference_name                   = trees\new_trees\trees_rostki_4_04
-        rotation                         = 0.000000, 3.378696, 0.000000
+        rotation                         = 0.000000, -0.461353, -0.000000
         scale                            = 0.840991, 0.840991, 0.840991
         version                          = 18
  
@@ -33332,7 +33332,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_02_05
-        position                         = -70.309845, 0.049688, 132.854904
+        position                         = -70.624046, 0.049839, 132.968109
         reference_name                   = trees\new_trees\trees_rostki_1_02
         rotation                         = 0.000000, 1.503922, 0.000000
         scale                            = 1.056131, 1.056131, 1.056131
@@ -33343,7 +33343,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_03_dead_04
-        position                         = -57.473888, 0.170963, 173.955673
+        position                         = -58.186916, 0.194506, 174.294250
         reference_name                   = trees\new_trees\trees_rostki_1_sux_03_dead
         rotation                         = 0.000000, 2.058082, -0.000000
         scale                            = 0.889637, 0.889637, 0.889637
@@ -33354,7 +33354,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_01_05
-        position                         = -121.468788, 0.111375, 152.268555
+        position                         = -121.077950, 0.095690, 152.610077
         reference_name                   = trees\new_trees\trees_rostki_1_01
         rotation                         = 0.000000, 5.837359, 0.000000
         scale                            = 0.927160, 0.927160, 0.927160
@@ -33376,7 +33376,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_2_02_05
-        position                         = -87.218536, 2.865895, 131.488525
+        position                         = -88.805595, 0.123948, 132.252716
         reference_name                   = trees\new_trees\trees_rostki_2_02
         rotation                         = 0.000000, 1.198651, 0.000000
         scale                            = 1.053751, 1.053751, 1.053751
@@ -33387,9 +33387,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_04_06
-        position                         = -157.329193, 0.234025, 163.420959
+        position                         = -155.989670, 0.157934, 163.071442
         reference_name                   = trees\new_trees\trees_rostki_1_04
-        rotation                         = 0.000000, 1.289734, 0.000000
+        rotation                         = 0.000000, 0.154898, -0.000000
         scale                            = 0.753006, 0.753006, 0.753006
         version                          = 18
  
@@ -33419,22 +33419,22 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = statics\fireplace\fireplace_small_stove_01
-        position                         = 3.469439, -40.430004, -211.283340
-        reference_name                   = statics\fireplace\fireplace_small_stove
-        rotation                         = 0.000000, 2.356182, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = statics\industrial\pipes\pipe_04
+        position                         = 3.768070, -37.152622, -210.952942
+        reference_name                   = statics\industrial\pipes\pipe_04
+        rotation                         = 3.141593, 2.356195, 0.000000
+        scale                            = 0.300000, 0.300000, 0.300000
         version                          = 18
  
 [object_3729]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = statics\industrial\pipes\pipe_04
-        position                         = 3.768070, -37.152622, -210.952942
-        reference_name                   = statics\industrial\pipes\pipe_04
-        rotation                         = 3.141593, 2.356195, 0.000000
-        scale                            = 0.300000, 0.300000, 0.300000
+        name                             = statics\industrial\pipes\pipe_07_element_01
+        position                         = 3.703773, -35.659309, -210.621201
+        reference_name                   = statics\industrial\pipes\pipe_07_element
+        rotation                         = 1.570796, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 0.500000
         version                          = 18
  
 [object_373]
@@ -33452,17 +33452,6 @@
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
-        name                             = statics\industrial\pipes\pipe_07_element_01
-        position                         = 3.703773, -35.659309, -210.621201
-        reference_name                   = statics\industrial\pipes\pipe_07_element
-        rotation                         = 1.570796, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 0.500000
-        version                          = 18
- 
-[object_3731]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
         name                             = statics\deco_interior\furniture\mebeltrash_stuluzhopa_b
         position                         = 3.272831, -40.430004, -212.378937
         reference_name                   = statics\deco_interior\furniture\mebeltrash_stuluzhopa_b
@@ -33470,18 +33459,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_3732]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = trees\new_trees\trees_rostki_1_05_02
-        position                         = -75.519356, 0.222096, 51.804008
-        reference_name                   = trees\new_trees\trees_rostki_1_05
-        rotation                         = 0.000000, -0.467750, 0.000000
-        scale                            = 1.023339, 1.023339, 1.023339
-        version                          = 18
- 
-[object_3733]
+[object_3731]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -33492,7 +33470,7 @@
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_3734]
+[object_3732]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -33501,6 +33479,61 @@
         reference_name                   = levels\l01_escape\l01_escape_lod0008
         rotation                         = -0.065555, 2.106352, 0.040019
         scale                            = 0.955909, 0.955909, 0.955909
+        version                          = 18
+ 
+[object_3733]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_kamish_hires_02_07_00
+        position                         = 8.895146, 0.186501, 253.905624
+        reference_name                   = trees\new_trees\trees_kamish_hires_02
+        rotation                         = 0.000000, -2.705734, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3734]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_kamish_hires_02_07_00_00
+        position                         = 12.434811, 0.201977, 252.317505
+        reference_name                   = trees\new_trees\trees_kamish_hires_02
+        rotation                         = 0.000000, -1.571764, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3735]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\trees_kamish_hires_01_07_00
+        position                         = 15.438466, 0.000000, 259.257904
+        reference_name                   = trees\new_trees\trees_kamish_hires_01
+        rotation                         = 0.000000, -1.570788, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3736]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\nastil_musor\nasip_04
+        position                         = -19.595797, -39.795757, -248.922760
+        reference_name                   = statics\nastil_musor\nasip_04
+        rotation                         = 0.000000, 0.349064, -0.000000
+        scale                            = 0.840000, 0.840000, 0.840000
+        version                          = 18
+ 
+[object_3737]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = dynamics\equipment_cache\equipment_box_02_02
+        position                         = 168.015747, 9.299484, 128.465866
+        reference_name                   = dynamics\equipment_cache\equipment_box_02
+        rotation                         = 0.000000, -0.174532, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_374]
@@ -34839,9 +34872,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_heel_03_0002
-        position                         = -5.721595, 1.912264, 235.317093
+        position                         = -5.721595, 1.247870, 232.479462
         reference_name                   = trees\new_trees\bush_heel_03
-        rotation                         = -0.002323, -1.476580, 0.126384
+        rotation                         = -0.002323, -1.476580, 0.039118
         scale                            = 0.937407, 0.915946, 0.922013
         version                          = 18
  
@@ -34883,7 +34916,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_sux_big_01
-        position                         = 183.034103, 0.110804, 153.519333
+        position                         = 183.017319, 0.111454, 153.676453
         reference_name                   = trees\new_trees\bush_sux_big_01
         rotation                         = -0.003638, 2.605358, -0.002000
         scale                            = 1.083358, 1.175280, 1.166283
@@ -34905,7 +34938,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_sux_big_01_0001
-        position                         = -220.770721, -0.000011, 163.515656
+        position                         = -220.876633, -0.000007, 163.515656
         reference_name                   = trees\new_trees\bush_sux_big_01
         rotation                         = 0.000000, -1.548792, -0.000000
         scale                            = 0.807740, 1.104416, 0.816370
@@ -35015,7 +35048,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_sux_big_01_0010
-        position                         = -44.262421, 3.144081, 212.929337
+        position                         = -44.633148, 3.114177, 212.814865
         reference_name                   = trees\new_trees\bush_sux_big_01
         rotation                         = 0.078279, -0.911810, -0.010393
         scale                            = 1.024665, 1.027009, 1.099594

@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 140
+        objects_count                    = 144
         version                          = 0
  
 [modif]
@@ -816,6 +816,66 @@
         wp_0_name                        = wp00
         wp_0_pos                         = -128.153900, -20.972500, -58.104092
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_140]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_1_5_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -234.294586, -16.307760, -21.130302
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_141]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_1_5_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -233.368683, -16.787926, -24.566662
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_142]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_1_3_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -68.860191, 0.120015, 150.100693
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_143]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_1_3_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -64.899490, -0.010184, 149.353439
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_15]

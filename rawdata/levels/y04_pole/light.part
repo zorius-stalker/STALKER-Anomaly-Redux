@@ -10,7 +10,7 @@
 [main]
         flags                            = 0
         lcontrol_last_idx                = 3
-        objects_count                    = 15
+        objects_count                    = 17
         sun_shadow_dir                   = -0.436332, 5.096362
         version                          = 0
  
@@ -176,6 +176,52 @@
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 1
         use_in_d3d                       = off
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_15]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 1
+        light_flags                      = -303174167
+        name                             = light_hemi_3m_0000_91_00
+        position                         = -131.902008, -19.063551, -62.727413
+        range                            = 3.000000
+        rotation                         = -0.000158, -0.165656, -1.569849
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_16]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 1
+        light_flags                      = -303174167
+        name                             = light_hemi_3m_0000_91_00_00
+        position                         = -131.902008, -18.202242, -62.435020
+        range                            = 3.000000
+        rotation                         = -0.000158, -0.165656, -1.569849
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
         version                          = 17
         virtual_size                     = 0.000000
  
