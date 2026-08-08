@@ -3,10 +3,21 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 0
+        objects_count                    = 1
         version                          = 0
  
 [modif]
         name                             =
         time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 0
+        game_type                        = 65535
+        name                             = ps_00
+        position                         = 3.866581, -34.463726, -210.833145
+        ref_name                         = explosions\effects\campfire_big_smoke
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
  
