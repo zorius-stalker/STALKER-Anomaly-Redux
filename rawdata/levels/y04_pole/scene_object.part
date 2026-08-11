@@ -21518,7 +21518,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\bush_heel_02_00
-        position                         = -63.523830, -31.835388, -143.078033
+        position                         = -63.523830, -32.308586, -143.078033
         reference_name                   = trees\new_trees\bush_heel_02
         rotation                         = 0.179272, -0.006357, -0.005208
         scale                            = 1.297306, 1.297306, 1.297306

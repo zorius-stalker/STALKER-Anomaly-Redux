@@ -24,3 +24,13 @@ suitable = {!surge_started} true
 [walker@guard_1]
 path_walk = guard_1_walk
 path_look = guard_1_look
+
+
+[logic@walker_1]
+active = walker@walker_1
+suitable = {=surge_started} true
+prior = 10
+
+[walker@gwalker_1]
+path_walk = walker_1_walk
+path_look = walker_1_look
