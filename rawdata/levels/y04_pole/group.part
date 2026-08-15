@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 6
+        objects_count                    = 3
         version                          = 0
  
 [modif]
@@ -262,73 +262,6 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         clsid                            = 0
         co_flags                         = 0
         ingroup_count                    = 2
-        name                             = group_01
-        position                         = -9.210731, -35.157059, -256.170929
-        ref_name                         =
-        rotation                         = 0.000000, 1.570796, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_2_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 2
-        flags                            = 0
-        name                             = dynamics\equipment_cache\equipment_instrument_case_01_00
-        position                         = -9.210731, -35.157059, -256.170929
-        reference_name                   = dynamics\equipment_cache\equipment_instrument_case_01
-        rotation                         = 0.000000, 1.570796, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_2_ingroup_1]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = y04_pole_level_prefix_inventory_box_0000_00_02
-        position                         = -9.210731, -35.157059, -256.170929
-        rotation                         = 0.000000, 1.570796, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_2_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "inventory_box"
-        000003                           = "y04_pole_level_prefix_inventory_box_0000_00_02"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -9.210731, -35.157059, -256.170929
-        000007                           = 0.000000, 1.570796, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -193
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\equipment_cache\equipment_instrument_case_01_case"
-        000028                           = 0
-        000029                           = 1
-        000030                           = 0
-        000031                           = "inventory_box_use"
-        fl                               = 0
-        name                             = inventory_box
- 
-[object_3]
-        clsid                            = 0
-        co_flags                         = 0
-        ingroup_count                    = 2
         name                             = group_02_00
         position                         = -42.509140, -33.871418, -225.526672
         ref_name                         =
@@ -336,7 +269,7 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_3_ingroup_0]
+[object_2_ingroup_0]
         clsid                            = 2
         co_flags                         = 0
         flags                            = 0
@@ -347,7 +280,7 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_3_ingroup_1]
+[object_2_ingroup_1]
         clsid                            = 6
         co_flags                         = 64
         name                             = y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00
@@ -357,7 +290,7 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         type                             = 2
         version                          = 23
  
-[object_3_ingroup_1_spawndata]
+[object_2_ingroup_1_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_00"
@@ -412,138 +345,4 @@ cfg = scripts\door_wood_large_unlocked.ltx"
         000052                           = 1.000000
         fl                               = 0
         name                             = lights_hanging_lamp
- 
-[object_4]
-        clsid                            = 0
-        co_flags                         = 3
-        ingroup_count                    = 2
-        name                             = equipment\equipment_box_02
-        position                         = -58.859299, -38.897476, -235.435760
-        ref_name                         = equipment\equipment_box_02
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_4_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 2
-        flags                            = 0
-        name                             = dynamics\equipment_cache\equipment_box_02_00
-        position                         = -58.859299, -38.897476, -235.435760
-        reference_name                   = dynamics\equipment_cache\equipment_box_02
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_4_ingroup_1]
-        clsid                            = 6
-        co_flags                         = 66
-        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_35
-        position                         = -58.859299, -38.897476, -235.435760
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_4_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "inventory_box"
-        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_35"
-        000004                           = 0
-        000005                           = 254
-        000006                           = -58.859299, -38.897476, -235.435760
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -193
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\equipment_cache\equipment_box_02_case"
-        000028                           = 0
-        000029                           = 1
-        000030                           = 0
-        000031                           = "inventory_box_use"
-        fl                               = 0
-        name                             = inventory_box
- 
-[object_5]
-        clsid                            = 0
-        co_flags                         = 3
-        ingroup_count                    = 2
-        name                             = equipment\equipment_box_02_00
-        position                         = 171.070038, 0.000000, 141.031494
-        ref_name                         = equipment\equipment_box_02
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_5_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 2
-        flags                            = 0
-        name                             = dynamics\equipment_cache\equipment_box_02_01
-        position                         = 171.070038, 0.000000, 141.031494
-        reference_name                   = dynamics\equipment_cache\equipment_box_02
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_5_ingroup_1]
-        clsid                            = 6
-        co_flags                         = 2
-        name                             = y04_pole_item_level_prefix_inventory_box_0000_00_37
-        position                         = 171.070038, 0.000000, 141.031494
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_5_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "inventory_box"
-        000003                           = "y04_pole_item_level_prefix_inventory_box_0000_00_37"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 171.070038, 0.000000, 141.031494
-        000007                           = 0.000000, 0.000000, 0.000000
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -65
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\equipment_cache\equipment_box_02_case"
-        000028                           = 0
-        000029                           = 1
-        000030                           = 0
-        000031                           = "inventory_box_use"
-        fl                               = 0
-        name                             = inventory_box
  
