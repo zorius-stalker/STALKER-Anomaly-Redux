@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 760
+        objects_count                    = 763
         version                          = 0
  
 [modif]
@@ -15418,6 +15418,81 @@
         wp_0_pos                         = -241.624603, -20.037109, -155.738907
         wp_0_selected                    = off
         wp_count                         = 1
+ 
+[object_760]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = esc_smart_terrain_2_12_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=search
+        wp_0_pos                         = -207.253510, -22.034412, -127.497208
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01|a=search
+        wp_1_pos                         = -213.238831, -22.683102, -121.600952
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_761]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = esc_smart_terrain_5_9_comander_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -13.360139, 2.406518, 84.018204
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_762]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 4.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 5.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        name                             = esc_smart_terrain_2_12_guard_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=choose
+        wp_0_pos                         = -217.006210, -20.401249, -150.975082
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = name01|a=press
+        wp_1_pos                         = -190.433365, -20.212358, -150.567673
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = name02|a=press
+        wp_2_pos                         = -165.017822, -20.184853, -161.620316
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = name03
+        wp_3_pos                         = -183.297836, -20.283829, -168.237717
+        wp_3_selected                    = off
+        wp_4_flags                       = 1
+        wp_4_name                        = name00
+        wp_4_pos                         = -215.926743, -20.625492, -149.609055
+        wp_4_selected                    = off
+        wp_5_flags                       = 2
+        wp_5_name                        = name01
+        wp_5_pos                         = -188.490891, -20.282152, -149.087708
+        wp_5_selected                    = off
+        wp_count                         = 6
  
 [object_77]
         clsid                            = 7
