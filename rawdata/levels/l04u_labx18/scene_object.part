@@ -11,7 +11,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 136
+        objects_count                    = 185
         version                          = 0
  
 [modif]
@@ -20,1497 +20,2036 @@
  
 [object_0]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0000
+        name                             = levels\l04u_darklab\lab_x18_box
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0000
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_box
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_1]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0001
+        name                             = levels\l04u_darklab\lab_x18_floor_0
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0001
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_floor_0
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_10]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0010
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0010
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0009
+        position                         = -5.847946, 12.782050, -6.028535
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_100]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0100
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0100
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_01_0001
+        position                         = 20.572180, 4.190374, 15.423900
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_01
+        rotation                         = 0.000000, -1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_101]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0101
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0101
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0012
+        position                         = -35.355000, -10.814020, 2.004434
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_102]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0102
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0102
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\santechnika\umivalnik_1_0001
+        position                         = 23.979350, 4.530247, 20.887360
+        reference_name                   = props\objects\santechnika\umivalnik_1
+        rotation                         = 0.000000, 1.658054, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_103]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0103
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0103
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\santechnika\vannoe_zerkalo_01_0001
+        position                         = 24.021030, 5.938193, 20.626200
+        reference_name                   = props\objects\santechnika\vannoe_zerkalo_01
+        rotation                         = 0.000000, 3.211406, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_104]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0104
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0104
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\santechnika\umivalnik_1_0000
+        position                         = -9.015948, 4.676059, -3.276836
+        reference_name                   = props\objects\santechnika\umivalnik_1
+        rotation                         = 0.000000, 3.141576, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_105]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0105
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0105
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\santechnika\vannoe_zerkalo_01_0000
+        position                         = -8.741306, 6.012635, -3.230618
+        reference_name                   = props\objects\santechnika\vannoe_zerkalo_01
+        rotation                         = 0.000000, -1.588258, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_106]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0106
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0106
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_01_0000
+        position                         = -0.662083, 9.313190, -1.151981
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_01
+        rotation                         = -0.447831, 0.982789, -0.019234
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_107]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0107
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0107
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\stol\stol_1_0001
+        position                         = -1.406155, 9.321787, -10.999340
+        reference_name                   = props\objects\stol\stol_1
+        rotation                         = 0.000000, 1.570788, 0.000000
+        scale                            = 0.865000, 0.726400, 0.865000
         version                          = 18
  
 [object_108]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0108
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0108
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_03
+        position                         = 1.249702, 9.312801, -0.447796
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = -0.260778, -1.044130, 0.023349
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_109]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0109
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0109
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0000
+        position                         = 7.080463, -12.428110, 17.075310
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -0.261798, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_11]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0011
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0011
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0010
+        position                         = -6.047897, 12.782050, -6.028474
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_110]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0110
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0110
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0001
+        position                         = 7.600389, -12.428210, 15.161950
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_111]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0111
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0111
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01
+        position                         = 7.889551, -11.370950, 16.213699
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -1.396256, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_112]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0112
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0112
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0002
+        position                         = -0.002777, -16.343069, 35.589040
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -1.396256, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_113]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0113
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0113
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0003
+        position                         = 1.539198, -16.343069, 36.629588
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 1.396256, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_114]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0114
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0114
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0004
+        position                         = -2.593927, -16.343069, 38.033820
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -1.919852, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_115]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0115
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0115
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0005
+        position                         = -2.217536, -16.343069, 35.192952
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_116]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0116
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0116
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0006
+        position                         = -0.908030, -15.285910, 35.238752
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 3.054344, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_117]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0117
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0117
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_01_0006
+        position                         = 25.357710, -16.343069, 63.362700
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, 0.067398, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_118]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0118
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0118
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_crush_0008
+        position                         = 24.712020, -16.343069, 60.775568
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, 1.308990, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_119]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0119
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0119
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_01_0000
+        position                         = 22.501400, -16.343069, 61.124748
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, -0.035932, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_12]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0012
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0012
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_0000
+        position                         = 0.928207, 12.782050, -5.335608
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_120]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0120
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0120
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_crush_0000
+        position                         = 19.319450, -16.343069, 64.446100
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, -2.530748, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_121]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0121
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0121
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_big_open_0001
+        position                         = 1.386555, -14.233010, 43.600268
+        reference_name                   = props\objects\big_object\konteyner_big_open
+        rotation                         = 0.000000, 2.030145, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_122]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0122
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0122
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_big_crush_0002
+        position                         = 0.868879, -16.345070, 43.410112
+        reference_name                   = props\objects\big_object\konteyner_big_crush
+        rotation                         = 0.000000, 2.232542, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_123]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0123
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0123
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\stol\stol_2
+        position                         = 28.121970, -13.533140, 38.746928
+        reference_name                   = props\objects\stol\stol_2
+        rotation                         = 0.000000, -0.087266, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_124]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0124
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0124
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_01
+        position                         = 21.873970, -16.343069, 64.348196
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_125]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0125
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0125
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\big_object\konteyner_small_crush_0001
+        position                         = 25.023470, -14.208640, 62.302268
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, 2.967044, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_126]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0126
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0126
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0007
+        position                         = 32.917808, -10.814010, 5.104743
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_127]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0127
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0127
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0008
+        position                         = 33.226670, -10.814010, 3.391297
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -0.087266, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_128]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0128
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0128
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0009
+        position                         = 33.172822, -9.756859, 4.333981
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -1.658054, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_129]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0129
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0129
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0010
+        position                         = 36.057180, -10.814010, 4.963605
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_13]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0013
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0013
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_box_0000
+        position                         = 0.928207, 12.792060, -5.335608
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_130]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0130
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0130
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0011
+        position                         = 37.782600, -6.359701, -16.435591
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_131]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0131
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0131
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0012
+        position                         = 37.999568, -6.359700, -14.938620
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, -0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_132]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0132
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0132
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0013
+        position                         = 38.153728, -5.301121, -15.521830
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_133]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_fake
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_fake
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0000
+        position                         = -36.930840, -10.814020, 2.004434
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_134]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_occ
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_occ
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0001
+        position                         = -21.689720, -10.810360, -10.689070
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, 1.570822, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_135]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_sound_occ
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_sound_occ
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = props\objects\shkaf\shkaf_rabochiy_02_0000
+        position                         = -21.689720, -10.810360, -12.260040
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_02
+        rotation                         = 0.000000, 1.570822, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_136]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush
+        position                         = -28.828990, -10.811320, -23.848430
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, -0.349098, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_137]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_01_0001
+        position                         = -26.769930, -10.812130, -25.142790
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_138]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush_0002
+        position                         = -24.386650, -10.811500, -24.479550
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, -2.792546, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_139]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush_0003
+        position                         = -37.360468, -13.005130, -18.140180
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, 2.094384, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_14]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0014
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0014
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0000
+        position                         = 1.028244, 12.782050, -5.335669
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_140]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0002
+        position                         = -33.773572, -10.814020, 2.004434
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_141]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0003
+        position                         = 10.602440, 4.190244, 8.043406
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_142]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0004
+        position                         = 9.024542, 4.190244, 8.043406
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_143]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0005
+        position                         = 10.602440, 4.194243, 8.031255
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_144]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0006
+        position                         = 9.024542, 4.194243, 8.031255
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_145]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0007
+        position                         = 10.622990, 4.190244, 4.543906
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_146]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0008
+        position                         = 9.045088, 4.190244, 4.543906
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_147]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0009
+        position                         = 10.622990, 4.194243, 4.531754
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_148]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\shkaf_rabochiy_03_0010
+        position                         = 9.045088, 4.194243, 4.531754
+        reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
+        rotation                         = 0.000000, -0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_149]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_1_0000
+        position                         = -15.177550, 4.190245, 3.749873
+        reference_name                   = props\objects\stol\stol_1
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 0.937000, 0.937000, 0.937000
         version                          = 18
  
 [object_15]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0015
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0015
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0001
+        position                         = 0.828292, 12.782050, -5.335608
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_150]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_3_0002
+        position                         = 25.806920, -6.619234, -18.444520
+        reference_name                   = props\objects\stol\stol_3
+        rotation                         = 0.000000, 3.141576, 0.000000
+        scale                            = 0.937000, 0.937000, 0.937000
+        version                          = 18
+ 
+[object_151]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_3
+        position                         = 23.300950, -6.619234, -18.444520
+        reference_name                   = props\objects\stol\stol_3
+        rotation                         = 0.000000, 3.141576, 0.000000
+        scale                            = 0.937000, 0.937000, 0.937000
+        version                          = 18
+ 
+[object_152]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_3_0000
+        position                         = 20.804570, -6.619234, -18.444520
+        reference_name                   = props\objects\stol\stol_3
+        rotation                         = 0.000000, 3.141576, 0.000000
+        scale                            = 0.937000, 0.937000, 0.937000
+        version                          = 18
+ 
+[object_153]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\musor\psiradar_01_0002
+        position                         = 27.113170, -10.815610, -18.570010
+        reference_name                   = props\objects\musor\psiradar_01
+        rotation                         = 0.000000, 1.745320, 0.000000
+        scale                            = 0.679600, 0.679600, 0.679600
+        version                          = 18
+ 
+[object_154]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\musor\psiradar_01_0000
+        position                         = 19.189590, -10.817270, -17.024830
+        reference_name                   = props\objects\musor\psiradar_01
+        rotation                         = 0.000000, 1.308990, 0.000000
+        scale                            = 0.679600, 0.679600, 0.679600
+        version                          = 18
+ 
+[object_155]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\musor\psiradar_01
+        position                         = 35.311720, -10.814010, -5.896461
+        reference_name                   = props\objects\musor\psiradar_01
+        rotation                         = 0.000000, 0.610862, 0.000000
+        scale                            = 0.679600, 0.679600, 0.679600
+        version                          = 18
+ 
+[object_156]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_big_crush_0000
+        position                         = 11.470580, -16.343069, 48.067520
+        reference_name                   = props\objects\big_object\konteyner_big_crush
+        rotation                         = 0.000000, -2.967044, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_157]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_big_crush
+        position                         = 8.557709, -16.343069, 46.513240
+        reference_name                   = props\objects\big_object\konteyner_big_crush
+        rotation                         = 0.000000, -0.068452, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_158]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_big_open_0000
+        position                         = 10.270770, -14.227340, 47.123160
+        reference_name                   = props\objects\big_object\konteyner_big_open
+        rotation                         = 0.000000, 2.382943, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_159]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_01_0002
+        position                         = 19.957690, -16.343069, 69.770272
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, 1.656797, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_16]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0016
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0016
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0000
+        position                         = 40.521772, -3.224608, -18.099510
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570828, 1.570752
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_160]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_01_0003
+        position                         = 18.671340, -14.227770, 69.758400
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, 1.220468, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_161]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush_0004
+        position                         = 15.449350, -16.343069, 68.787552
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, -1.135747, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_162]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_01_0004
+        position                         = 17.389330, -16.343069, 70.119160
+        reference_name                   = props\objects\big_object\konteyner_small_01
+        rotation                         = 0.000000, 1.395000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_163]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_4_0003
+        position                         = 29.556040, -6.619377, -17.976630
+        reference_name                   = props\objects\stol\stol_4
+        rotation                         = 0.000000, 1.571400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_164]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_4_0000
+        position                         = 29.556040, -6.619377, -16.309271
+        reference_name                   = props\objects\stol\stol_4
+        rotation                         = 0.000000, 1.571400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_165]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_4
+        position                         = 29.556040, -6.619377, -14.654610
+        reference_name                   = props\objects\stol\stol_4
+        rotation                         = 0.000000, 1.571400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_166]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_01_0001
+        position                         = 29.489730, -5.720125, -14.269510
+        reference_name                   = props\objects\technica\transiver_01
+        rotation                         = 0.000000, -1.648798, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_167]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_01_0000
+        position                         = 29.430150, -5.720125, -15.066680
+        reference_name                   = props\objects\technica\transiver_01
+        rotation                         = 0.000000, -1.578599, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_168]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_05
+        position                         = 29.455880, -5.720125, -18.504300
+        reference_name                   = props\objects\technica\transiver_05
+        rotation                         = 0.000000, -1.688400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_169]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_07_0001
+        position                         = 29.420540, -5.720125, -17.312870
+        reference_name                   = props\objects\technica\transiver_07
+        rotation                         = 0.000000, -2.159997, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_17]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0017
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0017
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0000
+        position                         = 41.033192, -3.265369, -37.750192
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, -1.570796, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_170]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_08
+        position                         = 18.909340, -5.718200, -16.516661
+        reference_name                   = props\objects\technica\transiver_08
+        rotation                         = 0.000000, 1.510200, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_171]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\transiver_07_0000
+        position                         = 18.851400, -5.718200, -17.281180
+        reference_name                   = props\objects\technica\transiver_07
+        rotation                         = 0.000000, 1.605602, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_172]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\stol\stol_4_0001
+        position                         = 18.743350, -6.617452, -16.757271
+        reference_name                   = props\objects\stol\stol_4
+        rotation                         = 0.000000, 1.571400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_173]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush_0005
+        position                         = 24.071480, -16.343069, 36.929988
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, 1.308990, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_174]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\big_object\konteyner_small_crush_0006
+        position                         = 20.594420, -16.343060, 37.262392
+        reference_name                   = props\objects\big_object\konteyner_small_crush
+        rotation                         = 0.000000, -2.970796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_175]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\prop\prop_fire_shit_2
+        position                         = 26.751440, -15.702860, 70.373440
+        reference_name                   = props\objects\prop\prop_fire_shit_2
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 0.798400, 0.798400, 0.798400
+        version                          = 18
+ 
+[object_176]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\prop\prop_fire_shit_2_0000
+        position                         = 6.169683, -15.384420, 33.688868
+        reference_name                   = props\objects\prop\prop_fire_shit_2
+        rotation                         = 0.000000, 3.141593, 0.000000
+        scale                            = 0.726400, 0.726400, 0.726400
+        version                          = 18
+ 
+[object_177]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\cabinet_village_140x210_ph
+        position                         = 41.984220, -6.359224, -33.814492
+        reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_178]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\cabinet_village_140x210_ph_0000
+        position                         = 42.008500, -6.359224, -35.255292
+        reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_179]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\shkaf\cabinet_village_140x210_ph_0001
+        position                         = 42.009652, -6.359224, -36.704080
+        reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_18]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0018
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0018
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0001
+        position                         = 15.571830, -7.329458, -10.820700
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000001, -1.572705, 1.570416
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_180]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0028
+        position                         = 6.080315, 7.661349, -5.483435
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.571214, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_181]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_box_01_0000
+        position                         = 28.279980, -12.495130, 39.004132
+        reference_name                   = physics\equipment_cache\equipment_box_01
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_182]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_rucksack_02
+        position                         = 42.412412, -5.199925, -19.782490
+        reference_name                   = physics\equipment_cache\equipment_rucksack_02
+        rotation                         = 0.000000, 1.308990, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_183]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_seif_02
+        position                         = 6.794335, -12.428190, 16.041430
+        reference_name                   = physics\equipment_cache\equipment_seif_02
+        rotation                         = 0.000322, -1.396255, -0.000050
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_184]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_box_01_0001
+        position                         = -50.322460, -12.860180, -23.699600
+        reference_name                   = physics\equipment_cache\equipment_box_01
+        rotation                         = 0.134086, 1.586110, -0.088273
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_19]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0019
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0019
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0002
+        position                         = 31.182760, -7.283019, -10.851940
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000003, -1.572407, 1.569101
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_2]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0002
+        name                             = levels\l04u_darklab\lab_x18_floor_1
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0002
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_floor_1
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_20]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0020
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0020
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1
+        position                         = 16.122801, -3.650963, -22.742680
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = 0.000000, 0.472984, -3.082252
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_21]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0021
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0021
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_0001
+        position                         = 20.532060, -3.653388, -26.399960
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = 0.000000, 1.282817, -3.120649
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_22]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0022
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0022
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_0002
+        position                         = 27.459250, -3.651148, -25.080240
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = 0.000000, -0.865745, 3.096214
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_23]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0023
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0023
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white
+        position                         = 13.646610, -3.944689, -12.920340
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000012, -1.577077, 1.568846
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_24]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0024
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0024
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0003
+        position                         = 19.790470, -3.163401, -14.257940
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000002, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_25]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0025
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0025
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0001
+        position                         = 30.222930, -3.822956, -17.160790
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, -0.006981, -1.572542
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_26]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0026
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0026
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0002
+        position                         = 33.857668, -7.613097, 6.055223
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000033, -1.587159, 1.568760
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_27]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0027
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0027
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0000
+        position                         = 22.095750, -8.027503, -1.008555
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.000000, -1.570796, 1.570789
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_28]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0028
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0028
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0004
+        position                         = 10.176420, -5.940001, -3.044582
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570798, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_29]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0029
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0029
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0005
+        position                         = 0.538499, -7.300682, -13.976100
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.002997, -0.000001, 3.141134
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_3]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0003
+        name                             = levels\l04u_darklab\lab_x18_floor_2
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0003
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_floor_2
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_30]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0030
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0030
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0006
+        position                         = -2.549817, 12.334120, -1.234921
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.571313, 1.570724
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_31]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0031
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0031
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0007
+        position                         = -26.740390, -5.539190, -4.507813
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_32]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0032
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0032
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0001
+        position                         = -7.099957, 6.544643, -13.242020
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000021, 1.570888
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_33]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0033
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0033
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0002
+        position                         = -7.100356, -4.901691, -13.292090
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_34]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0034
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0034
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0003
+        position                         = -22.160670, -7.383850, -10.855010
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_35]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0035
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0035
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0004
+        position                         = -8.726753, -7.393929, -9.218140
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000001, -1.571214, 1.569133
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_36]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0036
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0036
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0005
+        position                         = -24.386530, -7.540168, -18.080380
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = -0.000000, -1.570794, 1.570794
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_37]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0037
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0037
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0006
+        position                         = -42.205060, -8.007288, -13.256270
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = -0.000000, -1.570795, 1.569906
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_38]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0038
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0038
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0008
+        position                         = -33.947312, -5.501391, -18.079370
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_39]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0039
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0039
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0007
+        position                         = -30.080010, -7.486730, 6.594653
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_4]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0004
+        name                             = levels\l04u_darklab\lab_x18_floor_2_a
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0004
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_floor_2_a
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_40]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0040
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0040
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0009
+        position                         = -21.750090, -11.570590, 6.329511
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570791
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_41]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0041
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0041
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0010
+        position                         = -15.039500, -11.536860, 13.731120
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_42]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0042
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0042
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0003
+        position                         = -0.117786, -7.760838, 22.495100
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -0.000000, 1.570551
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_43]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0043
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0043
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0004
+        position                         = 7.508253, -13.178980, 32.233520
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_44]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0044
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0044
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0011
+        position                         = 21.561370, -12.363950, 30.256680
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.003755, -0.000001, 3.141259
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_45]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0045
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0045
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0012
+        position                         = 5.066783, -5.580644, 12.550900
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_46]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0046
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0046
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0013
+        position                         = -0.939226, -6.098504, 13.535820
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_47]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0047
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0047
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0014
+        position                         = -2.230241, -5.536446, 1.818732
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_48]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0048
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0048
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0008
+        position                         = 9.859714, -8.802109, 27.731240
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, -1.570796, 1.570779
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_49]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0049
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0049
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0015
+        position                         = 22.869160, -13.304250, 81.066368
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570798, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_5]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0005
+        name                             = levels\l04u_darklab\lab_x18_occ
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0005
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_occ
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_50]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0050
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0050
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_0007
+        position                         = 2.219163, -5.884727, 71.472976
+        reference_name                   = props\objects\light\new_light\light_big_1
+        rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_51]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0051
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0051
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_0000
+        position                         = 21.445680, -5.884727, 48.242700
+        reference_name                   = props\objects\light\new_light\light_big_1
+        rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_52]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0052
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0052
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_0001
+        position                         = 0.366447, -5.884727, 46.792808
+        reference_name                   = props\objects\light\new_light\light_big_1
+        rotation                         = 0.000000, 0.381600, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_53]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0053
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0053
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_0002
+        position                         = 21.263530, -5.884726, 63.145148
+        reference_name                   = props\objects\light\new_light\light_big_1
+        rotation                         = 0.000000, -0.997200, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_54]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0054
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0054
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0016
+        position                         = 5.417894, -6.617266, 62.088180
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -0.000002, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_55]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0055
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0055
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0017
+        position                         = 30.680870, -9.630081, 41.589008
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -0.000004, -1.570801
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_56]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0056
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0056
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0018
+        position                         = 22.811340, 9.546247, 21.284980
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_57]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0057
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0057
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0019
+        position                         = 10.953070, 9.059721, 15.718750
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_58]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0058
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0058
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0020
+        position                         = 7.713163, 9.449721, 10.185660
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_59]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0059
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0059
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0021
+        position                         = 13.065490, 9.493566, -1.856593
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_6]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0006
+        name                             = levels\l04u_darklab\lab_x18_occ_sound
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0006
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = levels\l04u_darklab\lab_x18_occ_sound
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_60]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0060
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0060
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0022
+        position                         = -5.897849, 9.501216, 9.099678
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_61]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0061
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0061
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0023
+        position                         = 0.600728, 7.624549, -21.552860
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_62]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0062
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0062
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0024
+        position                         = 0.827550, 7.562793, 4.282166
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.000000, -1.570782, 1.570783
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_63]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0063
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0063
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0005
+        position                         = 4.136139, 7.570717, 9.449038
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.000000, -0.000000, -1.570491
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_64]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0064
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0064
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0006
+        position                         = -17.207020, 7.313236, 6.371275
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -0.000191, 1.570297
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_65]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0065
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0065
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0007
+        position                         = -11.029710, 7.563932, 16.982710
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.000000, -1.570999, 1.571577
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_66]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0066
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0066
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0025
+        position                         = 20.870320, 7.624690, -0.670452
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.000000, -0.000003, 1.573622
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_67]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0067
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0067
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0009
+        position                         = 29.718190, 7.492349, 12.449110
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, -1.570778, 1.571576
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_68]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0068
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0068
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0010
+        position                         = 23.817860, 7.570024, 12.448940
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, -1.570778, 1.571576
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_69]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0069
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0069
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0011
+        position                         = -8.884969, 7.240495, -10.413220
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_7]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0007
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0007
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1
+        position                         = -2.343588, 10.493500, 0.630339
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_70]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0070
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0070
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1_0012
+        position                         = 4.204630, 7.316586, -1.561572
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_71]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0071
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0071
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0026
+        position                         = 17.308100, 8.497356, -15.451980
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.000005, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_72]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0072
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0072
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0008
+        position                         = 19.828400, 6.953815, 11.194660
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -0.000003, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_73]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0073
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0073
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0009
+        position                         = -8.874702, 7.764044, 0.700896
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_74]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0074
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0074
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0010
+        position                         = -8.741306, 7.051797, -3.768501
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000004, -1.570789
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_75]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0075
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0075
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0027
+        position                         = -3.547992, 8.789804, -10.361820
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_76]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0076
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0076
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0029
+        position                         = 12.028360, 7.213101, -7.687761
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000167, 1.127249, 1.570876
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_77]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0077
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0077
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0021
+        position                         = -37.599012, -13.005130, -20.725930
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -1.087657, -1.570788, 0.000000
+        scale                            = 2.279795, 4.414598, 1.395997
         version                          = 18
  
 [object_78]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0078
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0078
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0000
+        position                         = -5.014320, -13.084220, -12.217380
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.945968, -1.570796, 0.005236
+        scale                            = 1.820801, 3.878182, 1.395997
         version                          = 18
  
 [object_79]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0079
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0079
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake
+        position                         = -1.673786, -10.579980, -14.413360
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.926168, 1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_8]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0008
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0008
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_0006
+        position                         = -5.947982, 12.782050, -6.028474
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_80]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0080
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0080
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0001
+        position                         = -5.019197, -8.080024, -12.240190
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.944770, -1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_81]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0081
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0081
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0002
+        position                         = -1.652978, -5.583985, -14.413360
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.926168, 1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_82]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0082
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0082
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0003
+        position                         = -4.998391, -3.084031, -12.240190
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.944770, -1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_83]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0083
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0083
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0004
+        position                         = -1.652978, -0.579988, -14.413360
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.926168, 1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_84]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0084
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0084
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0005
+        position                         = -4.998391, 1.919969, -12.240190
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.944770, -1.570796, 0.000000
+        scale                            = 1.820801, 3.752178, 1.395997
         version                          = 18
  
 [object_85]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0085
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0085
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0006
+        position                         = -7.325754, 4.417982, 1.596403
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.944770, -1.570796, 0.000000
+        scale                            = 1.496809, 3.842178, 1.395997
         version                          = 18
  
 [object_86]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0086
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0086
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0007
+        position                         = -3.928480, 6.904021, -0.094227
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.944168, 1.570796, 0.000000
+        scale                            = 1.496809, 3.842178, 1.395997
         version                          = 18
  
 [object_87]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0087
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0087
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0009
+        position                         = -6.248502, 1.896162, 13.725490
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.792001, -3.141593, 0.000000
+        scale                            = 1.288009, 3.152781, 1.395997
         version                          = 18
  
 [object_88]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0088
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0088
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0010
+        position                         = 8.463946, -12.428260, 19.591140
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.913568, 1.570796, 0.000000
+        scale                            = 1.100810, 2.504779, 1.395997
         version                          = 18
  
 [object_89]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0089
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0089
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0011
+        position                         = 10.773700, -12.428590, 13.041330
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.902767, 1.570796, 0.000000
+        scale                            = 1.306008, 2.555178, 1.395997
         version                          = 18
  
 [object_9]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0009
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0009
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_box_0005
+        position                         = -5.947982, 12.792060, -6.028474
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_90]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0090
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0090
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0012
+        position                         = 25.525020, -16.343069, 49.868128
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.790201, -3.141593, 0.000000
+        scale                            = 1.523808, 3.811582, 1.395997
         version                          = 18
  
 [object_91]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0091
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0091
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0013
+        position                         = 5.313015, -16.409760, 29.671180
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.863167, 1.570796, 0.000000
+        scale                            = 2.452611, 3.402977, 1.395997
         version                          = 18
  
 [object_92]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0092
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0092
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0014
+        position                         = 1.132329, -14.179760, 28.705840
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.970201, -3.141593, -0.000000
+        scale                            = 2.436409, 5.816777, 1.395997
         version                          = 18
  
 [object_93]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0093
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0093
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0015
+        position                         = 13.606120, -10.818820, -21.121120
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.895180, -0.008635, -0.006738
+        scale                            = 1.934206, 3.374183, 1.395997
         version                          = 18
  
 [object_94]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0094
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0094
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0016
+        position                         = 13.598950, -8.611085, -17.765910
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.904181, -0.008733, -0.006857
+        scale                            = 1.934206, 3.152786, 1.395997
         version                          = 18
  
 [object_95]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0095
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0095
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0017
+        position                         = 26.287690, -13.567270, 40.935072
+        reference_name                   = props\objects\fake\fake
+        rotation                         = 1.308990, 1.570788, 0.000000
+        scale                            = 1.523808, 0.479784, 1.395997
         version                          = 18
  
 [object_96]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0096
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0096
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0018
+        position                         = 27.314150, -13.533320, 40.979888
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -1.221731, 1.570796, 0.000000
+        scale                            = 1.523808, 0.299784, 1.395997
         version                          = 18
  
 [object_97]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0097
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0097
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0019
+        position                         = 5.454048, -16.343069, 79.826320
+        reference_name                   = props\objects\fake\fake
+        rotation                         = 0.004803, -0.000001, 0.000000
+        scale                            = 3.700008, 2.924163, 3.572194
         version                          = 18
  
 [object_98]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0098
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0098
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\musorniy_bak\dangerbox_01_0015
+        position                         = 36.880280, -5.301121, -15.886940
+        reference_name                   = props\objects\musorniy_bak\dangerbox_01
+        rotation                         = 0.000000, 1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_99]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l04u_labx18\l04u_labx18_part0099
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l04u_labx18\l04u_labx18_part0099
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\fake\fake_0020
+        position                         = -5.673509, 4.417982, -0.079135
+        reference_name                   = props\objects\fake\fake
+        rotation                         = -0.159372, -1.570796, 0.000000
+        scale                            = 1.626409, 3.006977, 1.439197
         version                          = 18
  

@@ -11,1429 +11,2254 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 129
+        objects_count                    = 204
         version                          = 0
  
 [modif]
-        name                             = "unknown"
+        name                             =
         time                             = 0
  
 [object_0]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0000
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0000
+        name                             = props\objects\shkaf\shkaf_el_1
+        position                         = -43.599832, 19.185210, 9.869740
+        reference_name                   = props\objects\shkaf\shkaf_el_1
         rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        scale                            = 0.800000, 0.800000, 0.800000
         version                          = 18
  
 [object_1]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0001
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0001
+        name                             = props\objects\shkaf\shkaf_el_1_0000
+        position                         = -44.262760, 19.185210, 9.869740
+        reference_name                   = props\objects\shkaf\shkaf_el_1
         rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        scale                            = 0.800000, 0.800000, 0.800000
         version                          = 18
  
 [object_10]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0010
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0010
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_1_0000
+        position                         = 114.590304, 30.647280, -11.525310
+        reference_name                   = props\objects\dead_body\body_parts_1
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_100]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0011
-        position                         = 113.521202, 4.915058, -20.070709
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0011
-        rotation                         = 0.000000, -2.730600, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_nolight_0003
+        position                         = 78.447984, 14.806900, -13.478280
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_101]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0012
-        position                         = 112.775803, 4.768168, -15.706920
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0012
-        rotation                         = 0.000000, -0.610862, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_nolight_0004
+        position                         = 78.447984, 14.806900, -17.950100
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_102]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0013
-        position                         = 92.779922, 5.641029, -33.544289
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0013
-        rotation                         = 0.000000, -2.799001, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_nolight_0000
+        position                         = 76.648400, 13.404770, -21.647180
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_103]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0014
-        position                         = 92.355667, 6.402849, -33.149380
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0014
-        rotation                         = -0.127800, 1.779583, -1.360799
+        name                             = props\objects\light\new_light\light_alarm_white_0001
+        position                         = 82.584952, 13.409580, -21.641450
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_104]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0015
-        position                         = 86.275703, 10.248690, -8.645086
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0015
-        rotation                         = 0.000000, -0.529200, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_nolight_0001
+        position                         = 88.894624, 13.404620, -21.647360
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_105]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0016
-        position                         = 67.563538, 5.585588, -9.936260
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0016
-        rotation                         = 0.000000, 1.317600, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0002
+        position                         = 88.884144, 13.399660, -9.787722
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.611434, -0.000008, 3.141579
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_106]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0017
-        position                         = 45.193539, 5.608111, -4.455431
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0017
-        rotation                         = 0.045000, 1.639800, 0.086400
+        name                             = props\objects\light\new_light\light_alarm_nolight_0002
+        position                         = 82.547600, 13.400710, -9.789223
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = -0.611434, -0.000008, 3.141579
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_107]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0018
-        position                         = 42.539459, 5.585589, -3.202044
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0018
-        rotation                         = 0.000000, -1.281600, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_nolight_0003
+        position                         = 76.651656, 13.324070, -9.831860
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = -0.567112, -0.346093, 2.550408
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_108]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0019
-        position                         = 61.116032, 5.585359, -14.831470
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0019
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0003
+        position                         = 73.223384, 9.049333, -21.943810
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000054, 1.570818
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_109]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0019_0000
-        position                         = 49.081501, 5.699074, 4.335819
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0019
-        rotation                         = 0.000000, 3.123000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0006
+        position                         = 93.794832, 8.720320, -25.838600
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_11]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0011
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0011
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\monolit_corp_3_0000
+        position                         = 111.161496, 30.011850, -14.825380
+        reference_name                   = props\objects\dead_body\monolit_corp_3
+        rotation                         = 0.000000, -0.349064, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_110]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0020
-        position                         = 45.302681, 5.585578, 3.962473
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0020
-        rotation                         = 0.000000, 3.015000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_nolight_0004
+        position                         = 67.570000, 9.448559, -8.788420
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = 0.000000, -1.570796, 1.570794
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_111]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0020_0000
-        position                         = 41.164349, 5.569611, 18.781500
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0020
-        rotation                         = 0.000000, 2.891985, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0007
+        position                         = 58.090580, 9.460663, -8.788420
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_112]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0021
-        position                         = 49.608521, 5.585559, -1.575826
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0021
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0001
+        position                         = 48.215660, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_113]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0022
-        position                         = 42.392590, 5.585593, 3.615211
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0022
-        rotation                         = 0.000002, 0.919800, 0.000004
+        name                             = props\objects\light\new_light\light_galogen_1_box
+        position                         = 48.215660, 10.085600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_114]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0022_0000
-        position                         = 43.017811, 5.585590, -0.250771
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0022
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight
+        position                         = 48.315652, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_115]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0022_0001
-        position                         = 39.800701, 5.586315, 7.868292
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0022
-        rotation                         = 0.000000, 1.000800, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0000
+        position                         = 48.115660, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_116]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0023
-        position                         = 50.503368, 5.569283, -6.580537
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0023
-        rotation                         = 0.000000, 1.488600, 0.014400
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0002
+        position                         = 48.215660, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_117]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0024
-        position                         = 46.982460, 5.585511, -13.492160
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0024
-        rotation                         = 0.000000, 1.945800, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_box_0000
+        position                         = 48.215660, 10.085600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_118]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0025
-        position                         = 33.211929, 5.866383, 4.179151
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0025
-        rotation                         = 0.076030, 0.015031, -0.098439
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0003
+        position                         = 48.315652, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_119]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0026
-        position                         = 31.576920, 5.760568, -5.284739
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0026
-        rotation                         = 0.000000, -1.078200, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0004
+        position                         = 48.115660, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_12]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0012
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0012
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\monolit_corp_5
+        position                         = 130.676408, 30.647290, -15.494580
+        reference_name                   = props\objects\dead_body\monolit_corp_5
+        rotation                         = 0.000000, 2.356182, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_120]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0027
-        position                         = 38.523689, 5.741714, -5.537306
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0027
-        rotation                         = -0.226417, 0.137607, -0.095516
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0005
+        position                         = 43.273960, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_121]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0028
-        position                         = 31.224850, 5.585581, -11.860880
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0028
-        rotation                         = 0.000000, -1.240200, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_box_0001
+        position                         = 43.273960, 10.085600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_122]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0028_0000
-        position                         = 38.051868, 5.584274, 11.509510
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0028
-        rotation                         = 0.000000, -1.099800, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0006
+        position                         = 43.373952, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_123]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0029
-        position                         = 34.399151, 5.585587, -12.423430
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0029
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0007
+        position                         = 43.173960, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_124]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0030
-        position                         = 46.250961, 5.585322, 8.844481
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0030
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0008
+        position                         = 43.273960, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_125]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0030_0000
-        position                         = 26.416031, 5.586444, 10.037530
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0030
-        rotation                         = 0.000000, -2.019600, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_box_0002
+        position                         = 43.273960, 10.085600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_126]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0031
-        position                         = -72.058891, 21.585430, -15.786900
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0031
-        rotation                         = 0.000000, 1.722600, -0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0009
+        position                         = 43.373952, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_127]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_fake
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_fake
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0010
+        position                         = 43.173960, 10.075600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_128]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_occ
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_occ
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0011
+        position                         = 34.561952, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_129]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0003
+        position                         = 34.561952, 10.085600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_13]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0013
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0013
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\monolit_corp_4_0000
+        position                         = 112.775800, 4.768168, -15.706920
+        reference_name                   = props\objects\dead_body\monolit_corp_4
+        rotation                         = 0.000000, -0.610862, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_130]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0012
+        position                         = 34.661948, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_131]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0013
+        position                         = 34.461948, 10.075600, 1.560451
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, 3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_132]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0006
+        position                         = 34.561952, 10.075590, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 0.000000, -3.141592
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_133]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0005
+        position                         = 34.561952, 10.085600, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 0.000000, -3.141592
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_134]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0014
+        position                         = 34.661992, 10.075590, -3.024107
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -3.141592
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_135]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0015
+        position                         = 34.462040, 10.075590, -3.024046
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 0.000000, -3.141592
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_136]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0004
+        position                         = 37.652900, 8.998830, 6.567288
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_137]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\fireplace\prop_fireplace0017_0004
+        position                         = 48.699400, 5.585184, 10.337170
+        reference_name                   = props\objects\fireplace\ritual_fire_1
+        rotation                         = -0.000002, 0.000000, 0.000122
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_138]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\fireplace\prop_fireplace0017_0000
+        position                         = 28.983150, 5.582029, 17.285430
+        reference_name                   = props\objects\fireplace\ritual_fire_1
+        rotation                         = 0.000001, -0.000000, 0.001645
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_139]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_wire_1_0000
+        position                         = -4.397307, 4.560487, -14.798350
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, 0.000108, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_14]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0014
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0014
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_6
+        position                         = 114.632896, 30.011850, -15.984920
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_6
+        rotation                         = 0.210600, 1.693800, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_140]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0008
+        position                         = -44.826888, 17.315780, -9.703892
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.080498, 0.001148, 3.127320
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_141]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0009
+        position                         = -47.603780, 17.314170, -13.308210
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.027852, 0.002145, -3.064722
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_142]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0010
+        position                         = -43.318280, 17.299070, -13.720580
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.052410, -0.003293, 3.078822
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_143]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0011
+        position                         = -43.604932, 33.017060, -7.678920
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.502321, 0.053819, -3.030166
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_144]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0012
+        position                         = -49.595148, 33.204152, -13.329690
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.148987, 0.079626, 2.648344
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_145]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0013
+        position                         = -41.855460, 33.011490, -15.742500
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.294079, -0.131210, -2.714354
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_146]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0000
+        position                         = -45.220748, 23.701300, 2.131058
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_147]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0005
+        position                         = -62.389320, 23.371440, -12.198620
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = 0.002982, 0.000012, -3.145547
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_148]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0004
+        position                         = -62.389352, 23.381450, -12.198650
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = 0.002982, 0.000012, -3.145547
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_149]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0016
+        position                         = -62.289280, 23.371840, -12.198680
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = 0.002982, 0.000012, -3.145547
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_15]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0015
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0015
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_2_0000
+        position                         = 92.355664, 6.402849, -33.149380
+        reference_name                   = props\objects\dead_body\skeleton_parts_2
+        rotation                         = -0.127800, -4.503602, -1.360799
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_150]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0017
+        position                         = -62.489220, 23.371050, -12.198620
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = 0.002982, 0.000012, -3.145547
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_151]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_wire_1_0001
+        position                         = -72.382920, 25.135630, -8.282751
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = -0.000000, -1.570891, 1.570803
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_152]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_wire_1_0002
+        position                         = -92.963864, 25.196150, -8.947910
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, -1.570796, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_153]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_wire_1_0003
+        position                         = -93.353624, 25.198120, -34.117800
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, -1.570796, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_154]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0008
+        position                         = -105.436696, 25.488740, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_155]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0006
+        position                         = -105.436696, 25.498750, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_156]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0018
+        position                         = -105.436600, 25.488740, -30.119120
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_157]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0019
+        position                         = -105.436696, 25.488740, -30.319070
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_158]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0009
+        position                         = -113.035200, 25.488740, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_159]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0007
+        position                         = -113.035200, 25.498750, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_16]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0016
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0016
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_5_0000
+        position                         = 92.779920, 5.641029, -33.544288
+        reference_name                   = props\objects\dead_body\skeleton_parts_5
+        rotation                         = 0.000000, -2.799001, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_160]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0020
+        position                         = -113.035200, 25.488740, -30.119120
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_161]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0021
+        position                         = -113.035200, 25.488740, -30.319070
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_162]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0010
+        position                         = -128.905592, 25.488740, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_163]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0008
+        position                         = -128.905592, 25.498750, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_164]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0022
+        position                         = -128.905592, 25.488740, -30.119120
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_165]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0023
+        position                         = -128.905592, 25.488740, -30.319070
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = -0.000000, 1.570796, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_166]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0024
+        position                         = -121.093000, 25.488750, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = 0.000000, 1.570796, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_167]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_box_0009
+        position                         = -121.093000, 25.498750, -30.219160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_box
+        rotation                         = 0.000000, 1.570796, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_168]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0025
+        position                         = -121.093000, 25.488750, -30.119160
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = 0.000000, 1.570796, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_169]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_nolight_0026
+        position                         = -121.093000, 25.488750, -30.319150
+        reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
+        rotation                         = 0.000000, 1.570796, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_17]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0017
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0017
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_1_0000
+        position                         = 86.275704, 10.248690, -8.645086
+        reference_name                   = props\objects\dead_body\skeleton_parts_1
+        rotation                         = 0.000000, -0.529200, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_170]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0014
+        position                         = -131.618000, 26.011820, -23.141360
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_171]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\fireplace\prop_fireplace0017_0001
+        position                         = -117.949400, 14.195750, -16.904330
+        reference_name                   = props\objects\fireplace\prop_fireplace_2
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_172]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_big_1_nolight_0005
+        position                         = 85.930328, 14.806900, -13.478280
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_173]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0005
+        position                         = -11.867120, 7.206707, 10.305860
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -0.000003, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_174]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\lab_switcher_0002
+        position                         = -52.060312, -4.168500, -19.379970
+        reference_name                   = props\objects\technica\lab_switcher
+        rotation                         = -0.000009, -2.246400, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_175]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\lab_switcher_0001
+        position                         = -47.244868, 3.419288, -5.252724
+        reference_name                   = props\objects\technica\lab_switcher
+        rotation                         = 0.000057, 1.928985, -0.000016
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_176]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\technica\lab_switcher_0000
+        position                         = -53.560748, 11.516620, -11.542930
+        reference_name                   = props\objects\technica\lab_switcher
+        rotation                         = 0.000061, 0.163800, 0.000008
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_177]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_0017
+        position                         = -50.245232, 22.643380, 1.455590
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = -0.000002, 0.346829, -1.570803
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_178]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0007
+        position                         = -98.108888, 26.817180, -37.353740
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000000, 0.000000, -9.424778
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_179]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0006
+        position                         = -67.657416, 7.382956, -16.221670
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.000014, -0.002441, 1.576491
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_18]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0018
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0018
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_3_0001
+        position                         = 113.779504, 4.954269, -19.248120
+        reference_name                   = props\objects\dead_body\skeleton_parts_3
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_180]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0007
+        position                         = -66.236688, -0.534922, -15.973650
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000655, -0.002764, 1.338169
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_181]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0008
+        position                         = -22.792870, 7.396480, -8.316103
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000179, -0.001999, -1.660233
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_182]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0009
+        position                         = -24.213950, 15.249040, -8.596504
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, -1.892397
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_183]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0010
+        position                         = -66.235864, 15.233540, -8.558290
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.108664, -0.312715, 1.894426
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_184]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0011
+        position                         = -60.196368, 22.151030, -3.615458
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.353708, -0.476032, 2.162362
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_185]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0012
+        position                         = -39.838420, 24.331380, 7.250996
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = -0.000271, 0.000966, -1.843752
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_186]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0013
+        position                         = -133.177000, 20.221540, -20.426750
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_187]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0014
+        position                         = -126.551496, 20.282320, -23.676200
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -1.570796, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_188]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_alarm_white_0015
+        position                         = -120.607200, 20.256820, -23.676200
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -1.570796, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_189]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0001
+        position                         = -51.317748, -0.009778, -17.214000
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000002, 0.714600, 3.141592
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_19]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0019
+        name                             = props\objects\dead_body\skeleton_parts_3_0002
+        position                         = 113.349096, 4.750168, -13.739970
+        reference_name                   = props\objects\dead_body\skeleton_parts_3
+        rotation                         = 0.000000, -1.917000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_190]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_galogen_1_0002
+        position                         = -46.777420, 8.090227, -4.529021
+        reference_name                   = props\objects\light\new_light\light_galogen_1
+        rotation                         = -0.000009, 1.733400, 3.141592
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_191]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_uglovaya_1_0001
+        position                         = -43.558800, 17.369720, -15.066470
+        reference_name                   = props\objects\light\new_light\light_uglovaya_1
+        rotation                         = -0.002840, 2.059667, -3.059891
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_192]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_uglovaya_1_0000
+        position                         = -43.633852, 17.373970, -9.370147
+        reference_name                   = props\objects\light\new_light\light_uglovaya_1
+        rotation                         = -0.002396, -2.123637, -3.059873
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_193]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_box
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0019
+        reference_name                   = levels\brainlab\brainlab_box
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_194]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_occ
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_occ
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_195]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sector_1
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_sector_1
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_196]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sector_2
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_sector_2
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_197]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sector_3
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_sector_3
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_198]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sector_4
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_sector_4
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_199]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sector_5
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = levels\brainlab\brainlab_sector_5
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_2]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0002
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0002
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\lab_primary_pult_0000
+        position                         = -45.173940, 19.067210, 1.581526
+        reference_name                   = props\objects\technica\lab_primary_pult
+        rotation                         = 0.000000, 3.133800, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_20]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0020
+        name                             = props\objects\dead_body\dead_military_3_0000
+        position                         = 144.371312, 30.587260, -18.495480
+        reference_name                   = props\objects\dead_body\dead_military_3
+        rotation                         = 0.000000, -1.371600, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_200]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = levels\brainlab\brainlab_sphere
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0020
+        reference_name                   = levels\brainlab\brainlab_sphere
         rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_201]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_electric_box_01
+        position                         = 110.969904, 24.538800, -20.385990
+        reference_name                   = physics\equipment_cache\equipment_electric_box_01
+        rotation                         = 0.000000, -3.141576, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_202]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = physics\equipment_cache\equipment_rucksack_01
+        position                         = -111.226696, 20.805120, -36.992480
+        reference_name                   = physics\equipment_cache\equipment_rucksack_01
+        rotation                         = 0.000182, -0.261799, -0.000680
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_203]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = props\objects\light\new_light\light_uglovaya_1_0002
+        position                         = -48.522592, 17.373400, -12.265820
+        reference_name                   = props\objects\light\new_light\light_uglovaya_1
+        rotation                         = 12.566370, 6.283186, -15.626210
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_21]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0021
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0021
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\monolit_corp_5_0000
+        position                         = -35.387580, -7.833395, -11.617680
+        reference_name                   = props\objects\dead_body\monolit_corp_5
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_22]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0022
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0022
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_4_0000
+        position                         = 50.503368, 5.569283, -6.580537
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_4
+        rotation                         = 0.000000, 1.488600, 0.014400
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_23]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0023
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0023
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_spetsnaz_4_0000
+        position                         = 113.521200, 4.915058, -20.070710
+        reference_name                   = props\objects\dead_body\dead_spetsnaz_4
+        rotation                         = 0.000000, -2.730600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_24]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0024
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0024
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\monolit_corp_6_0000
+        position                         = 67.563536, 5.585588, -9.936260
+        reference_name                   = props\objects\dead_body\monolit_corp_6
+        rotation                         = 0.000000, 1.317600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_25]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0025
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0025
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_spetsnaz_6_0000
+        position                         = 45.193540, 5.608111, -4.455431
+        reference_name                   = props\objects\dead_body\dead_spetsnaz_6
+        rotation                         = 0.045000, 1.639800, 0.086400
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_26]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0026
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0026
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_6
+        position                         = 49.577032, 5.621710, 1.882491
+        reference_name                   = props\objects\dead_body\skeleton_parts_6
+        rotation                         = 0.000000, -0.918000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_27]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0027
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0027
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\posuda\miska_0000
+        position                         = 45.759472, 5.585582, 8.858603
+        reference_name                   = props\objects\posuda\miska
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_28]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0028
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0028
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_spetsnaz_7_0000
+        position                         = -72.058888, 21.585430, -15.786900
+        reference_name                   = props\objects\dead_body\dead_spetsnaz_7
+        rotation                         = 0.000000, 1.722600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_29]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0029
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0029
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_1
+        position                         = 48.674360, 5.585547, -4.892762
+        reference_name                   = props\objects\dead_body\body_parts_1
+        rotation                         = 0.000002, -0.000000, 0.000004
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_3]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0003
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0003
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_military_6
+        position                         = 152.270800, 33.251370, -17.735110
+        reference_name                   = props\objects\dead_body\dead_military_6
+        rotation                         = 0.000000, 0.397800, 0.003304
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_30]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0030
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0030
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_6
+        position                         = 42.392588, 5.585593, 3.615211
+        reference_name                   = props\objects\dead_body\body_parts_6
+        rotation                         = 0.000002, 0.919800, 0.000004
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_31]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0031
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0031
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_8
+        position                         = 47.599800, 5.585562, 0.125426
+        reference_name                   = props\objects\dead_body\body_parts_8
+        rotation                         = 0.000002, -0.000000, 0.000003
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_32]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0032
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0032
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_military_3
+        position                         = 33.546570, 5.585628, -0.869627
+        reference_name                   = props\objects\dead_body\dead_military_3
+        rotation                         = 0.000002, 0.000000, -0.000003
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_33]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0033
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0033
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_military_6_0000
+        position                         = 36.987208, 5.585613, 4.156401
+        reference_name                   = props\objects\dead_body\dead_military_6
+        rotation                         = 0.000003, 2.806614, -0.000002
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_34]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0034
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0034
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_military_7
+        position                         = 33.211930, 5.866383, 4.179151
+        reference_name                   = props\objects\dead_body\dead_military_7
+        rotation                         = 0.076030, 0.015031, -0.098439
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_35]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0035
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0035
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_1
+        position                         = 34.399152, 5.585587, -12.423430
+        reference_name                   = props\objects\dead_body\dead_monolit_1
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_36]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0036
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0036
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_5
+        position                         = 46.982460, 5.585511, -13.492160
+        reference_name                   = props\objects\dead_body\dead_monolit_5
+        rotation                         = 0.000000, 1.945800, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_37]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0037
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0037
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_6
+        position                         = 49.608520, 5.585559, -1.575826
+        reference_name                   = props\objects\dead_body\dead_monolit_6
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_38]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0038
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0038
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_7
+        position                         = 42.539460, 5.585589, -3.202044
+        reference_name                   = props\objects\dead_body\dead_monolit_7
+        rotation                         = 0.000000, -1.281600, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_39]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0039
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0039
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_barikada_1
+        position                         = 38.523688, 5.741714, -5.537306
+        reference_name                   = props\objects\dead_body\dead_monolit_barikada_1
+        rotation                         = -0.226417, 0.137607, -0.095516
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_4]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0004
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0004
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_8
+        position                         = 143.846608, 35.791692, -12.712660
+        reference_name                   = props\objects\dead_body\skeleton_parts_8
+        rotation                         = -0.000001, 0.000000, 0.000551
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_40]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0040
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0040
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_barikada_2
+        position                         = 49.081500, 5.699074, 4.335819
+        reference_name                   = props\objects\dead_body\dead_monolit_barikada_2
+        rotation                         = 0.000000, 3.123000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_41]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0041
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0041
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_barikada_3
+        position                         = 31.576920, 5.760568, -5.284739
+        reference_name                   = props\objects\dead_body\dead_monolit_barikada_3
+        rotation                         = 0.000000, -1.078200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_42]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0042
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0042
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_1
+        position                         = 31.224850, 5.585581, -11.860880
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_1
+        rotation                         = 0.000000, -1.240200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_43]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0043
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0043
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_2
+        position                         = 45.302680, 5.585578, 3.962473
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_2
+        rotation                         = 0.000000, 3.015000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_44]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0044
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0044
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_4
+        position                         = 34.870300, 5.585623, -5.614670
+        reference_name                   = props\objects\dead_body\body_parts_4
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_45]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0045
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0045
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_6_0000
+        position                         = 43.017812, 5.585590, -0.250771
+        reference_name                   = props\objects\dead_body\body_parts_6
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_46]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0046
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0046
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_8_0001
+        position                         = 40.442960, 5.585598, 4.661626
+        reference_name                   = props\objects\dead_body\body_parts_8
+        rotation                         = 0.000000, 0.909000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_47]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0047
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0047
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_4_0001
+        position                         = 41.940540, 5.585593, 6.017643
+        reference_name                   = props\objects\dead_body\body_parts_4
+        rotation                         = 0.000000, -0.405000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_48]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0048
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0048
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_6_0001
+        position                         = 39.800700, 5.586315, 7.868292
+        reference_name                   = props\objects\dead_body\body_parts_6
+        rotation                         = 0.000000, 1.000800, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_49]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0049
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0049
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_3
+        position                         = 46.250960, 5.585322, 8.844481
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_3
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_5]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0005
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0005
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_3
+        position                         = 144.057200, 35.791032, -13.265410
+        reference_name                   = props\objects\dead_body\skeleton_parts_3
+        rotation                         = 0.000341, -0.822600, 0.001129
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_50]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0050
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0050
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_1_0001
+        position                         = 38.051868, 5.584274, 11.509510
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_1
+        rotation                         = 0.000000, -1.099800, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_51]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0051
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0051
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_2_0000
+        position                         = 41.164348, 5.569611, 18.781500
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_2
+        rotation                         = 0.000000, 2.891985, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_52]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0052
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0052
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_neutral_baric_3_0000
+        position                         = 26.416030, 5.586444, 10.037530
+        reference_name                   = props\objects\dead_body\dead_neutral_baric_3
+        rotation                         = 0.000000, -2.019600, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_53]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0053
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0053
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\dead_monolit_barikada_2_0000
+        position                         = 61.116032, 5.585359, -14.831470
+        reference_name                   = props\objects\dead_body\dead_monolit_barikada_2
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_54]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0054
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0054
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object
+        position                         = -59.500612, 11.516130, -27.839860
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000138, 0.000000, 0.000180
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_55]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0055
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0055
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_02_0001
+        position                         = -50.626580, 19.185200, 9.773205
+        reference_name                   = props\objects\technica\el_shkaf_02
+        rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_56]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0056
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0056
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0001
+        position                         = -63.998840, 11.516180, -3.581847
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = 0.000086, -0.000000, 0.000238
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_57]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0057
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0057
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0007
+        position                         = -51.326780, -4.168525, -17.046440
+        reference_name                   = props\objects\technica\el_shkaf_01
+        rotation                         = 0.000000, -2.450987, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_58]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0058
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0058
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0009
+        position                         = -52.734780, -4.231925, -20.423200
+        reference_name                   = props\objects\shkaf\shkaf_el_1
+        rotation                         = 0.000000, -2.295001, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_59]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0059
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0059
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0006
+        position                         = -51.312212, -4.168517, -18.502000
+        reference_name                   = props\objects\technica\el_shkaf_04
+        rotation                         = 0.000000, 2.460598, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_6]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0006
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0006
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_3_0000
+        position                         = 144.422192, 35.790480, -13.879350
+        reference_name                   = props\objects\dead_body\skeleton_parts_3
+        rotation                         = 0.000341, 1.517399, 0.001129
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_60]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0060
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0060
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0008
+        position                         = -52.711740, -4.168517, -20.296560
+        reference_name                   = props\objects\technica\el_shkaf_04
+        rotation                         = 0.000000, 2.460598, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_61]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0061
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0061
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_02_0005
+        position                         = -49.216340, 19.185200, 9.773205
+        reference_name                   = props\objects\technica\el_shkaf_01
+        rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_62]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0062
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0062
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_02_0006
+        position                         = -46.760928, 19.185200, 9.773205
+        reference_name                   = props\objects\technica\el_shkaf_03
+        rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_63]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0063
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0063
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_02_0007
+        position                         = -45.350700, 19.185200, 9.773205
+        reference_name                   = props\objects\technica\el_shkaf_04
+        rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_64]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0064
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0064
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0003
+        position                         = -47.773700, 3.419339, -3.972950
+        reference_name                   = props\objects\technica\el_shkaf_01
+        rotation                         = -0.000005, 0.354600, 0.000010
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_65]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0065
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0065
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0004
+        position                         = -45.999628, 3.419286, -5.940794
+        reference_name                   = props\objects\technica\el_shkaf_04
+        rotation                         = 0.000059, 1.742400, -0.000005
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_66]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0066
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0066
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0004
+        position                         = -24.234130, 3.418918, -12.821190
+        reference_name                   = props\objects\army_base\prop_army_base_06
+        rotation                         = 0.000246, -1.618200, 0.000014
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_67]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0067
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0067
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0000
+        position                         = -27.815030, 3.419017, -6.732081
+        reference_name                   = props\objects\army_base\prop_army_base_12
+        rotation                         = 0.000105, -1.189800, -0.000003
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_68]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0068
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0068
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0001
+        position                         = -28.552440, 3.418402, -4.159149
+        reference_name                   = props\objects\army_base\prop_army_base_14
+        rotation                         = -0.000002, 0.358200, -0.000252
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_69]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0069
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0069
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0003
+        position                         = -28.071740, 4.659922, -5.963803
+        reference_name                   = props\objects\army_base\prop_army_base_15
+        rotation                         = 0.000009, 0.316800, -0.000103
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_7]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0007
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0007
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\skeleton_parts_6_0000
+        position                         = 143.278896, 35.791548, -12.734070
+        reference_name                   = props\objects\dead_body\skeleton_parts_6
+        rotation                         = -0.000001, 0.000000, 0.000551
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_70]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0070
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0070
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0005
+        position                         = -28.642790, 4.848498, -4.093271
+        reference_name                   = props\objects\army_base\prop_army_base_16
+        rotation                         = 0.000087, 0.000000, -0.000239
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_71]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0071
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0071
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0000
+        position                         = -64.804588, 11.516230, -5.712267
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = 0.000086, -0.000000, 0.000238
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_72]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0072
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0072
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0002
+        position                         = -54.394140, 11.516650, -12.520700
+        reference_name                   = props\objects\technica\el_shkaf_04
+        rotation                         = 0.000059, -0.000000, 0.000018
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_73]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0073
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0073
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\shkaf\shkaf_el_1_0005
+        position                         = -52.187648, 11.516580, -11.506710
+        reference_name                   = props\objects\technica\el_shkaf_01
+        rotation                         = 0.000030, -1.724400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_74]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0074
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0074
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0003
+        position                         = -58.153128, 11.516130, -26.230740
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000138, 0.000000, 0.000180
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_75]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0075
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0075
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0004
+        position                         = -59.500612, 3.418955, -27.839860
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000158, 0.000000, 0.000189
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_76]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0076
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0076
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0005
+        position                         = -58.153128, 3.418447, -26.230740
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000158, 0.000000, 0.000189
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_77]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0000
-        position                         = 152.270798, 33.251369, -17.735109
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0000
-        rotation                         = 0.000000, 0.397800, 0.003304
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0006
+        position                         = -57.960800, -4.118439, -26.283920
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000083, 0.000000, 0.000098
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_78]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0000_0000
-        position                         = 36.987209, 5.585613, 4.156401
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0000
-        rotation                         = 0.000003, 2.806614, -0.000002
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = props\objects\big_object\bochka_3_object_0007
+        position                         = -56.844088, -4.168708, -24.946480
+        reference_name                   = props\objects\big_object\bochka_3_object
+        rotation                         = -0.000080, 0.000000, 0.000095
+        scale                            = 0.866800, 0.866800, 0.866800
         version                          = 18
  
 [object_79]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0001
-        position                         = 144.371307, 30.587259, -18.495480
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0001
-        rotation                         = 0.000000, -1.371600, -0.000000
+        name                             = props\objects\technica\el_shkaf_01_0002
+        position                         = -63.792540, 3.418440, -10.433440
+        reference_name                   = props\objects\army_base\prop_army_base_14
+        rotation                         = -0.000001, 0.000000, 0.000246
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_8]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0008
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0008
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_4_0000
+        position                         = 134.178896, 30.707740, -14.110300
+        reference_name                   = props\objects\dead_body\body_parts_4
+        rotation                         = 0.000000, 0.523596, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_80]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0001_0000
-        position                         = 33.546570, 5.585628, -0.869627
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0001
-        rotation                         = 0.000002, -0.000000, -0.000003
+        name                             = props\objects\technica\el_shkaf_01_0006
+        position                         = -63.438592, 4.848522, -10.329910
+        reference_name                   = props\objects\army_base\prop_army_base_16
+        rotation                         = -0.000235, -1.303200, 0.000064
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_81]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0002
-        position                         = 144.422195, 35.790482, -13.879350
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0002
-        rotation                         = 0.000341, 1.517399, 0.001129
+        name                             = props\objects\technica\el_shkaf_01_0007
+        position                         = -65.993376, 3.418917, -9.762136
+        reference_name                   = props\objects\army_base\prop_army_base_14
+        rotation                         = -0.000096, -0.397800, 0.000226
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_82]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0002_0000
-        position                         = 144.057205, 35.791031, -13.265410
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0002
-        rotation                         = 0.000341, -0.822600, 0.001129
+        name                             = props\objects\technica\el_shkaf_01_0008
+        position                         = -64.915284, 4.859164, -10.384870
+        reference_name                   = props\objects\army_base\prop_army_base_14
+        rotation                         = -0.060201, -0.386319, 0.000922
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_83]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0002_0001
-        position                         = 113.779503, 4.954269, -19.248119
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0002
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_wire_1
+        position                         = -4.398317, 4.375651, -5.429729
+        reference_name                   = props\objects\light\new_light\light_wire_1
+        rotation                         = 0.000000, 0.000108, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_84]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0002_0002
-        position                         = 113.349098, 4.750168, -13.739970
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0002
-        rotation                         = 0.000000, -1.917000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0000
+        position                         = 11.329360, 4.760146, 11.731130
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_85]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0003
-        position                         = 143.846603, 35.791691, -12.712660
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0003
-        rotation                         = -0.000001, -0.000000, 0.000551
+        name                             = props\objects\light\new_light\light_alarm_white
+        position                         = 132.748200, 34.722832, -20.520100
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_86]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0004
-        position                         = 143.278900, 35.791550, -12.734070
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0004
-        rotation                         = -0.000001, -0.000000, 0.000551
+        name                             = props\objects\light\new_light\light_alarm_0001
+        position                         = 138.084112, 34.134480, -11.249720
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570773
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_87]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0004_0000
-        position                         = 49.577030, 5.621710, 1.882491
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0004
-        rotation                         = 0.000000, -0.918000, -0.000000
+        name                             = props\objects\fireplace\prop_fireplace_0000
+        position                         = 151.134208, 51.483760, -13.806060
+        reference_name                   = props\objects\fireplace\prop_fireplace
+        rotation                         = -0.000000, 0.000000, 0.000673
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_88]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0005
-        position                         = 134.178894, 30.707741, -14.110300
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0005
-        rotation                         = 0.000000, 0.523596, -0.000000
+        name                             = props\objects\fireplace\prop_fireplace_0001
+        position                         = 143.907392, 35.770940, -17.486320
+        reference_name                   = props\objects\fireplace\prop_fireplace
+        rotation                         = -0.000000, 0.000000, -0.000275
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_89]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0005_0000
-        position                         = 41.940540, 5.585593, 6.017643
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0005
-        rotation                         = 0.000000, -0.405000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_white_0000
+        position                         = 113.920704, 32.968602, -14.430650
+        reference_name                   = props\objects\light\new_light\light_alarm_white
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_9]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_part0009
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_part0009
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\dead_body\body_parts_8_0000
+        position                         = 114.180496, 4.750168, -17.116110
+        reference_name                   = props\objects\dead_body\body_parts_8
+        rotation                         = 0.000000, 1.221724, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_90]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0005_0001
-        position                         = 34.870300, 5.585623, -5.614670
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0005
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0002
+        position                         = 115.328000, 28.951440, -12.328020
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_91]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0006
-        position                         = 130.676407, 30.647289, -15.494580
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0006
-        rotation                         = 0.000000, 2.356182, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_nolight
+        position                         = 115.328000, 22.115430, -12.328020
+        reference_name                   = props\objects\light\new_light\light_alarm_nolight
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_92]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0006_0000
-        position                         = -35.387581, -7.833395, -11.617680
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0006
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0003
+        position                         = 115.328000, 15.093430, -12.328020
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_93]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0007
-        position                         = 114.590302, 30.647280, -11.525310
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0007
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = props\objects\light\new_light\light_alarm_0004
+        position                         = 115.328000, 8.561433, -12.328020
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_94]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0007_0000
-        position                         = 48.674358, 5.585547, -4.892762
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0007
-        rotation                         = 0.000002, -0.000000, 0.000004
+        name                             = props\objects\light\new_light\light_alarm_0005
+        position                         = 105.831296, 8.248758, -6.529680
+        reference_name                   = props\objects\light\new_light\light_alarm
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_95]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0008
-        position                         = 114.632896, 30.011850, -15.984920
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0008
-        rotation                         = 0.210600, 1.693800, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_0007
+        position                         = 101.914400, 14.806900, -13.478280
+        reference_name                   = props\objects\light\new_light\light_big_1
+        rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_96]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0009
-        position                         = 111.161499, 30.011850, -14.825380
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0009
-        rotation                         = 0.000000, -0.349064, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_nolight
+        position                         = 101.914400, 14.806900, -17.950100
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_97]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0010
-        position                         = 114.180496, 4.750168, -17.116110
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0010
-        rotation                         = 0.000000, 1.221724, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_nolight_0000
+        position                         = 94.087344, 14.806900, -13.478280
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_98]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0010_0000
-        position                         = 40.442959, 5.585598, 4.661626
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0010
-        rotation                         = 0.000000, 0.909000, -0.000000
+        name                             = props\objects\light\new_light\light_big_1_nolight_0001
+        position                         = 94.087344, 14.806900, -17.950100
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_99]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\l08u_brainlab\l08u_brainlab_lod0010_0001
-        position                         = 47.599800, 5.585562, 0.125426
-        reference_name                   = levels\l08u_brainlab\l08u_brainlab_lod0010
-        rotation                         = 0.000002, -0.000000, 0.000003
+        name                             = props\objects\light\new_light\light_big_1_nolight_0002
+        position                         = 85.937552, 14.806900, -17.950100
+        reference_name                   = props\objects\light\new_light\light_big_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
