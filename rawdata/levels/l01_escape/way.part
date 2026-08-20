@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 763
+        objects_count                    = 765
         version                          = 0
  
 [modif]
@@ -15493,6 +15493,36 @@
         wp_5_pos                         = -188.490891, -20.282152, -149.087708
         wp_5_selected                    = off
         wp_count                         = 6
+ 
+[object_763]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l01_escape_heli_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 414.403046, 30.441139, -630.339600
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_764]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l01_escape_goto_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 414.688019, 55.407162, -632.056458
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_77]
         clsid                            = 7
