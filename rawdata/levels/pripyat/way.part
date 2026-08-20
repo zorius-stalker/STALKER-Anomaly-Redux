@@ -3141,7 +3141,7 @@
         wp_2_selected                    = off
         wp_3_flags                       = 2
         wp_3_name                        = "wp03"
-        wp_3_pos                         = 287.138214, 0.678277, 220.929092
+        wp_3_pos                         = 287.032013, 1.191098, 220.536713
         wp_3_selected                    = off
         wp_4_flags                       = 4
         wp_4_name                        = "wp04"
@@ -8270,7 +8270,7 @@
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01
-        wp_1_pos                         = -170.432404, 0.631376, -352.993195
+        wp_1_pos                         = -170.864090, 0.593814, -352.797333
         wp_1_selected                    = off
         wp_count                         = 2
  
