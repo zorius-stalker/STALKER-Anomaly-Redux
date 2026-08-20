@@ -1,0 +1,51 @@
+function on_xml_read()
+	RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
+		if xml_file_name == [[gameplay\character_desc_agroprom.xml]] then
+
+			-- Kuznetsov
+			local xml_inject = [[
+
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d1</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d2</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d3</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d4</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d5</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d6</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kuznetsov_d7</actor_dialog>
+
+			]]
+			local query_1_res = xml_obj:query("specific_character[id=agr_smart_terrain_1_6_near_2_military_colonel_kovalski]")
+			local xml_elem = query_1_res[1]
+			xml_obj:insertFromXMLString(xml_inject, xml_elem, #xml_elem.kids)
+
+		elseif xml_file_name == [[gameplay\character_desc_agroprom.xml]] then
+
+			-- Spooner
+			local xml_inject = [[
+
+			<start_dialog>sl_hidden_threat_dialog_spooner_d1</start_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_spooner_d2</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_spooner_d3</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_spooner_d4</actor_dialog>
+
+			]]
+			local query_1_res = xml_obj:query("specific_character[id=agr_smart_terrain_1_6_army_trader_stalker]")
+			local xml_elem = query_1_res[1]
+			xml_obj:insertFromXMLString(xml_inject, xml_elem, #xml_elem.kids)
+
+		elseif xml_file_name == [[gameplay\character_desc_agroprom.xml]] then
+
+			-- Kirilov
+			local xml_inject2 = [[
+
+			<start_dialog>sl_hidden_threat_dialog_kirillov_d1</start_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kirillov_d2</actor_dialog>
+			<actor_dialog>sl_hidden_threat_dialog_kirillov_d3</actor_dialog>>
+
+			]]
+			local query_1_res2 = xml_obj:query("specific_character[id=agr_smart_terrain_1_6_army_mechanic_stalker]")
+			local xml_elem2 = query_1_res2[1]
+			xml_obj:insertFromXMLString(xml_inject2, xml_elem2, #xml_elem2.kids)
+		end
+	end)
+end

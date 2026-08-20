@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<!-- Meadow -->
+
+	<string id="st_dyn_y04_pole_daleko_5">
+		<text>the Dairy Farm</text>
+	</string>
+	<string id="st_dyn_y04_pole_daleko_6">
+		<text>the Antenna</text>
+	</string>
+
+
+	<string id="st_dyn_y04_pole_blizko_5">
+		<text>at Dairy Farm</text>
+	</string>
+	<string id="st_dyn_y04_pole_blizko_6">
+		<text>at the Antenna</text>
+	</string>
+
+</string_table>

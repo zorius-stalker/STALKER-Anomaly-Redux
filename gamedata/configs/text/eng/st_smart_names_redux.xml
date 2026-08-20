@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<!-- Meadow -->
+
+	<string id="st_pol_sim_1_name">
+		<text>Factory Yard</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_1_name">
+		<text>Village Center</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_2_anomaly_spot_name">
+		<text>Canteen</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_2_transformator_anomaly_spot_name">
+		<text>Transformator</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_3_name">
+		<text>Old Car Park</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_1_name">
+		<text>Factory Administration</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_2_name">
+		<text>Factory Workshops</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_3_name">
+		<text>Factory Backyard</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_6_name">
+		<text>Antenna</text>
+	</string>
+	<string id="st_pol_smart_terrain_3_1_name">
+		<text>Dairy Farm</text>
+	</string>
+	<string id="st_pol_smart_terrain_3_2_name">
+		<text>Darkscape Watchpost</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_4_name">
+		<text>Abandoned Ecologist Station</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_4_name">
+		<text>Village Far End</text>
+	</string>
+
+</string_table>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+	<string id="pol_space_restrictor_to_gar_1_descr">
+		<text>to Garbage</text>
+	</string>
+	<string id="gar_space_restrictor_to_pol_1_descr">
+		<text>to the Meadow</text>
+	</string>
+	<string id="pol_space_restrictor_to_esc_2_descr">
+		<text>to Cordon</text>
+	</string>
+	<string id="esc_space_restrictor_to_pol_2_descr">
+		<text>to the Meadow</text>
+	</string>
+	<string id="pol_space_restrictor_to_darkscape_1_descr">
+		<text>to the Darkscape</text>
+	</string>
+	<string id="pol_space_restrictor_to_darkscape_2_descr">
+		<text>to the Darkscape</text>
+	</string>
+	<string id="ds_space_restrictor_to_pol_1_descr">
+		<text>to the Meadow</text>
+	</string>
+	<string id="ds_space_restrictor_to_pol_2_descr">
+		<text>to the Meadow</text>
+	</string>
+
+</string_table>

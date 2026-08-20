@@ -86,12 +86,14 @@ path_walk = guard_1_walk
 path_look = guard_1_look
 on_info = {=is_night} sleeper@sleeper_1
 on_info2 = {=is_heavy_rain} walker@guard_1_rain
+turn_on_campfire = true
 
 [walker@guard_1_rain]
 path_walk = guard_1_rain_walk
 path_look = guard_1_rain_look
 on_info = {=is_night} sleeper@sleeper_1
 on_info2 = {!is_heavy_rain} walker@guard_1
+turn_on_campfire = true
 
 [sleeper@sleeper_1]
 path_main = sleeper_1
@@ -108,6 +110,7 @@ path_walk = guard_2_walk
 path_look = guard_2_look
 on_info = {=is_rain} animpoint@guard_2_rain
 on_info2 = {=is_night} sleeper@sleeper_3
+turn_on_campfire = true
 
 [logic@guard_3]
 active = walker@guard_3
@@ -117,6 +120,7 @@ prior = 10
 [walker@guard_3]
 path_walk = guard_3_walk
 path_look = guard_3_look
+turn_on_campfire = true
 
 [logic@guard_4]
 active = walker@guard_4
@@ -125,6 +129,7 @@ turn_on_campfire = true
 [walker@guard_4]
 path_walk = guard_4_walk
 path_look = guard_4_look
+turn_on_campfire = true
 
 [sleeper@sleeper_3]
 path_main = sleeper_3
@@ -134,6 +139,7 @@ on_info = {!is_night} walker@guard_2
 [animpoint@guard_2_rain]
 cover_name = pol_smart_terrain_3_1_guard_2_walk_rain
 on_info = {!is_rain} walker@guard_2
+turn_on_campfire = true
 
 
 [logic@walker_1]
@@ -145,12 +151,14 @@ path_walk = walker_1_walk
 path_look = walker_1_look
 on_info = {=is_night} sleeper@sleeper_2
 on_info2 = {=is_heavy_rain} walker@walker_1_rain
+turn_on_campfire = true
 
 [walker@walker_1_rain]
 path_walk = walker_1_rain_walk
 path_look = walker_1_rain_look
 on_info = {=is_night} sleeper@sleeper_2
 on_info2 = {!is_heavy_rain} walker@walker_1
+turn_on_campfire = true
 
 [sleeper@sleeper_2]
 path_main = sleeper_2
@@ -163,3 +171,4 @@ prior = 10
 
 [walker@walker_2]
 cover_name = pol_smart_terrain_3_1_walker_2_anompoint
+turn_on_campfire = true

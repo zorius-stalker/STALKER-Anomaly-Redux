@@ -1,0 +1,24 @@
+table.insert(ui_sleep_dialog.sleep_zones, "pol_farm_sleep")
+
+--- PDA sleep zone script by: NLTP_ASHES    
+
+pda_fill_primary_objects = pda.fill_primary_objects 
+pda.fill_primary_objects = function()
+    -- Call original function to put vanilla spots
+    pda_fill_primary_objects()
+
+    -- List of your sleep zones to mark
+    local sleep_zones_tbl = {
+
+	"pol_farm_sleep"
+
+    }
+
+    -- Mark your sleep zones in PDA
+    for i=1,#sleep_zones_tbl do
+        local obj_id = get_story_object_id(sleep_zones_tbl[i])
+        if level.map_has_object_spot(obj_id, "ui_pda2_actor_sleep_location") == 0 then
+            level.map_add_object_spot_ser(obj_id, "ui_pda2_actor_sleep_location", "st_ui_pda_sleep_place")
+        end
+    end
+end

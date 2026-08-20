@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+	<string id="pole_door_1_locked_hint">
+		<text>The door mechanism has been blocked from the inside.</text>
+	</string>
+
+</string_table>
