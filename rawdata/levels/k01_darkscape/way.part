@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 250
+        objects_count                    = 252
         version                          = 0
  
 [modif]
@@ -4773,6 +4773,36 @@
         wp_0_name                        = wp00
         wp_0_pos                         = 250.053696, -0.519320, -175.970703
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_250]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = k01_darkscape_heli_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 470.382050, 24.417139, -608.049072
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_251]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = k01_darkscape_goto_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 470.667023, 49.383163, -609.765930
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_26]
