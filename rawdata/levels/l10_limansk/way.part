@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 478
+        objects_count                    = 480
         version                          = 0
  
 [modif]
@@ -7322,6 +7322,36 @@
         wp_0_name                        = name00
         wp_0_pos                         = 15.359640, 16.838350, 179.634003
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_478]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l10_limansk_heli_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -495.209991, 6.594058, -412.821045
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_479]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l10_limansk_goto_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -492.465332, 43.411030, -412.932251
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_48]
