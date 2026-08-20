@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 656
+        objects_count                    = 658
         version                          = 0
  
 [modif]
@@ -12175,6 +12175,36 @@
         wp_0_name                        = wp00
         wp_0_pos                         = -146.298004, 9.999918, -204.382996
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_656]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l03_agroprom_heli_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 365.400177, -3.884189, 181.037979
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_657]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = l03_agroprom_goto_hide
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 325.378815, 1.713535, 254.875168
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_66]
