@@ -681,15 +681,15 @@
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01|a=wait
-        wp_1_pos                         = -175.662598, -19.065201, -128.306503
+        wp_1_pos                         = -175.518173, -20.200943, -126.493660
         wp_1_selected                    = off
         wp_2_flags                       = 4
         wp_2_name                        = wp02|a=wait
-        wp_2_pos                         = -169.028000, -19.065201, -128.283005
+        wp_2_pos                         = -168.820511, -20.297981, -126.278008
         wp_2_selected                    = off
         wp_3_flags                       = 8
         wp_3_name                        = wp03|a=wait
-        wp_3_pos                         = -164.662903, -18.615891, -128.323807
+        wp_3_pos                         = -164.236481, -20.283127, -125.876236
         wp_3_selected                    = off
         wp_count                         = 4
  
@@ -717,7 +717,7 @@
         wp_2_flags                       = 4
         wp_2_name                        = wp02
         wp_2_pos                         = -169.048203, -20.025190, -129.293900
-        wp_2_selected                    = off
+        wp_2_selected                    = on
         wp_3_flags                       = 8
         wp_3_name                        = wp03
         wp_3_pos                         = -164.683899, -19.825199, -129.255905
@@ -15470,15 +15470,15 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = name00|a=choose
-        wp_0_pos                         = -217.006210, -20.401249, -150.975082
+        wp_0_pos                         = -216.519836, -20.395672, -151.267029
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = name01|a=press
-        wp_1_pos                         = -190.433365, -20.212358, -150.567673
+        wp_1_pos                         = -190.361938, -20.220039, -149.822586
         wp_1_selected                    = off
         wp_2_flags                       = 4
         wp_2_name                        = name02|a=press
-        wp_2_pos                         = -165.017822, -20.184853, -161.620316
+        wp_2_pos                         = -165.764603, -20.180365, -161.572220
         wp_2_selected                    = off
         wp_3_flags                       = 8
         wp_3_name                        = name03
