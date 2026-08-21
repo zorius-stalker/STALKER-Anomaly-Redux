@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 751
+        objects_count                    = 753
         version                          = 0
  
 [modif]
@@ -6559,7 +6559,7 @@
         wp_0_flags                       = 1
         wp_0_name                        = name00
         wp_0_pos                         = 4.204342, 3.764294, 201.757996
-        wp_0_selected                    = off
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_395]
@@ -6663,7 +6663,7 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -14.274720, -3.160033, 196.150299
+        wp_0_pos                         = -14.477900, -3.200029, 196.183823
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -14187,6 +14187,36 @@
         wp_0_name                        = wp
         wp_0_pos                         = -139.256058, -2.269513, 100.310974
         wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_751]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_monolith_prayer_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=trans_0
+        wp_0_pos                         = -2.466798, 3.011201, 202.167664
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_752]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_monolith_prayer_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00|a=trans_0
+        wp_0_pos                         = -2.466798, 3.515200, 202.167664
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_76]
