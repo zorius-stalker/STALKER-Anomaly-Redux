@@ -4448,7 +4448,7 @@
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = name01
-        wp_1_pos                         = 17.563351, -4.183460, 22.908291
+        wp_1_pos                         = 17.457857, -4.754120, 23.682413
         wp_1_selected                    = off
         wp_count                         = 2
  
@@ -5291,7 +5291,7 @@
         wp_0_selected                    = off
         wp_1_flags                       = 1
         wp_1_name                        = wp00
-        wp_1_pos                         = 15.058810, 12.957630, 168.741592
+        wp_1_pos                         = 14.936090, 12.972565, 168.736115
         wp_1_selected                    = off
         wp_count                         = 2
  
