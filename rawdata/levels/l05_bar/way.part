@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 384
+        objects_count                    = 385
         version                          = 0
  
 [modif]
@@ -6012,6 +6012,21 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_384]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bar_dolg_bunker_bar_dolg_leader_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=walk
+        wp_0_pos                         = 224.848480, -5.448175, 129.099030
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
 [object_39]
         clsid                            = 7
         co_flags                         = 2
@@ -6534,7 +6549,7 @@
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=walk
         wp_0_pos                         = 225.381897, -5.248178, 130.998199
-        wp_0_selected                    = off
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_69]
