@@ -2504,7 +2504,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -169.296265, 0.012210, 186.526794
+        wp_0_pos                         = -169.433426, 0.012209, 186.876205
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -2519,7 +2519,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -168.076630, 0.012209, 186.813614
+        wp_0_pos                         = -168.152191, 0.012209, 187.347244
         wp_0_selected                    = on
         wp_count                         = 1
  
