@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 31
+        objects_count                    = 30
         version                          = 0
  
 [modif]
@@ -2439,182 +2439,6 @@ ignore_static"
  
 [object_20]
         clsid                            = 0
-        co_flags                         = 0
-        ingroup_count                    = 2
-        name                             = light_preset\ow\lamppost_small_01_wall_00
-        position                         = 122.468277, 8.323060, 22.356956
-        ref_name                         = light_preset\ow\lamppost_small_01_wall
-        rotation                         = -0.000002, -1.396264, 1.570797
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_20_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\street\lamppost_small_01_wall_01
-        position                         = 122.468277, 8.323060, 22.356956
-        reference_name                   = statics\street\lamppost_small_01_wall
-        rotation                         = -0.000002, -1.396264, 1.570797
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_20_ingroup_1]
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_01
-        position                         = 122.697807, 10.592244, 21.026934
-        rotation                         = 0.030543, -4.447134, -2.817702
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_20_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "lights_hanging_lamp"
-        000003                           = "y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_01"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 122.697807, 10.592244, 21.026934
-        000007                           = 0.030543, -4.447134, -2.817702
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -70
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\light\light_wire_1_glass"
-        000028                           = 0
-        000029                           = "$editor"
-        000030                           = 0
-        000031                           = 65535
-        000032                           = -1
-        000033                           = 1.000000
-        000034                           = "light\light_omni_white_idle"
-        000035                           = 10.000000
-        000036                           = 30
-        000037                           = "$editor"
-        000038                           = "link"
-        000039                           = 100.000000
-        000040                           = 0.100000
-        000041                           = 10.000000
-        000042                           = 0.100000
-        000043                           = ""
-        000044                           = ""
-        000045                           = "bone_lamp"
-        000046                           = 2.094395
-        000047                           = ""
-        000048                           = 0.700000
-        000049                           = "link"
-        000050                           = 1.000000
-        000051                           = 1.000000
-        000052                           = 1.000000
-        fl                               = 0
-        name                             = lights_hanging_lamp
- 
-[object_21]
-        clsid                            = 0
-        co_flags                         = 0
-        ingroup_count                    = 2
-        name                             = light_preset\ow\lamppost_small_01_wall_01
-        position                         = 205.109955, 8.182508, 91.128311
-        ref_name                         = light_preset\ow\lamppost_small_01_wall
-        rotation                         = -0.000000, 0.174530, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_21_ingroup_0]
-        clsid                            = 2
-        co_flags                         = 0
-        flags                            = 0
-        name                             = statics\street\lamppost_small_01_wall_02
-        position                         = 205.109955, 8.182508, 91.128311
-        reference_name                   = statics\street\lamppost_small_01_wall
-        rotation                         = -0.000000, 0.174530, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_21_ingroup_1]
-        clsid                            = 6
-        co_flags                         = 0
-        name                             = y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_02
-        position                         = 206.440079, 10.451739, 91.357735
-        rotation                         = 0.030545, -2.876341, -2.817702
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_21_ingroup_1_spawndata]
-        000001                           = 1
-        000002                           = "lights_hanging_lamp"
-        000003                           = "y04_pole_item_level_prefix_ds_esc_lights_hanging_lamp_01_00_00_00_00_spot_01_03_02"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 206.440079, 10.451739, 91.357735
-        000007                           = 0.030545, -2.876341, -2.817702
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -70
-        000024                           = ""
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\light\light_wire_1_glass"
-        000028                           = 0
-        000029                           = "$editor"
-        000030                           = 0
-        000031                           = 65535
-        000032                           = -1
-        000033                           = 1.000000
-        000034                           = "light\light_omni_white_idle"
-        000035                           = 10.000000
-        000036                           = 30
-        000037                           = "$editor"
-        000038                           = "link"
-        000039                           = 100.000000
-        000040                           = 0.100000
-        000041                           = 10.000000
-        000042                           = 0.100000
-        000043                           = ""
-        000044                           = ""
-        000045                           = "bone_lamp"
-        000046                           = 2.094395
-        000047                           = ""
-        000048                           = 0.700000
-        000049                           = "link"
-        000050                           = 1.000000
-        000051                           = 1.000000
-        000052                           = 1.000000
-        fl                               = 0
-        name                             = lights_hanging_lamp
- 
-[object_22]
-        clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 6
         name                             = light_preset\ow\light_white_6m_ambient
@@ -2624,7 +2448,7 @@ ignore_static"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_22_ingroup_0]
+[object_20_ingroup_0]
         clsid                            = 1
         co_flags                         = 3
         flags                            = 0
@@ -2637,7 +2461,7 @@ ignore_static"
         texture_name                     = glow\glow_white
         version                          = 18
  
-[object_22_ingroup_1]
+[object_20_ingroup_1]
         clsid                            = 2
         co_flags                         = 3
         flags                            = 0
@@ -2648,7 +2472,7 @@ ignore_static"
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_22_ingroup_2]
+[object_20_ingroup_2]
         anim_ref_name                    =
         attenuation0                     = 0.350000
         attenuation1                     = 0.500000
@@ -2678,7 +2502,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_22_ingroup_3]
+[object_20_ingroup_3]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 0.100000
@@ -2710,7 +2534,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_22_ingroup_4]
+[object_20_ingroup_4]
         anim_ref_name                    =
         attenuation0                     = 0.600000
         attenuation1                     = 0.200000
@@ -2733,7 +2557,7 @@ ignore_static"
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_22_ingroup_5]
+[object_20_ingroup_5]
         clsid                            = 6
         co_flags                         = 3
         name                             = y04_pole_item_fst_level_prefix_ds_lights_white_6m_glass_0000
@@ -2743,7 +2567,7 @@ ignore_static"
         type                             = 2
         version                          = 23
  
-[object_22_ingroup_5_spawndata]
+[object_20_ingroup_5_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_fst_level_prefix_ds_lights_white_6m_glass_0000"
@@ -2801,7 +2625,7 @@ ignore_static
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_23]
+[object_21]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 1
@@ -2812,7 +2636,7 @@ ignore_static
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_23_ingroup_0]
+[object_21_ingroup_0]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_light_abajour_2_hirez_00
@@ -2822,7 +2646,7 @@ ignore_static
         type                             = 2
         version                          = 23
  
-[object_23_ingroup_0_spawndata]
+[object_21_ingroup_0_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_light_abajour_2_hirez_00"
@@ -2887,7 +2711,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_24]
+[object_22]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 1
@@ -2898,7 +2722,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_24_ingroup_0]
+[object_22_ingroup_0]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_light_abajour_2_hirez_00_01
@@ -2908,7 +2732,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_24_ingroup_0_spawndata]
+[object_22_ingroup_0_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_light_abajour_2_hirez_00_01"
@@ -2973,7 +2797,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_25]
+[object_23]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 1
@@ -2984,7 +2808,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_25_ingroup_0]
+[object_23_ingroup_0]
         clsid                            = 6
         co_flags                         = 3
         name                             = y04_pole_item_light_abajour_2_lowrez_0000
@@ -2994,7 +2818,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_25_ingroup_0_spawndata]
+[object_23_ingroup_0_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_light_abajour_2_lowrez_0000"
@@ -3057,7 +2881,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_26]
+[object_24]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 3
@@ -3068,7 +2892,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_26_ingroup_0]
+[object_24_ingroup_0]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -3079,7 +2903,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_26_ingroup_1]
+[object_24_ingroup_1]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 1.000000
@@ -3112,7 +2936,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_26_ingroup_2]
+[object_24_ingroup_2]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_lights_camp_fire_omni_r1_r2_0001_00
@@ -3122,7 +2946,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_26_ingroup_2_spawndata]
+[object_24_ingroup_2_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_lights_camp_fire_omni_r1_r2_0001_00"
@@ -3178,7 +3002,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_27]
+[object_25]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 5
@@ -3189,7 +3013,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_27_ingroup_0]
+[object_25_ingroup_0]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -3200,7 +3024,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_27_ingroup_1]
+[object_25_ingroup_1]
         anim_ref_name                    =
         attenuation0                     = 0.350000
         attenuation1                     = 0.600000
@@ -3233,7 +3057,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_27_ingroup_2]
+[object_25_ingroup_2]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 1.000000
@@ -3256,7 +3080,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_27_ingroup_3]
+[object_25_ingroup_3]
         clsid                            = 6
         co_flags                         = 3
         name                             = y04_pole_item_light_gas_4m_01
@@ -3266,7 +3090,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_27_ingroup_3_spawndata]
+[object_25_ingroup_3_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_light_gas_4m_01"
@@ -3322,7 +3146,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_27_ingroup_4]
+[object_25_ingroup_4]
         clsid                            = 11
         co_flags                         = 2
         game_type                        = 65535
@@ -3333,7 +3157,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 19
  
-[object_28]
+[object_26]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 3
@@ -3344,7 +3168,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_28_ingroup_0]
+[object_26_ingroup_0]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -3355,7 +3179,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_28_ingroup_1]
+[object_26_ingroup_1]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 1.000000
@@ -3388,7 +3212,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_28_ingroup_2]
+[object_26_ingroup_2]
         clsid                            = 6
         co_flags                         = 2
         name                             = y04_pole_item_lights_camp_fire_omni_r1_r2_0001_01
@@ -3398,7 +3222,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_28_ingroup_2_spawndata]
+[object_26_ingroup_2_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_lights_camp_fire_omni_r1_r2_0001_01"
@@ -3454,7 +3278,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_29]
+[object_27]
         clsid                            = 0
         co_flags                         = 3
         ingroup_count                    = 5
@@ -3465,7 +3289,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_29_ingroup_0]
+[object_27_ingroup_0]
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
@@ -3476,7 +3300,7 @@ period = 500      ; время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
-[object_29_ingroup_1]
+[object_27_ingroup_1]
         anim_ref_name                    =
         attenuation0                     = 0.350000
         attenuation1                     = 0.600000
@@ -3509,7 +3333,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_29_ingroup_2]
+[object_27_ingroup_2]
         anim_ref_name                    =
         attenuation0                     = 1.000000
         attenuation1                     = 1.000000
@@ -3532,7 +3356,7 @@ period = 500      ; время прикладывания силы."
         version                          = 17
         virtual_size                     = 0.000000
  
-[object_29_ingroup_3]
+[object_27_ingroup_3]
         clsid                            = 6
         co_flags                         = 3
         name                             = y04_pole_item_light_gas_4m_02
@@ -3542,7 +3366,7 @@ period = 500      ; время прикладывания силы."
         type                             = 2
         version                          = 23
  
-[object_29_ingroup_3_spawndata]
+[object_27_ingroup_3_spawndata]
         000001                           = 1
         000002                           = "lights_hanging_lamp"
         000003                           = "y04_pole_item_light_gas_4m_02"
@@ -3598,7 +3422,7 @@ period = 500      ; время прикладывания силы."
         fl                               = 0
         name                             = lights_hanging_lamp
  
-[object_29_ingroup_4]
+[object_27_ingroup_4]
         clsid                            = 11
         co_flags                         = 2
         game_type                        = 65535
@@ -3606,6 +3430,336 @@ period = 500      ; время прикладывания силы."
         position                         = 4.107571, -40.283039, -212.085693
         ref_name                         = explosions\gas_light
         rotation                         = 0.000000, 0.000000, -0.000001
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_28]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 5
+        name                             = light_preset\zone_fireplace
+        position                         = -74.781837, 9.609817, 274.292999
+        ref_name                         = light_preset\zone_fireplace
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_28_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\fireplace\fireplace_1_00
+        position                         = -74.781837, 9.609817, 274.292999
+        reference_name                   = statics\fireplace\fireplace_1
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_28_ingroup_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.500000
+        attenuation1                     = 0.800000
+        attenuation2                     = 0.100000
+        brightness                       = 1.500000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.690196, 0.352941, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174167
+        name                             = light_fireplace
+        position                         = -74.785370, 10.907011, 274.251282
+        range                            = 10.000000
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_28_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.800000
+        attenuation2                     = 1.000000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.690196, 0.352941, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.051823, 0.242317, 0.073801
+        fuzzy_point_1                    = 0.345005, -0.006021, 0.227513
+        fuzzy_point_2                    = 0.254380, 0.657274, -0.464105
+        fuzzy_point_3                    = -0.008936, -0.013511, -0.001099
+        fuzzy_point_4                    = 0.464638, 0.807576, -0.340416
+        fuzzy_point_5                    = -0.057386, -0.008013, 0.849248
+        fuzzy_point_count                = 6
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 1.000000
+        light_control                    = 0
+        light_flags                      = -303174151
+        name                             = light_fireplace_ambient_0000
+        position                         = -74.785637, 10.007014, 274.251495
+        range                            = 4.000000
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_28_ingroup_3]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.500000
+        attenuation2                     = 0.500000
+        brightness                       = 0.800000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.690196, 0.352941, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174166
+        name                             = light_fireplace_dinamic
+        position                         = -74.785454, 10.677012, 274.251465
+        range                            = 5.000000
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_28_ingroup_4]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_campfire_dinamic
+        position                         = -74.781189, 10.005816, 274.292877
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_28_ingroup_4_attached_0]
+        clsid                            = 4
+        co_flags                         = 2
+        name                             = shape_0000
+        position                         = -74.781189, 10.005816, 274.292877
+        rotation                         = 0.000006, 0.523596, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_center_1                   = 0.000000, 0.558000, 0.000000
+        shape_radius_0                   = 0.387240
+        shape_radius_1                   = 0.674519
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shape_type_1                     = 0
+        shapes_count                     = 2
+        version                          = 2
+ 
+[object_28_ingroup_4_spawndata]
+        000001                           = 1
+        000002                           = "campfire"
+        000003                           = "y04_pole_item_campfire_dinamic"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -74.781189, 10.005816, 274.292877
+        000007                           = 0.000006, 0.523596, 0.000010
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 2
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 0.387240
+        000031                           = 0
+        000032                           = 0.000000, 0.558000, 0.000000
+        000033                           = 0.674519
+        000034                           = 3
+        000035                           = 0.000000
+        000036                           = -1
+        000037                           = 0
+        000038                           = 0
+        000039                           = 0
+        000040                           = 30.000000
+        000041                           = 32
+        000042                           = 4
+        fl                               = 0
+        name                             = campfire
+ 
+[object_29]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 5
+        name                             = light_preset\ow\light_gas_4m_04
+        position                         = 247.703140, 1.869123, 70.767303
+        ref_name                         = light_preset\ow\light_gas_4m
+        rotation                         = -0.000027, 0.000000, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_29_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_gas_1_0001_04
+        position                         = 247.703140, 1.869123, 70.767303
+        reference_name                   = statics\light\light_gas_1
+        rotation                         = -0.000027, 0.000000, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_29_ingroup_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.600000
+        attenuation2                     = 0.200000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.725490, 0.129412, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.045265, -0.021055, -0.073287
+        fuzzy_point_1                    = -0.024213, -0.066057, -0.020005
+        fuzzy_point_2                    = -0.026992, 0.010368, 0.092280
+        fuzzy_point_3                    = 0.020785, 0.064414, -0.013548
+        fuzzy_point_4                    = -0.077401, 0.043721, 0.005081
+        fuzzy_point_5                    = -0.028207, -0.017162, 0.001360
+        fuzzy_point_count                = 6
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 0
+        light_flags                      = -303174151
+        name                             = light_gas_4m_color_04
+        position                         = 247.703140, 2.163123, 70.767311
+        range                            = 4.000000
+        rotation                         = -0.000027, 0.000000, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_29_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.776471, 0.349020, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174166
+        name                             = light_gas_4m_dinamic_04
+        position                         = 247.703140, 2.369123, 70.767319
+        range                            = 4.000000
+        rotation                         = -0.000027, 0.000000, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_29_ingroup_3]
+        clsid                            = 6
+        co_flags                         = 3
+        name                             = y04_pole_item_light_gas_4m_03
+        position                         = 247.746277, 2.334740, 70.795853
+        rotation                         = -0.000027, 0.000000, 0.000010
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_29_ingroup_3_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_gas_4m_03"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 247.746277, 2.334740, 70.795853
+        000007                           = -0.000027, 0.000000, 0.000010
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = ""
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -13439
+        000033                           = 0.600000
+        000034                           = "koster"
+        000035                           = 3.000000
+        000036                           = 10
+        000037                           = "$editor"
+        000038                           = ""
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 1.000000
+        000042                           = 0.100000
+        000043                           = ""
+        000044                           = ""
+        000045                           = ""
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = ""
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_29_ingroup_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = light_gas_4m_particles_04
+        position                         = 247.704239, 2.016083, 70.768127
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.000027, 0.000000, 0.000010
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 19
  
@@ -3694,194 +3848,6 @@ period = 500      // время прикладывания силы."
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
- 
-[object_30]
-        clsid                            = 0
-        co_flags                         = 3
-        ingroup_count                    = 6
-        name                             = light_preset\ow\light_white_4m_00
-        position                         = 255.154327, 2.941746, 76.905792
-        ref_name                         = light_preset\ow\light_white_4m
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_30_ingroup_0]
-        clsid                            = 1
-        co_flags                         = 3
-        flags                            = 0
-        name                             = light_white_4m_glow_00
-        position                         = 255.154327, 2.871738, 76.815750
-        radius                           = 0.700000
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 0.700000, 0.700000, 0.700000
-        shader_name                      = effects\glow
-        texture_name                     = glow\glow_white
-        version                          = 18
- 
-[object_30_ingroup_1]
-        clsid                            = 2
-        co_flags                         = 3
-        flags                            = 0
-        name                             = statics\light\light_white_0002_00
-        position                         = 255.154327, 2.941746, 76.905792
-        reference_name                   = statics\light\light_white
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        version                          = 18
- 
-[object_30_ingroup_2]
-        anim_ref_name                    =
-        attenuation0                     = 0.400000
-        attenuation1                     = 0.700000
-        attenuation2                     = 0.500000
-        brightness                       = 1.200000
-        clsid                            = 3
-        co_flags                         = 2
-        color                            = 0.996078, 0.878431, 0.678431, 0.000000
-        cone                             = 0.392699
-        fallof_texture                   =
-        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
-        fuzzy_point_0                    = 0.013653, -0.027113, -0.001120
-        fuzzy_point_1                    = -0.007157, 0.024518, 0.023872
-        fuzzy_point_2                    = 0.000405, -0.000033, -0.032317
-        fuzzy_point_count                = 3
-        fuzzy_shape_type                 = 0
-        fuzzy_sphere_radius              = 0.050000
-        light_control                    = 0
-        light_flags                      = 17
-        name                             = light_white_4m_00
-        position                         = 255.154251, 2.861607, 76.818344
-        range                            = 4.000000
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 1
-        use_in_d3d                       = on
-        version                          = 17
-        virtual_size                     = 0.000000
- 
-[object_30_ingroup_3]
-        anim_ref_name                    =
-        attenuation0                     = 1.000000
-        attenuation1                     = 0.100000
-        attenuation2                     = 0.020000
-        brightness                       = 0.300000
-        clsid                            = 3
-        co_flags                         = 2
-        color                            = 1.000000, 1.000000, 1.000000, 0.000000
-        cone                             = 0.392699
-        fallof_texture                   =
-        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
-        fuzzy_point_0                    = -0.001133, 0.001054, -0.100870
-        fuzzy_point_1                    = -0.035365, 0.033089, 0.129983
-        fuzzy_point_2                    = -0.013710, 0.070459, -0.061329
-        fuzzy_point_3                    = -0.114945, 0.098715, 0.049742
-        fuzzy_point_4                    = -0.010362, -0.059296, -0.185061
-        fuzzy_point_count                = 5
-        fuzzy_shape_type                 = 0
-        fuzzy_sphere_radius              = 0.200000
-        light_control                    = 1
-        light_flags                      = 17
-        name                             = light_white_4m_ambient_00
-        position                         = 255.154724, 2.941746, 75.455826
-        range                            = 4.000000
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 1
-        use_in_d3d                       = on
-        version                          = 17
-        virtual_size                     = 0.000000
- 
-[object_30_ingroup_4]
-        anim_ref_name                    =
-        attenuation0                     = 0.600000
-        attenuation1                     = 0.200000
-        attenuation2                     = 0.100000
-        brightness                       = 1.000000
-        clsid                            = 3
-        co_flags                         = 3
-        color                            = 1.000000, 0.843137, 0.627451, 0.000000
-        cone                             = 0.392699
-        fallof_texture                   =
-        light_control                    = 0
-        light_flags                      = 2
-        name                             = light_white_4m_dinamic_00
-        position                         = 255.154266, 2.861637, 76.686401
-        range                            = 4.000000
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 1
-        use_in_d3d                       = on
-        version                          = 17
-        virtual_size                     = 0.000000
- 
-[object_30_ingroup_5]
-        clsid                            = 6
-        co_flags                         = 67
-        name                             = y04_pole_item_level_prefix_lights_white_4m_glass_00
-        position                         = 255.154327, 2.941746, 76.905792
-        rotation                         = 0.000000, -1.570796, 1.570796
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 2
-        version                          = 23
- 
-[object_30_ingroup_5_spawndata]
-        000001                           = 1
-        000002                           = "lights_hanging_lamp"
-        000003                           = "y04_pole_item_level_prefix_lights_white_4m_glass_00"
-        000004                           = 0
-        000005                           = 254
-        000006                           = 255.154327, 2.941746, 76.905792
-        000007                           = 0.000000, -1.570796, 1.570796
-        000008                           = 0
-        000009                           = 65535
-        000010                           = 65535
-        000011                           = 65535
-        000012                           = 33
-        000013                           = 128
-        000014                           = 65535
-        000015                           = 12
-        000016                           = 0
-        000017                           = 65535
-        000018                           = 0
-        000019                           = 65535
-        000020                           = 0.000000
-        000021                           = 1
-        000022                           = -1
-        000023                           = -198
-        000024                           = "[collide]
-ignore_static
-"
-        000025                           = -1
-        000026                           = -1
-        000027                           = "dynamics\light\light_white_glass"
-        000028                           = 0
-        000029                           = "$editor"
-        000030                           = 0
-        000031                           = 65535
-        000032                           = -7243
-        000033                           = 0.300000
-        000034                           = "light\light_omni_white_idle"
-        000035                           = 4.000000
-        000036                           = 14
-        000037                           = "$editor"
-        000038                           = "link"
-        000039                           = 100.000000
-        000040                           = 0.100000
-        000041                           = 2.500000
-        000042                           = 0.600000
-        000043                           = ""
-        000044                           = ""
-        000045                           = "bone_lamp"
-        000046                           = 2.094395
-        000047                           = ""
-        000048                           = 0.700000
-        000049                           = "bone_omni"
-        000050                           = 1.000000
-        000051                           = 1.000000
-        000052                           = 1.000000
-        fl                               = 0
-        name                             = lights_hanging_lamp
  
 [object_3_ingroup_0]
         clsid                            = 6
@@ -4280,9 +4246,9 @@ ignore_static"
         000030                           = 0
         000031                           = 65535
         000032                           = -200999
-        000033                           = 0.500000
+        000033                           = 0.300000
         000034                           = ""
-        000035                           = 6.000000
+        000035                           = 3.000000
         000036                           = 14
         000037                           = "$editor"
         000038                           = "link"
