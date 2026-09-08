@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 1450
+        objects_count                    = 1456
         version                          = 0
  
 [modif]
@@ -31317,9 +31317,9 @@ cfg = scripts\pripyat\pri_b35_mercs_hidden_threat_sr_1_logic.ltx"
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front"
+        000041                           = "crouch_front_left"
         000042                           = 1
-        000043                           = "crouch_front_left"
+        000043                           = "crouch_front"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
@@ -31394,9 +31394,9 @@ cfg = scripts\pripyat\pri_b35_mercs_hidden_threat_sr_1_logic.ltx"
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front"
+        000041                           = "crouch_front_left"
         000042                           = 1
-        000043                           = "crouch_front_left"
+        000043                           = "crouch_front"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
@@ -31471,9 +31471,9 @@ cfg = scripts\pripyat\pri_b35_mercs_hidden_threat_sr_1_logic.ltx"
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front"
+        000041                           = "crouch_front_left"
         000042                           = 1
-        000043                           = "crouch_front_left"
+        000043                           = "crouch_front"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
@@ -31548,9 +31548,9 @@ cfg = scripts\pripyat\pri_b35_mercs_hidden_threat_sr_1_logic.ltx"
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front"
+        000041                           = "crouch_front_left"
         000042                           = 1
-        000043                           = "crouch_front_left"
+        000043                           = "crouch_front"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
@@ -31596,6 +31596,309 @@ cfg = scripts\pripyat\pri_b35_mercs_hidden_threat_sr_1_logic.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
+ 
+[object_1450]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_a15_door
+        position                         = 186.279999, -0.140000, -259.100006
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1450_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pri_a15_door"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 186.279999, -0.140000, -259.100006
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]
+cfg = scripts\pripyat\pri_a15_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\scene_objects\pripyat\pripyat_ventilation_grate"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_1451]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_a28_actor_hide
+        position                         = 164.464905, -7.506520, 345.363098
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1451_spawndata]
+        000001                           = 1
+        000002                           = "pri_a28_actor_hideout"
+        000003                           = "pri_a28_actor_hide"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 164.464905, -7.506520, 345.363098
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\fence\debris_01"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "joint1,link"
+        fl                               = 0
+        name                             = pri_a28_actor_hideout
+ 
+[object_1452]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_b306_door
+        position                         = -79.029999, 16.799999, 98.830002
+        rotation                         = -0.000001, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1452_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pri_b306_door"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -79.029999, 16.799999, 98.830002
+        000007                           = -0.000001, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]
+cfg = scripts\pripyat\pri_b306_ph_elevator_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_lift_01"
+        000028                           = 0
+        000029                           = "open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_1453]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_b306_door_0000
+        position                         = -79.029999, 8.600000, 98.830002
+        rotation                         = -0.000001, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1453_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pri_b306_door_0000"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -79.029999, 8.600000, 98.830002
+        000007                           = -0.000001, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]
+cfg = scripts\pripyat\pri_b306_ph_elevator_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_lift_01"
+        000028                           = 0
+        000029                           = "open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_1454]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_b306_door_0001
+        position                         = -79.029999, 4.500000, 98.830002
+        rotation                         = -0.000001, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1454_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pri_b306_door_0001"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -79.029999, 4.500000, 98.830002
+        000007                           = -0.000001, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]
+cfg = scripts\pripyat\pri_b306_ph_elevator_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_lift_01"
+        000028                           = 0
+        000029                           = "open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_1455]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pri_b306_door_0002
+        position                         = -79.029999, 0.400000, 98.830002
+        rotation                         = -0.000001, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1455_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pri_b306_door_0002"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -79.029999, 0.400000, 98.830002
+        000007                           = -0.000001, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]
+cfg = scripts\pripyat\pri_b306_ph_elevator_door.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_lift_01"
+        000028                           = 0
+        000029                           = "open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
  
 [object_145_spawndata]
         000001                           = 1
@@ -68992,9 +69295,9 @@ cfg = scripts\pripyat\pri_a28_center_radio.ltx"
         000038                           = 5
         000039                           = "stand_front_right"
         000040                           = 1
-        000041                           = "crouch_front_left"
+        000041                           = "crouch_front"
         000042                           = 1
-        000043                           = "crouch_front"
+        000043                           = "crouch_front_left"
         000044                           = 1
         000045                           = "stand_front_left"
         000046                           = 1
