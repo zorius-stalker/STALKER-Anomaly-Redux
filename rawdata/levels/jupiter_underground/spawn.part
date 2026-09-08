@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 261
+        objects_count                    = 269
         version                          = 0
  
 [modif]
@@ -11374,6 +11374,431 @@ ignore_static"
         000030                           = 0
         fl                               = 0
         name                             = main_story_6_jup_ug_documents
+ 
+[object_261]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_control_down
+        position                         = 52.480000, 1.730000, 1.000000
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_261_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_control_down"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 52.480000, 1.730000, 1.000000
+        000007                           = 0.000000, 1.570796, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_control_down
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_control_down.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_262]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_control_up
+        position                         = 49.889999, 11.160000, -1.010000
+        rotation                         = 0.000000, -1.570814, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_262_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_control_up"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 49.889999, 11.160000, -1.010000
+        000007                           = 0.000000, -1.570814, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_control_up
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_control_up.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_263]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_downstairs
+        position                         = 52.650002, -0.090000, 177.309998
+        rotation                         = 0.000000, 0.000008, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_263_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_downstairs"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 52.650002, -0.090000, 177.309998
+        000007                           = 0.000000, 0.000008, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_downstairs
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_downstairs.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_264]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_elevator
+        position                         = 11.870000, 8.010000, 338.489990
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_264_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_elevator"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 11.870000, 8.010000, 338.489990
+        000007                           = 0.000000, -1.570796, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_elevator
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_elevator.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_3"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_265]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_hall
+        position                         = 6.180000, -0.150000, -57.619999
+        rotation                         = 0.000000, -1.570780, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_265_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_hall"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 6.180000, -0.150000, -57.619999
+        000007                           = 0.000000, -1.570780, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+ignore_ragdoll
+[story_object]
+story_id = pas_b400_door_hall
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_hall.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_266]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_track
+        position                         = 21.920000, 9.320000, 183.399994
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_266_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_track"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 21.920000, 9.320000, 183.399994
+        000007                           = 0.000000, 1.570796, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_track
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_track.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_267]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_tunnel
+        position                         = 20.530001, 0.380000, 55.009998
+        rotation                         = 0.000000, -1.928589, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_267_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_tunnel"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 20.530001, 0.380000, 55.009998
+        000007                           = 0.000000, -1.928589, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_tunnel
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_tunnel.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_3"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
+ 
+[object_268]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = pas_b400_door_way
+        position                         = 2.810000, 4.610000, -97.919998
+        rotation                         = 0.000000, 0.637045, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_268_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "pas_b400_door_way"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 2.810000, 4.610000, -97.919998
+        000007                           = 0.000000, 0.637045, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[story_object]
+story_id = pas_b400_door_way
+[animated_object]
+cfg = scripts\underpass\pas_b400_door_way.ltx"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "idle_open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
  
 [object_26_spawndata]
         000001                           = 1
