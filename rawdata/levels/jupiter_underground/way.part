@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 490
+        objects_count                    = 564
         version                          = 0
  
 [modif]
@@ -7003,6 +7003,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_490]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.881836, 8.058106, 418.797607
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_491]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 7.022137, 8.058106, 419.786896
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_492]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 0.805964, 8.006525, 425.270203
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_493]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 0.795650, 8.006525, 426.269806
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_494]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -5.993689, 9.407033, 428.361115
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_495]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -6.240536, 9.407033, 429.326508
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_496]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 11.593950, 8.067240, 413.120789
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_497]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 11.648410, 8.067240, 414.119293
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_498]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 10.890940, 8.066204, 407.465393
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_499]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 11.270130, 8.066204, 408.390594
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_5]
         clsid                            = 7
         co_flags                         = 2
@@ -7033,6 +7183,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_500]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.856959, 8.067413, 399.426910
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_501]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_fake_isg_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 7.551592, 8.067413, 398.708710
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_502]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 18.470440, 9.408066, 302.220703
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_503]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 19.294880, 9.408066, 301.657013
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_504]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 13.881220, 9.512633, 287.890900
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_505]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 14.060780, 9.512633, 286.912598
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_506]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.920241, 8.067454, 297.523285
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_507]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.445333, 8.067454, 296.644196
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_508]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.505653, 8.048146, 301.267212
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_509]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.749015, 8.048146, 300.297485
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_51]
         clsid                            = 7
         co_flags                         = 2
@@ -7045,6 +7345,156 @@
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
         wp_0_pos                         = 18.001890, 4.359403, -134.938400
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_510]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 3.838362, 8.067455, 287.132385
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_511]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 4.285581, 8.067455, 286.239410
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_512]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -1.872891, 9.407736, 304.166107
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_513]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_elevator_isg_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -2.021502, 9.407736, 303.199188
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_514]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 10.050470, 7.967473, 212.511505
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_515]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 9.420007, 7.967473, 211.738495
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_516]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 4.047195, 8.025260, 216.528397
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_517]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 4.565012, 8.025260, 215.673492
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_518]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 3.324734, 8.052886, 222.848495
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_519]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.490979, 8.052886, 222.300095
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -7063,6 +7513,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_520]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 14.791170, 9.407816, 201.561905
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_521]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 15.756610, 9.407816, 201.316803
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_522]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -1.322897, 9.407322, 200.135696
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_523]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -1.499750, 9.407322, 199.151505
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_524]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 1.959158, 8.343355, 188.210495
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_525]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_isg_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.270356, 8.343355, 187.260696
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_526]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 31.941919, 0.149390, 85.818062
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_527]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 32.227879, 0.149390, 84.861282
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_528]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 23.779640, 0.149352, 78.766823
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_529]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 22.847019, 0.149352, 78.414482
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_53]
         clsid                            = 7
         co_flags                         = 2
@@ -7075,6 +7675,156 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
         wp_0_pos                         = 15.485710, 4.359402, -135.701004
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_530]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 31.314529, -0.000748, 75.292442
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_531]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 30.596149, -0.000748, 74.596962
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_532]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 36.677502, -0.000646, 86.392349
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_533]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 36.099129, -0.000646, 85.576660
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_534]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 35.074108, -0.001512, 71.540657
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_535]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 34.657639, -0.001512, 70.631523
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_536]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 33.738049, -0.003352, 91.517731
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_537]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_tunnel_isg_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 33.167530, -0.003352, 90.696457
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_538]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 3.386398, 0.149612, 9.387844
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_539]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.651670, 0.149612, 8.712721
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -7093,6 +7843,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_540]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 28.456310, 0.375146, 25.376120
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_541]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 29.414610, 0.375146, 25.093849
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_542]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -1.228377, 0.005235, 47.265179
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_543]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -2.000569, 0.005235, 47.898930
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_544]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -21.290430, 1.592096, 26.088739
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_545]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -22.135920, 1.592096, 25.566240
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_546]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.307641, 0.149984, -1.194687
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_547]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.262450, 0.149984, -2.192364
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_548]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 14.242880, 0.375622, -8.370513
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_549]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 14.846290, 0.375622, -9.167018
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_55]
         clsid                            = 7
         co_flags                         = 2
@@ -7108,6 +8008,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_550]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_7_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.951469, 0.375573, -5.528415
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_551]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_7_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 6.734739, 0.375573, -6.495489
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_552]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_8_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -39.128651, 3.183804, 18.907190
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_553]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_8_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -40.043968, 3.183804, 18.507271
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_554]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_9_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -17.273689, 1.591410, 37.862469
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_555]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_9_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -18.257481, 1.591410, 37.691639
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_556]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_10_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -7.896266, 1.590507, -3.080100
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_557]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_10_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -8.565286, 1.590507, -3.818048
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_558]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_11_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 25.370689, 0.371210, -17.735439
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_559]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_11_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 25.529720, 0.371210, -18.722691
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_56]
         clsid                            = 7
         co_flags                         = 2
@@ -7120,6 +8170,66 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00|sig=path_end"
         wp_0_pos                         = 20.884760, 5.673774, -138.486801
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_560]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_12_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -31.269239, 4.153659, 7.461587
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_561]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_walker_12_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -31.858730, 4.153659, 6.661004
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_562]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_leader_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 42.722118, 1.915941, -0.422948
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_563]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_hall_isg_leader_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 43.257511, 1.915941, -1.264276
         wp_0_selected                    = off
         wp_count                         = 1
  
