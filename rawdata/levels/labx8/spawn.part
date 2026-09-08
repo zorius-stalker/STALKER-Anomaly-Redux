@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 355
+        objects_count                    = 356
         version                          = 0
  
 [modif]
@@ -15168,6 +15168,56 @@ cfg = scripts\labx8\lx8_sr_tushkano_raid.ltx"
         000030                           = 0
         fl                               = 0
         name                             = main_story_5_lab_x8_documents
+ 
+[object_355]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = lx8_physic_door
+        position                         = -76.999542, -16.038370, 74.541946
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_355_spawndata]
+        000001                           = 1
+        000002                           = "door_lab_x8"
+        000003                           = "lx8_physic_door"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -76.999542, -16.038370, 74.541946
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 1
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+[animated_object]"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\door\door_katakomb_big_2"
+        000028                           = 0
+        000029                           = "open"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = 3
+        000033                           = 10.000000
+        000034                           = "link"
+        fl                               = 0
+        name                             = door_lab_x8
  
 [object_35_spawndata]
         000001                           = 1
