@@ -1674,7 +1674,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\zaz968_2_0001
-        position                         = -142.954956, -19.425747, -36.556221
+        position                         = -142.954956, -19.452122, -36.556221
         reference_name                   = statics\vehicles\cars\zaz968_2
         rotation                         = -0.017829, -2.179878, 0.063791
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2532,9 +2532,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\zil_130_1
-        position                         = -156.238907, -20.219572, -41.829639
+        position                         = -156.160324, -20.299633, -41.774563
         reference_name                   = statics\vehicles\cars\zil_130_1
-        rotation                         = 0.000740, -1.731522, 0.106068
+        rotation                         = 0.034907, -1.729501, 0.087266
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -24675,9 +24675,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\cover\cover_wood_box_2a
-        position                         = -91.959320, -23.511440, -85.194397
+        position                         = -91.972885, -23.534964, -85.178024
         reference_name                   = statics\cover\cover_wood_box_2a
-        rotation                         = 0.069758, 1.225612, -0.026413
+        rotation                         = 0.063510, 1.225369, -0.038826
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -35136,7 +35136,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\traktor_2_0001
-        position                         = -222.809998, -16.809999, -25.750000
+        position                         = -222.809998, -16.834160, -25.750000
         reference_name                   = statics\vehicles\cars\traktor_2
         rotation                         = 0.020944, 1.401500, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -35499,9 +35499,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\benzovoz_gaz_0004
-        position                         = -206.305252, -16.893373, -25.363585
+        position                         = -206.291565, -16.918430, -25.441797
         reference_name                   = statics\vehicles\cars\benzovoz_gaz
-        rotation                         = -0.073423, -2.617870, 0.038553
+        rotation                         = -0.102096, -2.616797, 0.037317
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -41604,9 +41604,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\zilok_3
-        position                         = -93.183975, -23.218388, -78.419373
+        position                         = -93.295700, -23.127335, -78.258453
         reference_name                   = statics\vehicles\cars\zilok_3
-        rotation                         = 0.047560, -0.002827, 0.056155
+        rotation                         = 0.051000, -0.002953, 0.036570
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  

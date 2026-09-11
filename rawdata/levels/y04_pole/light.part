@@ -8,10 +8,10 @@
         $sun                             = 2
  
 [main]
-        flags                            = 0
+        flags                            = -2147483648
         lcontrol_last_idx                = 3
         objects_count                    = 1155
-        sun_shadow_dir                   = -1.570796, 2.617994
+        sun_shadow_dir                   = -0.523599, 1.570796
         version                          = 0
  
 [modif]
