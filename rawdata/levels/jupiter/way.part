@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1409
+        objects_count                    = 1415
         version                          = 0
  
 [modif]
@@ -9131,6 +9131,107 @@
         wp_2_selected                    = off
         wp_count                         = 3
  
+[object_1409]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 14.000000, 1.000000
+        link_wp_10_0                     = 11.000000, 1.000000
+        link_wp_10_1                     = 9.000000, 1.000000
+        link_wp_11_0                     = 12.000000, 1.000000
+        link_wp_11_1                     = 10.000000, 1.000000
+        link_wp_12_0                     = 13.000000, 1.000000
+        link_wp_12_1                     = 11.000000, 1.000000
+        link_wp_13_0                     = 14.000000, 1.000000
+        link_wp_13_1                     = 12.000000, 1.000000
+        link_wp_14_0                     = 0.000000, 1.000000
+        link_wp_14_1                     = 13.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_3_0                      = 4.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        link_wp_4_0                      = 5.000000, 1.000000
+        link_wp_4_1                      = 3.000000, 1.000000
+        link_wp_5_0                      = 6.000000, 1.000000
+        link_wp_5_1                      = 4.000000, 1.000000
+        link_wp_6_0                      = 7.000000, 1.000000
+        link_wp_6_1                      = 5.000000, 1.000000
+        link_wp_7_0                      = 8.000000, 1.000000
+        link_wp_7_1                      = 6.000000, 1.000000
+        link_wp_8_0                      = 9.000000, 1.000000
+        link_wp_8_1                      = 7.000000, 1.000000
+        link_wp_9_0                      = 10.000000, 1.000000
+        link_wp_9_1                      = 8.000000, 1.000000
+        name                             = jup_wa_way_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 221.762619, -2.471771, 371.148193
+        wp_0_selected                    = off
+        wp_10_flags                      = 0
+        wp_10_name                       = "wp10"
+        wp_10_pos                        = 237.169983, -4.286052, -34.393707
+        wp_10_selected                   = off
+        wp_11_flags                      = 0
+        wp_11_name                       = "wp11"
+        wp_11_pos                        = 360.824677, 0.679626, -11.399572
+        wp_11_selected                   = off
+        wp_12_flags                      = 0
+        wp_12_name                       = "wp12"
+        wp_12_pos                        = 405.188782, 3.022095, 64.811584
+        wp_12_selected                   = off
+        wp_13_flags                      = 0
+        wp_13_name                       = "wp13"
+        wp_13_pos                        = 426.451813, 2.560058, 356.096283
+        wp_13_selected                   = off
+        wp_14_flags                      = 0
+        wp_14_name                       = "wp14"
+        wp_14_pos                        = 381.011169, 3.384724, 378.279572
+        wp_14_selected                   = off
+        wp_1_flags                       = 0
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = 265.790283, 5.127402, 294.138031
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = 221.449783, -1.878738, 224.312180
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = "wp03"
+        wp_3_pos                         = 289.061768, -10.246017, 202.873703
+        wp_3_selected                    = off
+        wp_4_flags                       = 0
+        wp_4_name                        = "wp04"
+        wp_4_pos                         = 326.626007, -12.623756, 175.515778
+        wp_4_selected                    = off
+        wp_5_flags                       = 0
+        wp_5_name                        = "wp05"
+        wp_5_pos                         = 337.310181, -18.735867, 123.871223
+        wp_5_selected                    = off
+        wp_6_flags                       = 0
+        wp_6_name                        = "wp06"
+        wp_6_pos                         = 331.981140, -17.168507, 72.138512
+        wp_6_selected                    = off
+        wp_7_flags                       = 0
+        wp_7_name                        = "wp07"
+        wp_7_pos                         = 312.273682, -15.444660, 40.194344
+        wp_7_selected                    = off
+        wp_8_flags                       = 0
+        wp_8_name                        = "wp08"
+        wp_8_pos                         = 275.779480, -15.272823, -2.496910
+        wp_8_selected                    = off
+        wp_9_flags                       = 0
+        wp_9_name                        = "wp09"
+        wp_9_pos                         = 184.504272, -8.569828, -17.468460
+        wp_9_selected                    = off
+        wp_count                         = 15
+ 
 [object_141]
         clsid                            = 7
         co_flags                         = 2
@@ -9143,6 +9244,106 @@
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
         wp_0_pos                         = -306.993195, 0.000004, -383.987915
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1410]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 3.000000, 1.000000
+        link_wp_1_0                      = 2.000000, 1.000000
+        link_wp_1_1                      = 0.000000, 1.000000
+        link_wp_2_0                      = 3.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 4.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 2.000000, 1.000000
+        name                             = jup_sim_8_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 2.048487, -4.969591, 407.375397
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = "wp01"
+        wp_1_pos                         = -7.528082, -5.427682, 410.902191
+        wp_1_selected                    = off
+        wp_2_flags                       = 4
+        wp_2_name                        = "wp02"
+        wp_2_pos                         = -5.935448, -5.550018, 422.302368
+        wp_2_selected                    = off
+        wp_3_flags                       = 8
+        wp_3_name                        = "wp03"
+        wp_3_pos                         = 6.963296, -5.369670, 417.225647
+        wp_3_selected                    = off
+        wp_4_flags                       = 4
+        wp_4_name                        = "wp04"
+        wp_4_pos                         = -11.095776, -5.550014, 418.269440
+        wp_4_selected                    = off
+        wp_count                         = 5
+ 
+[object_1411]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b208_sbu_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 424.786713, 9.954993, -80.272659
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1412]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b208_sbu_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 424.854095, 9.954993, -79.275757
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1413]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b208_sbu_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 421.835114, 9.953331, -83.533127
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1414]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = jup_b208_sbu_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 421.696686, 9.953331, -82.543510
         wp_0_selected                    = off
         wp_count                         = 1
  
