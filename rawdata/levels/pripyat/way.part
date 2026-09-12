@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1290
+        objects_count                    = 1302
         version                          = 0
  
 [modif]
@@ -6734,6 +6734,156 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_1290]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 186.177704, -0.506678, -257.668304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1291]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 188.299500, -0.506408, -249.913895
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1292]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 184.778595, -0.506664, -257.610992
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1293]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 183.408798, -0.506384, -249.887299
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1294]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 186.875900, -0.506709, -258.271515
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1295]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 195.302902, -0.470689, -254.076096
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1296]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 184.158203, -0.506685, -258.252808
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1297]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_guard_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 177.832397, -0.506393, -252.008408
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1298]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 174.957199, -0.506381, -245.692993
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1299]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 175.686905, -0.506380, -245.699097
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_13]
         clsid                            = 7
         co_flags                         = 2
@@ -6761,6 +6911,36 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
         wp_0_pos                         = 194.658997, -0.426842, -4.849206
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1300]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 179.882904, -0.506356, -237.261307
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1301]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pri_a15_sbu_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 179.906204, -0.506359, -238.717606
         wp_0_selected                    = off
         wp_count                         = 1
  
