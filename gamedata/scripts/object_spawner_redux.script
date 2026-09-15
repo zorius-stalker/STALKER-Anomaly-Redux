@@ -1,0 +1,162 @@
+
+-- ============================================================
+-- Path-based unique object spawner
+-- ============================================================
+
+
+-- ============================================================
+-- Check whether an object with the specified section already
+-- exists anywhere in the ALife simulation.
+-- ============================================================
+
+function alife_object_exists(section_name)
+
+    local id = 0
+
+    while id < 65535 do
+
+        local obj = alife():object(id)
+
+        if obj then
+            if obj:section_name() == section_name then
+                return true
+            end
+        end
+
+        id = id + 1
+    end
+
+    return false
+end
+
+
+-- ============================================================
+-- Generic path-based object spawner
+--
+-- p[1] = spawn section
+-- p[2] = patrol path
+-- p[3] = waypoint index
+-- p[4] = yaw
+-- ============================================================
+
+function spawn_object(actor, obj, p)
+
+    local spawn_sect = p[1]
+
+    if spawn_sect == nil then
+        printf(
+            "Wrong spawn section for 'spawn_object' function %s. For object %s",
+            tostring(spawn_sect),
+            obj and obj:name() or "unknown"
+        )
+        return
+    end
+
+
+    local path_name = p[2]
+
+    if path_name == nil then
+        printf(
+            "Wrong path_name for 'spawn_object' function %s. For object %s",
+            tostring(path_name),
+            obj and obj:name() or "unknown"
+        )
+        return
+    end
+
+
+    if not level.patrol_path_exists(path_name) then
+        printf(
+            "Path %s doesnt exist. Function 'spawn_object' for object %s",
+            tostring(path_name),
+            obj and obj:name() or "unknown"
+        )
+        return
+    end
+
+
+    local ptr = patrol(path_name)
+
+    local index = p[3] or 0
+    local yaw = p[4] or 0
+
+
+    local se_obj = alife_create(
+        spawn_sect,
+        ptr:point(index),
+        ptr:level_vertex_id(0),
+        ptr:game_vertex_id(0)
+    )
+
+
+    if se_obj then
+
+        if IsStalker(nil, se_obj:clsid()) then
+
+            se_obj:o_torso().yaw = yaw * math.pi / 180
+
+        elseif se_obj:clsid() == clsid.script_phys then
+
+            se_obj:set_yaw(yaw * math.pi / 180)
+
+        end
+
+    end
+
+end
+
+
+-- ============================================================
+-- Strelok notes
+-- ============================================================
+
+function spawn_strelok_note(actor)
+
+    local spawn_section = "strelok_notes"
+
+
+    -- --------------------------------------------------------
+    -- Don't spawn it if an instance already exists.
+    -- This catches:
+    --
+    -- * new level
+    -- * level change
+    -- * save/load
+    -- * actor first update
+    -- --------------------------------------------------------
+
+    if alife_object_exists(spawn_section) then
+        return
+    end
+
+
+    -- --------------------------------------------------------
+    -- Spawn at waypoint
+    -- --------------------------------------------------------
+
+    local p = {
+        spawn_section,
+        "pol_smart_terrain_3_1_guard_2_look",
+        0,      -- waypoint index
+        0       -- yaw
+    }
+
+
+    spawn_object(actor, nil, p)
+
+end
+
+
+-- ============================================================
+-- Game start
+-- ============================================================
+
+function on_game_start()
+
+    RegisterScriptCallback(
+        "actor_on_first_update",
+        spawn_strelok_note
+    )
+
+end
+
