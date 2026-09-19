@@ -11,32 +11,32 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 164
+        objects_count                    = 252
         version                          = 0
  
 [modif]
-        name                             = "unknown"
+        name                             =
         time                             = 0
  
 [object_0]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0000
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0000
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_lab_02_0000
+        position                         = -99.140640, -32.401344, 90.954248
+        reference_name                   = statics\shkaf\shkaf_lab_02
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_1]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0001
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0001
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_lab_01
+        position                         = -111.191208, -32.401344, 88.182544
+        reference_name                   = statics\shkaf\shkaf_lab_01
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -44,120 +44,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0010
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0010
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0007
+        position                         = -71.234280, -11.022916, 77.561688
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_100]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0100
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0100
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_4_0000
+        position                         = -80.207224, -15.937933, 114.095256
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 0.000105, -2.873988, 0.000073
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_101]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0101
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0101
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\dummy_rainbow
+        position                         = -101.824024, -32.401344, 81.212616
+        reference_name                   = statics\technica\dummy_rainbow
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_102]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0102
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0102
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_3_0002
+        position                         = -102.186688, -32.401344, 90.820408
+        reference_name                   = statics\stol\stol_3
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_103]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0103
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0103
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_4_0001
+        position                         = -111.105216, -32.401344, 90.355744
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_104]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0104
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0104
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_4_0000
+        position                         = -111.080528, -32.401344, 85.180968
+        reference_name                   = statics\stol\stol_lab_4
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_105]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0105
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0105
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_2_0000
+        position                         = -111.073144, -32.401344, 82.266968
+        reference_name                   = statics\stol\stol_lab_2
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_106]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0106
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0106
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_3_0001
+        position                         = -111.073536, -32.401344, 79.423016
+        reference_name                   = statics\stol\stol_lab_3
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_107]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0107
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0107
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_lab_02_0001
+        position                         = -111.214760, -32.401344, 76.224880
+        reference_name                   = statics\shkaf\shkaf_lab_02
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_108]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0108
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0108
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_br1
+        position                         = -109.876872, -32.401344, 73.007416
+        reference_name                   = statics\shelf\shelf_lab_01_br1
+        rotation                         = 0.000000, 3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_109]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0109
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0109
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_br2_0001
+        position                         = -106.298504, -32.401344, 73.027648
+        reference_name                   = statics\shelf\shelf_lab_01_br2
+        rotation                         = 0.000000, -3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -165,120 +165,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0011
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0011
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0008
+        position                         = -82.261088, -16.778814, 76.001000
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_110]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0110
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0110
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_0002
+        position                         = -102.721304, -32.325752, 73.026928
+        reference_name                   = statics\shelf\shelf_lab_01
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_111]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0111
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0111
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_02_br1
+        position                         = -99.726840, -31.951336, 73.229224
+        reference_name                   = statics\shelf\shelf_lab_02_br1
+        rotation                         = -1.558731, -1.211783, -1.551601
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_112]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0112
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0112
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_2_0001
+        position                         = -91.115488, -32.401344, 79.491024
+        reference_name                   = statics\stol\stol_lab_2
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_113]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0113
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0113
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_0003
+        position                         = -91.067680, -32.325752, 76.209344
+        reference_name                   = statics\shelf\shelf_lab_01
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_114]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0114
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0114
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\antena_01_0000
+        position                         = -111.429904, -31.501332, 85.187400
+        reference_name                   = statics\technica\antena_01
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_115]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0115
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0115
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_03
+        position                         = -116.622232, -28.483182, 78.176592
+        reference_name                   = statics\technica\el_shkaf_03
+        rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_116]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0116
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0116
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_04_0001
+        position                         = -116.616464, -28.483184, 79.667520
+        reference_name                   = statics\technica\el_shkaf_04
+        rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_117]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0117
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0117
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_02_0002
+        position                         = -116.629120, -28.483182, 84.028152
+        reference_name                   = statics\technica\el_shkaf_02
+        rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_118]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0118
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0118
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_01
+        position                         = -116.620416, -28.483182, 85.556264
+        reference_name                   = statics\technica\el_shkaf_01
+        rotation                         = 0.000000, -0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_119]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0119
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0119
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\oscilograph
+        position                         = -110.999760, -31.501332, 85.782480
+        reference_name                   = statics\technica\oscilograph
+        rotation                         = 0.000000, 1.470601, -0.000006
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -286,120 +286,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0012
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0012
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0003
+        position                         = -82.261088, -16.768814, 76.001000
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_120]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0120
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0120
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_14
+        position                         = -111.016304, -31.501330, 86.266624
+        reference_name                   = statics\technica\transiver_14
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_121]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0121
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0121
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_16
+        position                         = -111.359488, -31.501334, 81.361936
+        reference_name                   = statics\technica\transiver_16
+        rotation                         = 0.000000, 1.208996, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_122]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0122
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0122
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_10_0000
+        position                         = -110.954464, -31.501334, 80.180960
+        reference_name                   = statics\technica\transiver_10
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_123]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0123
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0123
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = statics\technica\transiver_15
+        position                         = -111.003416, -31.113336, 80.178104
+        reference_name                   = statics\technica\transiver_15
+        rotation                         = 0.000000, 1.354797, -0.000000
+        scale                            = 0.739000, 0.739000, 0.739000
         version                          = 18
  
 [object_124]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0124
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0124
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_11
+        position                         = -110.969168, -30.277476, 83.162720
+        reference_name                   = statics\technica\transiver_11
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_125]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0125
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0125
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_12
+        position                         = -110.952848, -30.277476, 81.798888
+        reference_name                   = statics\technica\transiver_12
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_126]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0126
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0126
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_13
+        position                         = -110.953736, -30.277476, 81.333784
+        reference_name                   = statics\technica\transiver_13
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_127]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0127
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0127
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_02
+        position                         = -103.017968, -31.361326, 90.740296
+        reference_name                   = statics\technica\transiver_02
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_128]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0128
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0128
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\psi_detector_2
+        position                         = -111.047112, -31.501332, 84.192432
+        reference_name                   = statics\technica\psi_detector_2
+        rotation                         = 0.000000, 2.043000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_129]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0129
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0129
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\technica_details
+        position                         = -110.994992, -31.501332, 84.738096
+        reference_name                   = statics\technica\technica_details
+        rotation                         = 0.000000, -1.236597, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -407,120 +407,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0013
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0013
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0009
+        position                         = -82.161088, -16.778814, 76.001000
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_130]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0130
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0130
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_4_0001
+        position                         = -116.383456, -28.483184, 81.859704
+        reference_name                   = statics\stol\stol_lab_4
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_131]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0131
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0131
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_02_0001
+        position                         = -116.629120, -28.483182, 74.690040
+        reference_name                   = statics\technica\el_shkaf_02
+        rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_132]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0132
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0132
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_04_0002
+        position                         = -116.616464, -28.483184, 89.028024
+        reference_name                   = statics\technica\el_shkaf_04
+        rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_133]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0133
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0133
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_3_0002
+        position                         = -116.389472, -28.483184, 72.646800
+        reference_name                   = statics\stol\stol_lab_3
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_134]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0134
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0134
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_3
+        position                         = -116.389472, -28.483184, 91.099800
+        reference_name                   = statics\stol\stol_lab_3
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_135]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0135
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0135
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_1_0002
+        position                         = -87.693128, -32.359974, 80.650048
+        reference_name                   = statics\stol\stol_1
+        rotation                         = 0.000000, -3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_136]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0136
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0136
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01
+        position                         = -89.597240, -32.359974, 81.805744
+        reference_name                   = statics\shelf\shelf_lab_01
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_137]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0137
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0137
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_0000
+        position                         = -89.597240, -32.359974, 85.374480
+        reference_name                   = statics\shelf\shelf_lab_01
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_138]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0138
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0138
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_br2_0002
+        position                         = -89.601424, -32.359974, 88.881528
+        reference_name                   = statics\shelf\shelf_lab_01_br2
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_139]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0139
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0139
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shelf\shelf_lab_01_br2
+        position                         = -89.599344, -32.359974, 92.422736
+        reference_name                   = statics\shelf\shelf_lab_01_br2
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -528,120 +528,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0014
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0014
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0042
+        position                         = -82.361080, -16.778814, 76.001000
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_140]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0140
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0140
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = statics\technica\transiver_08
+        position                         = -110.980672, -31.501332, 82.932752
+        reference_name                   = statics\technica\transiver_08
+        rotation                         = 0.000000, 1.366200, 0.000000
+        scale                            = 0.848800, 0.848800, 0.848800
         version                          = 18
  
 [object_141]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0141
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0141
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_10_0001
+        position                         = -116.206200, -27.583170, 82.655424
+        reference_name                   = statics\technica\transiver_10
+        rotation                         = 0.000000, -4.874396, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_142]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0142
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0142
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0006
+        position                         = -70.990880, -26.716174, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_143]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0143
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0143
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0007
+        position                         = -65.297752, -26.716174, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_144]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0144
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0144
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04
+        position                         = -70.988552, -22.602170, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_145]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0145
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0145
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0000
+        position                         = -65.295424, -22.602170, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_146]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0146
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0146
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0001
+        position                         = -70.988552, -18.488176, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_147]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0147
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0147
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0002
+        position                         = -65.295424, -18.488176, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_148]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0148
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0148
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0003
+        position                         = -70.988552, -14.406189, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_149]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0149
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0149
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\living_room\el_switch_04_0004
+        position                         = -65.295424, -14.406189, 76.061864
+        reference_name                   = statics\living_room\el_switch_04
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -649,120 +649,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0015
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0015
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0000
+        position                         = -75.644832, -16.778824, 76.026512
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_150]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0150
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0150
-        rotation                         = 0.000000, -0.000000, -0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
+        name                             = statics\firestation\fire_plug_1
+        position                         = -65.103676, -15.000509, 54.112736
+        reference_name                   = statics\firestation\fire_plug_1
+        rotation                         = 0.000000, 1.570796, 1.570796
+        scale                            = 0.750000, 0.750000, 0.750000
         version                          = 18
  
 [object_151]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0151
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0151
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_work_01_0003
+        position                         = -67.509232, -16.003183, 54.918172
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_152]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0152
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0152
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\armory_room\weapons_schit
+        position                         = -83.610000, -14.999999, 79.870000
+        reference_name                   = statics\armory_room\weapons_schit
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_153]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0153
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0153
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = editor\camera
+        position                         = -64.425476, -14.257187, 69.888408
+        reference_name                   = editor\camera
+        rotation                         = -0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_154]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0154
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0154
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\armory_room\weapons_schit_02
+        position                         = -81.338520, -15.808981, 79.004888
+        reference_name                   = statics\armory_room\weapons_schit_02
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_155]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0155
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0155
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_04
+        position                         = -76.595832, -24.323184, 80.502656
+        reference_name                   = statics\technica\el_shkaf_04
+        rotation                         = 0.000000, 1.566000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_156]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0156
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0156
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\el_shkaf_02
+        position                         = -78.056424, -24.323184, 80.524800
+        reference_name                   = statics\technica\el_shkaf_02
+        rotation                         = 0.000000, 1.562402, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_157]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0157
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0157
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_1_0003
+        position                         = -82.266040, -24.323184, 90.066944
+        reference_name                   = statics\stol\stol_1
+        rotation                         = 0.000000, 0.005400, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_158]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0158
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0158
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_lab_1_0000
+        position                         = -82.349392, -23.135564, 90.340672
+        reference_name                   = statics\stol\stol_lab_1
+        rotation                         = 0.000000, -0.007200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_159]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0159
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0159
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_3_0001
+        position                         = -81.425488, -23.819188, 85.408368
+        reference_name                   = statics\stol\stol_3
+        rotation                         = -1.522198, 2.908543, 0.015335
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -770,54 +770,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0016
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0016
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0000
+        position                         = -75.644832, -16.768814, 76.026512
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_160]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0160
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0160
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\technica\transiver_05
+        position                         = -73.309104, -24.251184, 84.934104
+        reference_name                   = statics\technica\transiver_05
+        rotation                         = -0.146162, -0.210854, 0.128808
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_161]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0161
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0161
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_4_0002
+        position                         = -78.294528, -15.487787, 107.760544
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 1.529398, 2.981022, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_162]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_fake
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_fake
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = statics\stol\stol_4
+        position                         = -72.577272, -15.937836, 105.832056
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 0.000005, -2.122739, -0.000096
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_163]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_occ
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_occ
-        rotation                         = 0.000000, 0.000000, 0.000000
+        name                             = statics\stol\stol_4_0003
+        position                         = -76.549480, -15.037473, 104.731152
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 0.000000, -2.476622, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_164]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_stoyka_2_0000
+        position                         = -84.401848, -15.937794, 88.605992
+        reference_name                   = statics\trade_shops\shop_stoyka_2
+        rotation                         = 0.000000, 3.051000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_165]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_stoyka_1_0002
+        position                         = -80.546680, -15.937617, 93.990936
+        reference_name                   = statics\trade_shops\shop_stoyka_1
+        rotation                         = 0.000122, 0.034200, -0.000105
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_166]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_stoyka_1
+        position                         = -75.136072, -16.045519, 92.103128
+        reference_name                   = statics\trade_shops\shop_stoyka_1
+        rotation                         = -1.405800, 0.619193, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_167]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\vesy_1
+        position                         = -76.106912, -15.793507, 95.215160
+        reference_name                   = statics\trade_shops\vesy_1
+        rotation                         = -1.460416, -2.374532, 3.139849
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_168]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\cash_register_1
+        position                         = -87.216864, -15.919231, 86.834136
+        reference_name                   = statics\trade_shops\cash_register_1
+        rotation                         = 0.050684, -1.017272, -0.020632
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_169]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_stoyka_1_0000
+        position                         = -83.807984, -15.937794, 93.987064
+        reference_name                   = statics\trade_shops\shop_stoyka_1
+        rotation                         = 0.000000, 0.025200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -825,10 +891,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0017
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0017
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0000
+        position                         = -75.544792, -16.778824, 76.026448
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_170]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_1
+        position                         = -91.040016, -28.483182, 96.134408
+        reference_name                   = statics\stol\stol_1
+        rotation                         = 0.000001, 0.046800, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_171]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_1_0000
+        position                         = -93.485768, -28.483182, 96.106120
+        reference_name                   = statics\stol\stol_1
+        rotation                         = 0.000001, -0.001800, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_172]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shkaf_work_01
+        position                         = -68.829704, -16.204552, 70.319880
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, 0.034200, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_173]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_school_01
+        position                         = -48.350656, -20.229186, 68.616552
+        reference_name                   = statics\stol\stol_school_01
+        rotation                         = 1.441808, 0.420411, 0.064258
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_174]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\firestation\fire_plug_3_0000
+        position                         = -84.732528, -28.483184, 73.137696
+        reference_name                   = statics\firestation\fire_plug_3
+        rotation                         = 0.000002, -3.111293, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_175]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\firestation\fire_plug_2
+        position                         = -90.370456, -23.805472, 83.763856
+        reference_name                   = statics\firestation\fire_plug_2
+        rotation                         = 0.000000, -0.000000, 1.570796
+        scale                            = 0.991000, 0.991000, 0.991000
+        version                          = 18
+ 
+[object_176]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shkaf_work_01_0000
+        position                         = -98.513264, -15.938177, 117.238560
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, 1.570788, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_177]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shelf_metal_160x200
+        position                         = -56.171388, -17.555852, 103.150592
+        reference_name                   = statics\shkaf\shelf_metal_160x200
+        rotation                         = 0.000098, -1.570789, -0.001363
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_178]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_4_0004
+        position                         = -58.555892, -17.552230, 100.097400
+        reference_name                   = statics\stol\stol_4
+        rotation                         = 0.000685, -1.324800, -0.000880
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_179]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\big_object\big_generator_1_0000
+        position                         = -57.896764, -22.013442, 91.532264
+        reference_name                   = statics\big_object\big_generator_1
+        rotation                         = -0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -836,10 +1012,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0018
+        name                             = statics\light\light_galogen_1_nolight_0001
+        position                         = -75.744744, -16.778822, 76.026512
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_180]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_3
+        position                         = -54.909400, -22.013444, 91.301496
+        reference_name                   = statics\stol\stol_3
+        rotation                         = 0.000000, -0.000076, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_181]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\cistern\cistern_03_0000
+        position                         = -52.535120, -22.013444, 85.396608
+        reference_name                   = statics\cistern\cistern_03
+        rotation                         = 0.000000, -0.516600, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_182]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stol\stol_2_0000
+        position                         = -51.904800, -21.509450, 88.567320
+        reference_name                   = statics\stol\stol_2
+        rotation                         = -1.517399, -1.023706, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_183]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\bookcase_village_100x110_ph
+        position                         = -93.984216, -15.938245, 111.996424
+        reference_name                   = statics\shkaf\bookcase_village_100x110_ph
+        rotation                         = 0.000000, 2.196000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_184]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_agit_1
+        position                         = -98.994744, -14.230410, 113.503768
+        reference_name                   = statics\sign\sign_agit_1
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_185]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_agit_2
+        position                         = -98.994744, -14.349388, 111.965552
+        reference_name                   = statics\sign\sign_agit_2
+        rotation                         = 0.000000, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_186]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0018
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = scenes\labx8\labx8
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_187]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_occ
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_occ
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_188]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_outbox
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_outbox
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_189]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_1
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_1
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -847,10 +1133,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0019
+        name                             = statics\light\light_galogen_1_0004
+        position                         = -76.535536, -24.412264, 91.908472
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_190]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_10
         position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0019
-        rotation                         = 0.000000, -0.000000, -0.000000
+        reference_name                   = scenes\labx8\labx8_sector_10
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_191]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_11
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_11
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_192]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_2
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_2
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_193]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_3
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_3
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_194]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_5
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_5
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_195]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_4
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_4
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_196]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_7
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_7
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_197]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_6
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_6
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_198]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_8
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_8
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_199]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = scenes\labx8\labx8_sector_9
+        position                         = 0.000000, 0.000000, 0.000000
+        reference_name                   = scenes\labx8\labx8_sector_9
+        rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -858,10 +1254,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0002
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0002
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_work_01_0002
+        position                         = -67.514912, -16.003183, 56.522856
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -869,10 +1265,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0020
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0020
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0001
+        position                         = -76.535536, -24.402254, 91.908472
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_200]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_fridge_4
+        position                         = -90.137192, -15.938121, 82.800208
+        reference_name                   = statics\trade_shops\shop_fridge_4
+        rotation                         = 0.000085, -4.620600, -0.000150
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_201]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\shop_fridge_5
+        position                         = -91.059776, -15.937864, 88.110640
+        reference_name                   = statics\trade_shops\shop_fridge_5
+        rotation                         = 0.000085, -4.305599, -0.000150
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_202]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\trade_shops\vesy_1_0000
+        position                         = -89.715696, -15.266986, 83.643936
+        reference_name                   = statics\trade_shops\vesy_1
+        rotation                         = 0.000142, 1.481400, 0.000099
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_203]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shelf_village_140x210_ph
+        position                         = -94.003248, -15.937675, 96.440752
+        reference_name                   = statics\shkaf\shelf_village_140x210_ph
+        rotation                         = 0.000000, 1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_204]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shelf_village_140x210_ph_0000
+        position                         = -93.901232, -15.937497, 97.980784
+        reference_name                   = statics\shkaf\shelf_village_140x210_ph
+        rotation                         = -1.574287, -1.221001, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_205]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shelf\shelf_lab_01_0001
+        position                         = -93.650200, -15.938184, 88.046224
+        reference_name                   = statics\shelf\shelf_lab_01
+        rotation                         = -0.000000, -1.570796, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_206]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\firestation\fire_plug_3
+        position                         = -89.899952, -24.323184, 71.559280
+        reference_name                   = statics\firestation\fire_plug_3
+        rotation                         = 0.000000, -1.540799, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_207]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\shkaf\shkaf_work_01_0004
+        position                         = -61.004720, -24.204124, 73.989104
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, -1.570796, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_208]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lift_0000
+        position                         = -73.273200, -13.473948, 75.133392
+        reference_name                   = statics\sign\sign_indoor_lift
+        rotation                         = 0.003957, -2.354328, 1.570782
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_209]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow
+        position                         = -73.271936, -13.957175, 75.132120
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -2.354328, 1.570782
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -880,10 +1386,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0021
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0021
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0002
+        position                         = -76.435504, -24.412270, 91.908408
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_210]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_documents
+        position                         = -77.939472, -12.490961, 70.266680
+        reference_name                   = statics\sign\sign_documents
+        rotation                         = -3.153810, -1.570796, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_211]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_classroom
+        position                         = -62.550292, -12.800431, 70.885560
+        reference_name                   = statics\sign\sign_indoor_classroom
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_212]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_cafe
+        position                         = -90.325696, -13.035657, 79.872944
+        reference_name                   = statics\sign\sign_indoor_cafe
+        rotation                         = 0.000000, -1.571084, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_213]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0000
+        position                         = -90.332592, -13.508820, 79.872944
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -1.571084, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_214]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_compcenter
+        position                         = -72.796760, -22.019916, 78.987464
+        reference_name                   = statics\sign\sign_indoor_compcenter
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_215]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0001
+        position                         = -72.796760, -22.514232, 78.981376
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_216]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_compcenter_0000
+        position                         = -86.743712, -21.513346, 79.190608
+        reference_name                   = statics\sign\sign_indoor_compcenter
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_217]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0002
+        position                         = -86.743712, -22.044812, 79.192248
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_218]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_1
+        position                         = -86.185032, -25.937816, 64.474700
+        reference_name                   = statics\sign\sign_indoor_lab_1
+        rotation                         = 0.000000, -0.000584, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_219]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0003
+        position                         = -86.185032, -26.474258, 64.473840
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -0.000584, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -891,10 +1507,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0022
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0022
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0003
+        position                         = -76.635456, -24.412256, 91.908472
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_220]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_1_0000
+        position                         = -86.482296, -26.156632, 77.365192
+        reference_name                   = statics\sign\sign_indoor_lab_1
+        rotation                         = -0.000000, -0.000400, 1.570900
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_221]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0004
+        position                         = -86.482352, -26.656796, 77.367592
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = -3.141593, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_222]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_2
+        position                         = -58.981760, -17.036334, 79.987256
+        reference_name                   = statics\sign\sign_indoor_lab_2
+        rotation                         = 0.000000, -1.570796, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_223]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_wc_man
+        position                         = -62.550428, -12.841846, 67.000784
+        reference_name                   = statics\sign\sign_indoor_wc_man
+        rotation                         = -3.141593, 0.000000, -1.572542
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_224]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_wc_woman
+        position                         = -62.549552, -12.827874, 55.830688
+        reference_name                   = statics\sign\sign_indoor_wc_woman
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_225]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_no_smoking
+        position                         = -52.894712, -13.285200, 67.204488
+        reference_name                   = statics\sign\sign_no_smoking
+        rotation                         = 0.001209, 3.141592, 1.570796
+        scale                            = 0.789400, 0.789400, 0.789400
+        version                          = 18
+ 
+[object_226]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_wc_man_0000
+        position                         = -94.170520, -12.761633, 90.475568
+        reference_name                   = statics\sign\sign_indoor_wc_man
+        rotation                         = -0.000000, 0.000005, 1.570793
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_227]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_wc_woman_0000
+        position                         = -94.170520, -12.753901, 104.501016
+        reference_name                   = statics\sign\sign_indoor_wc_woman
+        rotation                         = 0.000000, -0.000001, 1.570795
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_228]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_stuff
+        position                         = -87.147608, -17.023092, 83.780544
+        reference_name                   = statics\sign\sign_indoor_stuff
+        rotation                         = 0.000000, -1.570796, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_229]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_stuff_0000
+        position                         = -75.651088, -17.047194, 83.780144
+        reference_name                   = statics\sign\sign_indoor_stuff
+        rotation                         = 0.000000, -1.570796, 1.571901
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -902,10 +1628,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0023
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0023
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0004
+        position                         = -82.521872, -24.412254, 91.908472
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_230]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_stuff_0001
+        position                         = -80.993848, -17.075944, 83.780088
+        reference_name                   = statics\sign\sign_indoor_stuff
+        rotation                         = 0.000000, -1.570796, 1.571901
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_231]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_no_smoking_0000
+        position                         = -103.950168, -13.398452, 90.365368
+        reference_name                   = statics\sign\sign_no_smoking
+        rotation                         = 0.000000, -0.000000, 1.570796
+        scale                            = 0.708400, 0.708400, 0.708400
+        version                          = 18
+ 
+[object_232]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lift
+        position                         = -72.796760, -22.006358, 74.707184
+        reference_name                   = statics\sign\sign_indoor_lift
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_233]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0005
+        position                         = -72.796760, -22.512784, 74.708624
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_234]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lift_0001
+        position                         = -72.796760, -26.159290, 74.697160
+        reference_name                   = statics\sign\sign_indoor_lift
+        rotation                         = 0.000000, 3.141592, 1.570793
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_235]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0006
+        position                         = -72.796760, -26.659552, 74.703176
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, 3.141592, 1.570793
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_236]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lift_0002
+        position                         = -60.991592, -17.679104, 76.425800
+        reference_name                   = statics\sign\sign_indoor_lift
+        rotation                         = 0.000000, -0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_237]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0007
+        position                         = -60.991592, -18.166574, 76.426880
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = -3.141593, 0.000000, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_238]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street\sodavoda
+        position                         = -93.719312, -15.937632, 93.055040
+        reference_name                   = statics\street\sodavoda
+        rotation                         = 0.000031, 0.000000, -0.000131
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_239]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street\sodavoda_0000
+        position                         = -93.576520, -15.937637, 94.272648
+        reference_name                   = statics\street\sodavoda
+        rotation                         = 0.000031, 0.340200, -0.000131
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -913,10 +1749,120 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0024
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0024
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0007
+        position                         = -82.521872, -24.402254, 91.908472
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_240]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\street\sodavoda_0001
+        position                         = -61.457672, -28.303650, 75.393880
+        reference_name                   = statics\street\sodavoda
+        rotation                         = 0.000000, -3.067200, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_241]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_classroom_0000
+        position                         = -73.140616, -13.465801, 70.409288
+        reference_name                   = statics\sign\sign_indoor_classroom
+        rotation                         = -3.141593, -0.785398, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_242]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0008
+        position                         = -73.144456, -13.950748, 70.405448
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = -0.000000, -0.785398, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_243]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_1_0001
+        position                         = -82.526264, -13.462697, 70.047880
+        reference_name                   = statics\sign\sign_indoor_lab_1
+        rotation                         = 0.000000, 0.785394, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_244]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_cafe_0000
+        position                         = -83.061008, -13.466537, 70.582624
+        reference_name                   = statics\sign\sign_indoor_cafe
+        rotation                         = 0.000000, 0.785394, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_245]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0009
+        position                         = -82.522968, -13.979830, 70.044576
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = -3.141593, 0.785398, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_246]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0010
+        position                         = -83.061984, -13.984334, 70.583600
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, 0.785394, 1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_247]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_1_0002
+        position                         = -67.820728, -17.859968, 65.963812
+        reference_name                   = statics\sign\sign_indoor_lab_1
+        rotation                         = -3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_248]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0011
+        position                         = -67.820728, -18.350852, 65.960104
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, 0.000003, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_249]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_lab_1_0003
+        position                         = -71.391408, -17.561882, 70.495120
+        reference_name                   = statics\sign\sign_indoor_lab_1
+        rotation                         = 0.000000, -1.571152, 1.569564
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -924,10 +1870,32 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0025
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0025
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0005
+        position                         = -82.421872, -24.412254, 91.908472
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_250]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_indoor_arrow_0012
+        position                         = -71.392928, -18.082846, 70.494720
+        reference_name                   = statics\sign\sign_indoor_arrow
+        rotation                         = 0.000000, -1.571152, 1.569564
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_251]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\sign\sign_hospital_temperature
+        position                         = -79.741040, -22.664714, 90.722528
+        reference_name                   = statics\sign\sign_hospital_temperature
+        rotation                         = 1.510200, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -935,10 +1903,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0026
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0026
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0014
+        position                         = -82.621872, -24.412254, 91.908472
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -946,10 +1914,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0027
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0027
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0011
+        position                         = -76.535536, -24.412254, 85.171512
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -957,10 +1925,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0028
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0028
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0004
+        position                         = -76.535536, -24.402254, 85.171512
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -968,21 +1936,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0029
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0029
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0010
+        position                         = -76.435536, -24.412254, 85.171512
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_3]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0003
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0003
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\trade_shops\shop_fridge_1
+        position                         = -93.332368, -15.938184, 81.442512
+        reference_name                   = statics\trade_shops\shop_fridge_1
+        rotation                         = 0.000000, -3.427199, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -990,10 +1958,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0030
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0030
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0015
+        position                         = -76.635536, -24.412254, 85.171512
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1001,10 +1969,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0031
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0031
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0007
+        position                         = -82.521872, -24.412264, 85.171512
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1012,10 +1980,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0032
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0032
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0006
+        position                         = -82.521872, -24.402254, 85.171512
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1023,10 +1991,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0033
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0033
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0012
+        position                         = -82.421840, -24.412270, 85.171448
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1034,10 +2002,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0034
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0034
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0013
+        position                         = -82.621792, -24.412256, 85.171512
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1045,10 +2013,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0035
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0035
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0000
+        position                         = -61.188496, -24.967720, 79.667960
+        reference_name                   = statics\light\light_alarm
+        rotation                         = 0.000202, -0.000003, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1056,10 +2024,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0036
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0036
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0005
+        position                         = -63.124368, -16.481302, 73.354704
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1067,10 +2035,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0037
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0037
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0005
+        position                         = -63.124368, -16.471292, 73.354704
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1078,10 +2046,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0038
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0038
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0016
+        position                         = -63.024332, -16.481308, 73.354648
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1089,10 +2057,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0039
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0039
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0017
+        position                         = -63.224280, -16.481295, 73.354704
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1100,10 +2068,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0004
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0004
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\shkaf\shkaf_work_01_0001
+        position                         = -61.001108, -24.204124, 72.402984
+        reference_name                   = statics\shkaf\shkaf_work_01
+        rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1111,10 +2079,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0040
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0040
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0018
+        position                         = -69.659008, -16.481293, 73.354704
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1122,10 +2090,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0041
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0041
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0008
+        position                         = -69.659008, -16.471292, 73.354704
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1133,10 +2101,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0042
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0042
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0019
+        position                         = -69.559016, -16.481293, 73.354704
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1144,21 +2112,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0043
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0043
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0020
+        position                         = -69.759008, -16.481293, 73.354704
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_44]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0044
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0044
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0001
+        position                         = -64.977632, -16.822512, 80.317336
+        reference_name                   = statics\light\light_white
+        rotation                         = 0.012007, 1.570528, 1.570775
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1166,21 +2134,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0045
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0045
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_nolight_0000
+        position                         = -47.826624, -17.100556, 81.607904
+        reference_name                   = statics\light\light_white_nolight
+        rotation                         = 0.000000, 3.141593, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_46]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0046
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0046
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_big_1
+        position                         = -51.708740, -12.197562, 92.207288
+        reference_name                   = statics\light\light_big_1
+        rotation                         = -0.000000, -1.571065, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1188,21 +2156,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0047
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0047
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_big_1_nolight_0000
+        position                         = -51.708740, -12.197562, 83.358088
+        reference_name                   = statics\light\light_big_1_nolight
+        rotation                         = -0.000000, -1.571065, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_48]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0048
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0048
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0000
+        position                         = -59.215364, -14.014511, 104.123488
+        reference_name                   = statics\light\light_white
+        rotation                         = -0.000001, -1.570796, 1.570820
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1210,10 +2178,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0049
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0049
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_nolight_0001
+        position                         = -64.388464, -14.014511, 104.123488
+        reference_name                   = statics\light\light_white_nolight
+        rotation                         = 0.000000, -1.570796, 1.570821
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1221,21 +2189,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0005
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0005
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0001
+        position                         = -78.109232, -11.843184, 73.253072
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_50]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0050
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0050
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0002
+        position                         = -80.256576, -21.468308, 80.132776
+        reference_name                   = statics\light\light_white
+        rotation                         = 0.004808, 1.570796, 1.570837
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1243,10 +2211,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0051
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0051
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0006
+        position                         = -90.785912, -11.788135, 75.802096
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1254,10 +2222,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0052
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0052
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0009
+        position                         = -90.785912, -11.778126, 75.802096
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1265,10 +2233,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0053
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0053
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0021
+        position                         = -90.785848, -11.788133, 75.902128
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1276,10 +2244,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0054
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0054
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0022
+        position                         = -90.785912, -11.788136, 75.702176
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1287,10 +2255,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0055
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0055
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0008
+        position                         = -106.775216, -24.604702, 85.506672
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1298,10 +2266,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0056
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0056
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0010
+        position                         = -106.775216, -24.594692, 85.506672
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1309,10 +2277,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0057
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0057
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0023
+        position                         = -106.775280, -24.604702, 85.406640
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1320,10 +2288,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0058
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0058
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0024
+        position                         = -106.775216, -24.604702, 85.606592
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1331,10 +2299,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0059
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0059
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0025
+        position                         = -94.060320, -24.604692, 85.506672
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1342,10 +2310,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0006
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0006
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_switch_1_0000
+        position                         = -76.310000, -13.800000, 76.390000
+        reference_name                   = statics\light\light_switch_1
+        rotation                         = 1.568117, -0.360882, -1.211384
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1353,10 +2321,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0060
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0060
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0011
+        position                         = -94.060320, -24.594692, 85.506672
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1364,10 +2332,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0061
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0061
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0026
+        position                         = -94.060320, -24.604692, 85.406680
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1375,10 +2343,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0062
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0062
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0031
+        position                         = -94.060320, -24.604692, 85.606672
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1386,10 +2354,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0063
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0063
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0027
+        position                         = -106.775216, -24.604692, 76.563040
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1397,10 +2365,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0064
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0064
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0012
+        position                         = -106.775216, -24.594692, 76.563040
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1408,10 +2376,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0065
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0065
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0028
+        position                         = -106.775216, -24.604692, 76.463040
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1419,10 +2387,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0066
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0066
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0032
+        position                         = -106.775216, -24.604692, 76.663040
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1430,10 +2398,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0067
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0067
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0011
+        position                         = -94.060320, -24.604702, 76.563040
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1441,10 +2409,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0068
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0068
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0013
+        position                         = -94.060320, -24.594692, 76.563040
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1452,10 +2420,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0069
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0069
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0029
+        position                         = -94.060376, -24.604702, 76.463008
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1463,10 +2431,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0007
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0007
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0002
+        position                         = -71.134368, -11.022922, 77.561688
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1474,65 +2442,65 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0070
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0070
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0030
+        position                         = -94.060320, -24.604702, 76.662960
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_71]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0071
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0071
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white
+        position                         = -81.035528, -25.404456, 62.940092
+        reference_name                   = statics\light\light_white
+        rotation                         = -0.052792, 1.570948, 1.570783
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_72]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0072
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0072
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0003
+        position                         = -65.553216, -25.098010, 62.990476
+        reference_name                   = statics\light\light_white
+        rotation                         = -0.006332, 3.141456, 1.570774
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_73]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0073
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0073
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0004
+        position                         = -66.730612, -17.054398, 66.992456
+        reference_name                   = statics\light\light_white
+        rotation                         = 0.026407, 1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_74]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0074
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0074
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0005
+        position                         = -78.116512, -17.130356, 60.810012
+        reference_name                   = statics\light\light_white
+        rotation                         = 0.010453, -0.008272, 1.571557
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_75]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0075
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0075
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_big_1_0000
+        position                         = -71.269864, -1.063328, 64.622168
+        reference_name                   = statics\light\light_big_1
+        rotation                         = 0.000000, 1.570797, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1540,10 +2508,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0076
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0076
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0002
+        position                         = -68.048320, -21.195936, 63.828868
+        reference_name                   = statics\light\light_alarm
+        rotation                         = -1.534185, -0.000071, -1.570868
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1551,10 +2519,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0077
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0077
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0003
+        position                         = -76.314736, -21.117932, 55.259352
+        reference_name                   = statics\light\light_alarm
+        rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1562,10 +2530,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0078
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0078
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0004
+        position                         = -76.318168, -4.739145, 96.419200
+        reference_name                   = statics\light\light_alarm
+        rotation                         = -0.090749, -3.140722, 1.570875
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1573,10 +2541,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0079
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0079
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0009
+        position                         = -83.493320, -11.022849, 113.393424
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1584,10 +2552,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0008
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0008
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0002
+        position                         = -71.134376, -11.012913, 77.561688
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1595,10 +2563,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0080
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0080
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0014
+        position                         = -83.493320, -11.012840, 113.393424
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1606,10 +2574,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0081
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0081
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0033
+        position                         = -83.393280, -11.022849, 113.393360
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1617,10 +2585,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0082
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0082
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0034
+        position                         = -83.593232, -11.022849, 113.393424
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1628,10 +2596,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0083
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0083
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0036
+        position                         = -90.859528, -11.022842, 86.809288
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1639,10 +2607,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0084
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0084
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0015
+        position                         = -90.859528, -11.012842, 86.809288
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1650,10 +2618,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0085
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0085
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0037
+        position                         = -90.759528, -11.022842, 86.809288
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1661,10 +2629,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0086
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0086
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0038
+        position                         = -90.959528, -11.022842, 86.809288
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1672,10 +2640,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0087
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0087
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0005
+        position                         = -62.178400, -21.483924, 70.761872
+        reference_name                   = statics\light\light_alarm
+        rotation                         = 0.000000, -1.570401, -1.570439
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1683,10 +2651,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0088
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0088
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0006
+        position                         = -90.607752, -21.519404, 70.363944
+        reference_name                   = statics\light\light_alarm
+        rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1694,10 +2662,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0089
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0089
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0010
+        position                         = -46.014996, -14.873178, 67.037332
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1705,10 +2673,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0009
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0009
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0006
+        position                         = -71.034336, -11.022927, 77.561632
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1716,10 +2684,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0090
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0090
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0017
+        position                         = -46.014444, -14.863183, 67.037332
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1727,10 +2695,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0091
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0091
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0040
+        position                         = -45.915112, -14.878709, 67.037268
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1738,21 +2706,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0092
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0092
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0041
+        position                         = -46.114756, -14.867653, 67.037332
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_93]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 3
         flags                            = 0
-        name                             = levels\labx8\labx8_part0093
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0093
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_white_0006
+        position                         = -113.118864, -25.087236, 96.727848
+        reference_name                   = statics\light\light_white
+        rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1760,10 +2728,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0094
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0094
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_0012
+        position                         = -91.026232, -11.022850, 96.071280
+        reference_name                   = statics\light\light_galogen_1
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1771,10 +2739,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0095
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0095
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_box_0016
+        position                         = -91.026232, -11.012841, 96.071280
+        reference_name                   = statics\light\light_galogen_1_box
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1782,10 +2750,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0096
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0096
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0035
+        position                         = -90.926192, -11.022849, 96.071224
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1793,10 +2761,10 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0097
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0097
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_galogen_1_nolight_0039
+        position                         = -91.126144, -11.022850, 96.071280
+        reference_name                   = statics\light\light_galogen_1_nolight
+        rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -1804,21 +2772,21 @@
         clsid                            = 2
         co_flags                         = 2
         flags                            = 0
-        name                             = levels\labx8\labx8_part0098
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0098
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\light\light_alarm_0001
+        position                         = -72.795664, -13.096117, 72.720888
+        reference_name                   = statics\light\light_alarm
+        rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_99]
         clsid                            = 2
-        co_flags                         = 2
+        co_flags                         = 0
         flags                            = 0
-        name                             = levels\labx8\labx8_part0099
-        position                         = 0.000000, 0.000000, 0.000000
-        reference_name                   = levels\labx8\labx8_part0099
-        rotation                         = 0.000000, -0.000000, -0.000000
+        name                             = statics\stol\stol_school_01_0001
+        position                         = -43.298708, -20.553184, 67.121576
+        reference_name                   = statics\stol\stol_school_01
+        rotation                         = -0.005102, 1.283445, 0.017262
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  

@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 118
+        objects_count                    = 119
         version                          = 0
  
 [modif]
@@ -421,6 +421,21 @@
         wp_2_pos                         = 29.735279, -8.310206, 81.924141
         wp_2_selected                    = off
         wp_count                         = 3
+ 
+[object_118]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = agr_spawn_strelok_notes_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 43.701618, 1.357913, 70.992836
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_12]
         clsid                            = 7
