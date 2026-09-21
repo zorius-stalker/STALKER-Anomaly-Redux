@@ -5,11 +5,17 @@ local pos_itms = {
         0
     },
 
-    ["drx_x16_documents"] = {
+    ["wpn_gauss_quest"] = {
+        "zat_wpn_gauss_quest_spawn_point",
+
+        0
+    },
+
+    ["x8_documents"] = {
         {
-            "x16_documents_spawn_1",
-            "x16_documents_spawn_2",
-            "x16_documents_spawn_3"
+            "lx8_x8_documents_spawn_point_1",
+            "lx8_x8_documents_spawn_point_2",
+            "lx8_x8_documents_spawn_point_3"
         },
         0
     },
