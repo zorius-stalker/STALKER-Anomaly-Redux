@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 50
+        objects_count                    = 53
         version                          = 0
  
 [modif]
@@ -697,6 +697,51 @@
         wp_0_flags                       = 0
         wp_0_name                        = wp00
         wp_0_pos                         = -47.935989, -20.553181, 71.065857
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_50]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_x8_documents_spawn_point_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -79.236801, -24.320000, 89.061501
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_51]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_x8_documents_spawn_point_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -92.729156, -30.872095, 88.598595
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_52]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_x8_documents_spawn_point_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -80.481133, -15.937857, 112.831490
         wp_0_selected                    = off
         wp_count                         = 1
  

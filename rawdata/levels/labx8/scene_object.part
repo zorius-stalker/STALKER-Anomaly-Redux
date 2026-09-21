@@ -23,7 +23,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_lab_02_0000
-        position                         = -99.140640, -32.401344, 90.954248
+        position                         = -99.140640, -32.401344, 90.954247
         reference_name                   = statics\shkaf\shkaf_lab_02
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -34,7 +34,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_lab_01
-        position                         = -111.191208, -32.401344, 88.182544
+        position                         = -111.191208, -32.401344, 88.182541
         reference_name                   = statics\shkaf\shkaf_lab_01
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -45,7 +45,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0007
-        position                         = -71.234280, -11.022916, 77.561688
+        position                         = -71.234283, -11.022916, 77.561691
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
@@ -56,7 +56,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4_0000
-        position                         = -80.207224, -15.937933, 114.095256
+        position                         = -80.207222, -15.937933, 114.095253
         reference_name                   = statics\stol\stol_4
         rotation                         = 0.000105, -2.873988, 0.000073
         scale                            = 1.000000, 1.000000, 1.000000
@@ -67,7 +67,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\dummy_rainbow
-        position                         = -101.824024, -32.401344, 81.212616
+        position                         = -101.824020, -32.401344, 81.212616
         reference_name                   = statics\technica\dummy_rainbow
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -78,7 +78,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_3_0002
-        position                         = -102.186688, -32.401344, 90.820408
+        position                         = -102.186691, -32.401344, 90.820412
         reference_name                   = statics\stol\stol_3
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -89,7 +89,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4_0001
-        position                         = -111.105216, -32.401344, 90.355744
+        position                         = -111.105217, -32.401344, 90.355743
         reference_name                   = statics\stol\stol_4
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -100,7 +100,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_4_0000
-        position                         = -111.080528, -32.401344, 85.180968
+        position                         = -111.080528, -32.401344, 85.180969
         reference_name                   = statics\stol\stol_lab_4
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -111,7 +111,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_2_0000
-        position                         = -111.073144, -32.401344, 82.266968
+        position                         = -111.073143, -32.401344, 82.266968
         reference_name                   = statics\stol\stol_lab_2
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -122,7 +122,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_3_0001
-        position                         = -111.073536, -32.401344, 79.423016
+        position                         = -111.073540, -32.401344, 79.423019
         reference_name                   = statics\stol\stol_lab_3
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -133,7 +133,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_lab_02_0001
-        position                         = -111.214760, -32.401344, 76.224880
+        position                         = -111.214760, -32.401344, 76.224876
         reference_name                   = statics\shkaf\shkaf_lab_02
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -144,7 +144,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_br1
-        position                         = -109.876872, -32.401344, 73.007416
+        position                         = -109.876869, -32.401344, 73.007416
         reference_name                   = statics\shelf\shelf_lab_01_br1
         rotation                         = 0.000000, 3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -155,7 +155,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_br2_0001
-        position                         = -106.298504, -32.401344, 73.027648
+        position                         = -106.298508, -32.401344, 73.027649
         reference_name                   = statics\shelf\shelf_lab_01_br2
         rotation                         = 0.000000, -3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -166,7 +166,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0008
-        position                         = -82.261088, -16.778814, 76.001000
+        position                         = -82.261086, -16.778814, 76.000999
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -177,7 +177,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_0002
-        position                         = -102.721304, -32.325752, 73.026928
+        position                         = -102.721306, -32.325752, 73.026932
         reference_name                   = statics\shelf\shelf_lab_01
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -188,7 +188,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_02_br1
-        position                         = -99.726840, -31.951336, 73.229224
+        position                         = -99.726837, -31.951336, 73.229225
         reference_name                   = statics\shelf\shelf_lab_02_br1
         rotation                         = -1.558731, -1.211783, -1.551601
         scale                            = 1.000000, 1.000000, 1.000000
@@ -199,7 +199,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_2_0001
-        position                         = -91.115488, -32.401344, 79.491024
+        position                         = -91.115486, -32.401344, 79.491020
         reference_name                   = statics\stol\stol_lab_2
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -210,7 +210,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_0003
-        position                         = -91.067680, -32.325752, 76.209344
+        position                         = -91.067680, -32.325752, 76.209343
         reference_name                   = statics\shelf\shelf_lab_01
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -221,7 +221,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\antena_01_0000
-        position                         = -111.429904, -31.501332, 85.187400
+        position                         = -111.429901, -31.501331, 85.187401
         reference_name                   = statics\technica\antena_01
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -232,7 +232,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_03
-        position                         = -116.622232, -28.483182, 78.176592
+        position                         = -116.622231, -28.483183, 78.176590
         reference_name                   = statics\technica\el_shkaf_03
         rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
@@ -243,7 +243,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_04_0001
-        position                         = -116.616464, -28.483184, 79.667520
+        position                         = -116.616463, -28.483185, 79.667519
         reference_name                   = statics\technica\el_shkaf_04
         rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
@@ -254,7 +254,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_02_0002
-        position                         = -116.629120, -28.483182, 84.028152
+        position                         = -116.629120, -28.483183, 84.028152
         reference_name                   = statics\technica\el_shkaf_02
         rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
@@ -265,7 +265,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_01
-        position                         = -116.620416, -28.483182, 85.556264
+        position                         = -116.620415, -28.483183, 85.556267
         reference_name                   = statics\technica\el_shkaf_01
         rotation                         = 0.000000, -0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -276,7 +276,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\oscilograph
-        position                         = -110.999760, -31.501332, 85.782480
+        position                         = -110.999763, -31.501331, 85.782478
         reference_name                   = statics\technica\oscilograph
         rotation                         = 0.000000, 1.470601, -0.000006
         scale                            = 1.000000, 1.000000, 1.000000
@@ -287,7 +287,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0003
-        position                         = -82.261088, -16.768814, 76.001000
+        position                         = -82.261086, -16.768814, 76.000999
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -298,7 +298,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_14
-        position                         = -111.016304, -31.501330, 86.266624
+        position                         = -111.016304, -31.501329, 86.266624
         reference_name                   = statics\technica\transiver_14
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -309,7 +309,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_16
-        position                         = -111.359488, -31.501334, 81.361936
+        position                         = -111.359489, -31.501333, 81.361938
         reference_name                   = statics\technica\transiver_16
         rotation                         = 0.000000, 1.208996, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -320,7 +320,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_10_0000
-        position                         = -110.954464, -31.501334, 80.180960
+        position                         = -110.954468, -31.501333, 80.180962
         reference_name                   = statics\technica\transiver_10
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -331,7 +331,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_15
-        position                         = -111.003416, -31.113336, 80.178104
+        position                         = -111.003418, -31.113337, 80.178101
         reference_name                   = statics\technica\transiver_15
         rotation                         = 0.000000, 1.354797, -0.000000
         scale                            = 0.739000, 0.739000, 0.739000
@@ -342,7 +342,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_11
-        position                         = -110.969168, -30.277476, 83.162720
+        position                         = -110.969170, -30.277475, 83.162720
         reference_name                   = statics\technica\transiver_11
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -353,7 +353,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_12
-        position                         = -110.952848, -30.277476, 81.798888
+        position                         = -110.952850, -30.277475, 81.798889
         reference_name                   = statics\technica\transiver_12
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -364,7 +364,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_13
-        position                         = -110.953736, -30.277476, 81.333784
+        position                         = -110.953735, -30.277475, 81.333786
         reference_name                   = statics\technica\transiver_13
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -375,7 +375,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_02
-        position                         = -103.017968, -31.361326, 90.740296
+        position                         = -103.017967, -31.361326, 90.740295
         reference_name                   = statics\technica\transiver_02
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -386,7 +386,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\psi_detector_2
-        position                         = -111.047112, -31.501332, 84.192432
+        position                         = -111.047112, -31.501331, 84.192429
         reference_name                   = statics\technica\psi_detector_2
         rotation                         = 0.000000, 2.043000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -397,7 +397,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\technica_details
-        position                         = -110.994992, -31.501332, 84.738096
+        position                         = -110.994995, -31.501331, 84.738098
         reference_name                   = statics\technica\technica_details
         rotation                         = 0.000000, -1.236597, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -408,7 +408,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0009
-        position                         = -82.161088, -16.778814, 76.001000
+        position                         = -82.161087, -16.778814, 76.000999
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -419,7 +419,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_4_0001
-        position                         = -116.383456, -28.483184, 81.859704
+        position                         = -116.383453, -28.483185, 81.859703
         reference_name                   = statics\stol\stol_lab_4
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -430,7 +430,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_02_0001
-        position                         = -116.629120, -28.483182, 74.690040
+        position                         = -116.629120, -28.483183, 74.690041
         reference_name                   = statics\technica\el_shkaf_02
         rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
@@ -441,7 +441,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_04_0002
-        position                         = -116.616464, -28.483184, 89.028024
+        position                         = -116.616463, -28.483185, 89.028023
         reference_name                   = statics\technica\el_shkaf_04
         rotation                         = 0.000000, 0.000000, 0.000001
         scale                            = 1.000000, 1.000000, 1.000000
@@ -452,7 +452,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_3_0002
-        position                         = -116.389472, -28.483184, 72.646800
+        position                         = -116.389473, -28.483185, 72.646797
         reference_name                   = statics\stol\stol_lab_3
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -463,7 +463,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_3
-        position                         = -116.389472, -28.483184, 91.099800
+        position                         = -116.389473, -28.483185, 91.099800
         reference_name                   = statics\stol\stol_lab_3
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -474,7 +474,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_1_0002
-        position                         = -87.693128, -32.359974, 80.650048
+        position                         = -87.693130, -32.359974, 80.650047
         reference_name                   = statics\stol\stol_1
         rotation                         = 0.000000, -3.141593, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -485,7 +485,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01
-        position                         = -89.597240, -32.359974, 81.805744
+        position                         = -89.597237, -32.359974, 81.805740
         reference_name                   = statics\shelf\shelf_lab_01
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -496,7 +496,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_0000
-        position                         = -89.597240, -32.359974, 85.374480
+        position                         = -89.597237, -32.359974, 85.374481
         reference_name                   = statics\shelf\shelf_lab_01
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -507,7 +507,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_br2_0002
-        position                         = -89.601424, -32.359974, 88.881528
+        position                         = -89.601425, -32.359974, 88.881531
         reference_name                   = statics\shelf\shelf_lab_01_br2
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -518,7 +518,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_br2
-        position                         = -89.599344, -32.359974, 92.422736
+        position                         = -89.599342, -32.359974, 92.422737
         reference_name                   = statics\shelf\shelf_lab_01_br2
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -529,7 +529,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0042
-        position                         = -82.361080, -16.778814, 76.001000
+        position                         = -82.361076, -16.778814, 76.000999
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -540,7 +540,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_08
-        position                         = -110.980672, -31.501332, 82.932752
+        position                         = -110.980675, -31.501331, 82.932755
         reference_name                   = statics\technica\transiver_08
         rotation                         = 0.000000, 1.366200, 0.000000
         scale                            = 0.848800, 0.848800, 0.848800
@@ -551,7 +551,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_10_0001
-        position                         = -116.206200, -27.583170, 82.655424
+        position                         = -116.206200, -27.583170, 82.655426
         reference_name                   = statics\technica\transiver_10
         rotation                         = 0.000000, -4.874396, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -562,7 +562,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0006
-        position                         = -70.990880, -26.716174, 76.061864
+        position                         = -70.990883, -26.716173, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -573,7 +573,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0007
-        position                         = -65.297752, -26.716174, 76.061864
+        position                         = -65.297752, -26.716173, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -584,7 +584,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04
-        position                         = -70.988552, -22.602170, 76.061864
+        position                         = -70.988548, -22.602171, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -595,7 +595,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0000
-        position                         = -65.295424, -22.602170, 76.061864
+        position                         = -65.295425, -22.602171, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -606,7 +606,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0001
-        position                         = -70.988552, -18.488176, 76.061864
+        position                         = -70.988548, -18.488176, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -617,7 +617,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0002
-        position                         = -65.295424, -18.488176, 76.061864
+        position                         = -65.295425, -18.488176, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -628,7 +628,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0003
-        position                         = -70.988552, -14.406189, 76.061864
+        position                         = -70.988548, -14.406189, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -639,7 +639,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\living_room\el_switch_04_0004
-        position                         = -65.295424, -14.406189, 76.061864
+        position                         = -65.295425, -14.406189, 76.061867
         reference_name                   = statics\living_room\el_switch_04
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -650,7 +650,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0000
-        position                         = -75.644832, -16.778824, 76.026512
+        position                         = -75.644829, -16.778824, 76.026512
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -672,7 +672,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01_0003
-        position                         = -67.509232, -16.003183, 54.918172
+        position                         = -67.509232, -16.003183, 54.918171
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -683,7 +683,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\armory_room\weapons_schit
-        position                         = -83.610000, -14.999999, 79.870000
+        position                         = -83.610001, -14.999999, 79.870003
         reference_name                   = statics\armory_room\weapons_schit
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -694,7 +694,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = editor\camera
-        position                         = -64.425476, -14.257187, 69.888408
+        position                         = -64.425476, -14.257187, 69.888405
         reference_name                   = editor\camera
         rotation                         = -0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -705,7 +705,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\armory_room\weapons_schit_02
-        position                         = -81.338520, -15.808981, 79.004888
+        position                         = -81.338516, -15.808981, 79.004890
         reference_name                   = statics\armory_room\weapons_schit_02
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -716,7 +716,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_04
-        position                         = -76.595832, -24.323184, 80.502656
+        position                         = -76.595833, -24.323183, 80.502655
         reference_name                   = statics\technica\el_shkaf_04
         rotation                         = 0.000000, 1.566000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -727,7 +727,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\el_shkaf_02
-        position                         = -78.056424, -24.323184, 80.524800
+        position                         = -78.056427, -24.323183, 80.524803
         reference_name                   = statics\technica\el_shkaf_02
         rotation                         = 0.000000, 1.562402, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -738,7 +738,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_1_0003
-        position                         = -82.266040, -24.323184, 90.066944
+        position                         = -82.266037, -24.323183, 90.066940
         reference_name                   = statics\stol\stol_1
         rotation                         = 0.000000, 0.005400, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -749,7 +749,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_lab_1_0000
-        position                         = -82.349392, -23.135564, 90.340672
+        position                         = -82.349396, -23.135565, 90.340675
         reference_name                   = statics\stol\stol_lab_1
         rotation                         = 0.000000, -0.007200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -760,7 +760,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_3_0001
-        position                         = -81.425488, -23.819188, 85.408368
+        position                         = -81.425491, -23.819187, 85.408371
         reference_name                   = statics\stol\stol_3
         rotation                         = -1.522198, 2.908543, 0.015335
         scale                            = 1.000000, 1.000000, 1.000000
@@ -771,7 +771,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0000
-        position                         = -75.644832, -16.768814, 76.026512
+        position                         = -75.644829, -16.768814, 76.026512
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -782,7 +782,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\technica\transiver_05
-        position                         = -73.309104, -24.251184, 84.934104
+        position                         = -73.309105, -24.251184, 84.934105
         reference_name                   = statics\technica\transiver_05
         rotation                         = -0.146162, -0.210854, 0.128808
         scale                            = 1.000000, 1.000000, 1.000000
@@ -793,7 +793,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4_0002
-        position                         = -78.294528, -15.487787, 107.760544
+        position                         = -78.294525, -15.487787, 107.760544
         reference_name                   = statics\stol\stol_4
         rotation                         = 1.529398, 2.981022, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -804,7 +804,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4
-        position                         = -72.577272, -15.937836, 105.832056
+        position                         = -72.577271, -15.937836, 105.832054
         reference_name                   = statics\stol\stol_4
         rotation                         = 0.000005, -2.122739, -0.000096
         scale                            = 1.000000, 1.000000, 1.000000
@@ -815,7 +815,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4_0003
-        position                         = -76.549480, -15.037473, 104.731152
+        position                         = -76.549477, -15.037473, 104.731155
         reference_name                   = statics\stol\stol_4
         rotation                         = 0.000000, -2.476622, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -826,7 +826,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_stoyka_2_0000
-        position                         = -84.401848, -15.937794, 88.605992
+        position                         = -84.401848, -15.937794, 88.605995
         reference_name                   = statics\trade_shops\shop_stoyka_2
         rotation                         = 0.000000, 3.051000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -837,7 +837,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_stoyka_1_0002
-        position                         = -80.546680, -15.937617, 93.990936
+        position                         = -80.546677, -15.937617, 93.990936
         reference_name                   = statics\trade_shops\shop_stoyka_1
         rotation                         = 0.000122, 0.034200, -0.000105
         scale                            = 1.000000, 1.000000, 1.000000
@@ -848,7 +848,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_stoyka_1
-        position                         = -75.136072, -16.045519, 92.103128
+        position                         = -75.136070, -16.045519, 92.103127
         reference_name                   = statics\trade_shops\shop_stoyka_1
         rotation                         = -1.405800, 0.619193, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -859,7 +859,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\vesy_1
-        position                         = -76.106912, -15.793507, 95.215160
+        position                         = -76.106911, -15.793507, 95.215157
         reference_name                   = statics\trade_shops\vesy_1
         rotation                         = -1.460416, -2.374532, 3.139849
         scale                            = 1.000000, 1.000000, 1.000000
@@ -870,7 +870,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\cash_register_1
-        position                         = -87.216864, -15.919231, 86.834136
+        position                         = -87.216866, -15.919231, 86.834137
         reference_name                   = statics\trade_shops\cash_register_1
         rotation                         = 0.050684, -1.017272, -0.020632
         scale                            = 1.000000, 1.000000, 1.000000
@@ -881,7 +881,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_stoyka_1_0000
-        position                         = -83.807984, -15.937794, 93.987064
+        position                         = -83.807983, -15.937794, 93.987061
         reference_name                   = statics\trade_shops\shop_stoyka_1
         rotation                         = 0.000000, 0.025200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -892,7 +892,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0000
-        position                         = -75.544792, -16.778824, 76.026448
+        position                         = -75.544792, -16.778824, 76.026451
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -903,7 +903,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_1
-        position                         = -91.040016, -28.483182, 96.134408
+        position                         = -91.040016, -28.483183, 96.134407
         reference_name                   = statics\stol\stol_1
         rotation                         = 0.000001, 0.046800, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -914,7 +914,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_1_0000
-        position                         = -93.485768, -28.483182, 96.106120
+        position                         = -93.485771, -28.483183, 96.106117
         reference_name                   = statics\stol\stol_1
         rotation                         = 0.000001, -0.001800, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -925,7 +925,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01
-        position                         = -68.829704, -16.204552, 70.319880
+        position                         = -68.829704, -16.204552, 70.319878
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, 0.034200, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -936,7 +936,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_school_01
-        position                         = -48.350656, -20.229186, 68.616552
+        position                         = -48.350655, -20.229185, 68.616554
         reference_name                   = statics\stol\stol_school_01
         rotation                         = 1.441808, 0.420411, 0.064258
         scale                            = 1.000000, 1.000000, 1.000000
@@ -947,7 +947,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\firestation\fire_plug_3_0000
-        position                         = -84.732528, -28.483184, 73.137696
+        position                         = -84.732529, -28.483185, 73.137695
         reference_name                   = statics\firestation\fire_plug_3
         rotation                         = 0.000002, -3.111293, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -958,7 +958,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\firestation\fire_plug_2
-        position                         = -90.370456, -23.805472, 83.763856
+        position                         = -90.370453, -23.805471, 83.763855
         reference_name                   = statics\firestation\fire_plug_2
         rotation                         = 0.000000, -0.000000, 1.570796
         scale                            = 0.991000, 0.991000, 0.991000
@@ -969,7 +969,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01_0000
-        position                         = -98.513264, -15.938177, 117.238560
+        position                         = -98.513268, -15.938177, 117.238564
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, 1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -980,7 +980,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shelf_metal_160x200
-        position                         = -56.171388, -17.555852, 103.150592
+        position                         = -56.171387, -17.555853, 103.150589
         reference_name                   = statics\shkaf\shelf_metal_160x200
         rotation                         = 0.000098, -1.570789, -0.001363
         scale                            = 1.000000, 1.000000, 1.000000
@@ -991,7 +991,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_4_0004
-        position                         = -58.555892, -17.552230, 100.097400
+        position                         = -58.555893, -17.552231, 100.097397
         reference_name                   = statics\stol\stol_4
         rotation                         = 0.000685, -1.324800, -0.000880
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1002,7 +1002,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\big_object\big_generator_1_0000
-        position                         = -57.896764, -22.013442, 91.532264
+        position                         = -57.896763, -22.013441, 91.532265
         reference_name                   = statics\big_object\big_generator_1
         rotation                         = -0.000000, -0.000000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1013,7 +1013,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0001
-        position                         = -75.744744, -16.778822, 76.026512
+        position                         = -75.744743, -16.778822, 76.026512
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1024,7 +1024,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_3
-        position                         = -54.909400, -22.013444, 91.301496
+        position                         = -54.909401, -22.013445, 91.301498
         reference_name                   = statics\stol\stol_3
         rotation                         = 0.000000, -0.000076, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1035,7 +1035,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\cistern\cistern_03_0000
-        position                         = -52.535120, -22.013444, 85.396608
+        position                         = -52.535118, -22.013445, 85.396606
         reference_name                   = statics\cistern\cistern_03
         rotation                         = 0.000000, -0.516600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1046,7 +1046,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_2_0000
-        position                         = -51.904800, -21.509450, 88.567320
+        position                         = -51.904800, -21.509451, 88.567322
         reference_name                   = statics\stol\stol_2
         rotation                         = -1.517399, -1.023706, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1057,7 +1057,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\bookcase_village_100x110_ph
-        position                         = -93.984216, -15.938245, 111.996424
+        position                         = -93.984215, -15.938245, 111.996422
         reference_name                   = statics\shkaf\bookcase_village_100x110_ph
         rotation                         = 0.000000, 2.196000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1068,7 +1068,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_agit_1
-        position                         = -98.994744, -14.230410, 113.503768
+        position                         = -98.994743, -14.230410, 113.503769
         reference_name                   = statics\sign\sign_agit_1
         rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1079,7 +1079,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_agit_2
-        position                         = -98.994744, -14.349388, 111.965552
+        position                         = -98.994743, -14.349388, 111.965553
         reference_name                   = statics\sign\sign_agit_2
         rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1134,7 +1134,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0004
-        position                         = -76.535536, -24.412264, 91.908472
+        position                         = -76.535538, -24.412264, 91.908470
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1255,7 +1255,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01_0002
-        position                         = -67.514912, -16.003183, 56.522856
+        position                         = -67.514915, -16.003183, 56.522858
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1266,7 +1266,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0001
-        position                         = -76.535536, -24.402254, 91.908472
+        position                         = -76.535538, -24.402254, 91.908470
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1277,7 +1277,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_fridge_4
-        position                         = -90.137192, -15.938121, 82.800208
+        position                         = -90.137192, -15.938121, 82.800209
         reference_name                   = statics\trade_shops\shop_fridge_4
         rotation                         = 0.000085, -4.620600, -0.000150
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1288,7 +1288,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_fridge_5
-        position                         = -91.059776, -15.937864, 88.110640
+        position                         = -91.059776, -15.937864, 88.110641
         reference_name                   = statics\trade_shops\shop_fridge_5
         rotation                         = 0.000085, -4.305599, -0.000150
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1299,7 +1299,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\vesy_1_0000
-        position                         = -89.715696, -15.266986, 83.643936
+        position                         = -89.715698, -15.266986, 83.643936
         reference_name                   = statics\trade_shops\vesy_1
         rotation                         = 0.000142, 1.481400, 0.000099
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1310,7 +1310,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shelf_village_140x210_ph
-        position                         = -94.003248, -15.937675, 96.440752
+        position                         = -94.003250, -15.937675, 96.440750
         reference_name                   = statics\shkaf\shelf_village_140x210_ph
         rotation                         = 0.000000, 1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1321,7 +1321,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shelf_village_140x210_ph_0000
-        position                         = -93.901232, -15.937497, 97.980784
+        position                         = -93.901230, -15.937497, 97.980782
         reference_name                   = statics\shkaf\shelf_village_140x210_ph
         rotation                         = -1.574287, -1.221001, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1332,7 +1332,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_lab_01_0001
-        position                         = -93.650200, -15.938184, 88.046224
+        position                         = -93.650200, -15.938184, 88.046227
         reference_name                   = statics\shelf\shelf_lab_01
         rotation                         = -0.000000, -1.570796, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1343,7 +1343,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\firestation\fire_plug_3
-        position                         = -89.899952, -24.323184, 71.559280
+        position                         = -89.899956, -24.323183, 71.559280
         reference_name                   = statics\firestation\fire_plug_3
         rotation                         = 0.000000, -1.540799, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1354,7 +1354,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01_0004
-        position                         = -61.004720, -24.204124, 73.989104
+        position                         = -61.004719, -24.204124, 73.989105
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1365,7 +1365,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lift_0000
-        position                         = -73.273200, -13.473948, 75.133392
+        position                         = -73.273201, -13.473948, 75.133392
         reference_name                   = statics\sign\sign_indoor_lift
         rotation                         = 0.003957, -2.354328, 1.570782
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1376,7 +1376,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow
-        position                         = -73.271936, -13.957175, 75.132120
+        position                         = -73.271935, -13.957175, 75.132118
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -2.354328, 1.570782
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1387,7 +1387,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0002
-        position                         = -76.435504, -24.412270, 91.908408
+        position                         = -76.435501, -24.412270, 91.908409
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1398,7 +1398,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_documents
-        position                         = -77.939472, -12.490961, 70.266680
+        position                         = -77.939468, -12.490961, 70.266678
         reference_name                   = statics\sign\sign_documents
         rotation                         = -3.153810, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1409,7 +1409,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_classroom
-        position                         = -62.550292, -12.800431, 70.885560
+        position                         = -62.550293, -12.800431, 70.885559
         reference_name                   = statics\sign\sign_indoor_classroom
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1420,7 +1420,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_cafe
-        position                         = -90.325696, -13.035657, 79.872944
+        position                         = -90.325699, -13.035657, 79.872948
         reference_name                   = statics\sign\sign_indoor_cafe
         rotation                         = 0.000000, -1.571084, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1431,7 +1431,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0000
-        position                         = -90.332592, -13.508820, 79.872944
+        position                         = -90.332588, -13.508820, 79.872948
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -1.571084, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1442,7 +1442,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_compcenter
-        position                         = -72.796760, -22.019916, 78.987464
+        position                         = -72.796761, -22.019917, 78.987465
         reference_name                   = statics\sign\sign_indoor_compcenter
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1453,7 +1453,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0001
-        position                         = -72.796760, -22.514232, 78.981376
+        position                         = -72.796761, -22.514233, 78.981377
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1464,7 +1464,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_compcenter_0000
-        position                         = -86.743712, -21.513346, 79.190608
+        position                         = -86.743713, -21.513346, 79.190605
         reference_name                   = statics\sign\sign_indoor_compcenter
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1475,7 +1475,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0002
-        position                         = -86.743712, -22.044812, 79.192248
+        position                         = -86.743713, -22.044811, 79.192245
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1486,7 +1486,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_1
-        position                         = -86.185032, -25.937816, 64.474700
+        position                         = -86.185036, -25.937817, 64.474701
         reference_name                   = statics\sign\sign_indoor_lab_1
         rotation                         = 0.000000, -0.000584, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1497,7 +1497,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0003
-        position                         = -86.185032, -26.474258, 64.473840
+        position                         = -86.185036, -26.474258, 64.473839
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -0.000584, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1508,7 +1508,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0003
-        position                         = -76.635456, -24.412256, 91.908472
+        position                         = -76.635452, -24.412256, 91.908470
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1519,7 +1519,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_1_0000
-        position                         = -86.482296, -26.156632, 77.365192
+        position                         = -86.482300, -26.156631, 77.365189
         reference_name                   = statics\sign\sign_indoor_lab_1
         rotation                         = -0.000000, -0.000400, 1.570900
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1530,7 +1530,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0004
-        position                         = -86.482352, -26.656796, 77.367592
+        position                         = -86.482353, -26.656796, 77.367592
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = -3.141593, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1541,7 +1541,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_2
-        position                         = -58.981760, -17.036334, 79.987256
+        position                         = -58.981758, -17.036333, 79.987259
         reference_name                   = statics\sign\sign_indoor_lab_2
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1552,7 +1552,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_wc_man
-        position                         = -62.550428, -12.841846, 67.000784
+        position                         = -62.550426, -12.841846, 67.000786
         reference_name                   = statics\sign\sign_indoor_wc_man
         rotation                         = -3.141593, 0.000000, -1.572542
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1563,7 +1563,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_wc_woman
-        position                         = -62.549552, -12.827874, 55.830688
+        position                         = -62.549553, -12.827874, 55.830688
         reference_name                   = statics\sign\sign_indoor_wc_woman
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1574,7 +1574,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_no_smoking
-        position                         = -52.894712, -13.285200, 67.204488
+        position                         = -52.894711, -13.285200, 67.204491
         reference_name                   = statics\sign\sign_no_smoking
         rotation                         = 0.001209, 3.141592, 1.570796
         scale                            = 0.789400, 0.789400, 0.789400
@@ -1585,7 +1585,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_wc_man_0000
-        position                         = -94.170520, -12.761633, 90.475568
+        position                         = -94.170517, -12.761633, 90.475571
         reference_name                   = statics\sign\sign_indoor_wc_man
         rotation                         = -0.000000, 0.000005, 1.570793
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1596,7 +1596,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_wc_woman_0000
-        position                         = -94.170520, -12.753901, 104.501016
+        position                         = -94.170517, -12.753901, 104.501015
         reference_name                   = statics\sign\sign_indoor_wc_woman
         rotation                         = 0.000000, -0.000001, 1.570795
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1607,7 +1607,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_stuff
-        position                         = -87.147608, -17.023092, 83.780544
+        position                         = -87.147606, -17.023092, 83.780540
         reference_name                   = statics\sign\sign_indoor_stuff
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1618,7 +1618,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_stuff_0000
-        position                         = -75.651088, -17.047194, 83.780144
+        position                         = -75.651085, -17.047194, 83.780144
         reference_name                   = statics\sign\sign_indoor_stuff
         rotation                         = 0.000000, -1.570796, 1.571901
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1629,7 +1629,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0004
-        position                         = -82.521872, -24.412254, 91.908472
+        position                         = -82.521873, -24.412254, 91.908470
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1640,7 +1640,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_stuff_0001
-        position                         = -80.993848, -17.075944, 83.780088
+        position                         = -80.993851, -17.075945, 83.780090
         reference_name                   = statics\sign\sign_indoor_stuff
         rotation                         = 0.000000, -1.570796, 1.571901
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1651,7 +1651,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_no_smoking_0000
-        position                         = -103.950168, -13.398452, 90.365368
+        position                         = -103.950165, -13.398452, 90.365372
         reference_name                   = statics\sign\sign_no_smoking
         rotation                         = 0.000000, -0.000000, 1.570796
         scale                            = 0.708400, 0.708400, 0.708400
@@ -1662,7 +1662,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lift
-        position                         = -72.796760, -22.006358, 74.707184
+        position                         = -72.796761, -22.006357, 74.707184
         reference_name                   = statics\sign\sign_indoor_lift
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1673,7 +1673,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0005
-        position                         = -72.796760, -22.512784, 74.708624
+        position                         = -72.796761, -22.512783, 74.708626
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1684,7 +1684,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lift_0001
-        position                         = -72.796760, -26.159290, 74.697160
+        position                         = -72.796761, -26.159290, 74.697159
         reference_name                   = statics\sign\sign_indoor_lift
         rotation                         = 0.000000, 3.141592, 1.570793
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1695,7 +1695,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0006
-        position                         = -72.796760, -26.659552, 74.703176
+        position                         = -72.796761, -26.659552, 74.703178
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, 3.141592, 1.570793
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1706,7 +1706,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lift_0002
-        position                         = -60.991592, -17.679104, 76.425800
+        position                         = -60.991592, -17.679104, 76.425797
         reference_name                   = statics\sign\sign_indoor_lift
         rotation                         = 0.000000, -0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1728,7 +1728,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\street\sodavoda
-        position                         = -93.719312, -15.937632, 93.055040
+        position                         = -93.719315, -15.937632, 93.055038
         reference_name                   = statics\street\sodavoda
         rotation                         = 0.000031, 0.000000, -0.000131
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1739,7 +1739,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\street\sodavoda_0000
-        position                         = -93.576520, -15.937637, 94.272648
+        position                         = -93.576523, -15.937637, 94.272652
         reference_name                   = statics\street\sodavoda
         rotation                         = 0.000031, 0.340200, -0.000131
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1750,7 +1750,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0007
-        position                         = -82.521872, -24.402254, 91.908472
+        position                         = -82.521873, -24.402254, 91.908470
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1761,7 +1761,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\street\sodavoda_0001
-        position                         = -61.457672, -28.303650, 75.393880
+        position                         = -61.457672, -28.303650, 75.393883
         reference_name                   = statics\street\sodavoda
         rotation                         = 0.000000, -3.067200, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1772,7 +1772,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_classroom_0000
-        position                         = -73.140616, -13.465801, 70.409288
+        position                         = -73.140617, -13.465801, 70.409286
         reference_name                   = statics\sign\sign_indoor_classroom
         rotation                         = -3.141593, -0.785398, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1783,7 +1783,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0008
-        position                         = -73.144456, -13.950748, 70.405448
+        position                         = -73.144455, -13.950748, 70.405449
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = -0.000000, -0.785398, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1794,7 +1794,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_1_0001
-        position                         = -82.526264, -13.462697, 70.047880
+        position                         = -82.526260, -13.462697, 70.047882
         reference_name                   = statics\sign\sign_indoor_lab_1
         rotation                         = 0.000000, 0.785394, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1805,7 +1805,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_cafe_0000
-        position                         = -83.061008, -13.466537, 70.582624
+        position                         = -83.061005, -13.466537, 70.582626
         reference_name                   = statics\sign\sign_indoor_cafe
         rotation                         = 0.000000, 0.785394, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1816,7 +1816,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0009
-        position                         = -82.522968, -13.979830, 70.044576
+        position                         = -82.522964, -13.979830, 70.044579
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = -3.141593, 0.785398, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1827,7 +1827,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0010
-        position                         = -83.061984, -13.984334, 70.583600
+        position                         = -83.061981, -13.984334, 70.583603
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, 0.785394, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1838,7 +1838,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_1_0002
-        position                         = -67.820728, -17.859968, 65.963812
+        position                         = -67.820724, -17.859968, 65.963814
         reference_name                   = statics\sign\sign_indoor_lab_1
         rotation                         = -3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1849,7 +1849,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0011
-        position                         = -67.820728, -18.350852, 65.960104
+        position                         = -67.820724, -18.350851, 65.960106
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, 0.000003, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1860,7 +1860,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_lab_1_0003
-        position                         = -71.391408, -17.561882, 70.495120
+        position                         = -71.391411, -17.561882, 70.495117
         reference_name                   = statics\sign\sign_indoor_lab_1
         rotation                         = 0.000000, -1.571152, 1.569564
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1871,7 +1871,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0005
-        position                         = -82.421872, -24.412254, 91.908472
+        position                         = -82.421875, -24.412254, 91.908470
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1882,7 +1882,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_indoor_arrow_0012
-        position                         = -71.392928, -18.082846, 70.494720
+        position                         = -71.392929, -18.082846, 70.494720
         reference_name                   = statics\sign\sign_indoor_arrow
         rotation                         = 0.000000, -1.571152, 1.569564
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1893,7 +1893,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\sign\sign_hospital_temperature
-        position                         = -79.741040, -22.664714, 90.722528
+        position                         = -79.741043, -22.664715, 90.722527
         reference_name                   = statics\sign\sign_hospital_temperature
         rotation                         = 1.510200, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1904,7 +1904,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0014
-        position                         = -82.621872, -24.412254, 91.908472
+        position                         = -82.621872, -24.412254, 91.908470
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1915,7 +1915,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0011
-        position                         = -76.535536, -24.412254, 85.171512
+        position                         = -76.535538, -24.412254, 85.171509
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1926,7 +1926,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0004
-        position                         = -76.535536, -24.402254, 85.171512
+        position                         = -76.535538, -24.402254, 85.171509
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1937,7 +1937,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0010
-        position                         = -76.435536, -24.412254, 85.171512
+        position                         = -76.435539, -24.412254, 85.171509
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1948,7 +1948,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\trade_shops\shop_fridge_1
-        position                         = -93.332368, -15.938184, 81.442512
+        position                         = -93.332367, -15.938184, 81.442513
         reference_name                   = statics\trade_shops\shop_fridge_1
         rotation                         = 0.000000, -3.427199, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1959,7 +1959,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0015
-        position                         = -76.635536, -24.412254, 85.171512
+        position                         = -76.635536, -24.412254, 85.171509
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1970,7 +1970,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0007
-        position                         = -82.521872, -24.412264, 85.171512
+        position                         = -82.521873, -24.412264, 85.171509
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1981,7 +1981,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0006
-        position                         = -82.521872, -24.402254, 85.171512
+        position                         = -82.521873, -24.402254, 85.171509
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1992,7 +1992,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0012
-        position                         = -82.421840, -24.412270, 85.171448
+        position                         = -82.421837, -24.412270, 85.171448
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2003,7 +2003,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0013
-        position                         = -82.621792, -24.412256, 85.171512
+        position                         = -82.621796, -24.412256, 85.171509
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2014,7 +2014,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0000
-        position                         = -61.188496, -24.967720, 79.667960
+        position                         = -61.188496, -24.967720, 79.667961
         reference_name                   = statics\light\light_alarm
         rotation                         = 0.000202, -0.000003, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2025,7 +2025,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0005
-        position                         = -63.124368, -16.481302, 73.354704
+        position                         = -63.124367, -16.481302, 73.354706
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2036,7 +2036,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0005
-        position                         = -63.124368, -16.471292, 73.354704
+        position                         = -63.124367, -16.471292, 73.354706
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2047,7 +2047,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0016
-        position                         = -63.024332, -16.481308, 73.354648
+        position                         = -63.024330, -16.481308, 73.354645
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2058,7 +2058,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0017
-        position                         = -63.224280, -16.481295, 73.354704
+        position                         = -63.224281, -16.481295, 73.354706
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2069,7 +2069,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\shkaf\shkaf_work_01_0001
-        position                         = -61.001108, -24.204124, 72.402984
+        position                         = -61.001106, -24.204124, 72.402985
         reference_name                   = statics\shkaf\shkaf_work_01
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2080,7 +2080,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0018
-        position                         = -69.659008, -16.481293, 73.354704
+        position                         = -69.659004, -16.481293, 73.354706
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2091,7 +2091,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0008
-        position                         = -69.659008, -16.471292, 73.354704
+        position                         = -69.659004, -16.471292, 73.354706
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2102,7 +2102,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0019
-        position                         = -69.559016, -16.481293, 73.354704
+        position                         = -69.559013, -16.481293, 73.354706
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2113,7 +2113,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0020
-        position                         = -69.759008, -16.481293, 73.354704
+        position                         = -69.759010, -16.481293, 73.354706
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000001, 0.000000, 3.141591
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2124,7 +2124,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0001
-        position                         = -64.977632, -16.822512, 80.317336
+        position                         = -64.977631, -16.822512, 80.317337
         reference_name                   = statics\light\light_white
         rotation                         = 0.012007, 1.570528, 1.570775
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2135,7 +2135,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_white_nolight_0000
-        position                         = -47.826624, -17.100556, 81.607904
+        position                         = -47.826626, -17.100555, 81.607903
         reference_name                   = statics\light\light_white_nolight
         rotation                         = 0.000000, 3.141593, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2146,7 +2146,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\light\light_big_1
-        position                         = -51.708740, -12.197562, 92.207288
+        position                         = -51.708740, -12.197562, 92.207291
         reference_name                   = statics\light\light_big_1
         rotation                         = -0.000000, -1.571065, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2157,7 +2157,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_big_1_nolight_0000
-        position                         = -51.708740, -12.197562, 83.358088
+        position                         = -51.708740, -12.197562, 83.358086
         reference_name                   = statics\light\light_big_1_nolight
         rotation                         = -0.000000, -1.571065, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2168,7 +2168,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0000
-        position                         = -59.215364, -14.014511, 104.123488
+        position                         = -59.215363, -14.014511, 104.123489
         reference_name                   = statics\light\light_white
         rotation                         = -0.000001, -1.570796, 1.570820
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2179,7 +2179,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_white_nolight_0001
-        position                         = -64.388464, -14.014511, 104.123488
+        position                         = -64.388466, -14.014511, 104.123489
         reference_name                   = statics\light\light_white_nolight
         rotation                         = 0.000000, -1.570796, 1.570821
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2190,7 +2190,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0001
-        position                         = -78.109232, -11.843184, 73.253072
+        position                         = -78.109230, -11.843184, 73.253075
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2201,7 +2201,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0002
-        position                         = -80.256576, -21.468308, 80.132776
+        position                         = -80.256577, -21.468307, 80.132774
         reference_name                   = statics\light\light_white
         rotation                         = 0.004808, 1.570796, 1.570837
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2212,7 +2212,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0006
-        position                         = -90.785912, -11.788135, 75.802096
+        position                         = -90.785912, -11.788135, 75.802094
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2223,7 +2223,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0009
-        position                         = -90.785912, -11.778126, 75.802096
+        position                         = -90.785912, -11.778126, 75.802094
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2234,7 +2234,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0021
-        position                         = -90.785848, -11.788133, 75.902128
+        position                         = -90.785851, -11.788133, 75.902130
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2245,7 +2245,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0022
-        position                         = -90.785912, -11.788136, 75.702176
+        position                         = -90.785912, -11.788136, 75.702179
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 1.570796, 3.141574
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2256,7 +2256,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0008
-        position                         = -106.775216, -24.604702, 85.506672
+        position                         = -106.775215, -24.604702, 85.506676
         reference_name                   = statics\light\light_galogen_1
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2267,7 +2267,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0010
-        position                         = -106.775216, -24.594692, 85.506672
+        position                         = -106.775215, -24.594692, 85.506676
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2278,7 +2278,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0023
-        position                         = -106.775280, -24.604702, 85.406640
+        position                         = -106.775284, -24.604702, 85.406639
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2289,7 +2289,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0024
-        position                         = -106.775216, -24.604702, 85.606592
+        position                         = -106.775215, -24.604702, 85.606590
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2300,7 +2300,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0025
-        position                         = -94.060320, -24.604692, 85.506672
+        position                         = -94.060318, -24.604692, 85.506676
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2311,7 +2311,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_switch_1_0000
-        position                         = -76.310000, -13.800000, 76.390000
+        position                         = -76.309998, -13.800000, 76.389999
         reference_name                   = statics\light\light_switch_1
         rotation                         = 1.568117, -0.360882, -1.211384
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2322,7 +2322,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0011
-        position                         = -94.060320, -24.594692, 85.506672
+        position                         = -94.060318, -24.594692, 85.506676
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2333,7 +2333,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0026
-        position                         = -94.060320, -24.604692, 85.406680
+        position                         = -94.060318, -24.604692, 85.406677
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2344,7 +2344,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0031
-        position                         = -94.060320, -24.604692, 85.606672
+        position                         = -94.060318, -24.604692, 85.606674
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2355,7 +2355,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0027
-        position                         = -106.775216, -24.604692, 76.563040
+        position                         = -106.775215, -24.604692, 76.563042
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2366,7 +2366,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0012
-        position                         = -106.775216, -24.594692, 76.563040
+        position                         = -106.775215, -24.594692, 76.563042
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2377,7 +2377,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0028
-        position                         = -106.775216, -24.604692, 76.463040
+        position                         = -106.775215, -24.604692, 76.463043
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2388,7 +2388,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0032
-        position                         = -106.775216, -24.604692, 76.663040
+        position                         = -106.775215, -24.604692, 76.663040
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2399,7 +2399,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0011
-        position                         = -94.060320, -24.604702, 76.563040
+        position                         = -94.060318, -24.604702, 76.563042
         reference_name                   = statics\light\light_galogen_1
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2410,7 +2410,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0013
-        position                         = -94.060320, -24.594692, 76.563040
+        position                         = -94.060318, -24.594692, 76.563042
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2421,7 +2421,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0029
-        position                         = -94.060376, -24.604702, 76.463008
+        position                         = -94.060379, -24.604702, 76.463005
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2432,7 +2432,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0002
-        position                         = -71.134368, -11.022922, 77.561688
+        position                         = -71.134369, -11.022922, 77.561691
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2443,7 +2443,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0030
-        position                         = -94.060320, -24.604702, 76.662960
+        position                         = -94.060318, -24.604702, 76.662956
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = -0.000017, -1.570796, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2454,7 +2454,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white
-        position                         = -81.035528, -25.404456, 62.940092
+        position                         = -81.035530, -25.404455, 62.940090
         reference_name                   = statics\light\light_white
         rotation                         = -0.052792, 1.570948, 1.570783
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2465,7 +2465,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0003
-        position                         = -65.553216, -25.098010, 62.990476
+        position                         = -65.553215, -25.098009, 62.990475
         reference_name                   = statics\light\light_white
         rotation                         = -0.006332, 3.141456, 1.570774
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2476,7 +2476,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0004
-        position                         = -66.730612, -17.054398, 66.992456
+        position                         = -66.730614, -17.054398, 66.992455
         reference_name                   = statics\light\light_white
         rotation                         = 0.026407, 1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2487,7 +2487,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0005
-        position                         = -78.116512, -17.130356, 60.810012
+        position                         = -78.116508, -17.130356, 60.810013
         reference_name                   = statics\light\light_white
         rotation                         = 0.010453, -0.008272, 1.571557
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2498,7 +2498,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\light\light_big_1_0000
-        position                         = -71.269864, -1.063328, 64.622168
+        position                         = -71.269867, -1.063328, 64.622169
         reference_name                   = statics\light\light_big_1
         rotation                         = 0.000000, 1.570797, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2509,7 +2509,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0002
-        position                         = -68.048320, -21.195936, 63.828868
+        position                         = -68.048317, -21.195936, 63.828869
         reference_name                   = statics\light\light_alarm
         rotation                         = -1.534185, -0.000071, -1.570868
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2520,7 +2520,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0003
-        position                         = -76.314736, -21.117932, 55.259352
+        position                         = -76.314735, -21.117931, 55.259354
         reference_name                   = statics\light\light_alarm
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2531,7 +2531,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0004
-        position                         = -76.318168, -4.739145, 96.419200
+        position                         = -76.318169, -4.739145, 96.419197
         reference_name                   = statics\light\light_alarm
         rotation                         = -0.090749, -3.140722, 1.570875
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2542,7 +2542,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0009
-        position                         = -83.493320, -11.022849, 113.393424
+        position                         = -83.493317, -11.022849, 113.393425
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2553,7 +2553,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0002
-        position                         = -71.134376, -11.012913, 77.561688
+        position                         = -71.134377, -11.012913, 77.561691
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2564,7 +2564,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0014
-        position                         = -83.493320, -11.012840, 113.393424
+        position                         = -83.493317, -11.012840, 113.393425
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2575,7 +2575,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0033
-        position                         = -83.393280, -11.022849, 113.393360
+        position                         = -83.393280, -11.022849, 113.393356
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2586,7 +2586,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0034
-        position                         = -83.593232, -11.022849, 113.393424
+        position                         = -83.593231, -11.022849, 113.393425
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2619,7 +2619,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0037
-        position                         = -90.759528, -11.022842, 86.809288
+        position                         = -90.759529, -11.022842, 86.809288
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2630,7 +2630,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0038
-        position                         = -90.959528, -11.022842, 86.809288
+        position                         = -90.959526, -11.022842, 86.809288
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2641,7 +2641,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0005
-        position                         = -62.178400, -21.483924, 70.761872
+        position                         = -62.178398, -21.483925, 70.761871
         reference_name                   = statics\light\light_alarm
         rotation                         = 0.000000, -1.570401, -1.570439
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2652,7 +2652,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0006
-        position                         = -90.607752, -21.519404, 70.363944
+        position                         = -90.607750, -21.519403, 70.363945
         reference_name                   = statics\light\light_alarm
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2663,7 +2663,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0010
-        position                         = -46.014996, -14.873178, 67.037332
+        position                         = -46.014996, -14.873178, 67.037331
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2674,7 +2674,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0006
-        position                         = -71.034336, -11.022927, 77.561632
+        position                         = -71.034332, -11.022927, 77.561630
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141536
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2685,7 +2685,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0017
-        position                         = -46.014444, -14.863183, 67.037332
+        position                         = -46.014442, -14.863183, 67.037331
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2696,7 +2696,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0040
-        position                         = -45.915112, -14.878709, 67.037268
+        position                         = -45.915112, -14.878709, 67.037270
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2707,7 +2707,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0041
-        position                         = -46.114756, -14.867653, 67.037332
+        position                         = -46.114758, -14.867653, 67.037331
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000050, -0.000003, -3.086274
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2718,7 +2718,7 @@
         co_flags                         = 3
         flags                            = 0
         name                             = statics\light\light_white_0006
-        position                         = -113.118864, -25.087236, 96.727848
+        position                         = -113.118866, -25.087236, 96.727844
         reference_name                   = statics\light\light_white
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2729,7 +2729,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_0012
-        position                         = -91.026232, -11.022850, 96.071280
+        position                         = -91.026230, -11.022850, 96.071281
         reference_name                   = statics\light\light_galogen_1
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2740,7 +2740,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_box_0016
-        position                         = -91.026232, -11.012841, 96.071280
+        position                         = -91.026230, -11.012841, 96.071281
         reference_name                   = statics\light\light_galogen_1_box
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2751,7 +2751,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0035
-        position                         = -90.926192, -11.022849, 96.071224
+        position                         = -90.926193, -11.022849, 96.071220
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2762,7 +2762,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_galogen_1_nolight_0039
-        position                         = -91.126144, -11.022850, 96.071280
+        position                         = -91.126144, -11.022850, 96.071281
         reference_name                   = statics\light\light_galogen_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2773,7 +2773,7 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\light\light_alarm_0001
-        position                         = -72.795664, -13.096117, 72.720888
+        position                         = -72.795662, -13.096117, 72.720886
         reference_name                   = statics\light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2784,7 +2784,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_school_01_0001
-        position                         = -43.298708, -20.553184, 67.121576
+        position                         = -43.298710, -20.553185, 67.121574
         reference_name                   = statics\stol\stol_school_01
         rotation                         = -0.005102, 1.283445, 0.017262
         scale                            = 1.000000, 1.000000, 1.000000
