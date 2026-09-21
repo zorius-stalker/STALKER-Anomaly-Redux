@@ -311,7 +311,7 @@ end
 function disable_meet_nimble_info()
 	db.actor:disable_info_portion("actor_meet_nimble_room")		
 end
--- Функции для управления мостом.
+-- Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї ГіГЇГ°Г ГўГ«ГҐГ­ГЁГї Г¬Г®Г±ГІГ®Г¬.
 function bridge_down()
 	db.bridge_by_name["red_bridge"]:anim_forward()
 	db.actor:give_info_portion("red_bridge_down_done_2")	
@@ -1258,7 +1258,7 @@ end
 
 
 -- ----------------------------------------------------------------------------------------------------
--- Общие функции
+-- ГЋГЎГ№ГЁГҐ ГґГіГ­ГЄГ¶ГЁГЁ
 -- ----------------------------------------------------------------------------------------------------
 -- TODO: Remove all unused COP story functions
 
@@ -1556,7 +1556,7 @@ function unlock_smart(actor,npc,p)
 	end
 end
 
--- Принудительно апдейтит логику у объектов, переданных параметром. Пока работает только с НПС
+-- ГЏГ°ГЁГ­ГіГ¤ГЁГІГҐГ«ГјГ­Г® Г ГЇГ¤ГҐГ©ГІГЁГІ Г«Г®ГЈГЁГЄГі Гі Г®ГЎГєГҐГЄГІГ®Гў, ГЇГҐГ°ГҐГ¤Г Г­Г­Г»Гµ ГЇГ Г°Г Г¬ГҐГІГ°Г®Г¬. ГЏГ®ГЄГ  Г°Г ГЎГ®ГІГ ГҐГІ ГІГ®Г«ГјГЄГ® Г± ГЌГЏГ‘
 function update_npc_logic(actor, object, p)
 	--printf("UPDATE NPC LOGIC %s", device():time_global())
 	for k,v in pairs(p) do
@@ -2268,15 +2268,15 @@ function send_tip_task(actor,npc,p)
 	end
 end
 --[[
-Дать сталкеру небольшой пинок. Например чтоб скинуть его с возвышения.
-параметры: actor, npc, p[direction,bone,power,impulse,reverse=false]
-		1. direction - если строка, то считается, что это имя пути и в сторону
-				первой точки производится толчек. Если же это число, то оно
-				рассматривается как story_id персонажа от которого должен поступить хит.
-		2. bone - строка. Имя кости, по которой наносится удар.
-		3. power - сила удара
-		4. impulse - импульс
-		5. reverse (true/false) - изменение направления удара. по умолчанию false
+Г„Г ГІГј Г±ГІГ Г«ГЄГҐГ°Гі Г­ГҐГЎГ®Г«ГјГёГ®Г© ГЇГЁГ­Г®ГЄ. ГЌГ ГЇГ°ГЁГ¬ГҐГ° Г·ГІГ®ГЎ Г±ГЄГЁГ­ГіГІГј ГҐГЈГ® Г± ГўГ®Г§ГўГ»ГёГҐГ­ГЁГї.
+ГЇГ Г°Г Г¬ГҐГІГ°Г»: actor, npc, p[direction,bone,power,impulse,reverse=false]
+		1. direction - ГҐГ±Г«ГЁ Г±ГІГ°Г®ГЄГ , ГІГ® Г±Г·ГЁГІГ ГҐГІГ±Гї, Г·ГІГ® ГЅГІГ® ГЁГ¬Гї ГЇГіГІГЁ ГЁ Гў Г±ГІГ®Г°Г®Г­Гі
+				ГЇГҐГ°ГўГ®Г© ГІГ®Г·ГЄГЁ ГЇГ°Г®ГЁГ§ГўГ®Г¤ГЁГІГ±Гї ГІГ®Г«Г·ГҐГЄ. Г…Г±Г«ГЁ Г¦ГҐ ГЅГІГ® Г·ГЁГ±Г«Г®, ГІГ® Г®Г­Г®
+				Г°Г Г±Г±Г¬Г ГІГ°ГЁГўГ ГҐГІГ±Гї ГЄГ ГЄ story_id ГЇГҐГ°Г±Г®Г­Г Г¦Г  Г®ГІ ГЄГ®ГІГ®Г°Г®ГЈГ® Г¤Г®Г«Г¦ГҐГ­ ГЇГ®Г±ГІГіГЇГЁГІГј ГµГЁГІ.
+		2. bone - Г±ГІГ°Г®ГЄГ . Г€Г¬Гї ГЄГ®Г±ГІГЁ, ГЇГ® ГЄГ®ГІГ®Г°Г®Г© Г­Г Г­Г®Г±ГЁГІГ±Гї ГіГ¤Г Г°.
+		3. power - Г±ГЁГ«Г  ГіГ¤Г Г°Г 
+		4. impulse - ГЁГ¬ГЇГіГ«ГјГ±
+		5. reverse (true/false) - ГЁГ§Г¬ГҐГ­ГҐГ­ГЁГҐ Г­Г ГЇГ°Г ГўГ«ГҐГ­ГЁГї ГіГ¤Г Г°Г . ГЇГ® ГіГ¬Г®Г«Г·Г Г­ГЁГѕ false
 --]]
 function hit_npc(actor, npc, p)
 	local h = hit()
@@ -2308,17 +2308,17 @@ function hit_npc(actor, npc, p)
 end
 
 --[[
-Дать обьекту, заданному story_id, хит.
-параметры: actor, npc, p[sid,bone,power,impulse,hit_src=npc:position()]
-		1. sid - story_id обьекта, по которому наносится хит.
-		2. bone - строка. Имя кости, по которой наносится удар.
-		3. power - сила удара
-		4. impulse - импульс
-		5. hit_src - если число, то рассматривается как story_id обьекта, со стороны
-				которого наносится хит (он же является и инициатором хита), иначе это
-				точка (waypoint), из которой по объекту наносится хит.
-				Если не задано, то берется позиция обьекта, из которого была вызвана
-				данная функция.
+Г„Г ГІГј Г®ГЎГјГҐГЄГІГі, Г§Г Г¤Г Г­Г­Г®Г¬Гі story_id, ГµГЁГІ.
+ГЇГ Г°Г Г¬ГҐГІГ°Г»: actor, npc, p[sid,bone,power,impulse,hit_src=npc:position()]
+		1. sid - story_id Г®ГЎГјГҐГЄГІГ , ГЇГ® ГЄГ®ГІГ®Г°Г®Г¬Гі Г­Г Г­Г®Г±ГЁГІГ±Гї ГµГЁГІ.
+		2. bone - Г±ГІГ°Г®ГЄГ . Г€Г¬Гї ГЄГ®Г±ГІГЁ, ГЇГ® ГЄГ®ГІГ®Г°Г®Г© Г­Г Г­Г®Г±ГЁГІГ±Гї ГіГ¤Г Г°.
+		3. power - Г±ГЁГ«Г  ГіГ¤Г Г°Г 
+		4. impulse - ГЁГ¬ГЇГіГ«ГјГ±
+		5. hit_src - ГҐГ±Г«ГЁ Г·ГЁГ±Г«Г®, ГІГ® Г°Г Г±Г±Г¬Г ГІГ°ГЁГўГ ГҐГІГ±Гї ГЄГ ГЄ story_id Г®ГЎГјГҐГЄГІГ , Г±Г® Г±ГІГ®Г°Г®Г­Г»
+				ГЄГ®ГІГ®Г°Г®ГЈГ® Г­Г Г­Г®Г±ГЁГІГ±Гї ГµГЁГІ (Г®Г­ Г¦ГҐ ГїГўГ«ГїГҐГІГ±Гї ГЁ ГЁГ­ГЁГ¶ГЁГ ГІГ®Г°Г®Г¬ ГµГЁГІГ ), ГЁГ­Г Г·ГҐ ГЅГІГ®
+				ГІГ®Г·ГЄГ  (waypoint), ГЁГ§ ГЄГ®ГІГ®Г°Г®Г© ГЇГ® Г®ГЎГєГҐГЄГІГі Г­Г Г­Г®Г±ГЁГІГ±Гї ГµГЁГІ.
+				Г…Г±Г«ГЁ Г­ГҐ Г§Г Г¤Г Г­Г®, ГІГ® ГЎГҐГ°ГҐГІГ±Гї ГЇГ®Г§ГЁГ¶ГЁГї Г®ГЎГјГҐГЄГІГ , ГЁГ§ ГЄГ®ГІГ®Г°Г®ГЈГ® ГЎГ»Г«Г  ГўГ»Г§ГўГ Г­Г 
+				Г¤Г Г­Г­Г Гї ГґГіГ­ГЄГ¶ГЁГї.
 --]]
 function hit_obj(actor, npc, p)
 	local h = hit()
@@ -2414,9 +2414,9 @@ function hit_obj_fire_wound(actor, npc, p)
 end
 
 --[[
-Дать сталкеру небольшой пинок после смерти. Аналогично предыдущему, только направление хита теперь
-вычисляется через убийцу. Поэтому параметра direction нет.
-параметры: actor, npc, p[bone,power,impulse]
+Г„Г ГІГј Г±ГІГ Г«ГЄГҐГ°Гі Г­ГҐГЎГ®Г«ГјГёГ®Г© ГЇГЁГ­Г®ГЄ ГЇГ®Г±Г«ГҐ Г±Г¬ГҐГ°ГІГЁ. ГЂГ­Г Г«Г®ГЈГЁГ·Г­Г® ГЇГ°ГҐГ¤Г»Г¤ГіГ№ГҐГ¬Гі, ГІГ®Г«ГјГЄГ® Г­Г ГЇГ°Г ГўГ«ГҐГ­ГЁГҐ ГµГЁГІГ  ГІГҐГЇГҐГ°Гј
+ГўГ»Г·ГЁГ±Г«ГїГҐГІГ±Гї Г·ГҐГ°ГҐГ§ ГіГЎГЁГ©Г¶Гі. ГЏГ®ГЅГІГ®Г¬Гі ГЇГ Г°Г Г¬ГҐГІГ°Г  direction Г­ГҐГІ.
+ГЇГ Г°Г Г¬ГҐГІГ°Г»: actor, npc, p[bone,power,impulse]
 FIXME: killer:position() isn't working <-(Because you are fucking stupid)
 --]]
 function hit_by_killer(actor, npc, p)
@@ -2475,8 +2475,8 @@ function hit_npc_from_actor(actor, npc, p)
 end
 
 --[[
--- Хитует нпс от нпс, если задан один параметр (стори айди), то нпс с таким стори айди хитнет нпс у которого вызвали эту функцию.
--- если задано 2 стори айди , то нпс с 1-ым стори айди хитнет нпс со 2-ым стори айди.
+-- Г•ГЁГІГіГҐГІ Г­ГЇГ± Г®ГІ Г­ГЇГ±, ГҐГ±Г«ГЁ Г§Г Г¤Г Г­ Г®Г¤ГЁГ­ ГЇГ Г°Г Г¬ГҐГІГ° (Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ), ГІГ® Г­ГЇГ± Г± ГІГ ГЄГЁГ¬ Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ ГµГЁГІГ­ГҐГІ Г­ГЇГ± Гі ГЄГ®ГІГ®Г°Г®ГЈГ® ГўГ»Г§ГўГ Г«ГЁ ГЅГІГі ГґГіГ­ГЄГ¶ГЁГѕ.
+-- ГҐГ±Г«ГЁ Г§Г Г¤Г Г­Г® 2 Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ , ГІГ® Г­ГЇГ± Г± 1-Г»Г¬ Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ ГµГЁГІГ­ГҐГІ Г­ГЇГ± Г±Г® 2-Г»Г¬ Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ.
 function hit_npc_from_npc(actor, npc, p)
 	if p == nil then printf("Invalid parameter in function 'hit_npc_from_npc'!!!!") end
 	local h = hit()
@@ -2577,7 +2577,7 @@ function remove_npc(actor, npc, p)
 	end
 end
 
--- прибавить к указанному счётчику актёра 1
+-- ГЇГ°ГЁГЎГ ГўГЁГІГј ГЄ ГіГЄГ Г§Г Г­Г­Г®Г¬Гі Г±Г·ВёГІГ·ГЁГЄГі Г ГЄГІВёГ°Г  1
 function inc_counter(actor, npc, p)
 	if p and p[1] then
 		local inc_value = p[2] or 1
@@ -2614,7 +2614,7 @@ end
 
 
 ------------------------------------------------------------------------------------------------------------------------
--- постпроцесс и влияние удара в морду
+-- ГЇГ®Г±ГІГЇГ°Г®Г¶ГҐГ±Г± ГЁ ГўГ«ГЁГїГ­ГЁГҐ ГіГ¤Г Г°Г  Гў Г¬Г®Г°Г¤Гі
 function actor_punch(npc)
 	if db.actor:position():distance_to_sqr(npc:position()) > 4 then
 		return
@@ -2636,7 +2636,7 @@ function actor_punch(npc)
 	end
 end
 
--- забывание обиды
+-- Г§Г ГЎГ»ГўГ Г­ГЁГҐ Г®ГЎГЁГ¤Г»
 function clearAbuse(npc)
 	printf("CLEAR_ABUSE")
 	xr_abuse.clear_abuse(npc)
@@ -2679,7 +2679,7 @@ function turn_off_underpass_lamps(actor, npc)
 	end
 end
 
----Выключение динамической лампочки (hanging_lamp)
+---Г‚Г»ГЄГ«ГѕГ·ГҐГ­ГЁГҐ Г¤ГЁГ­Г Г¬ГЁГ·ГҐГ±ГЄГ®Г© Г«Г Г¬ГЇГ®Г·ГЄГЁ (hanging_lamp)
 function turn_off(actor, npc, p)
 	for k,v in pairs(p) do
 		local obj = get_story_object(v)
@@ -2697,7 +2697,7 @@ function turn_off_object(actor, npc)
 	npc:get_hanging_lamp():turn_off()
 end
 
----Включение динамической лампочки (hanging_lamp)
+---Г‚ГЄГ«ГѕГ·ГҐГ­ГЁГҐ Г¤ГЁГ­Г Г¬ГЁГ·ГҐГ±ГЄГ®Г© Г«Г Г¬ГЇГ®Г·ГЄГЁ (hanging_lamp)
 function turn_on(actor, npc, p)
 	for k,v in pairs(p) do
 		local obj = get_story_object(v)
@@ -2710,7 +2710,7 @@ function turn_on(actor, npc, p)
 	end
 end
 
----Включение и запуск динамической лампочки (hanging_lamp)
+---Г‚ГЄГ«ГѕГ·ГҐГ­ГЁГҐ ГЁ Г§Г ГЇГіГ±ГЄ Г¤ГЁГ­Г Г¬ГЁГ·ГҐГ±ГЄГ®Г© Г«Г Г¬ГЇГ®Г·ГЄГЁ (hanging_lamp)
 function turn_on_and_force(actor, npc, p)
 	local obj = get_story_object(p[1])
 	if not obj then
@@ -2724,7 +2724,7 @@ function turn_on_and_force(actor, npc, p)
 	obj:get_hanging_lamp():turn_on()
 end
 
----Выключение динамической лампочки и партиклов (hanging_lamp)
+---Г‚Г»ГЄГ«ГѕГ·ГҐГ­ГЁГҐ Г¤ГЁГ­Г Г¬ГЁГ·ГҐГ±ГЄГ®Г© Г«Г Г¬ГЇГ®Г·ГЄГЁ ГЁ ГЇГ Г°ГІГЁГЄГ«Г®Гў (hanging_lamp)
 function turn_off_and_force(actor, npc, p)
 	local obj = get_story_object(p[1])
 	if not obj then
@@ -2745,10 +2745,10 @@ function turn_off_object(actor, npc)
 end
 
 
--- Вызов этой функции отключит обработчик [combat] боя для персонажа.
--- Используется в случаях, когда все необходимые действия, такие как переключение на другую секцию,
--- уже выполнены, и повторно выполнять их во время боя нельзя (а условия секции [combat] проверяются на каждом
--- апдейте, когда персонаж в бою, если, конечно, не отключены вызовом этой функции).
+-- Г‚Г»Г§Г®Гў ГЅГІГ®Г© ГґГіГ­ГЄГ¶ГЁГЁ Г®ГІГЄГ«ГѕГ·ГЁГІ Г®ГЎГ°Г ГЎГ®ГІГ·ГЁГЄ [combat] ГЎГ®Гї Г¤Г«Гї ГЇГҐГ°Г±Г®Г­Г Г¦Г .
+-- Г€Г±ГЇГ®Г«ГјГ§ГіГҐГІГ±Гї Гў Г±Г«ГіГ·Г ГїГµ, ГЄГ®ГЈГ¤Г  ГўГ±ГҐ Г­ГҐГ®ГЎГµГ®Г¤ГЁГ¬Г»ГҐ Г¤ГҐГ©Г±ГІГўГЁГї, ГІГ ГЄГЁГҐ ГЄГ ГЄ ГЇГҐГ°ГҐГЄГ«ГѕГ·ГҐГ­ГЁГҐ Г­Г  Г¤Г°ГіГЈГіГѕ Г±ГҐГЄГ¶ГЁГѕ,
+-- ГіГ¦ГҐ ГўГ»ГЇГ®Г«Г­ГҐГ­Г», ГЁ ГЇГ®ГўГІГ®Г°Г­Г® ГўГ»ГЇГ®Г«Г­ГїГІГј ГЁГµ ГўГ® ГўГ°ГҐГ¬Гї ГЎГ®Гї Г­ГҐГ«ГјГ§Гї (Г  ГіГ±Г«Г®ГўГЁГї Г±ГҐГЄГ¶ГЁГЁ [combat] ГЇГ°Г®ГўГҐГ°ГїГѕГІГ±Гї Г­Г  ГЄГ Г¦Г¤Г®Г¬
+-- Г ГЇГ¤ГҐГ©ГІГҐ, ГЄГ®ГЈГ¤Г  ГЇГҐГ°Г±Г®Г­Г Г¦ Гў ГЎГ®Гѕ, ГҐГ±Г«ГЁ, ГЄГ®Г­ГҐГ·Г­Г®, Г­ГҐ Г®ГІГЄГ«ГѕГ·ГҐГ­Г» ГўГ»Г§Г®ГўГ®Г¬ ГЅГІГ®Г© ГґГіГ­ГЄГ¶ГЁГЁ).
 function disable_combat_handler(actor, npc)
 	if db.storage[npc:id()].combat then
 		db.storage[npc:id()].combat.enabled = false
@@ -2759,7 +2759,7 @@ function disable_combat_handler(actor, npc)
 	end
 end
 
--- Вызов этой функции отключит обработчик [combat_ignore] перехвата боя для персонажа.
+-- Г‚Г»Г§Г®Гў ГЅГІГ®Г© ГґГіГ­ГЄГ¶ГЁГЁ Г®ГІГЄГ«ГѕГ·ГЁГІ Г®ГЎГ°Г ГЎГ®ГІГ·ГЁГЄ [combat_ignore] ГЇГҐГ°ГҐГµГўГ ГІГ  ГЎГ®Гї Г¤Г«Гї ГЇГҐГ°Г±Г®Г­Г Г¦Г .
 function disable_combat_ignore_handler(actor, npc)
 	if db.storage[npc:id()].combat_ignore then
 		db.storage[npc:id()].combat_ignore.enabled = false
@@ -2767,7 +2767,7 @@ function disable_combat_ignore_handler(actor, npc)
 end
 
 -------------------------------------------------------------------------------------
--- Функции для работы с вертолётами
+-- Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г°Г ГЎГ®ГІГ» Г± ГўГҐГ°ГІГ®Г«ВёГІГ Г¬ГЁ
 -------------------------------------------------------------------------------------
 --[[
 function heli_set_enemy_actor(actor, npc)
@@ -2802,12 +2802,12 @@ end
 
 
 --'-----------------------------------------------------------------------------------
---' Функции для работы с погодными эффектами
+--' Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г°Г ГЎГ®ГІГ» Г± ГЇГ®ГЈГ®Г¤Г­Г»Г¬ГЁ ГЅГґГґГҐГЄГІГ Г¬ГЁ
 --'-----------------------------------------------------------------------------------
 
--- Принудительная установка погодных условий
--- =set_weather(<секция погоды>:true) - установка погоды сразу, false - через некоторое время
--- Будет использоваться на старте игры Зов Припяти и в сцене jup_b15 - утро после пьянки с Зулусом
+-- ГЏГ°ГЁГ­ГіГ¤ГЁГІГҐГ«ГјГ­Г Гї ГіГ±ГІГ Г­Г®ГўГЄГ  ГЇГ®ГЈГ®Г¤Г­Г»Гµ ГіГ±Г«Г®ГўГЁГ©
+-- =set_weather(<Г±ГҐГЄГ¶ГЁГї ГЇГ®ГЈГ®Г¤Г»>:true) - ГіГ±ГІГ Г­Г®ГўГЄГ  ГЇГ®ГЈГ®Г¤Г» Г±Г°Г Г§Гі, false - Г·ГҐГ°ГҐГ§ Г­ГҐГЄГ®ГІГ®Г°Г®ГҐ ГўГ°ГҐГ¬Гї
+-- ГЃГіГ¤ГҐГІ ГЁГ±ГЇГ®Г«ГјГ§Г®ГўГ ГІГјГ±Гї Г­Г  Г±ГІГ Г°ГІГҐ ГЁГЈГ°Г» Г‡Г®Гў ГЏГ°ГЁГЇГїГІГЁ ГЁ Гў Г±Г¶ГҐГ­ГҐ jup_b15 - ГіГІГ°Г® ГЇГ®Г±Г«ГҐ ГЇГјГїГ­ГЄГЁ Г± Г‡ГіГ«ГіГ±Г®Г¬
 function set_weather(actor, npc, p)
 	if(p[1]) then
 		if(p[2]=="true") then
@@ -2893,7 +2893,7 @@ function on_tutor_gameover_quickload()
 end
 
 
--- для смены работы
+-- Г¤Г«Гї Г±Г¬ГҐГ­Г» Г°Г ГЎГ®ГІГ»
 function get_stalker_for_new_job(actor, npc, p)
 	xr_gulag.find_stalker_for_job(npc,p[1])
 end
@@ -2919,11 +2919,11 @@ end
 ]]--
 
 --'-----------------------------------------------------------------------------------
---' Функции для работы с подспауном
+--' Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г°Г ГЎГ®ГІГ» Г± ГЇГ®Г¤Г±ГЇГ ГіГ­Г®Г¬
 --'-----------------------------------------------------------------------------------
 function spawn_object(actor, obj, p)
-		--' p[1] - секция кого спаунить
-		--' p[2] - имя патрульного пути где спа унить.
+		--' p[1] - Г±ГҐГЄГ¶ГЁГї ГЄГ®ГЈГ® Г±ГЇГ ГіГ­ГЁГІГј
+		--' p[2] - ГЁГ¬Гї ГЇГ ГІГ°ГіГ«ГјГ­Г®ГЈГ® ГЇГіГІГЁ ГЈГ¤ГҐ Г±ГЇГ  ГіГ­ГЁГІГј.
 	local spawn_sect = p[1]
 	if spawn_sect == nil then
 		printf("Wrong spawn section for 'spawn_object' function %s. For object %s", tostring(spawn_sect), obj:name())
@@ -2980,8 +2980,8 @@ function jup_b219_restore_gate()
 end
 
 function spawn_corpse(actor, obj, p)
-		--' p[1] - секция кого спаунить
-		--' p[2] - имя патрульного пути где спаунить.
+		--' p[1] - Г±ГҐГЄГ¶ГЁГї ГЄГ®ГЈГ® Г±ГЇГ ГіГ­ГЁГІГј
+		--' p[2] - ГЁГ¬Гї ГЇГ ГІГ°ГіГ«ГјГ­Г®ГЈГ® ГЇГіГІГЁ ГЈГ¤ГҐ Г±ГЇГ ГіГ­ГЁГІГј.
 	local spawn_sect = p[1]
 	if spawn_sect == nil then
 		printf("Wrong spawn section for 'spawn_corpse' function %s. For object %s", tostring(spawn_sect), obj:name())
@@ -3006,8 +3006,8 @@ end
 
 
 function spawn_object_in(actor, obj, p)
-	--' p[1] - секция кого спаунить
-	--' p[2] - стори айди обьекта в который спавнить
+	--' p[1] - Г±ГҐГЄГ¶ГЁГї ГЄГ®ГЈГ® Г±ГЇГ ГіГ­ГЁГІГј
+	--' p[2] - Г±ГІГ®Г°ГЁ Г Г©Г¤ГЁ Г®ГЎГјГҐГЄГІГ  Гў ГЄГ®ГІГ®Г°Г»Г© Г±ГЇГ ГўГ­ГЁГІГј
 	local spawn_sect = p[1]
 	if spawn_sect == nil then
 		printf("Wrong spawn section for 'spawn_object' function %s. For object %s", tostring(spawn_sect), obj:name())
@@ -3034,8 +3034,8 @@ end
 
 
 function spawn_npc_in_zone(actor, obj, p)
-	--' p[1] - секция кого спаунить
-	--' p[2] - имя зоны в которой спаунить.
+	--' p[1] - Г±ГҐГЄГ¶ГЁГї ГЄГ®ГЈГ® Г±ГЇГ ГіГ­ГЁГІГј
+	--' p[2] - ГЁГ¬Гї Г§Г®Г­Г» Гў ГЄГ®ГІГ®Г°Г®Г© Г±ГЇГ ГіГ­ГЁГІГј.
 	local spawn_sect = p[1]
 	if spawn_sect == nil then
 		printf("Wrong spawn section for 'spawn_object' function %s. For object %s", tostring(spawn_sect), obj:name())
@@ -3116,7 +3116,7 @@ function anim_obj_stop(actor, npc, p)
 	end
 end
 
--- Функции для работы с огненными зонами.
+-- Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г°Г ГЎГ®ГІГ» Г± Г®ГЈГ­ГҐГ­Г­Г»Г¬ГЁ Г§Г®Г­Г Г¬ГЁ.
 --[[
 function turn_on_fire_zone(actor, npc, p)
 	bind_campfire.fire_zones_table[ p[1] ]:turn_on()
@@ -3127,7 +3127,7 @@ function turn_off_fire_zone(actor, npc, p)
 end
 ]]--
 --'-----------------------------------------------------------------------------------
---' Функции для отыгрывания звука
+--' Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г®ГІГ»ГЈГ°Г»ГўГ Г­ГЁГї Г§ГўГіГЄГ 
 --'-----------------------------------------------------------------------------------
 function play_sound_on_actor(actor,obj,p)
 	local snd = sound_object(p[1])
@@ -3629,7 +3629,7 @@ function set_task_failed(actor,npc,p)
 	end
 end
 
--- Функции для работы с отношениями
+-- Г”ГіГ­ГЄГ¶ГЁГЁ Г¤Г«Гї Г°Г ГЎГ®ГІГ» Г± Г®ГІГ­Г®ГёГҐГ­ГЁГїГ¬ГЁ
 
 function actor_friend(actor, npc)
 	printf("_bp: xr_effects: actor_friend(): npc='%s': time=%d", npc:name(), time_global())
@@ -3668,7 +3668,7 @@ function set_squad_friend_to_actor(actor, npc, p)
 	squad:set_squad_relation("friend")
 end
 
---Сделать актера врагом к отряду, передается имя отряда
+--Г‘Г¤ГҐГ«Г ГІГј Г ГЄГІГҐГ°Г  ГўГ°Г ГЈГ®Г¬ ГЄ Г®ГІГ°ГїГ¤Гі, ГЇГҐГ°ГҐГ¤Г ГҐГІГ±Гї ГЁГ¬Гї Г®ГІГ°ГїГ¤Г 
 function set_squad_enemy_to_actor( actor, npc, p)
 	local story_id = p[1]
 	local squad = get_story_squad(story_id)
@@ -4214,7 +4214,7 @@ function seize_money_to_npc(actor, npc, p)
 	end
 end
 
--- Передача предмета от непися к неписю
+-- ГЏГҐГ°ГҐГ¤Г Г·Г  ГЇГ°ГҐГ¤Г¬ГҐГІГ  Г®ГІ Г­ГҐГЇГЁГ±Гї ГЄ Г­ГҐГЇГЁГ±Гѕ
 -- relocate_item(item_name:story_id_from:story_id_to)
 function relocate_item(actor, npc, p)
 	local item = p and p[1]
@@ -4235,7 +4235,7 @@ function relocate_item(actor, npc, p)
 	end
 end
 
--- Сделать сквады врагами, передаются два сквада set_squads_enemies(squad_name_1:squad_name_2)
+-- Г‘Г¤ГҐГ«Г ГІГј Г±ГЄГўГ Г¤Г» ГўГ°Г ГЈГ Г¬ГЁ, ГЇГҐГ°ГҐГ¤Г ГѕГІГ±Гї Г¤ГўГ  Г±ГЄГўГ Г¤Г  set_squads_enemies(squad_name_1:squad_name_2)
 function set_squads_enemies(actor, npc, p)
 	if (p[1] == nil or p[2] == nil) then
 		printf("Wrong parameters in function set_squad_enemies")
@@ -4280,12 +4280,12 @@ function jup_b16_play_particle_and_sound(actor, npc, p)
 	particles_table[p[1]].particle :play_at_pos(patrol(npc:name().."_particle"):point(0))
 	--particles_table[p[1]].sound    :play_at_pos(actor, patrol(npc:name().."_particle"):point(0), 0, sound_object.s3d)
 end
---Функция установки состояния видимости кровососа.
--- Возможный набор параметров --> story_id:visibility_state(можно вызывать откуда угодно) или visibility_state(если вызывается из кастомдаты кровососа)
+--Г”ГіГ­ГЄГ¶ГЁГї ГіГ±ГІГ Г­Г®ГўГЄГЁ Г±Г®Г±ГІГ®ГїГ­ГЁГї ГўГЁГ¤ГЁГ¬Г®Г±ГІГЁ ГЄГ°Г®ГўГ®Г±Г®Г±Г .
+-- Г‚Г®Г§Г¬Г®Г¦Г­Г»Г© Г­Г ГЎГ®Г° ГЇГ Г°Г Г¬ГҐГІГ°Г®Гў --> story_id:visibility_state(Г¬Г®Г¦Г­Г® ГўГ»Г§Г»ГўГ ГІГј Г®ГІГЄГіГ¤Г  ГіГЈГ®Г¤Г­Г®) ГЁГ«ГЁ visibility_state(ГҐГ±Г«ГЁ ГўГ»Г§Г»ГўГ ГҐГІГ±Гї ГЁГ§ ГЄГ Г±ГІГ®Г¬Г¤Г ГІГ» ГЄГ°Г®ГўГ®Г±Г®Г±Г )
 --  visibility_state -->
---						0 - невидимый
---						1 - полувидимый
---						2 - полностью видимый
+--						0 - Г­ГҐГўГЁГ¤ГЁГ¬Г»Г©
+--						1 - ГЇГ®Г«ГіГўГЁГ¤ГЁГ¬Г»Г©
+--						2 - ГЇГ®Г«Г­Г®Г±ГІГјГѕ ГўГЁГ¤ГЁГ¬Г»Г©
 function set_bloodsucker_state(actor, npc, p)
 	if (p and p[1]) == nil then printf("Wrong parameters in function 'set_bloodsucker_state'!!!") end
 	local state = p[1]
@@ -4302,14 +4302,14 @@ function set_bloodsucker_state(actor, npc, p)
 	end
 end
 
---Функция вставки предмета в определенную точку, сделал для сцены б57
+--Г”ГіГ­ГЄГ¶ГЁГї ГўГ±ГІГ ГўГЄГЁ ГЇГ°ГҐГ¤Г¬ГҐГІГ  Гў Г®ГЇГ°ГҐГ¤ГҐГ«ГҐГ­Г­ГіГѕ ГІГ®Г·ГЄГі, Г±Г¤ГҐГ«Г Г« Г¤Г«Гї Г±Г¶ГҐГ­Г» ГЎ57
 function drop_object_item_on_point(actor, npc, p)
 	local drop_object = db.actor:object(p[1])
 	local drop_point  = patrol(p[2]):point(0)
 	db.actor:drop_item_and_teleport(drop_object, drop_point)
 end
 
---Функция отнятия предмета у игрока
+--Г”ГіГ­ГЄГ¶ГЁГї Г®ГІГ­ГїГІГЁГї ГЇГ°ГҐГ¤Г¬ГҐГІГ  Гі ГЁГЈГ°Г®ГЄГ 
 function remove_item(actor, npc, p)
 	local sec = p[1]
 	if not (sec) then
@@ -4335,7 +4335,7 @@ function remove_item(actor, npc, p)
 	end
 end
 
--- Сюжетное сохранение в важных местах
+-- Г‘ГѕГ¦ГҐГІГ­Г®ГҐ Г±Г®ГµГ°Г Г­ГҐГ­ГЁГҐ Гў ГўГ Г¦Г­Г»Гµ Г¬ГҐГ±ГІГ Гµ
 function scenario_autosave(actor, npc, p)
 	local save_name = p[1]
 	if save_name == nil then
@@ -4442,7 +4442,7 @@ function relocate_item_b29(actor, npc, p)
 	end
 end
 
--- Функция ресетит секвенсную звукокую тему у непися. by peacemaker, hein, redstain
+-- Г”ГіГ­ГЄГ¶ГЁГї Г°ГҐГ±ГҐГІГЁГІ Г±ГҐГЄГўГҐГ­Г±Г­ГіГѕ Г§ГўГіГЄГ®ГЄГіГѕ ГІГҐГ¬Гі Гі Г­ГҐГЇГЁГ±Гї. by peacemaker, hein, redstain
 function reset_sound_npc(actor, npc, p)
 	local obj_id = npc:id()
 	if obj_id and xr_sound.sound_table and xr_sound.sound_table[obj_id] then
@@ -4791,7 +4791,7 @@ function oasis_heal()
 	db.actor:change_satiety(0.01)
 end
 
---Функция принимает только одно значение, определяющее для какой групировки запускается. доступные значения [duty, freedom]
+--Г”ГіГ­ГЄГ¶ГЁГї ГЇГ°ГЁГ­ГЁГ¬Г ГҐГІ ГІГ®Г«ГјГЄГ® Г®Г¤Г­Г® Г§Г­Г Г·ГҐГ­ГЁГҐ, Г®ГЇГ°ГҐГ¤ГҐГ«ГїГѕГ№ГҐГҐ Г¤Г«Гї ГЄГ ГЄГ®Г© ГЈГ°ГіГЇГЁГ°Г®ГўГЄГЁ Г§Г ГЇГіГ±ГЄГ ГҐГІГ±Гї. Г¤Г®Г±ГІГіГЇГ­Г»ГҐ Г§Г­Г Г·ГҐГ­ГЁГї [duty, freedom]
 function jup_b221_play_main(actor, npc, p)
 	local info_table = {}
 	local main_theme
@@ -4803,7 +4803,7 @@ function jup_b221_play_main(actor, npc, p)
 	if (p and p[1]) == nil then
 		printf("No such parameters in function 'jup_b221_play_main'")
 	end
---Составляем таблицу инфопоршинов определяющих доступность той или иной темы, определяем префиксы темы, ответа и реакции, соответственно для долга или для свободы.
+--Г‘Г®Г±ГІГ ГўГ«ГїГҐГ¬ ГІГ ГЎГ«ГЁГ¶Гі ГЁГ­ГґГ®ГЇГ®Г°ГёГЁГ­Г®Гў Г®ГЇГ°ГҐГ¤ГҐГ«ГїГѕГ№ГЁГµ Г¤Г®Г±ГІГіГЇГ­Г®Г±ГІГј ГІГ®Г© ГЁГ«ГЁ ГЁГ­Г®Г© ГІГҐГ¬Г», Г®ГЇГ°ГҐГ¤ГҐГ«ГїГҐГ¬ ГЇГ°ГҐГґГЁГЄГ±Г» ГІГҐГ¬Г», Г®ГІГўГҐГІГ  ГЁ Г°ГҐГ ГЄГ¶ГЁГЁ, Г±Г®Г®ГІГўГҐГІГ±ГІГўГҐГ­Г­Г® Г¤Г«Гї Г¤Г®Г«ГЈГ  ГЁГ«ГЁ Г¤Г«Гї Г±ГўГ®ГЎГ®Г¤Г».
 	if tostring(p[1]) == "duty" then
 		info_table = {
 			[1] = "jup_b25_freedom_flint_gone",
@@ -4831,14 +4831,14 @@ function jup_b221_play_main(actor, npc, p)
 	else
 		printf("Wrong parameters in function 'jup_b221_play_main'")
 	end
---Составляем таблицу достыпных тем(тлько номера тем).
+--Г‘Г®Г±ГІГ ГўГ«ГїГҐГ¬ ГІГ ГЎГ«ГЁГ¶Гі Г¤Г®Г±ГІГ»ГЇГ­Г»Гµ ГІГҐГ¬(ГІГ«ГјГЄГ® Г­Г®Г¬ГҐГ°Г  ГІГҐГ¬).
 	for k,v in pairs(info_table) do
 		if (has_alife_info(v)) and (not has_alife_info(main_theme .. tostring(k) .. "_played")) then
 			table.insert(reachable_theme,k)
 --			printf("jup_b221_play_main: table reachable_theme ------------------------------> [%s]", tostring(k))
 		end
 	end
---Если таблица доступных тем пуста играем ответ. Если же она не пуста играем основную тему. Если играем основную тему заносим значение счетчика для повторного выполнения функции. Тему выбираем по рандому.
+--Г…Г±Г«ГЁ ГІГ ГЎГ«ГЁГ¶Г  Г¤Г®Г±ГІГіГЇГ­Г»Гµ ГІГҐГ¬ ГЇГіГ±ГІГ  ГЁГЈГ°Г ГҐГ¬ Г®ГІГўГҐГІ. Г…Г±Г«ГЁ Г¦ГҐ Г®Г­Г  Г­ГҐ ГЇГіГ±ГІГ  ГЁГЈГ°Г ГҐГ¬ Г®Г±Г­Г®ГўГ­ГіГѕ ГІГҐГ¬Гі. Г…Г±Г«ГЁ ГЁГЈГ°Г ГҐГ¬ Г®Г±Г­Г®ГўГ­ГіГѕ ГІГҐГ¬Гі Г§Г Г­Г®Г±ГЁГ¬ Г§Г­Г Г·ГҐГ­ГЁГҐ Г±Г·ГҐГІГ·ГЁГЄГ  Г¤Г«Гї ГЇГ®ГўГІГ®Г°Г­Г®ГЈГ® ГўГ»ГЇГ®Г«Г­ГҐГ­ГЁГї ГґГіГ­ГЄГ¶ГЁГЁ. Г’ГҐГ¬Гі ГўГ»ГЎГЁГ°Г ГҐГ¬ ГЇГ® Г°Г Г­Г¤Г®Г¬Гі.
 	if #reachable_theme ~= 0 then
 		disable_info(info_need_reply)
 		theme_to_play = reachable_theme[math.random(1, #reachable_theme)]
@@ -4965,7 +4965,7 @@ function show_freeplay_dialog(actor, npc, p)
 	end
 end
 
--- Только для state_mgr
+-- Г’Г®Г«ГјГЄГ® Г¤Г«Гї state_mgr
 function get_best_detector(npc)
 	local detectors = { "detector_simple", "detector_advanced", "detector_elite", "detector_scientific" }
 	for k,v in pairs(detectors) do
@@ -4988,7 +4988,7 @@ function hide_best_detector(npc)
 	end
 end
 
--- Инфопоршны для синхронизации анимации нпс с прочими действиями, и для других целей
+-- Г€Г­ГґГ®ГЇГ®Г°ГёГ­Г» Г¤Г«Гї Г±ГЁГ­ГµГ°Г®Г­ГЁГ§Г Г¶ГЁГЁ Г Г­ГЁГ¬Г Г¶ГЁГЁ Г­ГЇГ± Г± ГЇГ°Г®Г·ГЁГ¬ГЁ Г¤ГҐГ©Г±ГІГўГЁГїГ¬ГЁ, ГЁ Г¤Г«Гї Г¤Г°ГіГЈГЁГµ Г¶ГҐГ«ГҐГ©
 function pri_a18_radio_start(actor, npc)
 	db.actor:give_info_portion("pri_a18_radio_start")
 end
@@ -5138,11 +5138,11 @@ end
 
 
 function create_cutscene_actor_with_weapon(actor, npc, p)
-	--' p[1] - секция кого спаунить
-	--' p[2] - имя патрульного пути где спаунить.
-	--' p[3] - точка патрульного пути
-	--' p[4] - поворот по оси Y
-	--' p[5] - принудительный слот - будет работать даже при disable_ui
+	--' p[1] - Г±ГҐГЄГ¶ГЁГї ГЄГ®ГЈГ® Г±ГЇГ ГіГ­ГЁГІГј
+	--' p[2] - ГЁГ¬Гї ГЇГ ГІГ°ГіГ«ГјГ­Г®ГЈГ® ГЇГіГІГЁ ГЈГ¤ГҐ Г±ГЇГ ГіГ­ГЁГІГј.
+	--' p[3] - ГІГ®Г·ГЄГ  ГЇГ ГІГ°ГіГ«ГјГ­Г®ГЈГ® ГЇГіГІГЁ
+	--' p[4] - ГЇГ®ГўГ®Г°Г®ГІ ГЇГ® Г®Г±ГЁ Y
+	--' p[5] - ГЇГ°ГЁГ­ГіГ¤ГЁГІГҐГ«ГјГ­Г»Г© Г±Г«Г®ГІ - ГЎГіГ¤ГҐГІ Г°Г ГЎГ®ГІГ ГІГј Г¤Г Г¦ГҐ ГЇГ°ГЁ disable_ui
 	local spawn_sect = p[1]
 	if spawn_sect == nil then
 		printf("Wrong spawn section for 'spawn_object' function %s. For object %s", tostring(spawn_sect), obj:name())
@@ -5210,12 +5210,12 @@ function create_cutscene_actor_with_weapon(actor, npc, p)
 	end
 end
 
--- Заставить играть уникальные анимации сна(у кровососа)
+-- Г‡Г Г±ГІГ ГўГЁГІГј ГЁГЈГ°Г ГІГј ГіГ­ГЁГЄГ Г«ГјГ­Г»ГҐ Г Г­ГЁГ¬Г Г¶ГЁГЁ Г±Г­Г (Гі ГЄГ°Г®ГўГ®Г±Г®Г±Г )
 function set_force_sleep_animation(actor, npc, p)
 	local num = p[1]
 	npc:force_stand_sleep_animation(tonumber(num))
 end
--- Убрать уникальные анимации сна(у кровососа)
+-- Г“ГЎГ°Г ГІГј ГіГ­ГЁГЄГ Г«ГјГ­Г»ГҐ Г Г­ГЁГ¬Г Г¶ГЁГЁ Г±Г­Г (Гі ГЄГ°Г®ГўГ®Г±Г®Г±Г )
 function release_force_sleep_animation(actor, npc)
 	npc:release_stand_sleep_animation()
 end
@@ -5231,8 +5231,8 @@ function zat_b33_pic_snag_container(actor, npc)
 	end
 end
 
---Отключение воздействия вражеского нпс на индикатор видимости врага на хаде игрока.
---Исп. только из логики нпс.
+--ГЋГІГЄГ«ГѕГ·ГҐГ­ГЁГҐ ГўГ®Г§Г¤ГҐГ©Г±ГІГўГЁГї ГўГ°Г Г¦ГҐГ±ГЄГ®ГЈГ® Г­ГЇГ± Г­Г  ГЁГ­Г¤ГЁГЄГ ГІГ®Г° ГўГЁГ¤ГЁГ¬Г®Г±ГІГЁ ГўГ°Г ГЈГ  Г­Г  ГµГ Г¤ГҐ ГЁГЈГ°Г®ГЄГ .
+--Г€Г±ГЇ. ГІГ®Г«ГјГЄГ® ГЁГ§ Г«Г®ГЈГЁГЄГЁ Г­ГЇГ±.
 function set_visual_memory_enabled(actor, npc, p)
 	if (p and p[1]) and (tonumber(p[1]) >= 0) and (tonumber(p[1]) <= 1) then
 		local boolval = false
@@ -6146,7 +6146,7 @@ end
 function setup_base_defense_fail_conditions(actor,npc,p)
 	save_var(db.actor,"base_defense_level",level.name())
 end
---// AWR (Функция отправки сообщения об окончании времени, отключение ламп, закрытия UI)
+--// AWR (Г”ГіГ­ГЄГ¶ГЁГї Г®ГІГЇГ°Г ГўГЄГЁ Г±Г®Г®ГЎГ№ГҐГ­ГЁГї Г®ГЎ Г®ГЄГ®Г­Г·Г Г­ГЁГЁ ГўГ°ГҐГ¬ГҐГ­ГЁ, Г®ГІГЄГ«ГѕГ·ГҐГ­ГЁГҐ Г«Г Г¬ГЇ, Г§Г ГЄГ°Г»ГІГЁГї UI)
 function awr_timer_msg_off(actor,npc,p)
 	local npc_name = npc:section()
 	if not (db.actor:has_info(string.format("awr_%s_dead", npc_name))) then
@@ -6161,15 +6161,6 @@ function awr_timer_msg_off(actor,npc,p)
 end
 
 --// REDUX
-
-function spawn_strelok_note(actor)
-    spawn_object(nil, nil, {
-        "strelok_notes",
-        "pol_smart_terrain_3_1_guard_2_look",
-        0,
-        0
-    })
-end
 
 function spawn_strelok_note_random(actor)
 
@@ -6188,4 +6179,4 @@ function spawn_strelok_note_random(actor)
         0
     })
 
-end
+end
