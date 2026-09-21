@@ -1,7 +1,7 @@
 local pos_itms = {
 
-    ["drx_x8_documents"] = {
-        "x8_documents_spawn",
+    ["strelok_notes"] = {
+        "agru_strelok_notes_spawn_point",
         0
     },
 
