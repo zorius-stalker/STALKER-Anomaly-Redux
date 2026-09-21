@@ -1,0 +1,93 @@
+local pos_itms = {
+
+    ["drx_x8_documents"] = {
+        "x8_documents_spawn",
+        0
+    },
+
+    ["drx_x16_documents"] = {
+        {
+            "x16_documents_spawn_1",
+            "x16_documents_spawn_2",
+            "x16_documents_spawn_3"
+        },
+        0
+    },
+
+}
+
+function xr_effects.spawn_item_at_pos_redux(actor, npc, p)
+
+    if not (p and p[1]) then
+        return
+    end
+
+    local item_name = p[1]
+    local item_data = pos_itms[item_name]
+
+    if not item_data then
+        printe(
+            "!ERROR: spawn_item_at_pos | no info found for item [%s]",
+            item_name
+        )
+        return
+    end
+
+    local path_data = item_data[1]
+    local index = item_data[2] or 0
+
+    local path_name
+
+
+    if type(path_data) == "string" then
+
+        path_name = path_data
+
+    elseif type(path_data) == "table" then
+
+        if #path_data == 0 then
+            printe(
+                "!ERROR: spawn_item_at_pos | no paths found for item [%s]",
+                item_name
+            )
+            return
+        end
+
+        path_name = path_data[math.random(#path_data)]
+
+    else
+
+        printe(
+            "!ERROR: spawn_item_at_pos | invalid path data for item [%s]",
+            item_name
+        )
+        return
+
+    end
+
+    if not level.patrol_path_exists(path_name) then
+        printe(
+            "!ERROR: spawn_item_at_pos | path [%s] does not exist for item [%s]",
+            path_name,
+            item_name
+        )
+        return
+    end
+
+    local ptr = patrol(path_name)
+
+    local se_obj = alife_create(
+        item_name,
+        ptr:point(index),
+        ptr:level_vertex_id(0),
+        ptr:game_vertex_id(0)
+    )
+
+    if not se_obj then
+        printe(
+            "!ERROR: spawn_item_at_pos | unable to spawn [%s]",
+            item_name
+        )
+    end
+
+end
