@@ -1,0 +1,103 @@
+table.insert(ui_sleep_dialog.sleep_zones, "pol_farm_sleep")
+
+--- PDA sleep zone script by: NLTP_ASHES   
+
+pda_fill_primary_objects = pda.fill_primary_objects 
+pda.fill_primary_objects = function()
+
+    pda_fill_primary_objects()
+
+    local sleep_zones_tbl = {
+    "pol_farm_sleep_id"
+    }
+
+    for i=1,#sleep_zones_tbl do
+        local obj_id = get_story_object_id(sleep_zones_tbl[i])
+        if level.map_has_object_spot(obj_id, "ui_pda2_actor_sleep_location") == 0 then
+            	level.map_add_object_spot_ser(obj_id, "ui_pda2_actor_sleep_location", "st_ui_pda_sleep_place")
+        end
+    end
+end
+
+
+--- Level add script by: XCVB   
+
+REDUX = {
+
+	["y04_pole"] = {
+
+		-- level id
+		id = 34,
+
+		-- dynamic_news_helper.script
+		dyn_news = {
+		{-138.68,-19.67,-39.56},
+		{-106.68,0.27,73.55},
+		{-124.15,-0.20,166.70},
+		{42.66,0.00,142.58},
+		{-33,-39,-209},
+		{46,6,293},
+		},
+
+		-- global_position.script
+		global_pos = { 2150.0, 1000.0, 0.0 },
+
+		links_del = {},
+
+		links_add = {},
+
+		route_map = "pol",
+
+		new_routes = {},
+
+		delete_routes = {},
+
+		add_routes = {},
+
+		-- pda.script
+		pda_hints = {
+		{target="pol_smart_terrain_1_2_anomaly_spot",			hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
+		{target="pol_smart_terrain_1_2_transformator_anomaly_spot",	hint="st_pol_smart_terrain_1_2_transformator_anomaly_spot_name"},
+		{target="pol_smart_terrain_3_1_spot",		        	hint="st_pol_smart_terrain_3_1_name"},
+		{target="pol_smart_terrain_1_1_spot",		        	hint="st_pol_smart_terrain_1_1_name"},
+		{target="pol_smart_terrain_2_1_spot",		        	hint="st_pol_smart_terrain_2_1_name"},
+		{target="pol_smart_terrain_2_2_spot",		        	hint="st_pol_smart_terrain_2_2_name"},
+		{target="pol_smart_terrain_2_3_spot",		        	hint="st_pol_smart_terrain_2_3_name"},
+		{target="pol_smart_terrain_2_6_spot",		        	hint="st_pol_smart_terrain_2_6_name"},
+		{target="pol_smart_terrain_1_3_spot",		        	hint="st_pol_smart_terrain_1_3_name"},
+		{target="pol_sim_1_spot",		      				hint="st_pol_sim_1_name"},
+		{target="pol_smart_terrain_3_2_spot",		        	hint="st_pol_smart_terrain_3_2_name"},
+		{target="pol_smart_terrain_2_4_spot",		        	hint="st_pol_smart_terrain_2_4_name"},
+		{target="pol_smart_terrain_1_4_spot",		        	hint="st_pol_smart_terrain_1_4_name"},
+		},
+	},
+}
+
+function actor_on_first_update()
+
+	for lname, t in pairs(REDUX) do
+
+		-- dynamic_news_helper.script
+		if (dynamic_news_helper.level_points[lname]) then
+			if #t.dyn_news > 0 then
+				dynamic_news_helper.level_points[lname] = {}
+			end
+			for i = 1, #t.dyn_news do
+				table.insert(dynamic_news_helper.level_points[lname], t.dyn_news[i])
+			end
+		end
+
+		-- pda.script
+		if t.pda_hints then
+			for idx, pda_t in ipairs(t.pda_hints) do
+				if pda and pda.primary_objects_tbl then
+					table.insert(pda.primary_objects_tbl, { target = pda_t.target, hint = pda_t.hint })
+				end
+			end
+		end
+	end
+end
+
+function on_game_start()
+	RegisterScriptCallback("actor_on_first_update", actor_on_first_update)
+end
