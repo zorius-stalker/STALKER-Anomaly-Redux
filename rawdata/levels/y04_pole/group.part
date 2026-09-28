@@ -3,10 +3,121 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 0
+        objects_count                    = 2
         version                          = 0
  
 [modif]
         name                             =
         time                             = 0
+ 
+[object_0]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 1
+        name                             = dynamic_item_spawns\itm_pol_ammo
+        position                         = 48.823273, 13.575914, 291.702515
+        ref_name                         = dynamic_item_spawns\itm_pol_ammo
+        rotation                         = 0.000000, 0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_0_ingroup_0]
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_itm_pol_ammo_47
+        position                         = 48.823273, 13.575914, 291.702515
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_0_ingroup_0_spawndata]
+        000001                           = 1
+        000002                           = "ammo_9x18_fmj"
+        000003                           = "y04_pole_item_ammo_9x18_fmj"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -44.863724, -39.018608, -255.433914
+        000007                           = -0.000007, -0.000000, -0.000014
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\weapons\wpn_ammo\ammo_9x18_fmj"
+        000028                           = 0
+        000029                           = 1.000000
+        000030                           = 0
+        000031                           = 20
+        fl                               = 0
+        name                             = ammo_9x18_fmj
+ 
+[object_1]
+        clsid                            = 0
+        co_flags                         = 0
+        ingroup_count                    = 1
+        name                             = dynamic_item_spawns\itm_pol_misc
+        position                         = -134.872192, 0.000000, 157.722733
+        ref_name                         = dynamic_item_spawns\itm_pol_misc
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_1_ingroup_0]
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = y04_pole_item_itm_pol_misc_252
+        position                         = -134.872192, 0.000000, 157.722733
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1_ingroup_0_spawndata]
+        000001                           = 1
+        000002                           = "radio_connections_pda"
+        000003                           = ""
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -193
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\devices\dev_pda\dev_pda"
+        000028                           = 0
+        000029                           = 1.000000
+        000030                           = 0
+        fl                               = 0
+        name                             = radio_connections_pda
  

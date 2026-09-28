@@ -1123,6 +1123,7 @@
         item_mesh_name_0006              = equipment_box_03
         item_mesh_name_0007              = equipment_rucksack_01
         item_mesh_name_0008              = light_gas_1
+        item_mesh_name_0009              = balon_01
         item_object_name_0000            = levels\meadow\meadow_sector
         item_object_name_0001            = statics\fireplace\fireplace_2_04
         item_object_name_0002            = dynamics\equipment_cache\equipment_electric_box_02
@@ -1132,7 +1133,8 @@
         item_object_name_0006            = dynamics\equipment_cache\equipment_box_03
         item_object_name_0007            = dynamics\equipment_cache\equipment_rucksack_01_06
         item_object_name_0008            = statics\light\light_gas_1_0001_04
-        items_count                      = 9
+        item_object_name_0009            = statics\barrel\balon_01
+        items_count                      = 10
         name                             = sector_77
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
@@ -8423,6 +8425,7 @@
         item_mesh_name_6782              = fake
         item_mesh_name_6783              = fake
         item_mesh_name_6784              = fake
+        item_mesh_name_6785              = stul_1a
         item_object_name_0000            = statics\light\light_gas_1_0001
         item_object_name_0001            = statics\light\light_gas_1_0001_01
         item_object_name_0002            = statics\light\light_white_0002
@@ -15208,7 +15211,8 @@
         item_object_name_6782            = statics\fake_object\fake_20_01
         item_object_name_6783            = statics\fake_object\fake_20_00_00
         item_object_name_6784            = statics\fake_object\fake_23
-        items_count                      = 6785
+        item_object_name_6785            = statics\stul\stul_1a_00
+        items_count                      = 6786
         name                             = Sector_DEFAULT
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000

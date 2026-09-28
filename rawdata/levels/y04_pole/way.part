@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 144
+        objects_count                    = 149
         version                          = 0
  
 [modif]
@@ -876,6 +876,81 @@
         wp_0_name                        = wp
         wp_0_pos                         = -64.899490, -0.010184, 149.353439
         wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_144]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_crow_spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 151.798996, -19.374426, -268.805634
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_145]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_crow_spawn_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -23.620049, -4.730937, -21.549400
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_146]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_crow_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 49.408188, 5.043343, 314.134003
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_147]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_crow_spawn_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -134.188904, 3.605796, 259.591431
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_148]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pol_crow_spawn_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -345.788025, 0.438299, 103.521698
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_15]
@@ -1954,7 +2029,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp
-        wp_0_pos                         = -34.385586, -39.524731, -223.810333
+        wp_0_pos                         = -36.924164, -39.478165, -226.000854
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp_00

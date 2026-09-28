@@ -45,7 +45,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3810
+        objects_count                    = 3813
         version                          = 0
  
 [modif]
@@ -123,7 +123,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\anomaly_trees\atp_poplar_high_01_16
-        position                         = 9.813150, 1.253139, 209.145874
+        position                         = 9.813150, 0.399733, 209.145874
         reference_name                   = trees\anomaly_trees\atp_poplar_high_01
         rotation                         = 0.000000, 6.152426, 0.000000
         scale                            = 0.944052, 0.944052, 0.944052
@@ -21653,7 +21653,7 @@
         position                         = 31.798523, -30.611889, -158.494217
         reference_name                   = trees\new_trees\bush_heel_01
         rotation                         = 0.005618, -1.970835, 0.167900
-        scale                            = 1.433973, 1.433973, 1.433973
+        scale                            = 1.290576, 1.290576, 1.290576
         version                          = 18
  
 [object_2766]
@@ -21675,7 +21675,7 @@
         position                         = 11.198946, -28.861603, -138.115555
         reference_name                   = trees\new_trees\bush_heel_03
         rotation                         = -0.130266, 2.130597, -0.088163
-        scale                            = 1.456969, 1.456969, 1.456969
+        scale                            = 1.311272, 1.311272, 1.311272
         version                          = 18
  
 [object_2768]
@@ -29768,7 +29768,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\shelf\shelf_village_2x3_ugol
-        position                         = -278.648346, -16.257359, -10.368935
+        position                         = -278.648346, -16.557976, -10.368935
         reference_name                   = statics\shelf\shelf_village_2x3_ugol
         rotation                         = 0.000000, -1.134464, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -29834,7 +29834,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\kitchen\posuda_kasrula_00
-        position                         = -278.578827, -14.413964, -10.390473
+        position                         = -278.566254, -14.714551, -10.311410
         reference_name                   = statics\kitchen\posuda_kasrula
         rotation                         = 0.012013, 0.000023, -0.001914
         scale                            = 1.000000, 1.000000, 1.000000
@@ -30593,7 +30593,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_3_03
-        position                         = -227.162247, -24.561682, -119.003502
+        position                         = -227.162247, -25.561798, -119.003502
         reference_name                   = trees\new_trees\trees_rostki_3_03
         rotation                         = 0.000000, 0.429783, -0.000000
         scale                            = 1.158887, 1.158887, 1.158887
@@ -30604,9 +30604,9 @@
         co_flags                         = 0
         flags                            = 0
         name                             = trees\new_trees\trees_rostki_1_sux_03_dead_00
-        position                         = -244.979218, -25.875319, -129.637863
+        position                         = -245.215881, -26.729660, -129.782486
         reference_name                   = trees\new_trees\trees_rostki_1_sux_03_dead
-        rotation                         = 0.000000, 0.165483, 0.000000
+        rotation                         = 0.000000, 0.536295, 0.000000
         scale                            = 0.952246, 0.952246, 0.952246
         version                          = 18
  
@@ -34425,6 +34425,39 @@
         reference_name                   = trees\new_trees\bush_1_rotten_02
         rotation                         = 0.039858, 0.525433, -0.023124
         scale                            = 2.439907, 1.643742, 1.852887
+        version                          = 18
+ 
+[object_3810]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = trees\new_trees\bush_1_sux_01_0012_00
+        position                         = 49.032791, 5.765589, 291.926758
+        reference_name                   = trees\new_trees\bush_1_sux_01
+        rotation                         = 0.130926, 0.699993, -0.074261
+        scale                            = 0.498764, 0.438665, 0.490860
+        version                          = 18
+ 
+[object_3811]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\stul\stul_1a_00
+        position                         = -284.150970, -11.065004, -16.089125
+        reference_name                   = statics\stul\stul_1a
+        rotation                         = 0.000010, 1.606821, -0.000759
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3812]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\barrel\balon_01
+        position                         = 245.702301, -0.000025, 38.552963
+        reference_name                   = statics\barrel\balon_01
+        rotation                         = -0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
 [object_382]
