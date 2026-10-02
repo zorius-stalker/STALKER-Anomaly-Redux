@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<game_dialogs>
+	<!-- Purchase routes -->
+	<dialog id="buy_route_redux">
+		<precondition>txr_routes.check_all_routes</precondition>
+		<phrase_list>
+			<phrase id="0">
+                		<text>st_buy_route_5</text>
+				<next>1</next>
+	            	</phrase>
+			<phrase id="1">
+                		<text>st_buy_route_1</text>
+				<next>2</next>
+				<next>5</next>
+			</phrase>
+			<phrase id="5">
+				<precondition>txr_routes.check_route_and_money_gar_pol</precondition>
+				<script_text>txr_routes.st_buy_route_gar_pol</script_text>
+				<next>4</next>
+				<action>txr_routes.open_route_and_money_gar_pol</action>
+			</phrase>
+			<phrase id="2">
+                		<text>st_buy_route_2</text>
+				<next>3</next>
+            		</phrase>
+			<phrase id="3">
+		                <text>st_buy_route_3</text>
+            		</phrase>
+			<phrase id="4">
+		                <text>st_buy_route_4</text>
+	     		</phrase>
+		</phrase_list>
+	</dialog>
+</game_dialogs>

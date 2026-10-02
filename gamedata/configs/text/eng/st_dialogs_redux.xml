@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Purchase routes -->
+	<string id="st_buy_route_5">
+		<text>I'd like to purchase info on hidden routes to Meadow.</text>
+	</string>
+
+</string_table>
