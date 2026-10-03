@@ -1,3 +1,21 @@
+--- adds level data to: -----
+
+-- ui_sleep_dialog.script
+-- dynamic_news_helper.script
+-- pda.script
+-- global_position.script
+-- game_statistics.script
+-- level_targets.script
+-- level_weathers.script
+-- txr_routes.script
+-- tasks_guide.script
+-- utils_xml.script
+-- mlr_utils.script
+-- dialogs_mlr.script
+
+-----------------------------
+
+
 table.insert(ui_sleep_dialog.sleep_zones, "pol_farm_sleep")
 
 --- PDA sleep zone script by: NLTP_ASHES   
@@ -26,49 +44,68 @@ REDUX = {
 
 	["y04_pole"] = {
 
-		-- level id
-		id = 34,
-
 		-- dynamic_news_helper.script
 		dyn_news = {
-		{-138.68,-19.67,-39.56},
-		{-106.68,0.27,73.55},
-		{-124.15,-0.20,166.70},
-		{42.66,0.00,142.58},
-		{-33,-39,-209},
-		{46,6,293},
+			{-138.68,-19.67,-39.56},
+			{-106.68,0.27,73.55},
+			{-124.15,-0.20,166.70},
+			{42.66,0.00,142.58},
+			{-33,-39,-209},
+			{46,6,293},
 		},
 
-		-- global_position.script
-		global_pos = { 2150.0, 1000.0, 0.0 },
-
-		links_del = {},
-
-		links_add = {},
-
+		-- txr_routes.script
 		route_map = "pol",
+		new_routes = {
+			["esc"] = {"pol_space_restrictor_to_escape_2"},
+			["gar"] = {"pol_space_restrictor_to_gar_1"}, 
+			["dsc"] = {"pol_space_restrictor_to_darkscape_1","pol_space_restrictor_to_darkscape_2"}
 
-		new_routes = {},
+		},
 
-		delete_routes = {},
+		delete_routes = {
+			["esc"] = {
+				["pol"] = {"esc_space_restrictor_to_pole_1"},
+			},
+			["pol"] = {
+				["esc"] = {"pol_space_restrictor_to_escape_1"},
+			},
+		},
 
-		add_routes = {},
+		add_routes = {
+			["dsc"] = { 
+				["pol"] = {"ds_space_restrictor_to_pol_1","ds_space_restrictor_to_pol_2"}, 
+			},
+			["esc"] = { 
+				["pol"] = {"esc_space_restrictor_to_pole_1","esc_space_restrictor_to_pol_2"},
+			},
+			["gar"] = { 
+				["pol"] = {"gar_space_restrictor_to_pol_1"}, 
+			},
+
+			["pol"] = { 
+				["esc"] = {"pol_space_restrictor_to_escape_1","pol_space_restrictor_to_escape_2"}, 
+				["gar"] = {"pol_space_restrictor_to_gar_1"}, 
+				["dsc"] = {"pol_space_restrictor_to_darkscape_1","pol_space_restrictor_to_darkscape_2"},
+				["val"] = {"pol_space_restrictor_to_val_1"}, 
+			},
+		},
 
 		-- pda.script
 		pda_hints = {
-		{target="pol_smart_terrain_1_2_anomaly_spot",			hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
-		{target="pol_smart_terrain_1_2_transformator_anomaly_spot",	hint="st_pol_smart_terrain_1_2_transformator_anomaly_spot_name"},
-		{target="pol_smart_terrain_3_1_spot",		        	hint="st_pol_smart_terrain_3_1_name"},
-		{target="pol_smart_terrain_1_1_spot",		        	hint="st_pol_smart_terrain_1_1_name"},
-		{target="pol_smart_terrain_2_1_spot",		        	hint="st_pol_smart_terrain_2_1_name"},
-		{target="pol_smart_terrain_2_2_spot",		        	hint="st_pol_smart_terrain_2_2_name"},
-		{target="pol_smart_terrain_2_3_spot",		        	hint="st_pol_smart_terrain_2_3_name"},
-		{target="pol_smart_terrain_2_6_spot",		        	hint="st_pol_smart_terrain_2_6_name"},
-		{target="pol_smart_terrain_1_3_spot",		        	hint="st_pol_smart_terrain_1_3_name"},
-		{target="pol_sim_1_spot",		      				hint="st_pol_sim_1_name"},
-		{target="pol_smart_terrain_3_2_spot",		        	hint="st_pol_smart_terrain_3_2_name"},
-		{target="pol_smart_terrain_2_4_spot",		        	hint="st_pol_smart_terrain_2_4_name"},
-		{target="pol_smart_terrain_1_4_spot",		        	hint="st_pol_smart_terrain_1_4_name"},
+			{target="pol_smart_terrain_1_2_anomaly_spot",			hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
+			{target="pol_smart_terrain_1_2_transformator_anomaly_spot",	hint="st_pol_smart_terrain_1_2_transformator_anomaly_spot_name"},
+			{target="pol_smart_terrain_3_1_spot",		        	hint="st_pol_smart_terrain_3_1_name"},
+			{target="pol_smart_terrain_1_1_spot",		        	hint="st_pol_smart_terrain_1_1_name"},
+			{target="pol_smart_terrain_2_1_spot",		        	hint="st_pol_smart_terrain_2_1_name"},
+			{target="pol_smart_terrain_2_2_spot",		        	hint="st_pol_smart_terrain_2_2_name"},
+			{target="pol_smart_terrain_2_3_spot",		        	hint="st_pol_smart_terrain_2_3_name"},
+			{target="pol_smart_terrain_2_6_spot",		        	hint="st_pol_smart_terrain_2_6_name"},
+			{target="pol_smart_terrain_1_3_spot",		        	hint="st_pol_smart_terrain_1_3_name"},
+			{target="pol_sim_1_spot",		      				hint="st_pol_sim_1_name"},
+			{target="pol_smart_terrain_3_2_spot",		        	hint="st_pol_smart_terrain_3_2_name"},
+			{target="pol_smart_terrain_2_4_spot",		        	hint="st_pol_smart_terrain_2_4_name"},
+			{target="pol_smart_terrain_1_4_spot",		        	hint="st_pol_smart_terrain_1_4_name"},
 		},
 	},
 }
@@ -87,6 +124,49 @@ function actor_on_first_update()
 			end
 		end
 
+
+		-- txr_routes.script
+		if not (in_ar(txr_routes.maps, t.route_map)) then
+			table.insert(txr_routes.maps, t.route_map)
+		end
+
+		-- new routes for new map
+		if not (txr_routes.routes[t.route_map]) then
+			txr_routes.routes[t.route_map] = t.new_routes
+		end
+
+		-- delete routes from old map
+		for trans_from, maps_t in pairs(txr_routes.routes) do
+			if t.delete_routes[trans_from] then
+				for trans_to, trans_ar in pairs(maps_t) do	-- ["mil"]
+					if t.delete_routes[trans_from][trans_to] then
+						for idx = #trans_ar, 1, -1 do		-- ["mil"]["trc"]
+							if t.delete_routes[trans_from][trans_to][trans_ar[idx]] then
+								table.remove(txr_routes.routes[trans_from][trans_to], idx)
+								-- remove key if array is empty
+								if #txr_routes.routes[trans_from][trans_to] <= 0 then
+									txr_routes.routes[trans_from][trans_to] = nil
+								end
+							end
+						end
+					end
+				end
+			end
+		end
+
+		-- add routes to old map
+		for trans_from, maps_t in pairs(t.add_routes) do
+			txr_routes.routes[trans_from] = txr_routes.routes[trans_from] or {}
+			for trans_to, trans_ar in pairs(maps_t) do
+				txr_routes.routes[trans_from][trans_to] = txr_routes.routes[trans_from][trans_to] or {}
+				for idx, trans in ipairs(trans_ar) do
+					if not (in_ar(txr_routes.routes[trans_from][trans_to], trans)) then
+						table.insert(txr_routes.routes[trans_from][trans_to], trans)
+					end
+				end
+			end
+		end
+
 		-- pda.script
 		if t.pda_hints then
 			for idx, pda_t in ipairs(t.pda_hints) do
@@ -95,6 +175,72 @@ function actor_on_first_update()
 				end
 			end
 		end
+	end
+end
+
+-- txr_routes.script
+txr_get_sec_def = txr_routes.get_section
+function txr_routes.get_section(map)
+	for lname, t in pairs(REDUX) do
+		if t.route_map == map then
+			return lname
+		end
+	end
+
+	return txr_get_sec_def(map)
+end
+
+txr_get_map_def = txr_routes.get_map
+function txr_routes.get_map(sec)
+	for lname, t in pairs(REDUX) do
+		if lname == sec then
+			return t.route_map
+		end
+	end
+
+	return txr_get_map_def(sec)
+end
+
+local money_ini = ini_file("plugins\\mlr.ltx")
+local money_1 = money_ini:line_exist("money_1") and money_ini:r_float_ex("money_1") or 8000
+
+-- meadow
+txr_routes.check_route_and_money_gar_pol = function(first_speaker, second_speaker)
+	return txr_routes.is_map_discovered("gar","pol") and (not txr_routes.is_route_discovered("gar","pol")) and txr_routes.have_money(money_1)
+end
+
+txr_routes.open_route_and_money_gar_pol = function(first_speaker, second_speaker)
+	txr_routes.open_route("gar","pol")
+	txr_routes.take_money(first_speaker, second_speaker, money_1)
+end
+
+txr_routes.st_buy_route_gar_pol = function(first_speaker, second_speaker)
+	local map_1 = "gar"
+	local map_2 = "pol"
+	local money = money_1
+	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
+end
+
+txr_routes.check_route_and_money_dsc_pol = function(first_speaker, second_speaker)
+	return txr_routes.is_map_discovered("dsc","pol") and (not txr_routes.is_route_discovered("dsc","pol")) and txr_routes.have_money(money_1)
+end
+
+txr_routes.open_route_and_money_dsc_pol = function(first_speaker, second_speaker)
+	txr_routes.open_route("dsc","pol")
+	txr_routes.take_money(first_speaker, second_speaker, money_1)
+end
+
+txr_routes.st_buy_route_dsc_pol = function(first_speaker, second_speaker)
+	local map_1 = "dsc"
+	local map_2 = "pol"
+	local money = money_1
+	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
+end
+
+
+function in_ar(ar, v)
+	for i = 1, #ar do
+		if ar[i] == v then return true end
 	end
 end
 

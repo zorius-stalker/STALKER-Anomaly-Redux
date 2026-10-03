@@ -1,0 +1,33 @@
+function on_xml_read()
+    RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
+	if xml_file_name == [[gameplay\dialogs.xml]] then       
+	    local xml_inject = [[
+            <next>52</next>
+            <next>53</next>
+            ]]
+            local query_1_res = xml_obj:query("dialog[id=buy_route] phrase[id=1]")
+            local xml_elem = query_1_res[1]
+            xml_obj:insertFromXMLString(xml_inject, xml_elem, #xml_elem.kids)
+            local xml_inject2 = [[
+            <phrase id="52">
+                <precondition>txr_routes.check_route_and_money_gar_pol</precondition>
+                <script_text>txr_routes.st_buy_route_gar_pol</script_text>
+                <next>54</next>
+                <action>txr_routes.open_route_and_money_gar_pol</action>
+            </phrase>
+            <phrase id="53">
+                <precondition>txr_routes.check_route_and_money_dsc_pol</precondition>
+                <script_text>txr_routes.st_buy_route_dsc_pol</script_text>
+                <next>54</next>
+                <action>txr_routes.open_route_and_money_dsc_pol</action>
+            </phrase>
+            <phrase id="54">
+                <text>st_buy_route_4</text>
+            </phrase>
+            ]]
+            local query_1_res2 = xml_obj:query("dialog[id=buy_route] phrase_list")
+            local xml_elem2 = query_1_res2[1]
+            xml_obj:insertFromXMLString(xml_inject2, xml_elem2, #xml_elem2.kids)
+        end
+    end)
+end
