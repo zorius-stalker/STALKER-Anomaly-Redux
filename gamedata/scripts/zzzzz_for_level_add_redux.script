@@ -1,14 +1,14 @@
 --- adds level data to: -----
 
--- ui_sleep_dialog.script
--- dynamic_news_helper.script
--- pda.script
+-- ui_sleep_dialog.script >OK
+-- dynamic_news_helper.script >OK
+-- pda.script >OK
 -- global_position.script
 -- game_statistics.script
 -- level_targets.script
 -- level_weathers.script
--- txr_routes.script
--- tasks_guide.script
+-- txr_routes.script >OK
+-- tasks_guide.script >OK
 -- utils_xml.script
 -- mlr_utils.script
 -- dialogs_mlr.script
@@ -91,6 +91,15 @@ REDUX = {
 			},
 		},
 
+		-- tasks_guide.script
+		guide_way = {
+			l01_escape = {"k00_marsh", "k01_darkscape", "l02_garbage", "y04_pole"},
+			k01_darkscape = {"l01_escape", "l04_darkvalley", "y04_pole"},
+			l02_garbage = {"l01_escape", "l03_agroprom", "l04_darkvalley", "l05_bar", "l06_rostok", "y04_pole"},
+			l04_darkvalley = {"l02_garbage", "k01_darkscape", "k02_trucks_cemetery", "y04_pole"},
+			y04_pole = {"l01_escape", "k01_darkscape", "l02_garbage", "l04_darkvalley"},
+		},
+
 		-- pda.script
 		pda_hints = {
 			{target="pol_smart_terrain_1_2_anomaly_spot",			hint="st_pol_smart_terrain_1_2_anomaly_spot_name"},
@@ -107,6 +116,7 @@ REDUX = {
 			{target="pol_smart_terrain_2_4_spot",		        	hint="st_pol_smart_terrain_2_4_name"},
 			{target="pol_smart_terrain_1_4_spot",		        	hint="st_pol_smart_terrain_1_4_name"},
 		},
+
 	},
 }
 
@@ -167,6 +177,14 @@ function actor_on_first_update()
 			end
 		end
 
+		-- tasks_guide.script
+		if t.guide_way and tbl_way then
+			for way_level, destinations in pairs(t.guide_way) do
+				-- These are complete definitions, so replace the original key.
+				tbl_way[way_level] = destinations
+			end
+		end
+
 		-- pda.script
 		if t.pda_hints then
 			for idx, pda_t in ipairs(t.pda_hints) do
@@ -205,6 +223,8 @@ local money_ini = ini_file("plugins\\mlr.ltx")
 local money_1 = money_ini:line_exist("money_1") and money_ini:r_float_ex("money_1") or 8000
 
 -- meadow
+-- gar_pol
+
 txr_routes.check_route_and_money_gar_pol = function(first_speaker, second_speaker)
 	return txr_routes.is_map_discovered("gar","pol") and (not txr_routes.is_route_discovered("gar","pol")) and txr_routes.have_money(money_1)
 end
@@ -221,6 +241,8 @@ txr_routes.st_buy_route_gar_pol = function(first_speaker, second_speaker)
 	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
 end
 
+-- dsc_pol
+
 txr_routes.check_route_and_money_dsc_pol = function(first_speaker, second_speaker)
 	return txr_routes.is_map_discovered("dsc","pol") and (not txr_routes.is_route_discovered("dsc","pol")) and txr_routes.have_money(money_1)
 end
@@ -235,6 +257,19 @@ txr_routes.st_buy_route_dsc_pol = function(first_speaker, second_speaker)
 	local map_2 = "pol"
 	local money = money_1
 	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
+end
+
+
+dialogs_mlr.have_money_to_meadow_guid_bar = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(4000)
+end
+
+dialogs_mlr.sell_money_to_meadow_guid_bar = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 4000)
+end
+
+dialogs_mlr.meadow_guid = function(actor,npc,p)
+	mlr_utils.change_lvl('meadow_guid')
 end
 
 
