@@ -1,14 +1,20 @@
 function on_xml_read()
     RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
-	if xml_file_name == [[gameplay\dialogs.xml]] then       
+	if xml_file_name == [[gameplay\dialogs.xml]] then  
+     
 	    local xml_inject = [[
+
             <next>52</next>
             <next>53</next>
+
             ]]
+
             local query_1_res = xml_obj:query("dialog[id=buy_route] phrase[id=1]")
             local xml_elem = query_1_res[1]
             xml_obj:insertFromXMLString(xml_inject, xml_elem, #xml_elem.kids)
+
             local xml_inject2 = [[
+
             <phrase id="52">
                 <precondition>txr_routes.check_route_and_money_gar_pol</precondition>
                 <script_text>txr_routes.st_buy_route_gar_pol</script_text>
@@ -25,7 +31,39 @@ function on_xml_read()
                 <text>st_buy_route_4</text>
             </phrase>
             ]]
+
             local query_1_res2 = xml_obj:query("dialog[id=buy_route] phrase_list")
+            local xml_elem2 = query_1_res2[1]
+            xml_obj:insertFromXMLString(xml_inject2, xml_elem2, #xml_elem2.kids)
+        
+	elseif xml_file_name == [[gameplay\dialogs_bar.xml]] then  
+     
+	    local xml_inject = [[
+
+	    <next>9</next>
+	    <next>10</next>
+
+            ]]
+
+            local query_1_res = xml_obj:query("dialog[id=travel_guid_bar] phrase[id=1]")
+            local xml_elem = query_1_res[1]
+            xml_obj:insertFromXMLString(xml_inject, xml_elem, #xml_elem.kids)
+
+            local xml_inject2 = [[
+
+	    <phrase id="9">
+	        <text>travel_guid_bar_9</text>
+	    	<precondition>dialogs_mlr.have_money_to_meadow_guid_bar</precondition>
+	    	<action>dialogs_mlr.sell_money_to_meadow_guid_bar</action>
+		<action>dialogs_mlr.meadow_guid</action>
+	    </phrase>
+	    <phrase id="10">
+		<text>travel_guid_bar_10</text>
+	    </phrase>
+
+            ]]
+
+            local query_1_res2 = xml_obj:query("dialog[id=travel_guid_bar] phrase_list")
             local xml_elem2 = query_1_res2[1]
             xml_obj:insertFromXMLString(xml_inject2, xml_elem2, #xml_elem2.kids)
         end

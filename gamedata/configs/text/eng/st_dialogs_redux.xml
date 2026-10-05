@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="travel_guid_bar_9">
+		<text>To the Meadow. %c[d_orange][4000 RU]</text>
+	</string>
+	<string id="travel_guid_bar_10">
+		<text>No, thanks.</text>
+	</string>
+</string_table>
