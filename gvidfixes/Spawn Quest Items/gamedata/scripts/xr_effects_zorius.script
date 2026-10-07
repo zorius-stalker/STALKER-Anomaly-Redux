@@ -2,7 +2,6 @@ local pos_itms = {
     ["strelok_notes"] = {"agru_strelok_notes_spawn_point",0},
     ["wpn_gauss_quest"] = {"zat_wpn_gauss_quest_spawn_point",0},
     ["monolith_shard"] = {"mon_monolith_shard_spawn_point",0},
-    --["monolith_shard"] = {"sar_poltergeist_home",0},
     ["x8_documents"] = {{"lx8_x8_documents_spawn_point_1", "lx8_x8_documents_spawn_point_2", "lx8_x8_documents_spawn_point_3"},0},
 }
 
