@@ -6,6 +6,7 @@ function on_xml_read()
 
             <next>52</next>
             <next>53</next>
+            <next>54</next>
 
             ]]
 
@@ -18,16 +19,22 @@ function on_xml_read()
             <phrase id="52">
                 <precondition>txr_routes.check_route_and_money_gar_pol</precondition>
                 <script_text>txr_routes.st_buy_route_gar_pol</script_text>
-                <next>54</next>
+                <next>60</next>
                 <action>txr_routes.open_route_and_money_gar_pol</action>
             </phrase>
             <phrase id="53">
                 <precondition>txr_routes.check_route_and_money_dsc_pol</precondition>
                 <script_text>txr_routes.st_buy_route_dsc_pol</script_text>
-                <next>54</next>
+                <next>60</next>
                 <action>txr_routes.open_route_and_money_dsc_pol</action>
             </phrase>
             <phrase id="54">
+                <precondition>txr_routes.check_route_and_money_esc_pol</precondition>
+                <script_text>txr_routes.st_buy_route_esc_pol</script_text>
+                <next>60</next>
+                <action>txr_routes.open_route_and_money_esc_pol</action>
+            </phrase>
+            <phrase id="60">
                 <text>st_buy_route_4</text>
             </phrase>
             ]]

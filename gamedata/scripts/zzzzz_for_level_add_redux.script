@@ -3,9 +3,8 @@
 -- ui_sleep_dialog.script >OK
 -- dynamic_news_helper.script >OK
 -- pda.script >OK
--- global_position.script
--- game_statistics.script
--- level_targets.script
+-- global_position.script >OK
+-- level_targets.script >OK
 -- level_weathers.script
 -- txr_routes.script >OK
 -- tasks_guide.script >OK
@@ -44,6 +43,24 @@ REDUX = {
 
 	["y04_pole"] = {
 
+		-- level id
+		id = 34,
+
+		-- global_position.script
+		global_pos = { 2490.0, 1000.0, 710.0 },
+
+		-- level_targets.script
+		level_is_lab = false,
+		starts = { "pol_smart_terrain_3_1" },
+		offsets = { 2490.0, 1000.0, 710.0 },
+
+			-- add links
+		links_add = {
+			[2] = { [34] = true },		-- mil - prom
+			[6] = { [34] = true }, 		-- tc - prom
+			[34] = { [2] = true, [6] = true },		-- prom - mil, prom - tc
+		},
+
 		-- dynamic_news_helper.script
 		dyn_news = {
 			{-138.68,-19.67,-39.56},
@@ -59,7 +76,7 @@ REDUX = {
 		new_routes = {
 			["esc"] = {"pol_space_restrictor_to_escape_2"},
 			["gar"] = {"pol_space_restrictor_to_gar_1"}, 
-			["dsc"] = {"pol_space_restrictor_to_darkscape_1","pol_space_restrictor_to_darkscape_2"}
+			["dsc"] = {"pol_space_restrictor_to_darkscape_1", "pol_space_restrictor_to_darkscape_2"}
 
 		},
 
@@ -74,19 +91,19 @@ REDUX = {
 
 		add_routes = {
 			["dsc"] = { 
-				["pol"] = {"ds_space_restrictor_to_pol_1","ds_space_restrictor_to_pol_2"}, 
+				["pol"] = {"ds_space_restrictor_to_pol_1", "ds_space_restrictor_to_pol_2"}, 
 			},
 			["esc"] = { 
-				["pol"] = {"esc_space_restrictor_to_pole_1","esc_space_restrictor_to_pol_2"},
+				["pol"] = {"esc_space_restrictor_to_pole_1", "esc_space_restrictor_to_pol_2"},
 			},
 			["gar"] = { 
 				["pol"] = {"gar_space_restrictor_to_pol_1"}, 
 			},
 
 			["pol"] = { 
-				["esc"] = {"pol_space_restrictor_to_escape_1","pol_space_restrictor_to_escape_2"}, 
+				["esc"] = {"pol_space_restrictor_to_escape_1", "pol_space_restrictor_to_escape_2"}, 
 				["gar"] = {"pol_space_restrictor_to_gar_1"}, 
-				["dsc"] = {"pol_space_restrictor_to_darkscape_1","pol_space_restrictor_to_darkscape_2"},
+				["dsc"] = {"pol_space_restrictor_to_darkscape_1", "pol_space_restrictor_to_darkscape_2"},
 				["val"] = {"pol_space_restrictor_to_val_1"}, 
 			},
 		},
@@ -123,12 +140,51 @@ REDUX = {
 			{target="pol_smart_terrain_1_4_spot",		        	hint="st_pol_smart_terrain_1_4_name"},
 		},
 
+		-- warfare/warfare alife overhaul
+		warfare_lairs = 10,
+
 	},
 }
 
 function actor_on_first_update()
 
 	for lname, t in pairs(REDUX) do
+
+		-- global_position.script
+		if not (global_position.level_offsets[t.id]) then
+			global_position.level_offsets[t.id] = t.global_pos
+		end
+
+		-- level_targets.script
+		if not (in_ar(level_targets.active_levels, t.id)) then
+			table.insert(level_targets.active_levels, t.id)
+		end
+
+		if not (in_ar(level_targets.level_names, lname)) then
+			table.insert(level_targets.level_names, lname)
+		end
+
+		if t.level_is_lab and (not in_ar(level_targets.labs, t.id)) then
+			table.insert(level_targets.labs, t.id)
+		end
+
+		if not (level_targets.level_starts[t.id]) then
+			level_targets.level_starts[t.id] = t.starts
+		end
+
+		if not (level_targets.level_offsets[t.id]) then
+			level_targets.level_offsets[t.id] = t.offsets
+		end
+
+			-- add links
+		for lv_id, lv_t in pairs(t.links_add) do
+			if not level_targets.level_links[lv_id] then
+				level_targets.level_links[lv_id] = {}
+			end
+			for id_to_add, _ in pairs(lv_t) do
+				level_targets.level_links[lv_id][id_to_add] = true
+			end
+		end
 
 		-- dynamic_news_helper.script
 		if (dynamic_news_helper.level_points[lname]) then
@@ -139,7 +195,6 @@ function actor_on_first_update()
 				table.insert(dynamic_news_helper.level_points[lname], t.dyn_news[i])
 			end
 		end
-
 
 		-- txr_routes.script
 		if not (in_ar(txr_routes.maps, t.route_map)) then
@@ -210,6 +265,16 @@ function actor_on_first_update()
 	end
 end
 
+
+-- warfare and warfare alife overhaul
+if smart_terrain_warfare and smart_terrain_warfare.monster_level_capacity then
+	for lname, t in pairs(REDUX) do
+		if not (smart_terrain_warfare.monster_level_capacity[t.id]) then
+			smart_terrain_warfare.monster_level_capacity[t.id] = t.warfare_lairs
+		end
+	end
+end
+
 -- txr_routes.script
 txr_get_sec_def = txr_routes.get_section
 function txr_routes.get_section(map)
@@ -268,6 +333,25 @@ end
 
 txr_routes.st_buy_route_dsc_pol = function(first_speaker, second_speaker)
 	local map_1 = "dsc"
+	local map_2 = "pol"
+	local money = money_1
+	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
+end
+
+-- esc_pol
+
+txr_routes.check_route_and_money_esc_pol = function(first_speaker, second_speaker)
+	return txr_routes.is_map_discovered("esc","pol") and (not txr_routes.is_route_discovered("esc","pol")) and txr_routes.have_money(money_1)
+--	return txr_routes.is_map_discovered("esc","pol") and txr_routes.have_money(money_1)
+end
+
+txr_routes.open_route_and_money_esc_pol = function(first_speaker, second_speaker)
+	txr_routes.open_route("esc","pol")
+	txr_routes.take_money(first_speaker, second_speaker, money_1)
+end
+
+txr_routes.st_buy_route_esc_pol = function(first_speaker, second_speaker)
+	local map_1 = "esc"
 	local map_2 = "pol"
 	local money = money_1
 	return strformat(game.translate_string("st_buy_route_dialog"),game.translate_string("st_route_" .. map_1),game.translate_string("st_route_" .. map_2),money)
