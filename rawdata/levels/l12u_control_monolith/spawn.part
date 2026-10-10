@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 156
+        objects_count                    = 157
         version                          = 0
  
 [modif]
@@ -3232,6 +3232,66 @@ cfg = scripts\monolith_control\mon_spawner.ltx"
         000031                           = 0.000000, 0.000000, 4.857398
         000032                           = 0.000000, 0.000000, 0.000000
         000033                           = 0
+        fl                               = 0
+        name                             = space_restrictor
+ 
+[object_156]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = l12u_control_monolith_shard_space_restrictor
+        position                         = 0.083158, -34.170433, 17.809080
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_156_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             = shape_00
+        position                         = 0.083158, -34.170433, 17.809080
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 3.280000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_156_spawndata]
+        000001                           = 1
+        000002                           = "space_restrictor"
+        000003                           = "l12u_control_monolith_shard_space_restrictor"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.083158, -34.170433, 17.809080
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -194
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 1
+        000028                           = 0
+        000029                           = 0.000000, 0.000000, 0.000000
+        000030                           = 3.280000
+        000031                           = 2
         fl                               = 0
         name                             = space_restrictor
  
