@@ -1432,9 +1432,9 @@
         co_flags                         = 2
         flags                            = 0
         name                             = statics\vehicles\cars\zilok_2
-        position                         = 31.282438, 0.607788, 223.537064
+        position                         = 31.263882, 0.536258, 223.537170
         reference_name                   = statics\vehicles\cars\zilok_2
-        rotation                         = 0.003268, 3.054170, -0.039921
+        rotation                         = -0.000000, 3.054170, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
@@ -11929,7 +11929,7 @@
         position                         = -11.875902, -40.055183, -198.101059
         reference_name                   = trees\new_trees\bush_1_sux_01
         rotation                         = -0.011984, -1.038378, 0.094458
-        scale                            = 1.283201, 1.283202, 1.283201
+        scale                            = 1.103553, 1.103554, 1.103553
         version                          = 18
  
 [object_1970]
@@ -21631,7 +21631,7 @@
         position                         = -63.523830, -32.308586, -143.078033
         reference_name                   = trees\new_trees\bush_heel_02
         rotation                         = 0.179272, -0.006357, -0.005208
-        scale                            = 1.297306, 1.297306, 1.297306
+        scale                            = 1.180549, 1.180548, 1.180548
         version                          = 18
  
 [object_2764]
