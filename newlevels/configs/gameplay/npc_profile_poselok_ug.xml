@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding="UTF-8"?>
+<xml>
+
+	<!-- freedom -->
+	<character id="freedom_poselok_ug_trader">
+		<class>freedom_poselok_ug_trader</class>
+		<specific_character>freedom_poselok_ug_trader</specific_character>
+	</character>
+	<character id="freedom_poselok_ug_medic">
+		<class>freedom_poselok_ug_medic</class>
+		<specific_character>freedom_poselok_ug_medic</specific_character>
+	</character>
+
+	<!-- bandits -->
+	<character id="bandit_poselok_ug_trader">
+		<class>bandit_poselok_ug_trader</class>
+		<specific_character>bandit_poselok_ug_trader</specific_character>
+	</character>
+	<character id="bandit_poselok_ug_bodyguard">
+		<class>bandit_poselok_ug_bodyguard</class>
+		<specific_character>bandit_poselok_ug_bodyguard</specific_character>
+	</character>
+
+</xml>

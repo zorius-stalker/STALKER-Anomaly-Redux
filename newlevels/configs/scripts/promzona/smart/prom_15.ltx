@@ -1,0 +1,19 @@
+[smart_terrain]
+squad_id = 15
+max_population = 2
+respawn_params = respawn@prom_15
+respawn_idle = 86400
+
+[respawn@prom_15]
+medium_monsters
+
+[medium_monsters]
+spawn_squads = zombied_sim_squad_veteran, simulation_snork, simulation_lurker, simulation_pseudodog
+spawn_num = {+redemption_6_final} 0, 2
+
+[exclusive]
+duty_1 = promzona\redemption_6_duty_logic.ltx
+duty_2 = promzona\redemption_6_duty_logic.ltx
+duty_3 = promzona\redemption_6_duty_logic.ltx
+duty_4 = promzona\redemption_6_duty_logic.ltx
+duty_5 = promzona\redemption_6_duty_logic.ltx

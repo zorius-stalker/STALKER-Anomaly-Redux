@@ -1,0 +1,16 @@
+[smart_terrain]
+squad_id = 36
+max_population = 3
+respawn_params = respawn@posug_36
+respawn_idle = 86400
+
+[respawn@posug_36]
+bandit_spawn
+
+[bandit_spawn]
+spawn_squads = bandit_sim_squad_novice, bandit_sim_squad_advanced, bandit_sim_squad_advanced, bandit_sim_squad_veteran
+spawn_num = 2
+
+[exclusive]
+bandit_trader = poselok_ug\posug_36_bandit_trader.ltx
+bandit_bodyguard = poselok_ug\posug_36_bandit_bodyguard.ltx

@@ -1,0 +1,24 @@
+<w>
+
+	<!-- Locations -->
+	<file name="ui\new_levels\ui_new_levels_encyclopedia">
+		<texture id="encyclopedia_locations_promzona_image" x="0" y="0" width="512" height="256"/>
+	</file>
+
+	<file name="ui\new_levels\ui_new_levels_encyclopedia">
+		<texture id="encyclopedia_locations_grimwood_image" x="512" y="0" width="512" height="256"/>
+	</file>
+
+	<file name="ui\new_levels\ui_new_levels_encyclopedia">
+		<texture id="encyclopedia_locations_poselok_ug_image" x="1024" y="0" width="512" height="256"/>
+	</file>
+
+	<file name="ui\new_levels\ui_new_levels_encyclopedia">
+		<texture id="encyclopedia_locations_bunker_a1_image" x="1536" y="0" width="512" height="256"/>
+	</file>
+
+	<file name="ui\new_levels\ui_new_levels_encyclopedia">
+		<texture id="encyclopedia_locations_collaider_image" x="0" y="256" width="512" height="256"/>
+	</file>
+
+</w>

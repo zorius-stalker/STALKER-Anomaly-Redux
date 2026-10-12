@@ -1,0 +1,2084 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<!--	redemption storyline -->
+<!-- 	has_info 	dont_has_info	 give_info 	disable_info	 -->
+<game_dialogs>
+
+<!-- //////////////////// task 1 (protect scientist) //////////////////// -->
+	<dialog id="redemption_storyline_1_1">		<!-- Sakharov -->
+		<dont_has_info>redemption_1_started</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_faction_precondition</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_1_sakharov_1</text>		<!-- спрашиваем про redemption -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_1_sakharov_2</text>		<!-- рассказ про интересную хрень на промзоне -->
+				<next>21</next>	<!-- 21) соглашаемся -->
+				<next>22</next>	<!-- 22) не интересует -->
+			</phrase>
+
+			<!-- 21) соглашаемся -->
+		    <phrase id="21">
+                <text>st_redemption_1_sakharov_3</text>
+				<action>dialogs_redemption_storyline.give_redemption_task_1</action>		<!-- выдаем таск 1 -->
+				<action>dialogs_redemption_storyline.redemption_1_unlock_mil_prom</action>
+				<action>dialogs_redemption_storyline.redemption_1_spawn_scientist</action>		<!-- спавним ученого -->
+				<action>dialogs_redemption_storyline.redemption_1_spawn_target</action>		<!-- спавним таргет -->
+				<give_info>redemption_1_started</give_info>
+				<give_info>redemption_1_stage_1</give_info>			<!-- stage 1 -->
+				<next>3</next>
+            </phrase>
+
+			<!-- 22) нет, спс -->
+			 <phrase id="22">
+                <text>st_redemption_1_sakharov_4</text>
+			 </phrase>
+
+			<!-- 3) сахаров ответ -->
+			 <phrase id="3">
+                <text>st_redemption_1_sakharov_5</text>
+				<next>4</next>
+			 </phrase>
+
+			<!-- 4) выход -->
+			 <phrase id="4">
+                <text>st_redemption_1_sakharov_6</text>
+			 </phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_1_2">		<!-- Scientist -->
+		<has_info>redemption_1_stage_1</has_info>
+		<dont_has_info>redemption_1_stage_2</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_1_eco_1</text>		<!-- это ты сталкер? -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_1_eco_2</text>		<!-- да -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_1_eco_3</text>		<!-- ученный рассказ -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_1_eco_4</text>		<!-- вопрос о награде -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_1_eco_5</text>		<!-- ответ про награду -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_1_eco_6</text>		<!-- вопрос про задание -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_1_eco_7</text>		<!-- ответ про задание -->
+				<next>7</next>
+			</phrase>
+
+		    <phrase id="7">
+				<text>st_redemption_1_eco_8</text>		<!-- ок -->
+				<action>dialogs_axr_companion.become_actor_companion</action>		<!-- ученый становится напарником -->
+				<action>dialogs_redemption_storyline.redemption_1_release_target</action>		<!-- деспавним таргет -->
+				<disable_info>redemption_1_stage_1</disable_info>
+				<give_info>redemption_1_stage_2</give_info>			<!-- stage 2 -->
+            </phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_1_3">			<!-- Scientist -->
+		<has_info>redemption_1_stage_5</has_info>
+		<dont_has_info>redemption_1_stage_6</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_1_eco_9</text>		<!-- Закончили измерения? -->
+				<next>1</next>	<!-- Ок -->
+			</phrase>
+
+		    <phrase id="1">
+				<text>st_redemption_1_eco_10</text>		<!-- Да, возвращайся к сахарову за наградой -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_1_eco_11</text>		<!-- Ок -->
+				<disable_info>redemption_1_stage_5</disable_info>
+				<give_info>redemption_1_stage_6</give_info>
+				<action>dialogs_axr_companion.remove_companions_from_squad</action>
+				<action>dialogs.break_dialog</action>
+            </phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_1_4">			<!-- Sakharov -->
+		<dont_has_info>redemption_2_stage_1</dont_has_info>
+		<has_info>redemption_1_stage_6</has_info>
+		<phrase_list>
+
+			<phrase id="0">
+				<script_text>dialogs_redemption_storyline.sakharov_1_1_text</script_text>		<!-- я вернулся / еще работа? -->
+				<next>1</next>		<!-- сахаров привет -->
+				<next>5</next>		<!-- вопрос про новое задание -->
+			</phrase>
+
+			<phrase id="1">
+				<dont_has_info>redemption_1_dialogue_info</dont_has_info>
+				<text>st_redemption_1_sakharov_8</text>		<!-- сахаров привет -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_1_sakharov_9</text>		<!-- вопрос о награде -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_1_sakharov_10</text>		<!-- ответ о награде -->
+				<action>dialogs_redemption_storyline.end_redemption_task_1</action>		<!-- заканчиваем таск 1 -->
+				<action>dialogs_redemption_storyline.redemption_1_give_reward</action>		<!-- даем награду -->
+				<action>dialogs_redemption_storyline.redemption_1_give_goodwill</action>
+				<action>dialogs_redemption_storyline.redemption_1_release_scientist</action>			<!-- удаляем ученого -->
+				<give_info>redemption_1_dialogue_info</give_info>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_1_sakharov_11</text>		<!-- еще работа? -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<has_info>redemption_1_dialogue_info</has_info>
+				<text>st_redemption_1_sakharov_12</text>		<!-- вопрос про новое задание -->
+				<next>6</next>
+				<next>61</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_1_sakharov_13_1</text>		<!-- ответ про новое задание -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="61">
+				<text>st_redemption_1_sakharov_13_2</text>		<!-- нет спс я подумаю -->
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_1_sakharov_14</text>		<!-- рассказ про новое задание -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_1_sakharov_15</text>		<!-- шутка юмора -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_1_sakharov_16</text>		<!-- выдаем следующее задание -->
+				<action>dialogs_redemption_storyline.give_redemption_task_2</action>		<!-- выдаем таск 2 -->
+				<disable_info>redemption_1_stage_6</disable_info>
+				<disable_info>redemption_1_dialogue_info</disable_info>
+				<give_info>redemption_2_stage_1</give_info>
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_1_sakharov_17</text>		<!-- уходим -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+
+<!-- //////////////////// task 2 (find documents) //////////////////// -->
+	<dialog id="redemption_storyline_2_1">			<!-- barman -->
+		<has_info>redemption_2_stage_1</has_info>
+		<dont_has_info>redemption_2_stage_2</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_2_barman_1</text>		<!-- спрашиваем про сталкера -->
+				<next>1</next>
+			</phrase>
+
+		    <phrase id="1">
+				<text>st_redemption_2_barman_2</text>			<!-- бармен отвечает -->
+				<next>2</next>
+            </phrase>
+
+			<phrase id="2">
+				<text>st_redemption_2_barman_3</text>			<!-- нагло врем -->
+				<next>3</next>
+            </phrase>
+
+			<phrase id="3">
+				<text>st_redemption_2_barman_4</text>			<!-- бармен рассказывает что знает -->
+				<next>4</next>
+            </phrase>
+
+			<phrase id="4">
+				<text>st_redemption_2_barman_5</text>			<!-- ладно пока -->
+				<next>5</next>
+            </phrase>
+
+			<phrase id="5">
+				<text>st_redemption_2_barman_6</text>			<!-- а нет постой -->
+				<next>6</next>
+            </phrase>
+
+			<phrase id="6">
+				<text>st_redemption_2_barman_7</text>			<!-- вопрос про задание -->
+				<next>7</next>
+            </phrase>
+
+			<phrase id="7">
+				<text>st_redemption_2_barman_8</text>			<!-- ответ про задание -->
+				<disable_info>redemption_2_stage_1</disable_info>
+				<give_info>redemption_2_stage_2</give_info>
+				<action>dialogs_redemption_storyline.redemption_2_unlock_bar_trc</action>
+				<action>dialogs_redemption_storyline.redemption_2_spawn_bandit</action>		<!-- спавним бандита -->
+				<next>8</next>
+            </phrase>
+
+			<phrase id="8">
+				<text>st_redemption_2_barman_9</text>			<!-- ок сделаю -->
+            </phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_2_2">			<!-- bandit -->
+		<has_info>redemption_2_stage_2</has_info>
+		<dont_has_info>redemption_2_stage_3</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_2_bandit_1</text>		<!-- бандит спрашивает мы ли это -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_2_bandit_2</text>		<!-- да -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_2_bandit_3</text>		<!-- а лавэ -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_2_bandit_4</text>		<!-- какое лавэ -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_2_bandit_5</text>		<!-- возмущается -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_2_bandit_6</text>		<!-- бармен сказал уже оплачено -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_2_bandit_7</text>		<!-- выдает ящик -->
+				<disable_info>redemption_2_stage_2</disable_info>
+				<give_info>redemption_2_stage_3</give_info>
+				<action>dialogs_redemption_storyline.redemption_2_relocate_vodka_box_to_actor</action>		<!-- даем ящик -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_2_bandit_8</text>		<!-- уйти -->
+				<give_info>redemption_2_bandit_break_dialogue</give_info>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_2_3">			<!-- barman -->
+		<has_info>redemption_2_stage_3</has_info>
+		<dont_has_info>redemption_2_stage_4</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_2_actor_has_vodka_box</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_2_barman_10</text>		<!-- принес водку -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_2_barman_11</text>		<!-- спс вот твой сталкер -->
+				<action>dialogs_redemption_storyline.redemption_2_release_bandit</action>		<!-- деспавним бандита -->
+				<action>dialogs_redemption_storyline.redemption_2_relocate_vodka_box_to_barman</action>		<!-- забираем ящик -->
+				<action>dialogs_redemption_storyline.redemption_2_give_vodka_to_actor</action>		<!-- даем 1 водку -->
+				<action>dialogs_redemption_storyline.redemption_2_give_goodwill_barman</action>
+				<action>dialogs_redemption_storyline.redemption_2_spawn_hare</action>		<!-- спавним зайца -->
+				<disable_info>redemption_2_stage_3</disable_info>
+				<give_info>redemption_2_stage_4</give_info>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_2_barman_12</text>		<!-- пока -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_2_4">			<!-- hare -->
+		<has_info>redemption_2_stage_4</has_info>
+		<dont_has_info>redemption_2_stage_5</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<script_text>dialogs_redemption_storyline.hare_1_text</script_text>		<!-- привет заяц / что там с документами? -->
+				<next>1</next>
+				<next>11</next>
+			</phrase>
+
+			<phrase id="1">
+				<dont_has_info>redemption_2_dialogue_info</dont_has_info>
+				<text>st_redemption_2_hare_2</text>		<!-- а ты кто -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_2_hare_3</text>		<!-- я по поводу документов -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_2_hare_4</text>		<!-- давай миллион -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_2_hare_5</text>		<!-- перепил чтоле? -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_2_hare_6</text>		<!-- несет бред -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_2_hare_7</text>		<!-- пытаемся убедить -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_2_hare_8</text>		<!-- отнесу сахарову -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_2_hare_9</text>		<!-- я только от сахарова -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_2_hare_10</text>		<!-- называет сумму -->
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_2_hare_11</text>		<!-- давай 15 -->
+				<give_info>redemption_2_dialogue_info</give_info>
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<has_info>redemption_2_dialogue_info</has_info>
+				<text>st_redemption_2_hare_12</text>		<!-- ок -->
+				<next>121</next>
+				<next>122</next>
+			</phrase>
+
+			<phrase id="121">
+				<precondition>dialogs_redemption_storyline.redemption_2_actor_has_money</precondition>
+				<text>st_redemption_2_hare_13_1</text>		<!-- заплатить -->
+				<next>13</next>
+			</phrase>
+
+			<phrase id="122">
+				<text>st_redemption_2_hare_13_2</text>		<!-- скоро вернусь -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+			<phrase id="13">
+				<text>st_redemption_2_hare_14</text>		<!-- говорит где документы -->
+				<action>dialogs_redemption_storyline.redemption_2_actor_pay_money</action>
+				<action>dialogs_redemption_storyline.redemption_2_spawn_documents</action>
+				<disable_info>redemption_2_stage_4</disable_info>
+				<give_info>redemption_2_stage_5</give_info>
+				<disable_info>redemption_2_dialogue_info</disable_info>
+				<next>14</next>
+			</phrase>
+
+			<phrase id="14">
+				<text>st_redemption_2_hare_15</text>		<!-- ясно пока -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_2_5">			<!-- sakharov -->
+		<has_info>redemption_2_stage_6</has_info>
+		<dont_has_info>redemption_2_stage_5</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_2_actor_has_documents</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_2_sakharov_1</text>		<!-- принес документы -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_2_sakharov_2</text>		<!-- и как прошло -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_2_sakharov_3</text>		<!-- отдаем документы -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_2_sakharov_4</text>		<!-- выдает награду -->
+				<action>dialogs_redemption_storyline.redemption_2_give_reward</action>
+				<action>dialogs_redemption_storyline.redemption_2_give_goodwill_eco</action>
+				<action>dialogs_redemption_storyline.redemption_2_relocate_documents_to_sakharov</action>
+				<action>dialogs_redemption_storyline.redemption_3_start_timer</action>
+				<action>dialogs_redemption_storyline.end_redemption_task_2</action>
+				<disable_info>redemption_2_stage_6</disable_info>
+				<give_info>redemption_3_stage_0</give_info>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_2_sakharov_5</text>		<!-- хорошо пока -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+
+<!-- //////////////////// task 3 () //////////////////// -->
+	<dialog id="redemption_storyline_3_1">			<!-- sakharov -->
+		<has_info>redemption_3_stage_0</has_info>
+		<dont_has_info>redemption_3_stage_1</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_3_check_timer</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_sakharov_1</text>		<!-- ну что там с документами -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_sakharov_2</text>		<!-- хрень а не документы -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_sakharov_3</text>		<!-- все зря? -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_sakharov_4</text>		<!-- рассказ про группы -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_sakharov_5</text>		<!-- как это связано? -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_sakharov_6</text>		<!-- рассказ про группы 2 -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_3_sakharov_7</text>		<!-- что от меня требуется? -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_3_sakharov_8</text>		<!-- рассказывает про задание -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_3_sakharov_9</text>		<!-- соглашаемся -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_3_sakharov_10</text>		<!-- выдает задание -->
+				<disable_info>redemption_3_stage_0</disable_info>
+				<give_info>redemption_3_stage_1</give_info>
+				<action>dialogs_redemption_storyline.give_redemption_task_3</action>
+				<action>dialogs_redemption_storyline.redemption_3_relocate_device_to_actor</action>
+				<action>dialogs_redemption_storyline.redemption_3_spawn_target</action>
+				<action>dialogs_redemption_storyline.redemption_3_spawn_dead_ecos</action>
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_3_sakharov_11</text>		<!-- уходим -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_3_2">			<!-- hare -->
+		<has_info>redemption_3_stage_2</has_info>
+		<dont_has_info>redemption_3_stage_3</dont_has_info>
+		<dont_has_info>redemption_3_cutscene_started</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_hare_1</text>		<!-- о здорово ты тоже тут? -->
+				<action>dialogs_redemption_storyline.redemption_3_hide_weapon</action>
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_hare_2</text>		<!-- по заказу, а ты? -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_hare_3</text>		<!-- решил документы поискать, есть работа? -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_hare_4</text>		<!-- хз, может быть -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_hare_5</text>		<!-- а это кто -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_hare_6</text>		<!-- где... -->
+				<give_info>redemption_3_cutscene_started</give_info>
+				<action>dialogs_redemption_storyline.redemption_3_spawn_monoliths</action>
+				<action>dialogs.break_dialog</action>
+				<action>dialogs_redemption_storyline.redemption_3_disable_input_and_turn</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_3_3">			<!-- illeon -->
+		<has_info>redemption_3_stage_2</has_info>
+		<dont_has_info>redemption_3_stage_3</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_illeon_1</text>
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_illeon_2</text>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_illeon_3</text>
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_illeon_4</text>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_illeon_5</text>
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_illeon_6</text>
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_3_illeon_7</text>
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_3_illeon_8</text>
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_3_illeon_9</text>
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_3_illeon_10</text>
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_3_illeon_11</text>
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<text>st_redemption_3_illeon_12</text>
+				<next>12</next>
+			</phrase>
+
+			<phrase id="12">
+				<text>st_redemption_3_illeon_13</text>
+				<next>13</next>
+			</phrase>
+
+			<phrase id="13">
+				<text>st_redemption_3_illeon_14</text>
+				<next>14</next>
+			</phrase>
+
+			<phrase id="14">
+				<text>st_redemption_3_illeon_15</text>
+				<next>15</next>
+			</phrase>
+
+			<phrase id="15">
+				<text>st_redemption_3_illeon_16</text>
+				<next>16</next>
+			</phrase>
+
+			<phrase id="16">
+				<text>st_redemption_3_illeon_17</text>
+				<next>17</next>
+			</phrase>
+
+			<phrase id="17">
+				<text>st_redemption_3_illeon_18</text>
+				<next>18</next>
+			</phrase>
+
+			<phrase id="18">
+				<text>st_redemption_3_illeon_19</text>
+				<next>19</next>
+			</phrase>
+
+			<phrase id="19">
+				<text>st_redemption_3_illeon_20</text>
+				<next>20</next>
+			</phrase>
+
+			<phrase id="20">
+				<text>st_redemption_3_illeon_21</text>
+				<next>21</next>
+			</phrase>
+
+			<phrase id="21">
+				<text>st_redemption_3_illeon_22</text>
+				<next>22</next>
+			</phrase>
+
+			<phrase id="22">
+				<text>st_redemption_3_illeon_23</text>
+				<next>23</next>
+			</phrase>
+
+			<phrase id="23">
+				<text>st_redemption_3_illeon_24</text>
+				<next>24</next>
+			</phrase>
+
+			<phrase id="24">
+				<text>st_redemption_3_illeon_25</text>
+				<next>25</next>
+			</phrase>
+
+			<phrase id="25">
+				<text>st_redemption_3_illeon_26</text>
+				<next>26</next>
+			</phrase>
+
+			<phrase id="26">
+				<text>st_redemption_3_illeon_27</text>
+				<next>27</next>
+			</phrase>
+
+			<phrase id="27">
+				<text>st_redemption_3_illeon_28</text>
+				<next>28</next>
+			</phrase>
+
+			<phrase id="28">
+				<text>st_redemption_3_illeon_29</text>
+				<next>29</next>
+			</phrase>
+
+			<phrase id="29">
+				<text>st_redemption_3_illeon_30</text>
+				<next>30</next>
+			</phrase>
+
+			<phrase id="30">
+				<text>st_redemption_3_illeon_31</text>
+				<next>31</next>
+			</phrase>
+
+			<phrase id="31">
+				<text>st_redemption_3_illeon_32</text>
+				<next>32</next>
+			</phrase>
+
+			<phrase id="32">
+				<text>st_redemption_3_illeon_33</text>
+				<next>33</next>
+			</phrase>
+
+			<phrase id="33">
+				<text>st_redemption_3_illeon_34</text>
+				<give_info>redemption_3_stage_3</give_info>
+				<disable_info>redemption_3_stage_2</disable_info>
+				<give_info>redemption_3_illeon_stalker_start</give_info>
+				<action>dialogs.break_dialog</action>
+				<action>dialogs_redemption_storyline.redemption_3_respawn_illeon</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_3_4">			<!-- illeon -->
+		<has_info>redemption_3_stage_3</has_info>
+		<has_info>redemption_3_illeon_stalker_start</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_illeon_stalker_1</text>		<!-- вот вещи -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_illeon_stalker_2</text>		<!-- вакхар -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_illeon_stalker_3</text>		<!-- вспоминаю -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_illeon_stalker_4</text>		<!-- странно -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_illeon_stalker_5</text>		<!-- как и я  -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_illeon_stalker_6</text>		<!-- пошли -->
+				<action>dialogs_redemption_storyline.redemption_3_show_weapon</action>
+				<action>dialogs_axr_companion.become_actor_companion</action>
+				<disable_info>redemption_3_illeon_stalker_start</disable_info>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_3_5_illeon_alive">			<!-- sakharov -->
+		<has_info>redemption_3_stage_3</has_info>
+		<dont_has_info>redemption_4_stage_0</dont_has_info>
+		<dont_has_info>redemption_task_3_illeon_death</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_yantar_1</text>		<!-- человека привел -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_yantar_2</text>		<!-- где был -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_yantar_3</text>		<!-- засада -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_yantar_4</text>		<!-- как выбрался -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_yantar_5</text>		<!-- вот человек -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_yantar_6</text>		<!-- чел мы физики -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_3_yantar_7</text>		<!-- настаиваем -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_3_yantar_8</text>		<!-- хорошо -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_3_yantar_9</text>		<!-- спс -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_3_yantar_10</text>		<!-- рассказ про станцию -->
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_3_yantar_11</text>		<!-- не интересует -->
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<text>st_redemption_3_yantar_12</text>		<!-- награда -->
+				<next>12</next>
+				<action>dialogs_redemption_storyline.redemption_3_give_reward</action>
+				<action>dialogs_redemption_storyline.end_redemption_task_3</action>
+				<action>dialogs_redemption_storyline.redemption_4_start_timer</action>
+				<action>dialogs_redemption_storyline.redemption_3_release_illeon_squad</action>
+				<give_info>redemption_4_stage_0</give_info>
+				<disable_info>redemption_3_stage_3</disable_info>
+			</phrase>
+
+			<phrase id="12">
+				<text>st_redemption_3_yantar_13</text>		<!-- уходим -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_3_5_illeon_dead">			<!-- sakharov -->
+		<has_info>redemption_3_stage_3</has_info>
+		<dont_has_info>redemption_4_stage_0</dont_has_info>
+		<has_info>redemption_task_3_illeon_death</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_3_yantar_1_1</text>		<!-- установил устройство -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_3_yantar_2</text>		<!-- где был -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_3_yantar_3</text>		<!-- засада -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_3_yantar_4</text>		<!-- как выбрался -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_3_yantar_5_1</text>		<!-- человек умер -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_3_yantar_6_1</text>		<!-- жаль, рассказ про станцию -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_3_yantar_11</text>		<!-- не интересует -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_3_yantar_12_1</text>		<!-- награда -->
+				<action>dialogs_redemption_storyline.redemption_3_give_reward</action>
+				<action>dialogs_redemption_storyline.redemption_3_give_goodwill</action>
+				<action>dialogs_redemption_storyline.end_redemption_task_3</action>
+				<disable_info>redemption_3_stage_3</disable_info>
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_3_yantar_13</text>		<!-- уходим -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_1">			<!-- sakharov -->
+		<has_info>redemption_4_stage_0</has_info>
+		<dont_has_info>redemption_4_stage_1</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_4_check_timer</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_4_sakharov_1</text>		<!-- проверили человека? -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_4_sakharov_2</text>		<!-- да -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_sakharov_3</text>		<!-- зайти позже? -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_4_sakharov_4</text>		<!-- вам не достаточно? -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_4_sakharov_5</text>		<!-- просто интересно -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_4_sakharov_6</text>		<!-- иди к бармену -->
+				<next>6</next>
+				<next>7</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_4_sakharov_7_1</text>		<!-- берем задание -->
+				<disable_info>redemption_4_stage_0</disable_info>
+				<give_info>redemption_4_stage_1</give_info>
+				<action>dialogs_redemption_storyline.give_redemption_task_4</action>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_4_sakharov_7_2</text>		<!-- может позже -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_2">			<!-- barman -->
+		<has_info>redemption_4_stage_1</has_info>
+		<dont_has_info>redemption_4_stage_2</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_4_barman_1</text>		<!-- я от сахарова -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_4_barman_2</text>		<!-- нашел друга? -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_barman_3</text>		<!-- убили -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_4_barman_4</text>		<!-- ятакая жизнь -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_4_barman_5</text>		<!-- так что с работой -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_4_barman_6</text>		<!-- да -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_4_barman_7</text>		<!-- давай -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_4_barman_8</text>		<!-- рассказ про задание -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_4_barman_9</text>		<!-- и как -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_4_barman_10</text>		<!-- тебя пропустят -->
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_4_barman_11</text>		<!-- а как -->
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<text>st_redemption_4_barman_12</text>		<!-- предложение заплатить -->
+				<next>121</next>		<!-- 1 платим -->
+				<next>122</next>		<!-- 2 не платим -->
+				<next>123</next>		<!-- 3 денег нет уходим -->
+			</phrase>
+
+			<phrase id="121">
+				<precondition>dialogs_redemption_storyline.redemption_4_actor_has_money</precondition>
+				<text>st_redemption_4_barman_13_1</text>		<!-- 1 платим -->
+				<next>131</next>
+			</phrase>
+			<phrase id="131">
+				<text>st_redemption_4_barman_14_1</text>		<!-- 1 заплатили слушаем -->
+				<action>dialogs_redemption_storyline.redemption_4_actor_pay_money</action>
+				<action>dialogs_redemption_storyline.redemption_4_unlock_gar_val</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_docs_fire</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_bandits</action>
+				<disable_info>redemption_4_stage_1</disable_info>
+				<give_info>redemption_4_stage_2</give_info>
+				<next>15</next>
+			</phrase>
+
+			<phrase id="122">
+				<text>st_redemption_4_barman_13_2</text>		<!-- 2 не платим -->
+				<next>132</next>
+			</phrase>
+			<phrase id="132">
+				<text>st_redemption_4_barman_14_2</text>		<!-- 2 как хочешь -->
+				<action>dialogs_redemption_storyline.redemption_4_unlock_gar_val</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_docs_fire</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_bandits</action>
+				<disable_info>redemption_4_stage_1</disable_info>
+				<give_info>redemption_4_stage_2</give_info>
+				<next>15</next>
+			</phrase>
+
+			<phrase id="123">
+				<text>st_redemption_4_barman_13_3</text>		<!-- 3 денег нет уходим -->
+			</phrase>
+
+			<phrase id="15">
+				<text>st_redemption_4_barman_15</text>		<!-- уходим -->
+			</phrase>
+
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_3">			<!-- sultan -->
+		<has_info>redemption_4_stage_2</has_info>
+		<dont_has_info>redemption_4_stage_3</dont_has_info>
+		<dont_has_info>redemption_task_4_zombies_killed</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<script_text>dialogs_redemption_storyline.sultan_1_1_text</script_text>		<!-- я за документами / согласен на бой -->
+				<next>1</next>
+				<next>111</next>
+			</phrase>
+
+			<phrase id="1">
+				<dont_has_info>redemption_4_sultan_fight_dialogue</dont_has_info>
+				<text>st_redemption_4_sultan_2</text>		<!-- че -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_sultan_3</text>		<!-- договорились же -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_4_sultan_4</text>		<!-- ты кто -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_4_sultan_5</text>		<!-- ... -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_4_sultan_6</text>		<!-- иди мутантов бей -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_4_sultan_7</text>		<!-- опять юмор? -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_4_sultan_8</text>		<!-- я не шучу -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_4_sultan_9</text>		<!-- подумай -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_4_sultan_10</text>		<!-- давай бой -->
+				<give_info>redemption_4_sultan_fight_dialogue</give_info>
+				<next>101</next>		<!-- ладно -->
+				<next>102</next>		<!-- клоун чтоле -->
+			</phrase>
+
+			<phrase id="101">
+				<text>st_redemption_4_sultan_11_1</text>		<!-- ладно -->
+				<next>111</next>
+			</phrase>
+			<phrase id="111">
+				<has_info>redemption_4_sultan_fight_dialogue</has_info>
+				<text>st_redemption_4_sultan_12_1</text>		<!-- другой разговор -->
+				<next>121</next>
+			</phrase>
+			<phrase id="121">
+				<give_info>redemption_4_zombie_arena</give_info>
+				<action>dialogs_redemption_storyline.redemption_4_start_arena</action>
+				<text>st_redemption_4_sultan_13_1</text>		<!-- рассел кроу начинается -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+			<phrase id="102">
+				<text>st_redemption_4_sultan_11_2</text>		<!-- клоун чтоле -->
+				<next>112</next>
+			</phrase>
+			<phrase id="112">
+				<text>st_redemption_4_sultan_12_2</text>		<!-- вали отсюда -->
+				<next>122</next>
+			</phrase>
+			<phrase id="122">
+				<text>st_redemption_4_sultan_13_2</text>		<!-- уйти -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_4">			<!-- sultan -->
+		<has_info>redemption_4_stage_2</has_info>
+		<dont_has_info>redemption_4_stage_3</dont_has_info>
+		<has_info>redemption_task_4_zombies_killed</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_4_sultan_zombies_1</text>		<!-- перебил зомби -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_4_sultan_zombies_2</text>		<!-- документы на столе -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_sultan_zombies_3</text>		<!-- уйти -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_5">			<!-- barman -->
+		<has_info>redemption_4_stage_3</has_info>
+		<dont_has_info>redemption_4_stage_4</dont_has_info>
+		<dont_has_info>redemption_4_stage_6</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_4_actor_has_docs</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_4_barman_docs_1</text>		<!-- принес доки -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_4_barman_docs_2</text>		<!-- как прошло -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_barman_docs_3</text>		<!-- мех -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_4_barman_docs_4</text>		<!-- вот награда -->
+				<action>dialogs_redemption_storyline.redemption_4_release_bandits</action>
+				<action>dialogs_redemption_storyline.redemption_4_relocate_docs_to_barman</action>
+				<action>dialogs_redemption_storyline.redemption_4_give_reward_docs</action>
+				<action>dialogs_redemption_storyline.redemption_4_give_goodwill_docs</action>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_4_barman_docs_5</text>		<!-- новости -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_4_barman_docs_6</text>		<!-- кровосос -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_4_barman_docs_7</text>		<!-- далее -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_4_barman_docs_8</text>		<!-- кровосос 2 -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_4_barman_docs_9</text>		<!-- далее -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_4_barman_docs_10</text>		<!-- кровосос 3 -->
+				<next>101</next>
+				<next>102</next>
+			</phrase>
+
+			<phrase id="101">
+				<text>st_redemption_4_barman_docs_11_1</text>		<!-- продолжаем задание -->
+				<give_info>redemption_4_stage_4</give_info>
+				<disable_info>redemption_4_stage_3</disable_info>
+				<action>dialogs_redemption_storyline.redemption_4_unlock_gar_agr</action>
+				<action>dialogs_redemption_storyline.redemption_4_release_agro_sim_squads</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_bloodsuckers</action>
+				<action>dialogs_redemption_storyline.redemption_4_spawn_dead_stalkers</action>
+				<next>111</next>
+			</phrase>
+			<phrase id="111">
+				<text>st_redemption_4_barman_docs_12_1</text>		<!-- ок -->
+				<next>12</next>
+			</phrase>
+
+			<phrase id="102">
+				<text>st_redemption_4_barman_docs_11_2</text>		<!-- заканчиваем задание -->
+				<give_info>redemption_4_stage_6</give_info>
+				<disable_info>redemption_4_stage_3</disable_info>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_illeon</action>
+				<next>112</next>
+			</phrase>
+			<phrase id="112">
+				<text>st_redemption_4_barman_docs_12_2</text>		<!-- ждем -->
+				<action>dialogs_redemption_storyline.redemption_5_start_timer</action>
+				<next>12</next>
+			</phrase>
+
+			<phrase id="12">
+				<text>st_redemption_4_barman_docs_13</text>		<!-- уйти -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_4_6">			<!-- barman -->
+		<has_info>redemption_4_stage_5</has_info>
+		<dont_has_info>redemption_4_stage_6</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_4_actor_has_agro_docs</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_4_barman_agro_docs_1</text>		<!-- принес доки с агро -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_4_barman_agro_docs_2</text>		<!-- видел напарника? -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_4_barman_agro_docs_3</text>		<!-- оба мертвы -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_4_barman_agro_docs_4</text>		<!-- жаль -->
+				<give_info>redemption_4_stage_6</give_info>
+				<disable_info>redemption_4_stage_5</disable_info>
+				<give_info>redemption_5_skip_start_timer</give_info>
+				<action>dialogs_redemption_storyline.redemption_4_release_bloodsuckers</action>
+				<action>dialogs_redemption_storyline.redemption_4_release_dead_stalkers</action>
+				<action>dialogs_redemption_storyline.redemption_4_relocate_agro_docs_to_barman</action>
+				<action>dialogs_redemption_storyline.redemption_4_give_reward_agro_docs</action>
+				<action>dialogs_redemption_storyline.redemption_4_give_goodwill_agro_docs</action>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_illeon</action>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_4_barman_agro_docs_5</text>		<!-- пока -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_1">			<!-- sakharov -->
+		<has_info>redemption_4_stage_6</has_info>
+		<dont_has_info>redemption_5_stage_1</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_sakharov_1</text>		<!-- изучили документы? -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<script_text>dialogs_redemption_storyline.sakharov_5_1_1_text</script_text>		<!-- да изучил -->
+				<next>2</next>		<!-- и что там? -->
+				<next>22</next>		<!-- уйти -->
+			</phrase>
+
+			<phrase id="2">
+				<precondition>dialogs_redemption_storyline.redemption_5_check_timer</precondition>
+				<text>st_redemption_5_sakharov_3</text>		<!-- и что там -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_sakharov_4</text>		<!-- рассказ про излучение -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_sakharov_5</text>		<!-- вы намекаете -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_5_sakharov_6</text>		<!-- я не намекаю -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_5_sakharov_7</text>		<!-- опять шутим -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_5_sakharov_8</text>		<!-- сахаров шутит -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_5_sakharov_9</text>		<!-- что дальше -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_5_sakharov_10</text>		<!-- не дать монолиту -->
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_5_sakharov_11</text>		<!-- и как -->
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<text>st_redemption_5_sakharov_12</text>		<!-- распределить -->
+				<next>12</next>
+			</phrase>
+
+			<phrase id="12">
+				<text>st_redemption_5_sakharov_13</text>		<!-- где центр -->
+				<next>13</next>
+			</phrase>
+
+			<phrase id="13">
+				<text>st_redemption_5_sakharov_14</text>		<!-- хз -->
+				<next>14</next>
+			</phrase>
+
+			<phrase id="14">
+				<text>st_redemption_5_sakharov_15</text>		<!-- что дальше? -->
+				<next>15</next>
+			</phrase>
+
+			<phrase id="15">
+				<text>st_redemption_5_sakharov_16</text>		<!-- иди к долгу -->
+				<give_info>redemption_5_stage_1</give_info>
+				<disable_info>redemption_4_stage_6</disable_info>
+				<next>16</next>
+			</phrase>
+
+			<phrase id="16">
+				<text>st_redemption_5_sakharov_17_1</text>		<!-- ладно -->
+				<give_info>redemption_5_stage_1</give_info>
+				<disable_info>redemption_4_stage_6</disable_info>
+				<action>dialogs_redemption_storyline.end_redemption_task_4</action>
+				<action>dialogs_redemption_storyline.give_redemption_task_5</action>
+				<action>dialogs_redemption_storyline.redemption_5_release_prom_sim_squads</action>
+				<give_info>redemption_final_monolith</give_info>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_monolith</action>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+			<phrase id="22">
+				<text>st_redemption_5_sakharov_17_2</text>		<!-- уйти -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_2_1">			<!-- illeon -->
+		<has_info>redemption_4_stage_6</has_info>
+		<dont_has_info>redemption_5_stage_1</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_1_illeon_1</text>		<!-- как дела -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_1_illeon_2</text>		<!-- поговори с сахаровым -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_1_illeon_3</text>		<!-- ладно -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_2_2">			<!-- illeon -->
+		<has_info>redemption_5_stage_1</has_info>
+		<precondition>dialogs_axr_companion.is_not_actor_companion</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_2_illeon_1</text>		<!-- как дела -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_2_illeon_2</text>		<!-- норм -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_2_illeon_3</text>		<!-- что вспомнил -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_2_illeon_4</text>		<!-- много чего -->
+				<next>41</next>
+				<next>42</next>
+			</phrase>
+
+			<phrase id="41">
+				<text>st_redemption_5_2_illeon_5_1</text>		<!-- да -->
+				<action>dialogs_axr_companion.become_actor_companion</action>
+				<give_info>redemption_5_illeon_is_companion</give_info>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+			<phrase id="42">
+				<text>st_redemption_5_2_illeon_5_2</text>		<!-- нет -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_3">			<!-- voronin -->
+		<has_info>redemption_5_stage_1</has_info>
+		<dont_has_info>redemption_5_stage_2</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_voronin_1</text>		<!-- привет -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_voronin_2</text>		<!-- людей нет -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_voronin_3</text>		<!-- надо сейчас -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_voronin_4</text>		<!-- да хз -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_voronin_5</text>		<!-- убеждаем -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_5_voronin_6</text>		<!-- яж говорил -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_5_voronin_7</text>		<!-- свобода -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_5_voronin_8</text>		<!-- никогда -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_5_voronin_9</text>		<!-- ну давай -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_5_voronin_10</text>		<!-- пленный -->
+				<disable_info>redemption_5_stage_1</disable_info>
+				<give_info>redemption_5_stage_2</give_info>
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_5_voronin_11</text>		<!-- поговорю -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_4">			<!-- lukash -->
+		<has_info>redemption_5_stage_2</has_info>
+		<dont_has_info>redemption_5_stage_3</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_lukash_1</text>		<!-- промзона -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_lukash_2</text>		<!-- слышал да -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_lukash_3</text>		<!-- убеждаем -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_lukash_4</text>		<!-- нашли план -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_lukash_5</text>		<!-- где вход -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_5_lukash_6</text>		<!-- предложить хотел -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_5_lukash_7</text>		<!-- проникнуть -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_5_lukash_8</text>		<!-- удачи -->
+				<next>8</next>
+			</phrase>
+
+			<phrase id="8">
+				<text>st_redemption_5_lukash_9</text>		<!-- нужны люди -->
+				<next>9</next>
+			</phrase>
+
+			<phrase id="9">
+				<text>st_redemption_5_lukash_10</text>		<!-- шутник -->
+				<next>10</next>
+			</phrase>
+
+			<phrase id="10">
+				<text>st_redemption_5_lukash_11</text>		<!-- убеждаем -->
+				<next>11</next>
+			</phrase>
+
+			<phrase id="11">
+				<text>st_redemption_5_lukash_12</text>		<!-- задание -->
+				<give_info>redemption_5_stage_3</give_info>
+				<disable_info>redemption_5_stage_2</disable_info>
+				<action>dialogs_redemption_storyline.redemption_5_unlock_mil_grim</action>
+				<action>dialogs_redemption_storyline.redemption_5_release_grim_sim_squads</action>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_snorks</action>
+				<next>12</next>
+			</phrase>
+
+			<phrase id="12">
+				<text>st_redemption_5_lukash_13</text>		<!-- уходим -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_5">			<!-- lukash -->
+		<has_info>redemption_5_stage_4</has_info>
+		<dont_has_info>redemption_5_stage_5</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_lukash_14</text>		<!-- убил мутантов -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_lukash_15</text>		<!-- говори -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_lukash_16</text>		<!-- рассказываем -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_lukash_17</text>		<!-- ок встретимся -->
+				<give_info>redemption_5_stage_5</give_info>
+				<disable_info>redemption_5_stage_4</disable_info>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_dutier_comp</action>
+				<action>dialogs_redemption_storyline.redemption_5_give_goodwill_freedom</action>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_lukash_18</text>		<!-- ок -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_6">			<!-- voronin -->
+		<has_info>redemption_5_stage_5</has_info>
+		<dont_has_info>redemption_5_stage_6</dont_has_info>
+		<precondition>dialogs_redemption_storyline.redemption_5_dutier_near_and_alive</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_voronin_12</text>		<!-- привел бойца -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_voronin_13</text>		<!-- что сказали -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_voronin_14</text>		<!-- встреча -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_voronin_15</text>		<!-- отправлю капитана -->
+				<give_info>redemption_5_stage_6</give_info>
+				<disable_info>redemption_5_stage_5</disable_info>
+				<action>dialogs_redemption_storyline.redemption_5_release_dutier</action>
+				<action>dialogs_redemption_storyline.redemption_5_release_mil_sim_squads</action>
+				<action>dialogs_redemption_storyline.redemption_5_spawn_duty_freedom</action>
+				<action>dialogs_redemption_storyline.redemption_5_give_goodwill_duty</action>
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_voronin_16</text>		<!-- да -->
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_7">			<!-- freedom_cap -->
+		<has_info>redemption_5_stage_6</has_info>
+		<dont_has_info>redemption_5_stage_7</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_freedom_cap_1</text>		<!-- вот и ты -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_freedom_cap_2</text>		<!-- как -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_freedom_cap_3</text>		<!-- лестницы -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_freedom_cap_4</text>		<!-- неплохо -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_freedom_cap_5</text>		<!-- это все -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_5_freedom_cap_6</text>		<!-- ок -->
+				<action>dialogs.break_dialog</action>
+				<give_info>redemption_5_freedom_talk_end</give_info>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_8">			<!-- duty_cap -->
+		<has_info>redemption_5_stage_6</has_info>
+		<dont_has_info>redemption_5_stage_7</dont_has_info>
+		<has_info>redemption_5_freedom_talk_end</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_duty_cap_1</text>		<!-- зайди к бармену -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_duty_cap_2</text>		<!-- ок -->
+				<give_info>redemption_5_duty_talk_end</give_info>
+				<give_info>redemption_5_stage_7</give_info>
+				<disable_info>redemption_5_stage_6</disable_info>
+				<action>dialogs.break_dialog</action>
+				<action>dialogs_redemption_storyline.redemption_5_release_duty_freedom</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_5_9">			<!-- barman -->
+		<has_info>redemption_5_stage_7</has_info>
+		<dont_has_info>redemption_6_stage_1</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_5_barman_1</text>		<!-- передай -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_5_barman_2</text>		<!-- уже -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_5_barman_3</text>		<!-- я? -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_5_barman_4</text>		<!-- ученые -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_5_barman_5</text>		<!-- ок -->
+				<next>5</next>
+			</phrase>
+
+			<phrase id="5">
+				<text>st_redemption_5_barman_6</text>		<!-- слушай -->
+				<next>6</next>
+			</phrase>
+
+			<phrase id="6">
+				<text>st_redemption_5_barman_7</text>		<!-- понял -->
+				<next>7</next>
+			</phrase>
+
+			<phrase id="7">
+				<text>st_redemption_5_barman_8</text>		<!-- скажешь когда -->
+				<next>81</next>
+				<next>82</next>
+			</phrase>
+
+			<phrase id="81">
+				<text>st_redemption_5_barman_9_1</text>		<!-- готов -->
+				<give_info>redemption_6_stage_1</give_info>
+				<disable_info>redemption_5_stage_7</disable_info>
+				<action>dialogs_redemption_storyline.end_redemption_task_5</action>
+				<action>dialogs_redemption_storyline.give_redemption_task_6</action>
+				<action>dialogs_redemption_storyline.redemption_6_release_prom_sim_squads</action>
+				<action>dialogs_redemption_storyline.redemption_6_respawn_monolith</action>
+				<action>dialogs_redemption_storyline.redemption_6_spawn_target</action>
+				<action>dialogs_redemption_storyline.redemption_6_spawn_freedom_squad</action>
+				<action>dialogs_redemption_storyline.redemption_6_spawn_prom_block</action>
+				<action>dialogs_redemption_storyline.redemption_end_spawn_lab_items</action>
+				<give_info>redemption_6_final</give_info>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+			<phrase id="82">
+				<text>st_redemption_5_barman_9_2</text>		<!-- не готов -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_6_1">			<!-- freedom captain -->
+		<has_info>redemption_6_stage_1</has_info>
+		<dont_has_info>redemption_6_stage_2</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_6_freedom_1</text>		<!-- ну что там -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_6_freedom_2</text>		<!-- ща начнем -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_6_freedom_3</text>		<!-- ок -->
+				<give_info>redemption_6_stage_2</give_info>
+				<disable_info>redemption_6_stage_1</disable_info>
+				<action>dialogs_redemption_storyline.redemption_6_spawn_duty_squad</action>
+				<action>dialogs_redemption_storyline.redemption_6_release_target</action>
+				<action>dialogs_redemption_storyline.redemption_unlock_bunker_route</action>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_6_stalker">			<!-- stalker -->
+		<has_info>redemption_6_stage_2</has_info>
+		<dont_has_info>redemption_6_stalker_talked</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_6_stalker_1</text>		<!-- ты убил кровососов -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_6_stalker_2</text>		<!-- да -->
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_6_stalker_3</text>		<!-- сталкер -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_6_stalker_4</text>		<!-- пока -->
+				<give_info>redemption_6_stalker_talked</give_info>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_6_2">			<!-- sakharov -->
+		<has_info>redemption_6_stage_6</has_info>
+		<dont_has_info>redemption_storyline_finished</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_6_sakharov_1</text>		<!-- перенастроил -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_6_sakharov_2</text>		<!-- награда -->
+				<give_info>redemption_storyline_finished</give_info>
+				<disable_info>redemption_6_stage_6</disable_info>
+				<disable_info>redemption_6_final</disable_info>
+				<disable_info>redemption_final_monolith</disable_info>
+				<action>dialogs_redemption_storyline.redemption_6_finish_release_everything</action>
+				<action>dialogs_redemption_storyline.redemption_6_give_reward</action>
+				<action>dialogs_redemption_storyline.redemption_6_give_goodwill</action>
+				<action>dialogs_redemption_storyline.end_redemption_task_6</action>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_6_sakharov_3</text>		<!-- что дальше -->
+				<next>3</next>
+			</phrase>
+
+			<phrase id="3">
+				<text>st_redemption_6_sakharov_4</text>		<!-- это все -->
+				<next>4</next>
+			</phrase>
+
+			<phrase id="4">
+				<text>st_redemption_6_sakharov_5</text>		<!-- уйти -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_6_3">			<!-- voronin -->
+		<precondition>dialogs_redemption_storyline.redemption_voronin_reward_precond</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_finish_voronin_1</text>		<!-- че хотел -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_finish_voronin_2</text>		<!-- награда -->
+				<give_info>redemption_end_voronin_reward</give_info>
+				<action>dialogs_redemption_storyline.redemption_voronin_give_reward</action>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_finish_voronin_3</text>		<!-- спс -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_6_4">			<!-- lukash -->
+		<precondition>dialogs_redemption_storyline.redemption_lukash_reward_precond</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_finish_lukash_1</text>		<!-- че хотел -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_finish_lukash_2</text>		<!-- награда -->
+				<give_info>redemption_end_lukash_reward</give_info>
+				<action>dialogs_redemption_storyline.redemption_lukash_give_reward</action>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_finish_lukash_3</text>		<!-- спс -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_lab_items">			<!-- sakharov -->
+		<precondition>dialogs_redemption_storyline.redemption_actor_has_lab_items</precondition>
+		<dont_has_info>redemption_all_lab_items_given</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_finish_sakharov_1</text>		<!-- нашел предметы -->
+				<next>1</next>
+			</phrase>
+
+			<phrase id="1">
+				<text>st_redemption_finish_sakharov_2</text>		<!-- награда -->
+				<action>dialogs_redemption_storyline.redemption_lab_items_reward</action>
+				<next>2</next>
+			</phrase>
+
+			<phrase id="2">
+				<text>st_redemption_finish_sakharov_3</text>		<!-- спс -->
+				<next>31</next>
+				<next>32</next>
+			</phrase>
+
+			<phrase id="31">
+				<precondition>dialogs_redemption_storyline.redemption_all_lab_items_collected</precondition>
+				<text>st_redemption_finish_sakharov_41</text>		<!-- собрали все -->
+				<action>dialogs_redemption_storyline.redemption_all_lab_items_reward</action>
+				<give_info>redemption_all_lab_items_given</give_info>
+				<next>41</next>
+			</phrase>
+			<phrase id="41">
+				<text>st_redemption_finish_sakharov_51</text>		<!-- спс -->
+			</phrase>
+
+			<phrase id="32">
+				<precondition>dialogs_redemption_storyline.redemption_not_all_lab_items_collected</precondition>
+				<text>st_redemption_finish_sakharov_42</text>		<!-- собрали не все -->
+				<next>42</next>
+			</phrase>
+			<phrase id="42">
+				<text>st_redemption_finish_sakharov_52</text>		<!-- пока -->
+			</phrase>
+
+		</phrase_list>
+	</dialog>
+
+	<dialog id="redemption_storyline_end_illeon_join">			<!-- illeon -->
+		<has_info>redemption_storyline_finished</has_info>
+		<precondition>dialogs_axr_companion.is_not_actor_companion</precondition>
+		<phrase_list>
+			<phrase id="0">
+				<text>st_redemption_end_illeon_join</text>		<!-- пошли -->
+				<action>dialogs_axr_companion.become_actor_companion</action>
+				<action>dialogs.break_dialog</action>
+			</phrase>
+		</phrase_list>
+	</dialog>
+
+    <dialog id="dm_companion_illeon_leave">
+		<has_info>redemption_storyline_finished</has_info>
+		<precondition>dialogs_axr_companion.can_dismiss_companion</precondition>
+        <precondition>dialogs_axr_companion.is_actor_companion</precondition>
+        <phrase_list>
+            <phrase id="0">
+                <text>axr_phrase_actor_give_command_leave</text>
+				<next>1</next>
+            </phrase>
+            <phrase id="1">
+                <text>axr_phrase_companion_are_you_sure</text>
+				<next>2</next>
+				<next>3</next>
+            </phrase>
+            <phrase id="2">
+                <text>axr_phrase_actor_give_command_leave</text>
+				<action>dialogs_axr_companion.remove_companions_from_squad</action>
+            </phrase>
+            <phrase id="3">
+                <text>axr_phrase_actor_give_command_nevermind</text>
+            </phrase>
+        </phrase_list>
+    </dialog>
+
+</game_dialogs>

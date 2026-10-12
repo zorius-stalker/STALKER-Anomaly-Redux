@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+	<!-- Level name -->
+	<string id="poselok_ug">
+		<text>Поселок «Южный»</text>
+	</string>
+
+	<!-- Выходы на уровень -->
+	<string id="space_restrictor_to_pos_desc">
+		<text>В Поселок «Южный»</text>
+	</string>
+
+	<!-- Purchase routes -->
+	<string id="st_route_pos">
+		<text>Поселок «Южный»</text>
+	</string>
+
+	<!-- Dynamic news -->
+	<string id="st_dyn_news_poselok_ug">
+		<text>Поселок «Южный»</text>
+	</string>
+
+
+	<!-- Anomaly zones -->
+	<string id="st_posug_4_anomaly_spot_1_name">
+		<text>Аномалия «Песочница»</text>
+	</string>
+
+	<string id="st_posug_6_anomaly_spot_1_name">
+		<text>Аномалия «Каньон»</text>
+	</string>
+
+	<string id="st_posug_10_anomaly_spot_1_name">
+		<text>Аномалия «Автодром»</text>
+	</string>
+
+	<string id="st_posug_13_anomaly_spot_1_name">
+		<text>Аномалия «Трек»</text>
+	</string>
+
+	<string id="st_posug_17_anomaly_spot_1_name">
+		<text>Аномалия «Апартаменты»</text>
+	</string>
+
+	<string id="st_posug_24_anomaly_spot_1_name">
+		<text>Аномалия «Нарыв»</text>
+	</string>
+
+	<string id="st_posug_27_anomaly_spot_1_name">
+		<text>Аномалия «Сад»</text>
+	</string>
+
+
+	<!-- Characters -->
+	<string id="st_freedom_poselok_ug_trader">
+		<text>Сава</text>
+	</string>
+	<string id="st_freedom_poselok_ug_medic">
+		<text>Кореец</text>
+	</string>
+	<string id="st_bandit_poselok_ug_trader">
+		<text>Бурхан</text>
+	</string>
+	<string id="st_bandit_poselok_ug_bodyguard">
+		<text>Боксер</text>
+	</string>
+
+</string_table>

@@ -1,0 +1,71 @@
+[simulation_new_bloodsucker]:online_offline_group
+faction         = monster
+npc_random      = bloodsucker_red_normal, bloodsucker_green_normal, bloodsucker_black_normal, bloodsucker_red_strong, bloodsucker_green_strong, bloodsucker_black_strong
+npc_in_squad    = 2
+common			= true
+
+[simulation_new_burer]:online_offline_group
+faction         = monster
+npc_random      = burer_normal, burer_normal2, burer_weak, burer_weak2
+npc_in_squad    = 2
+common			= true
+
+[simulation_new_snork]:online_offline_group
+faction         = monster
+npc_random      = snork_normal, snork_normal2, snork_normal3, snork_normal4, snork_strong, snork_strong2, snork_strong3, snork_strong4
+npc_in_squad    = 3, 4
+common			= true
+
+[simulation_new_zombie]:online_offline_group
+faction         = monster
+npc_random      = zombie_normal, zombie_strong
+npc_in_squad    = 5, 6
+common			= true
+
+[simulation_new_zombied]:online_offline_group
+faction 		= zombied
+npc_random 		= sim_default_zombied_2, sim_default_zombied_3, sim_default_zombied_4
+npc_in_squad    = 3, 4
+common			= true
+
+[simulation_new_controller]:online_offline_group
+faction         = monster
+npc_random      = m_controller_normal
+npc_in_squad    = 1
+common			= true
+
+
+[collaider_1_zombies]:online_offline_group
+faction         = monster
+npc_random      = zombie_normal, zombie_strong
+npc_in_squad    = 5, 6
+common			= true
+target_smart = collaider_1
+
+[collaider_2_burers]:online_offline_group
+faction         = monster
+npc_random      = burer_normal, burer_normal2, burer_weak, burer_weak2
+npc_in_squad    = 2
+common			= true
+target_smart = collaider_2
+
+[collaider_3_snorks]:online_offline_group
+faction         = monster
+npc_random      = snork_normal, snork_normal2, snork_normal3, snork_normal4, snork_strong, snork_strong2, snork_strong3, snork_strong4
+npc_in_squad    = 4, 5
+common			= true
+target_smart = collaider_3
+
+[collaider_5_zombied]:online_offline_group
+faction 		= zombied
+npc_random 		= sim_default_zombied_2, sim_default_zombied_3, sim_default_zombied_4
+npc_in_squad    = 3, 4
+common			= true
+target_smart = collaider_5
+
+[collaider_6_controller]:online_offline_group
+faction         = monster
+npc_random      = m_controller_normal
+npc_in_squad    = 1
+common			= true
+target_smart = collaider_6

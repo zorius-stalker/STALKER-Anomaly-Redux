@@ -1,0 +1,74 @@
+[remark@general]
+walk_dist = 30
+jog_dist = 500
+gather_items_enabled = false
+help_wounded_enabled = false
+corpse_detection_enabled = false
+combat_ignore_cond = {=check_enemy_name(redemption_task_6_mono_insane)} true, false
+use_camp = false
+turn_on_campfire = false
+meet = no_meet
+wounded = nil
+post_combat_time = 0, 0
+
+[beh@general]:remark@general
+behavior_state = beh_move
+target = waypoint
+path_end = loop
+
+
+[logic@post_1]
+suitable = {!surge_started +redemption_6_duty_freedom_scene -redemption_task_6_mono_insane_1_killed} true
+active = beh@post_1_stay
+prior = 59
+
+[beh@post_1_stay]:beh@general, remark@general
+walk_dist = 15
+pt1 = 2000, guard |          pos: 36.4, -27.6538, 269.5          look: 36.4, -27.6538, 266
+path_end = remark@post_1_aim
+
+[remark@post_1_aim]:remark@general
+anim = threat_na
+target = story | redemption_task_6_mono_insane_1
+on_info = {=dist_to_actor_le(30)} remark@post_1_kill
+
+[remark@post_1_kill]:remark@general
+anim = threat_fire
+target = story | redemption_task_6_mono_insane_1
+on_info = {+redemption_task_6_mono_insane_1_killed} nil
+
+
+[logic@post_2]
+suitable = {!surge_started +redemption_6_duty_freedom_scene -redemption_task_6_mono_dead_killed} true
+active = beh@post_2_stay
+prior = 58
+
+[beh@post_2_stay]:beh@general, remark@general
+walk_dist = 15
+pt1 = 2000, guard |          pos: 42, -27.6538, 232.4          look: 44.2652, -28.65, 232.4738
+path_end = remark@post_2_aim
+
+[remark@post_2_aim]:remark@general
+anim = threat_na
+target = story | redemption_task_6_mono_dead_1
+on_info = {=dist_to_actor_le(25)} remark@post_2_kill
+
+[remark@post_2_kill]:remark@general
+anim = threat_fire
+target = story | redemption_task_6_mono_dead_1
+on_timer = 750 | beh@post_2_move
+
+[beh@post_2_move]:beh@general, remark@general
+walk_dist = 15
+pt1 = 1000, guard |          pos: 37.8, -27.6538, 240.1          look: 37.2077, -28.65, 240.1
+path_end = remark@post_2_aim_2
+
+[remark@post_2_aim_2]:remark@general
+anim = threat_na
+target = story | redemption_task_6_mono_dead_2
+on_timer = 1500 | remark@post_2_kill_2
+
+[remark@post_2_kill_2]:remark@general
+anim = threat_fire
+target = story | redemption_task_6_mono_dead_2
+on_timer = 750 | %+redemption_task_6_mono_dead_killed% nil

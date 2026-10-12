@@ -1,0 +1,15 @@
+[smart_terrain]
+squad_id = 8
+max_population = 2
+respawn_params = respawn@prom_8
+respawn_idle = 86400
+
+[respawn@prom_8]
+weak_monsters
+
+[weak_monsters]
+spawn_squads = simulation_mix_zombie, simulation_fracture, simulation_boar, simulation_flesh, simulation_dog, simulation_cat
+spawn_num = 1
+
+[exclusive]
+redemption_1_eco_logic_wait = promzona\redemption_1_eco_logic.ltx

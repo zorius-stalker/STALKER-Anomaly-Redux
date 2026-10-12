@@ -1,0 +1,11 @@
+[logic]
+active = ph_button@active
+ 
+[ph_button@active]
+anim     = idle
+tooltip  = pas_b400_tip_switcher
+on_info = {+redemption_6_switcher_2_pressed} ph_button@deactivated
+on_press = {+redemption_6_stage_5 -redemption_6_switcher_2_pressed} ph_button@deactivated %+redemption_6_switcher_2_pressed =redemption_play_snd_at_pos(device\bridge\motor_stop)%
+ 
+[ph_button@deactivated]
+anim = off

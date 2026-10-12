@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+	<!-- Названия уровней -->
+	<string id="promzona">
+		<text>Промзона</text>
+	</string>
+
+	<!-- Выходы на уровень -->
+	<string id="st_space_restrictor_to_prom_descr">
+		<text>На Промзону</text>
+	</string>
+
+	<!-- Purchase routes -->
+	<string id="st_route_prom">
+		<text>Промзона</text>
+	</string>
+
+	<!-- Dynamic news -->
+	<string id="st_dyn_news_promzona">
+		<text>Промзона</text>
+	</string>
+
+
+	<!-- аномальные зоны -->
+	<string id="st_prom_4_anomaly_spot_name">
+		<text>Аномалия «Грот»</text>
+	</string>
+
+	<string id="st_prom_5_anomaly_spot_name">
+		<text>Аномалия «Геотермальный источник»</text>
+	</string>
+
+	<string id="st_prom_6_anomaly_spot_name">
+		<text>Аномалия «Конфорка»</text>
+	</string>
+
+	<string id="st_prom_10_anomaly_spot_name">
+		<text>Аномалия «Паучье логово»</text>
+	</string>
+
+	<string id="st_prom_11_anomaly_spot_name">
+		<text>Аномалия «Фаза»</text>
+	</string>
+
+	<string id="st_prom_13_anomaly_spot_1_name">
+		<text>Аномалия «Космодром»</text>
+	</string>
+
+	<string id="st_prom_13_anomaly_spot_2_name">
+		<text>Аномалия «Трясина»</text>
+	</string>
+
+	<string id="st_prom_14_anomaly_spot_name">
+		<text>Аномалия «Токопровод»</text>
+	</string>
+
+</string_table>

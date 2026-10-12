@@ -1,0 +1,157 @@
+[beh@general]
+behavior_state = beh_move
+target = waypoint
+walk_dist = 15
+jog_dist = 220
+walk_anim = patrol
+jog_anim = assault
+gather_items_enabled = false
+help_wounded_enabled = false
+corpse_detection_enabled = false
+meet = no_meet
+wounded = wounded@no_wound
+use_camp = false
+path_end = loop
+turn_on_campfire = false
+
+[wounded@no_wound]
+hp_state        = 0|wounded_heavy@help_heavy
+hp_state_see    = 0|wounded_heavy@help_heavy
+hp_victim       = 0|nil
+hp_fight        = 0|false
+hp_cover        = 0|false
+
+
+[logic@mono_1_1_sniper]
+suitable = {+redemption_final_monolith =check_npc_name(sim_monolith_sniper) =check_squad_name(redemption_task_5_monolith_squad_1)} true
+active = beh@mono_stay_1_1
+prior = 59
+
+[beh@mono_stay_1_1]:beh@general
+pt1 = 20000, threat_na |          pos: 31.5, -18.3165, 288.4          look: 33.3035, -22.354, 279.5725
+
+
+[logic@mono_1_2]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_1)} true
+active = beh@mono_stay_1_2
+prior = 58
+
+[beh@mono_stay_1_2]:beh@general
+pt1 = 20000, guard |          pos: 44.8, -27.6538, 261.8          look: 42.0266, -28.6502, 253.1314
+
+
+[logic@mono_1_3]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_1)} true
+active = beh@mono_stay_1_3
+prior = 58
+
+[beh@mono_stay_1_3]:beh@general
+pt1 = 20000, guard |          pos: 36.4, -27.6538, 252          look: 35.4638, -28.6492, 244.6833
+
+
+[logic@mono_1_4]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_1)} true
+active = beh@mono_stay_1_4
+prior = 58
+
+[beh@mono_stay_1_4]:beh@general
+pt1 = 20000, guard |          pos: 37.1, -23.1368, 288.4          look: 38.7032, -27.4611, 261.9518
+
+
+[logic@mono_2_1]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_2)} true
+active = beh@mono_stay_2_1
+prior = 58
+
+[beh@mono_stay_2_1]:beh@general
+pt1 = 20000, guard |          pos: 5.6, -27.4545, 219.8          look: -15.2201, -28.6679, 216.2501
+
+
+[logic@mono_2_2]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_2)} true
+active = beh@mono_stay_2_2
+prior = 58
+
+[beh@mono_stay_2_2]:beh@general
+pt1 = 20000, guard |          pos: -11.9, -26.5518, 202.3          look: -21.3159, -27.5469, 203.7075
+
+
+[logic@mono_2_3]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_2)} true
+active = beh@mono_stay_2_3
+prior = 58
+
+[beh@mono_stay_2_3]:beh@general
+pt1 = 20000, guard |          pos: 9.1, -26.5518, 202.3          look: 8.958, -27.5231, 204.4793
+
+
+[logic@mono_2_4]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_2)} true
+active = beh@mono_stay_2_4
+prior = 58
+
+[beh@mono_stay_2_4]:beh@general
+walk_dist = 50
+jog_dist = 220
+pt1 = 15000, guard |          pos: -21, -27.6538, 215.6          look: -23.752, -28.6501, 215.4923
+pt2 = 15000, guard |          pos: 21, -27.6538, 214.9          look: 17.227, -28.6493, 214.9934
+
+
+[logic@mono_3_1]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_3)} true
+active = beh@mono_stay_3_1
+prior = 58
+
+[beh@mono_stay_3_1]:beh@general
+pt1 = 20000, guard |          pos: 188.3, -27.6538, 291.2          look: 192.7281, -28.6505, 291.3811
+
+
+[logic@mono_3_2]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_3)} true
+active = beh@mono_stay_3_2
+prior = 58
+
+[beh@mono_stay_3_2]:beh@general
+pt1 = 20000, guard |          pos: 70, -27.6538, 307.3          look: 70.8016, -28.6507, 314.1435
+
+
+[logic@mono_3_3]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_3)} true
+active = beh@mono_stay_3_3
+prior = 58
+
+[beh@mono_stay_3_3]:beh@general
+walk_dist = 55
+jog_dist = 220
+pt1 = 15000, guard |          pos: 176.4, -27.6538, 294.7          look: 176.577, -28.6496, 291.814
+pt2 = 15000, guard |          pos: 177.1, -27.6538, 338.8          look: 177.2601, -28.6495, 343.2538
+
+
+[logic@mono_4_1]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_4)} true
+active = beh@mono_stay_4_1
+prior = 58
+
+[beh@mono_stay_4_1]:beh@general
+pt1 = 20000, guard |          pos: 172.9, -27.6402, 242.2          look: 174.898, -28.6501, 232.1321
+
+
+[logic@mono_4_2]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_4)} true
+active = beh@mono_stay_4_2
+prior = 58
+
+[beh@mono_stay_4_2]:beh@general
+pt1 = 20000, guard |          pos: 177.8, -27.6415, 241.5          look: 177.361, -28.6488, 228.4013
+
+
+[logic@mono_4_3]
+suitable = {+redemption_final_monolith =check_squad_name(redemption_task_5_monolith_squad_4)} true
+active = beh@mono_stay_4_3
+prior = 58
+
+[beh@mono_stay_4_3]:beh@general
+walk_dist = 65
+jog_dist = 220
+pt1 = 15000, guard |          pos: 116.9, -27.6538, 291.9          look: 113.7469, -28.6495, 291.9751
+pt2 = 15000, guard |          pos: 174.3, -27.6538, 290.5          look: 174.6121, -28.6525, 282.5448

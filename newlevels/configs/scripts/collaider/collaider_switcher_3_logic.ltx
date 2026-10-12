@@ -1,0 +1,11 @@
+[logic]
+active = ph_button@active
+ 
+[ph_button@active]
+anim     = idle
+tooltip  = pas_b400_tip_switcher
+on_info = {+redemption_6_switcher_3_pressed} ph_button@deactivated
+on_press = {+redemption_6_stage_5 +redemption_6_switcher_1_pressed +redemption_6_switcher_2_pressed} ph_button@deactivated %+redemption_6_switcher_3_pressed =redemption_play_snd_at_pos(ambient\trx\spooks_above\spooks\sound_10:0:2) =redemption_effects(anm:earthquake_00:7771:false)%
+ 
+[ph_button@deactivated]
+anim = off

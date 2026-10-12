@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding="UTF-8"?>
+<xml>
+
+	<!-- task 1 scientist -->
+	<character id="redemption_task_1_eco">
+		<class>redemption_task_1_eco</class>
+		<specific_character>redemption_task_1_eco</specific_character>
+	</character>
+
+	<!-- task 2 bandit -->
+	<character id="redemption_task_2_bandit">
+		<class>redemption_task_2_bandit</class>
+		<specific_character>redemption_task_2_bandit</specific_character>
+	</character>
+
+	<!-- task 2 hare -->
+	<character id="redemption_task_2_hare">
+		<class>redemption_task_2_hare</class>
+		<specific_character>redemption_task_2_hare</specific_character>
+	</character>
+
+	<!-- task 3 eco1 -->
+	<character id="redemption_task_3_eco_1">
+		<class>redemption_task_3_eco_1</class>
+		<specific_character>redemption_task_3_eco_1</specific_character>
+	</character>
+
+	<!-- task 3 eco2 -->
+	<character id="redemption_task_3_eco_2">
+		<class>redemption_task_3_eco_2</class>
+		<specific_character>redemption_task_3_eco_2</specific_character>
+	</character>
+
+	<!-- task 3 hare -->
+	<character id="redemption_task_3_hare">
+		<class>redemption_task_3_hare</class>
+		<specific_character>redemption_task_3_hare</specific_character>
+	</character>
+
+	<!-- task 3 monolith 1 -->
+	<character id="redemption_task_3_monolith_1">
+		<class>redemption_task_3_monolith_1</class>
+		<specific_character>redemption_task_3_monolith_1</specific_character>
+	</character>
+
+	<!-- task 3 monolith 2 -->
+	<character id="redemption_task_3_monolith_2">
+		<class>redemption_task_3_monolith_2</class>
+		<specific_character>redemption_task_3_monolith_2</specific_character>
+	</character>
+
+	<!-- task 3 monolith 3 -->
+	<character id="redemption_task_3_monolith_3">
+		<class>redemption_task_3_monolith_3</class>
+		<specific_character>redemption_task_3_monolith_3</specific_character>
+	</character>
+
+	<!-- task 3 illeon -->
+	<character id="redemption_task_3_illeon">
+		<class>redemption_task_3_illeon</class>
+		<specific_character>redemption_task_3_illeon</specific_character>
+	</character>
+
+	<!-- task 3 illeon stalker -->
+	<character id="redemption_task_3_illeon_stalker">
+		<class>redemption_task_3_illeon_stalker</class>
+		<specific_character>redemption_task_3_illeon_stalker</specific_character>
+	</character>
+
+	<!-- task 4 bandit_1-->
+	<character id="redemption_task_4_bandit_1">
+		<class>redemption_task_4_bandit_1</class>
+		<specific_character>redemption_task_4_bandit_1</specific_character>
+	</character>
+
+	<!-- task 4 bandit_2-->
+	<character id="redemption_task_4_bandit_2">
+		<class>redemption_task_4_bandit_2</class>
+		<specific_character>redemption_task_4_bandit_2</specific_character>
+	</character>
+
+	<!-- task 4 stalker_1-->
+	<character id="redemption_task_4_stalker_1">
+		<class>redemption_task_4_stalker_1</class>
+		<specific_character>redemption_task_4_stalker_1</specific_character>
+	</character>
+
+	<!-- task 4 stalker_2-->
+	<character id="redemption_task_4_stalker_2">
+		<class>redemption_task_4_stalker_2</class>
+		<specific_character>redemption_task_4_stalker_2</specific_character>
+	</character>
+
+	<!-- task 5 illeon-->
+	<character id="redemption_task_5_illeon">
+		<class>redemption_task_5_illeon</class>
+		<specific_character>redemption_task_5_illeon</specific_character>
+	</character>
+
+	<!-- task 5 dutier-->
+	<character id="redemption_task_5_dutier">
+		<class>redemption_task_5_dutier</class>
+		<specific_character>redemption_task_5_dutier</specific_character>
+	</character>
+
+	<!-- task 5 duty captain-->
+	<character id="redemption_task_5_duty_captain">
+		<class>redemption_task_5_duty_captain</class>
+		<specific_character>redemption_task_5_duty_captain</specific_character>
+	</character>
+
+	<!-- task 5 duty 1-->
+	<character id="redemption_task_5_duty_1">
+		<class>redemption_task_5_duty_1</class>
+		<specific_character>redemption_task_5_duty_1</specific_character>
+	</character>
+
+	<!-- task 5 freedom captain-->
+	<character id="redemption_task_5_freedom_captain">
+		<class>redemption_task_5_freedom_captain</class>
+		<specific_character>redemption_task_5_freedom_captain</specific_character>
+	</character>
+
+	<!-- task 5 freedom 1-->
+	<character id="redemption_task_5_freedom_1">
+		<class>redemption_task_5_freedom_1</class>
+		<specific_character>redemption_task_5_freedom_1</specific_character>
+	</character>
+
+	<!-- task 6 duty captain-->
+	<character id="redemption_task_6_duty_captain">
+		<class>redemption_task_6_duty_captain</class>
+		<specific_character>redemption_task_6_duty_captain</specific_character>
+	</character>
+
+	<!-- task 6 freedom captain-->
+	<character id="redemption_task_6_freedom_captain">
+		<class>redemption_task_6_freedom_captain</class>
+		<specific_character>redemption_task_6_freedom_captain</specific_character>
+	</character>
+
+	<!-- task 6 stalker-->
+	<character id="redemption_task_6_stalker">
+		<class>redemption_task_6_stalker</class>
+		<specific_character>redemption_task_6_stalker</specific_character>
+	</character>
+
+	<!-- task 6 monolith vakhar-->
+	<character id="redemption_task_6_monolith_vakhar">
+		<class>redemption_task_6_monolith_vakhar</class>
+		<specific_character>redemption_task_6_monolith_vakhar</specific_character>
+	</character>
+
+	<!-- task 6 monolith insane 1 -->
+	<character id="redemption_task_6_mono_insane_1">
+		<class>redemption_task_6_mono_insane_1</class>
+		<specific_character>redemption_task_6_mono_insane_1</specific_character>
+	</character>
+
+	<!-- task 6 monolith insane 2 -->
+	<character id="redemption_task_6_mono_insane_2">
+		<class>redemption_task_6_mono_insane_2</class>
+		<specific_character>redemption_task_6_mono_insane_2</specific_character>
+	</character>
+
+	<!-- task 6 monolith dead 1 -->
+	<character id="redemption_task_6_mono_dead_1">
+		<class>redemption_task_6_mono_dead_1</class>
+		<specific_character>redemption_task_6_mono_dead_1</specific_character>
+	</character>
+
+	<!-- task 6 monolith dead 2 -->
+	<character id="redemption_task_6_mono_dead_2">
+		<class>redemption_task_6_mono_dead_2</class>
+		<specific_character>redemption_task_6_mono_dead_2</specific_character>
+	</character>
+
+</xml>

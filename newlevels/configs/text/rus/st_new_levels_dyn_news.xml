@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+
+	<!-- Promzone -->
+	<string id="st_dyn_promzona_daleko_1">
+		<text>вокзала "Южный"</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_2">
+		<text>аномалии "Фаза"</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_3">
+		<text>фабрики</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_4">
+		<text>тоннеля</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_5">
+		<text>аномалии "Трясина"</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_6">
+		<text>станции радара</text>
+	</string>
+	<string id="st_dyn_promzona_daleko_7">
+		<text>аномалии "Космодром"</text>
+	</string>
+
+
+	<string id="st_dyn_promzona_blizko_1">
+		<text>у вокзала "Южный"</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_2">
+		<text>в аномалии "Фаза"</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_3">
+		<text>на фабрике</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_4">
+		<text>в тоннеле</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_5">
+		<text>в аномалии "Трясина"</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_6">
+		<text>на станции радара</text>
+	</string>
+	<string id="st_dyn_promzona_blizko_7">
+		<text>в аномалии "Космодром"</text>
+	</string>
+
+
+	<!-- Grimwood -->
+	<string id="st_dyn_grimwood_daleko_1">
+		<text>аномалии "Пси роща"</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_2">
+		<text>блокпоста</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_3">
+		<text>пруда</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_4">
+		<text>аномалии "Язва"</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_5">
+		<text>заброшенного здания</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_6">
+		<text>восточного леса</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_7">
+		<text>лагеря у дороги</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_8">
+		<text>аномалии "Корона"</text>
+	</string>
+	<string id="st_dyn_grimwood_daleko_9">
+		<text>пристани</text>
+	</string>
+
+
+	<string id="st_dyn_grimwood_blizko_1">
+		<text>в аномалии "Пси роща"</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_2">
+		<text>на блокпосту</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_3">
+		<text>у пруда</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_4">
+		<text>в аномалии "Язва"</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_5">
+		<text>в заброшенном здании</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_6">
+		<text>восточном лесу</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_7">
+		<text>лагере у дороги</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_8">
+		<text>в аномалии "Корона"</text>
+	</string>
+	<string id="st_dyn_grimwood_blizko_9">
+		<text>на пристани</text>
+	</string>
+
+
+	<!-- Town Yuzhniy -->
+	<string id="st_dyn_poselok_ug_daleko_1">
+		<text>аномалии "Каньон"</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_2">
+		<text>скотного двора</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_3">
+		<text>болота</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_4">
+		<text>детского сада</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_5">
+		<text>аптеки</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_6">
+		<text>заправки</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_7">
+		<text>парка</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_8">
+		<text>южной поляны</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_9">
+		<text>северного частного сектора</text>
+	</string>
+	<string id="st_dyn_poselok_ug_daleko_10">
+		<text>восточного частного сектора</text>
+	</string>
+
+
+	<string id="st_dyn_poselok_ug_blizko_1">
+		<text>в аномалии "Каньон"</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_2">
+		<text>на скотном дворе</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_3">
+		<text>на болоте</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_4">
+		<text>в детском саду</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_5">
+		<text>в аптеке</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_6">
+		<text>на заправке</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_7">
+		<text>в парке</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_8">
+		<text>на южной поляне</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_9">
+		<text>в северном частном секторе</text>
+	</string>
+	<string id="st_dyn_poselok_ug_blizko_10">
+		<text>в восточном частном секторе</text>
+	</string>
+
+	<!-- Bunker / Collider -->
+	<string id="st_dyn_bunker_a1_daleko_1">
+		<text>Бункера А1</text>
+	</string>
+	<string id="st_dyn_bunker_a1_blizko_1">
+		<text>в Бункере А1</text>
+	</string>
+
+	<string id="st_dyn_collaider_daleko_1">
+		<text>Коллайдера</text>
+	</string>
+	<string id="st_dyn_collaider_blizko_1">
+		<text>у Коллайдера</text>
+	</string>
+
+</string_table>

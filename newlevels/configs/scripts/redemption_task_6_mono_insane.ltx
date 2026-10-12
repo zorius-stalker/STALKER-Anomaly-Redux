@@ -1,0 +1,27 @@
+[remark@general]
+gather_items_enabled = false
+help_wounded_enabled = false
+corpse_detection_enabled = false
+combat_ignore_cond = true
+use_camp = false
+turn_on_campfire = false
+meet = no_meet
+wounded = nil
+
+[hit]
+on_info = {=is_alive =check_npc_name(redemption_task_6_mono_insane_1)} %=kill_npc +redemption_task_6_mono_insane_1_killed%
+
+[logic]
+suitable = {=check_npc_name(redemption_task_6_mono_insane)} true
+active = remark@mono_general
+on_hit = hit
+prior = 61
+
+[remark@mono_general]:remark@general
+on_info = {=check_npc_name(redemption_task_6_mono_insane_1)} remark@mono_1, {=check_npc_name(redemption_task_6_mono_insane_2)} remark@mono_2
+
+[remark@mono_1]:remark@general
+anim = psy_pain
+
+[remark@mono_2]:remark@general
+anim = psy_pain

@@ -1,0 +1,71 @@
+
+;------------------------------------------------
+; ---------------- 1 protect scientist ------------------
+[redemption_task_1]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_1_target_functor
+descr_functor = redemption_1_target_functor
+target_functor = redemption_1_target_functor
+status_functor = redemption_1_status_functor
+
+condlist_0 = {+redemption_1_stage_1 +redemption_task_1_eco_death} fail, {+redemption_1_stage_2 +redemption_task_1_eco_death} fail, {+redemption_1_stage_3 +redemption_task_1_eco_death} fail, {+redemption_1_stage_4 +redemption_task_1_eco_death} fail, {+redemption_1_stage_5 +redemption_task_1_eco_death} fail
+
+; -------------- 2 find documents ------------
+[redemption_task_2]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_2_target_functor
+descr_functor = redemption_2_target_functor
+target_functor = redemption_2_target_functor
+status_functor = redemption_2_status_functor
+
+; -------------- 3 place devices ------------
+[redemption_task_3]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_3_target_functor
+descr_functor = redemption_3_target_functor
+target_functor = redemption_3_target_functor
+status_functor = redemption_3_status_functor
+
+; -------------- 4 get documents ------------
+[redemption_task_4]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_4_target_functor
+descr_functor = redemption_4_target_functor
+target_functor = redemption_4_target_functor
+status_functor = redemption_4_status_functor
+
+; -------------- 5 get help ------------
+[redemption_task_5]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_5_target_functor
+descr_functor = redemption_5_target_functor
+target_functor = redemption_5_target_functor
+status_functor = redemption_5_status_functor
+
+condlist_0 = {+redemption_5_stage_5 +redemption_task_5_dutier_death} %-redemption_final_monolith% fail
+
+; -------------- 6 final ------------
+[redemption_task_6]
+icon = ui_icon_news_trx_death_report
+prior = 20
+storyline = true
+
+title_functor = redemption_6_target_functor
+descr_functor = redemption_6_target_functor
+target_functor = redemption_6_target_functor
+status_functor = redemption_6_status_functor
