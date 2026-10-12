@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 149
+        objects_count                    = 151
         version                          = 0
  
 [modif]
@@ -953,6 +953,21 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_149]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_guid_barn_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -132.810776, -32.300873, -149.782394
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
 [object_15]
         clsid                            = 7
         co_flags                         = 2
@@ -966,6 +981,21 @@
         wp_0_name                        = wp00
         wp_0_pos                         = -118.659897, -20.972401, -60.898602
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_150]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_guid_barn_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -131.525803, -32.300583, -150.433731
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_16]
