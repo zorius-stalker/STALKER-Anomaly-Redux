@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<string id="encyclopedia_characters_nomad">
+		<text>Nomad</text>
+	</string>
+	<string id="encyclopedia_characters_nomad_text">
+		<text>
+			%c[pda_white]Nomad%c[ui_gray_1] is an experienced stalker who works as a guide.\n
+			\n%c[pda_green]Information%c[ui_gray_1]
+			\nWith Duty relaxing the entry requirements to visit Rostok, Nomad quickly established himself as a guide able to lead stalkers almost anywhere from the safe confines of the 100 Rads Bar.
+			
+		</text>
+	</string>
+
+</string_table>
