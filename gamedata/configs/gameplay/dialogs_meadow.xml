@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<game_dialogs>
+	
+<!-- Guide -->
+	<dialog id="meet_guid_barn">
+		<dont_has_info>meet_guid_barn_over</dont_has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>meet_guid_bar_0</text>
+				<next>1</next>
+			</phrase>
+			<phrase id="1">
+				<text>meet_guid_barn_1</text>
+				<give_info>meet_guid_barn_over</give_info>
+			</phrase>
+		</phrase_list>
+	</dialog>
+	
+	<dialog id="meet_guid_barn_list">
+		<has_info>meet_guid_barn_over</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>meet_guid_bar_list_0</text>
+				<next>1</next>
+			</phrase>
+			<phrase id="1">
+				<text>meet_guid_bar_list_1</text>
+			</phrase>
+		</phrase_list>
+	</dialog>
+	
+	<dialog id="travel_guid_barn">
+		<precondition>dialogs_mlr.have_money_to_garbage_guid_bar</precondition>
+		<has_info>meet_guid_barn_over</has_info>
+		<phrase_list>
+			<phrase id="0">
+				<text>travel_guid_bar_0</text>
+				<next>1</next>
+			</phrase>
+			<phrase id="1">
+				<text>travel_guid_bar_1</text>
+				<next>2</next>
+				<next>3</next>
+				<next>4</next>
+				<next>5</next>
+				<next>6</next>
+				<next>7</next>
+				<next>8</next>
+			</phrase>
+			<phrase id="2">
+				<text>travel_guid_bar_2</text>
+				<precondition>dialogs_mlr.have_money_to_escape_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_escape_guid_bar</action>
+				<action>dialogs_mlr.escape_guid</action>
+			</phrase>
+			<phrase id="3">
+				<text>travel_guid_bar_3</text>
+				<precondition>dialogs_mlr.have_money_to_garbage_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_garbage_guid_bar</action>
+				<action>dialogs_mlr.garbage_guid</action>
+			</phrase>
+			<phrase id="4">
+				<text>travel_guid_bar_4</text>
+				<precondition>dialogs_mlr.have_money_to_military_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_military_guid_bar</action>
+				<action>dialogs_mlr.military_guid</action>
+			</phrase>
+			<phrase id="5">
+				<text>travel_guid_bar_5</text>
+				<precondition>dialogs_mlr.have_money_to_yantar_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_yantar_guid_bar</action>
+				<action>dialogs_mlr.yantar_guid</action>
+			</phrase>
+			<phrase id="6">
+				<text>travel_guid_bar_6</text>
+				<precondition>dialogs_mlr.have_money_to_jupiter_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_jupiter_guid_bar</action>
+				<action>dialogs_mlr.jupiter_guid</action>
+			</phrase>
+			<phrase id="7">
+				<text>travel_guid_bar_7</text>
+				<precondition>dialogs_mlr.have_money_to_jupiter_guid_bar</precondition>
+				<action>dialogs_mlr.sell_money_to_jupiter_guid_bar</action>
+				<action>dialogs_mlr.marsh_guid</action>
+			</phrase>
+			<phrase id="8">
+				<text>travel_guid_bar_8</text>
+			</phrase>
+		</phrase_list>
+	</dialog>
+
+</game_dialogs>
