@@ -71,6 +71,9 @@ REDUX = {
 			{46,6,293},
 		},
 
+		-- level_weathers.script
+		weather_boundaries = {{-600, 600}, {-600, -600}, {600, -600}, {600, 600}},
+
 		-- txr_routes.script
 		route_map = "pol",
 		new_routes = {
@@ -141,7 +144,7 @@ REDUX = {
 		},
 
 		-- warfare/warfare alife overhaul
-		warfare_lairs = 10,
+		warfare_lairs = 5,
 
 	},
 }
@@ -194,6 +197,12 @@ function actor_on_first_update()
 			for i = 1, #t.dyn_news do
 				table.insert(dynamic_news_helper.level_points[lname], t.dyn_news[i])
 			end
+		end
+
+		-- level_weathers.script
+		local wmgr = level_weathers.get_weather_manager()
+		if (t.weather_boundaries) and (not (wmgr and wmgr.boundaries[lname])) then
+			wmgr.boundaries[lname] = t.weather_boundaries
 		end
 
 		-- txr_routes.script

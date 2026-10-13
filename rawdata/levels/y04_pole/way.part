@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 151
+        objects_count                    = 153
         version                          = 0
  
 [modif]
@@ -996,6 +996,36 @@
         wp_0_name                        = wp
         wp_0_pos                         = -131.525803, -32.300583, -150.433731
         wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_151]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_guid_barn_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -128.848740, -32.284721, -152.025986
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_152]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_guid_barn_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp|a=smoking_stand
+        wp_0_pos                         = -127.462807, -32.880859, -154.732849
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_16]
