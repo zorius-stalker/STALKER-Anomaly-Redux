@@ -5,10 +5,9 @@
 -- pda.script >OK
 -- global_position.script >OK
 -- level_targets.script >OK
--- level_weathers.script
+-- level_weathers.script >OK
 -- txr_routes.script >OK
 -- tasks_guide.script >OK
--- utils_xml.script
 -- mlr_utils.script >OK
 -- dialogs_mlr.script >OK
 
@@ -350,8 +349,8 @@ end
 -- esc_pol
 
 txr_routes.check_route_and_money_esc_pol = function(first_speaker, second_speaker)
-	return txr_routes.is_map_discovered("esc","pol") and (not txr_routes.is_route_discovered("esc","pol")) and txr_routes.have_money(money_1)
---	return txr_routes.is_map_discovered("esc","pol") and txr_routes.have_money(money_1)
+--	return txr_routes.is_map_discovered("esc","pol") and (not txr_routes.is_route_discovered("esc","pol")) and txr_routes.have_money(money_1)
+	return txr_routes.is_map_discovered("esc","pol") and txr_routes.have_money(money_1)
 end
 
 txr_routes.open_route_and_money_esc_pol = function(first_speaker, second_speaker)
