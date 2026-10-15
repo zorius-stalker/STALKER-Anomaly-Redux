@@ -1,3 +1,13 @@
+function on_game_start()
+    RegisterScriptCallback("on_specific_character_init", function(character_id, data)
+        if character_id == "agr_smart_terrain_1_6_army_trader_stalker" then
+            data.start_dialog = [[sl_hidden_threat_dialog_spooner_d1]]
+        elseif character_id == "agr_smart_terrain_1_6_army_mechanic_stalker" then
+            data.start_dialog = [[sl_hidden_threat_dialog_kirillov_d1]]
+        end
+    end)
+end
+
 function on_xml_read()
 	RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
 		if xml_file_name == [[gameplay\character_desc_agroprom.xml]] then
@@ -21,7 +31,6 @@ function on_xml_read()
 			-- Spooner
 			local xml_inject2 = [[
 
-			<start_dialog>sl_hidden_threat_dialog_spooner_d1</start_dialog>
 			<actor_dialog>sl_hidden_threat_dialog_spooner_d2</actor_dialog>
 			<actor_dialog>sl_hidden_threat_dialog_spooner_d3</actor_dialog>
 			<actor_dialog>sl_hidden_threat_dialog_spooner_d4</actor_dialog>
@@ -34,7 +43,6 @@ function on_xml_read()
 			-- Kirilov
 			local xml_inject3 = [[
 
-			<start_dialog>sl_hidden_threat_dialog_kirillov_d1</start_dialog>
 			<actor_dialog>sl_hidden_threat_dialog_kirillov_d2</actor_dialog>
 			<actor_dialog>sl_hidden_threat_dialog_kirillov_d3</actor_dialog>>
 
