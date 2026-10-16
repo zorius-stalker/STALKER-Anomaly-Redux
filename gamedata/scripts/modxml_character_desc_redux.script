@@ -44,12 +44,24 @@ function on_xml_read()
 			local xml_inject3 = [[
 
 			<actor_dialog>sl_hidden_threat_dialog_kirillov_d2</actor_dialog>
-			<actor_dialog>sl_hidden_threat_dialog_kirillov_d3</actor_dialog>>
+			<actor_dialog>sl_hidden_threat_dialog_kirillov_d3</actor_dialog>
 
 			]]
 			local query_1_res3 = xml_obj:query("specific_character[id=agr_smart_terrain_1_6_army_mechanic_stalker]")
 			local xml_elem3 = query_1_res3[1]
 			xml_obj:insertFromXMLString(xml_inject3, xml_elem3, #xml_elem3.kids)
+
+		elseif xml_file_name == [[gameplay\character_desc_escape.xml]] then
+
+			-- Jurov
+			local xml_inject1 = [[
+
+			<actor_dialog>sl_hidden_threat_dialog_jurov</actor_dialog>
+
+			]]
+			local query_1_res1 = xml_obj:query("specific_character[id=esc_3_16_military_trader]")
+			local xml_elem1 = query_1_res1[1]
+			xml_obj:insertFromXMLString(xml_inject1, xml_elem1, #xml_elem1.kids)
 		end
 	end)
 end
