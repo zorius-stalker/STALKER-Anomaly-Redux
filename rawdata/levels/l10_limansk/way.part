@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 480
+        objects_count                    = 483
         version                          = 0
  
 [modif]
@@ -7403,6 +7403,51 @@
         wp_7_pos                         = 38.271561, 0.000768, -280.801697
         wp_7_selected                    = off
         wp_count                         = 8
+ 
+[object_480]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lim_contact_lost_pda_spawn_point_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -35.869999, -4.005729, 139.026199
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_481]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lim_contact_lost_pda_spawn_point_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -24.930611, -4.015764, 139.543304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_482]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lim_contact_lost_pda_spawn_point_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -19.621063, -3.959003, 143.526535
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_49]
         clsid                            = 7
