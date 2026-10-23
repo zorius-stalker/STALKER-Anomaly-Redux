@@ -1,3 +1,7 @@
+;--------------------------------------
+;  Lost to the Zone: Living Legend
+;--------------------------------------
+
 ![lttz_ll_visit_agro_ug]
 on_init = %=spawn_item_at_pos_redux(strelok_notes) =open_route(agr:agr_u)%
 
@@ -9,3 +13,58 @@ on_init = %=spawn_item_at_pos_redux(x8_documents) =open_route(out:x8)%
 
 ![lttz_ll_crucible]
 on_init = %=spawn_item_at_pos_redux(monolith_shard) =create_squad(monolith_shard_guardian_squad:sar_monolith_guard)%
+
+
+;--------------------------------------
+;  Lost to the Zone: Hollow Boundaries
+;--------------------------------------
+
+![lttz_hb_task_2_1_guarded_secrets]
+on_init = %=spawn_item_at_pos_redux(jupiter_documents) =add_task_companion(jup_depo_isg_recon_squad) =clear_smart_terrain(jup_b219:true) =create_squad(jup_b8_army_recon_1_squad:jup_b219) =clear_smart_terrain(jup_b8_smart_terrain:true) =create_squad(jup_b8_army_recon_2_squad:jup_b8_smart_terrain)%
+
+
+;--------------------------------------
+;  Lost to the Zone: Mortal Sin
+;--------------------------------------
+
+![lttz_ms_needle_haystack]
+on_init = %=spawn_item_at_pos_redux(stitch_decoder)%
+
+![lttz_ms_contact_lost]
+on_init = %=spawn_item_at_pos_redux(contact_lost_pda) =create_squad(lim_stalker_scout_squad:lim_smart_terrain_8) =clear_smart_terrain(lim_smart_terrain_7)%
+
+
+;--------------------------------------
+;  DoctorX Questlines 1.6 (Honchos)
+;--------------------------------------
+
+![drx_sl_merc_pri_grifon_mlr_task_2]
+on_init = %=spawn_item_at_pos_redux(lx8_history_documents) =spawn_item_at_pos_redux(lx8_history_2_documents) =spawn_item_at_pos_redux(lx8_history_3_documents) +drx_task_x8_history_documents_started%
+
+![drx_sl_bar_dolg_general_petrenko_stalker_task_4]
+on_init = %=spawn_item_at_pos_redux(drx_x19_documents)%
+
+![drx_sl_zat_b7_bandit_boss_sultan_task_4]
+on_init = %=spawn_item_at_pos_redux(drx_x16_documents)%
+
+![drx_sl_jup_b6_scientist_tech_task_4]
+on_init = %=spawn_item_at_pos_redux(drx_jup_u_documents)%
+
+![drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_4]
+on_init = %=spawn_item_at_pos_redux(drx_agr_u_documents)%
+
+![drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_3]
+on_init = %=spawn_item_at_pos_redux(drx_x8_documents)%
+
+![drx_sl_red_greh_trader_task_1]
+on_init = %=spawn_item_at_pos_redux(drx_x16_documents)%
+
+![drx_sl_red_greh_tech_task_1]
+on_init = %=spawn_item_at_pos_redux(drx_x18_documents)%
+
+![drx_sl_yan_stalker_sakharov_task_3]
+on_init = %=spawn_item_at_pos_redux(drx_x18_documents)%
+
+
+
+

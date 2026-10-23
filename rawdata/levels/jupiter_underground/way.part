@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 564
+        objects_count                    = 565
         version                          = 0
  
 [modif]
@@ -8231,6 +8231,21 @@
         wp_0_name                        = "wp00"
         wp_0_pos                         = 43.257511, 1.915941, -1.264276
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_564]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pas_b400_drx_jup_u_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 63.670444, 3.094595, -0.587044
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_57]
