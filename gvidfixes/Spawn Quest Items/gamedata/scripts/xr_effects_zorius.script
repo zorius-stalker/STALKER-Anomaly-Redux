@@ -3,6 +3,9 @@ local pos_itms = {
     ["wpn_gauss_quest"] = {"zat_wpn_gauss_quest_spawn_point",0},
     ["monolith_shard"] = {"mon_monolith_shard_spawn_point",0},
     ["x8_documents"] = {{"lx8_x8_documents_spawn_point_1", "lx8_x8_documents_spawn_point_2", "lx8_x8_documents_spawn_point_3"},0},
+    ["stitch_decoder"] = {{"tc_stitch_decoder_spawn_point_1", "tc_stitch_decoder_spawn_point_2", "tc_stitch_decoder_spawn_point_3"},0},
+    ["contact_lost_pda"] = {{"lim_contact_lost_pda_spawn_point_1", "lim_contact_lost_pda_spawn_point_2", "lim_contact_lost_pda_spawn_point_3"},0},
+    ["jupiter_documents"] = {{"jup_jupiter_documents_spawn_point_1", "jup_jupiter_documents_spawn_point_2", "jup_jupiter_documents_spawn_point_3"},0},
 }
 
 function xr_effects.spawn_item_at_pos_redux(actor, npc, p)

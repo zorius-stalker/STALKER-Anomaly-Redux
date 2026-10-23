@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 206
+        objects_count                    = 209
         version                          = 0
  
 [modif]
@@ -2557,6 +2557,51 @@
         wp_0_flags                       = 0
         wp_0_name                        = wp
         wp_0_pos                         = -42.704258, 13.402261, -411.766571
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_206]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = tc_stitch_decoder_spawn_point_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 50.247925, 3.975577, 156.775436
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_207]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = tc_stitch_decoder_spawn_point_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 51.563461, 7.199379, 224.425430
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_208]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = tc_stitch_decoder_spawn_point_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 19.012724, 1.176653, 112.653534
         wp_0_selected                    = on
         wp_count                         = 1
  

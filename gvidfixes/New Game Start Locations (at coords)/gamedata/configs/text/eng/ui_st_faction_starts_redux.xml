@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+
+	<string id="ui_st_pole_renegade_base">
+		<text>Factory Backyard (Meadow)</text>
+	</string>
+
+	<string id="ui_st_pole_stalker_dairy_farm">
+		<text>Dairy farm (Meadow)</text>
+	</string>
+
+</string_table>
+
