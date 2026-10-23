@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 53
+        objects_count                    = 57
         version                          = 0
  
 [modif]
@@ -726,7 +726,7 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp
-        wp_0_pos                         = -92.729156, -30.872095, 88.598595
+        wp_0_pos                         = -93.274841, -30.872093, 88.143074
         wp_0_selected                    = on
         wp_count                         = 1
  
@@ -743,6 +743,66 @@
         wp_0_name                        = wp
         wp_0_pos                         = -80.481133, -15.937857, 112.831490
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_53]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_drx_x8_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -92.368446, -30.872093, 88.206123
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_54]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_lx8_history_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -91.058929, -28.483185, 95.118675
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_55]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_lx8_history_2_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -115.700066, -28.483185, 76.671806
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_56]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx8_lx8_history_3_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -44.327183, -20.553185, 68.226234
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_6]
