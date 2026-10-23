@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 89
+        objects_count                    = 90
         version                          = 0
  
 [modif]
@@ -1737,6 +1737,21 @@
         wp_1_pos                         = 0.377199, -7.450744, -75.812042
         wp_1_selected                    = off
         wp_count                         = 2
+ 
+[object_89]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = lx19_drx_x19_documents_spawn_point
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 7.873651, -9.012310, -11.557075
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_9]
         clsid                            = 7
