@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 1415
+        objects_count                    = 1418
         version                          = 0
  
 [modif]
@@ -9344,6 +9344,51 @@
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
         wp_0_pos                         = 421.696686, 9.953331, -82.543510
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1415]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jup_jupiter_documents_spawn_point_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 305.211945, 28.784361, -298.961975
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_1416]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jup_jupiter_documents_spawn_point_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 324.056427, 31.385679, -305.942474
+        wp_0_selected                    = on
+        wp_count                         = 1
+ 
+[object_1417]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = jup_jupiter_documents_spawn_point_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 352.097046, 27.544361, -344.382660
         wp_0_selected                    = off
         wp_count                         = 1
  
