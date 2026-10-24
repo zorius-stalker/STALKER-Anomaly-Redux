@@ -23,7 +23,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1
-        position                         = -43.599832, 19.185210, 9.869740
+        position                         = -43.599831, 19.185209, 9.869740
         reference_name                   = props\objects\shkaf\shkaf_el_1
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 0.800000, 0.800000, 0.800000
@@ -34,7 +34,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0000
-        position                         = -44.262760, 19.185210, 9.869740
+        position                         = -44.262760, 19.185209, 9.869740
         reference_name                   = props\objects\shkaf\shkaf_el_1
         rotation                         = 0.000000, -0.000000, -0.000000
         scale                            = 0.800000, 0.800000, 0.800000
@@ -45,7 +45,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_1_0000
-        position                         = 114.590304, 30.647280, -11.525310
+        position                         = 114.590302, 30.647280, -11.525310
         reference_name                   = props\objects\dead_body\body_parts_1
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -56,7 +56,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight_0003
-        position                         = 78.447984, 14.806900, -13.478280
+        position                         = 78.447983, 14.806900, -13.478280
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -67,7 +67,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight_0004
-        position                         = 78.447984, 14.806900, -17.950100
+        position                         = 78.447983, 14.806900, -17.950100
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -78,7 +78,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_nolight_0000
-        position                         = 76.648400, 13.404770, -21.647180
+        position                         = 76.648399, 13.404770, -21.647181
         reference_name                   = props\objects\light\new_light\light_alarm_nolight
         rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -89,7 +89,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0001
-        position                         = 82.584952, 13.409580, -21.641450
+        position                         = 82.584953, 13.409580, -21.641451
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -100,7 +100,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_nolight_0001
-        position                         = 88.894624, 13.404620, -21.647360
+        position                         = 88.894623, 13.404620, -21.647360
         reference_name                   = props\objects\light\new_light\light_alarm_nolight
         rotation                         = 0.698425, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -111,7 +111,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0002
-        position                         = 88.884144, 13.399660, -9.787722
+        position                         = 88.884148, 13.399660, -9.787722
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.611434, -0.000008, 3.141579
         scale                            = 1.000000, 1.000000, 1.000000
@@ -133,7 +133,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_nolight_0003
-        position                         = 76.651656, 13.324070, -9.831860
+        position                         = 76.651657, 13.324070, -9.831860
         reference_name                   = props\objects\light\new_light\light_alarm_nolight
         rotation                         = -0.567112, -0.346093, 2.550408
         scale                            = 1.000000, 1.000000, 1.000000
@@ -144,7 +144,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0003
-        position                         = 73.223384, 9.049333, -21.943810
+        position                         = 73.223381, 9.049333, -21.943810
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, 0.000054, 1.570818
         scale                            = 1.000000, 1.000000, 1.000000
@@ -155,7 +155,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0006
-        position                         = 93.794832, 8.720320, -25.838600
+        position                         = 93.794830, 8.720320, -25.838600
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -166,7 +166,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\monolit_corp_3_0000
-        position                         = 111.161496, 30.011850, -14.825380
+        position                         = 111.161499, 30.011850, -14.825380
         reference_name                   = props\objects\dead_body\monolit_corp_3
         rotation                         = 0.000000, -0.349064, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -221,7 +221,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight
-        position                         = 48.315652, 10.075600, 1.560451
+        position                         = 48.315651, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -232,7 +232,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0000
-        position                         = 48.115660, 10.075600, 1.560451
+        position                         = 48.115662, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -265,7 +265,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0003
-        position                         = 48.315652, 10.075600, -3.024046
+        position                         = 48.315651, 10.075600, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -276,7 +276,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0004
-        position                         = 48.115660, 10.075600, -3.024046
+        position                         = 48.115662, 10.075600, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -287,7 +287,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\monolit_corp_5
-        position                         = 130.676408, 30.647290, -15.494580
+        position                         = 130.676407, 30.647289, -15.494580
         reference_name                   = props\objects\dead_body\monolit_corp_5
         rotation                         = 0.000000, 2.356182, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -320,7 +320,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0006
-        position                         = 43.373952, 10.075600, 1.560451
+        position                         = 43.373951, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -331,7 +331,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0007
-        position                         = 43.173960, 10.075600, 1.560451
+        position                         = 43.173962, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -364,7 +364,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0009
-        position                         = 43.373952, 10.075600, -3.024046
+        position                         = 43.373951, 10.075600, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -375,7 +375,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0010
-        position                         = 43.173960, 10.075600, -3.024046
+        position                         = 43.173962, 10.075600, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -386,7 +386,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0011
-        position                         = 34.561952, 10.075600, 1.560451
+        position                         = 34.561951, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -397,7 +397,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0003
-        position                         = 34.561952, 10.085600, 1.560451
+        position                         = 34.561951, 10.085600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -408,7 +408,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\monolit_corp_4_0000
-        position                         = 112.775800, 4.768168, -15.706920
+        position                         = 112.775803, 4.768168, -15.706920
         reference_name                   = props\objects\dead_body\monolit_corp_4
         rotation                         = 0.000000, -0.610862, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -419,7 +419,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0012
-        position                         = 34.661948, 10.075600, 1.560451
+        position                         = 34.661949, 10.075600, 1.560451
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, 3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -441,7 +441,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0006
-        position                         = 34.561952, 10.075590, -3.024046
+        position                         = 34.561951, 10.075590, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 0.000000, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -452,7 +452,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0005
-        position                         = 34.561952, 10.085600, -3.024046
+        position                         = 34.561951, 10.085600, -3.024046
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = -0.000000, 0.000000, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -463,7 +463,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0014
-        position                         = 34.661992, 10.075590, -3.024107
+        position                         = 34.661991, 10.075590, -3.024107
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 0.000000, -3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -485,7 +485,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0004
-        position                         = 37.652900, 8.998830, 6.567288
+        position                         = 37.652901, 8.998830, 6.567288
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -496,7 +496,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fireplace\prop_fireplace0017_0004
-        position                         = 48.699400, 5.585184, 10.337170
+        position                         = 48.699402, 5.585184, 10.337170
         reference_name                   = props\objects\fireplace\ritual_fire_1
         rotation                         = -0.000002, 0.000000, 0.000122
         scale                            = 1.000000, 1.000000, 1.000000
@@ -507,7 +507,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fireplace\prop_fireplace0017_0000
-        position                         = 28.983150, 5.582029, 17.285430
+        position                         = 28.983150, 5.582029, 17.285431
         reference_name                   = props\objects\fireplace\ritual_fire_1
         rotation                         = 0.000001, -0.000000, 0.001645
         scale                            = 1.000000, 1.000000, 1.000000
@@ -540,7 +540,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0008
-        position                         = -44.826888, 17.315780, -9.703892
+        position                         = -44.826889, 17.315781, -9.703892
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.080498, 0.001148, 3.127320
         scale                            = 1.000000, 1.000000, 1.000000
@@ -551,7 +551,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0009
-        position                         = -47.603780, 17.314170, -13.308210
+        position                         = -47.603779, 17.314171, -13.308210
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.027852, 0.002145, -3.064722
         scale                            = 1.000000, 1.000000, 1.000000
@@ -562,7 +562,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0010
-        position                         = -43.318280, 17.299070, -13.720580
+        position                         = -43.318279, 17.299070, -13.720580
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.052410, -0.003293, 3.078822
         scale                            = 1.000000, 1.000000, 1.000000
@@ -573,7 +573,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0011
-        position                         = -43.604932, 33.017060, -7.678920
+        position                         = -43.604931, 33.017059, -7.678920
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.502321, 0.053819, -3.030166
         scale                            = 1.000000, 1.000000, 1.000000
@@ -584,7 +584,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0012
-        position                         = -49.595148, 33.204152, -13.329690
+        position                         = -49.595146, 33.204151, -13.329690
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.148987, 0.079626, 2.648344
         scale                            = 1.000000, 1.000000, 1.000000
@@ -595,7 +595,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0013
-        position                         = -41.855460, 33.011490, -15.742500
+        position                         = -41.855461, 33.011490, -15.742500
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.294079, -0.131210, -2.714354
         scale                            = 1.000000, 1.000000, 1.000000
@@ -606,7 +606,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0000
-        position                         = -45.220748, 23.701300, 2.131058
+        position                         = -45.220749, 23.701300, 2.131058
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -617,7 +617,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0005
-        position                         = -62.389320, 23.371440, -12.198620
+        position                         = -62.389320, 23.371441, -12.198620
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = 0.002982, 0.000012, -3.145547
         scale                            = 1.000000, 1.000000, 1.000000
@@ -628,7 +628,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0004
-        position                         = -62.389352, 23.381450, -12.198650
+        position                         = -62.389351, 23.381451, -12.198650
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = 0.002982, 0.000012, -3.145547
         scale                            = 1.000000, 1.000000, 1.000000
@@ -650,7 +650,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_2_0000
-        position                         = 92.355664, 6.402849, -33.149380
+        position                         = 92.355667, 6.402849, -33.149380
         reference_name                   = props\objects\dead_body\skeleton_parts_2
         rotation                         = -0.127800, -4.503602, -1.360799
         scale                            = 1.000000, 1.000000, 1.000000
@@ -672,7 +672,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0001
-        position                         = -72.382920, 25.135630, -8.282751
+        position                         = -72.382919, 25.135630, -8.282751
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = -0.000000, -1.570891, 1.570803
         scale                            = 1.000000, 1.000000, 1.000000
@@ -683,7 +683,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0002
-        position                         = -92.963864, 25.196150, -8.947910
+        position                         = -92.963867, 25.196150, -8.947910
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -694,7 +694,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0003
-        position                         = -93.353624, 25.198120, -34.117800
+        position                         = -93.353622, 25.198120, -34.117802
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -705,7 +705,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0008
-        position                         = -105.436696, 25.488740, -30.219160
+        position                         = -105.436699, 25.488741, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -716,7 +716,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0006
-        position                         = -105.436696, 25.498750, -30.219160
+        position                         = -105.436699, 25.498751, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -727,7 +727,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0018
-        position                         = -105.436600, 25.488740, -30.119120
+        position                         = -105.436600, 25.488741, -30.119120
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -738,7 +738,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0019
-        position                         = -105.436696, 25.488740, -30.319070
+        position                         = -105.436699, 25.488741, -30.319071
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -749,7 +749,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0009
-        position                         = -113.035200, 25.488740, -30.219160
+        position                         = -113.035202, 25.488741, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -760,7 +760,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0007
-        position                         = -113.035200, 25.498750, -30.219160
+        position                         = -113.035202, 25.498751, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -771,7 +771,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_5_0000
-        position                         = 92.779920, 5.641029, -33.544288
+        position                         = 92.779922, 5.641029, -33.544289
         reference_name                   = props\objects\dead_body\skeleton_parts_5
         rotation                         = 0.000000, -2.799001, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -782,7 +782,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0020
-        position                         = -113.035200, 25.488740, -30.119120
+        position                         = -113.035202, 25.488741, -30.119120
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -793,7 +793,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0021
-        position                         = -113.035200, 25.488740, -30.319070
+        position                         = -113.035202, 25.488741, -30.319071
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -804,7 +804,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0010
-        position                         = -128.905592, 25.488740, -30.219160
+        position                         = -128.905594, 25.488741, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -815,7 +815,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0008
-        position                         = -128.905592, 25.498750, -30.219160
+        position                         = -128.905594, 25.498751, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -826,7 +826,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0022
-        position                         = -128.905592, 25.488740, -30.119120
+        position                         = -128.905594, 25.488741, -30.119120
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -837,7 +837,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0023
-        position                         = -128.905592, 25.488740, -30.319070
+        position                         = -128.905594, 25.488741, -30.319071
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = -0.000000, 1.570796, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -848,7 +848,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0024
-        position                         = -121.093000, 25.488750, -30.219160
+        position                         = -121.093002, 25.488750, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = 0.000000, 1.570796, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -859,7 +859,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_box_0009
-        position                         = -121.093000, 25.498750, -30.219160
+        position                         = -121.093002, 25.498751, -30.219160
         reference_name                   = props\objects\light\new_light\light_galogen_1_box
         rotation                         = 0.000000, 1.570796, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -870,7 +870,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0025
-        position                         = -121.093000, 25.488750, -30.119160
+        position                         = -121.093002, 25.488750, -30.119160
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = 0.000000, 1.570796, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -881,7 +881,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_nolight_0026
-        position                         = -121.093000, 25.488750, -30.319150
+        position                         = -121.093002, 25.488750, -30.319151
         reference_name                   = props\objects\light\new_light\light_galogen_1_nolight
         rotation                         = 0.000000, 1.570796, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -892,7 +892,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_1_0000
-        position                         = 86.275704, 10.248690, -8.645086
+        position                         = 86.275703, 10.248690, -8.645086
         reference_name                   = props\objects\dead_body\skeleton_parts_1
         rotation                         = 0.000000, -0.529200, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -903,7 +903,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0014
-        position                         = -131.618000, 26.011820, -23.141360
+        position                         = -131.617996, 26.011820, -23.141359
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -914,7 +914,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fireplace\prop_fireplace0017_0001
-        position                         = -117.949400, 14.195750, -16.904330
+        position                         = -117.949402, 14.195750, -16.904329
         reference_name                   = props\objects\fireplace\prop_fireplace_2
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -947,7 +947,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\lab_switcher_0002
-        position                         = -52.060312, -4.168500, -19.379970
+        position                         = -52.060310, -4.168500, -19.379971
         reference_name                   = props\objects\technica\lab_switcher
         rotation                         = -0.000009, -2.246400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -958,7 +958,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\lab_switcher_0001
-        position                         = -47.244868, 3.419288, -5.252724
+        position                         = -47.244869, 3.419288, -5.252724
         reference_name                   = props\objects\technica\lab_switcher
         rotation                         = 0.000057, 1.928985, -0.000016
         scale                            = 1.000000, 1.000000, 1.000000
@@ -969,7 +969,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\lab_switcher_0000
-        position                         = -53.560748, 11.516620, -11.542930
+        position                         = -53.560749, 11.516620, -11.542930
         reference_name                   = props\objects\technica\lab_switcher
         rotation                         = 0.000061, 0.163800, 0.000008
         scale                            = 1.000000, 1.000000, 1.000000
@@ -980,7 +980,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0017
-        position                         = -50.245232, 22.643380, 1.455590
+        position                         = -50.245232, 22.643379, 1.455590
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.000002, 0.346829, -1.570803
         scale                            = 1.000000, 1.000000, 1.000000
@@ -991,7 +991,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0007
-        position                         = -98.108888, 26.817180, -37.353740
+        position                         = -98.108887, 26.817181, -37.353741
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1002,7 +1002,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0006
-        position                         = -67.657416, 7.382956, -16.221670
+        position                         = -67.657417, 7.382956, -16.221670
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.000014, -0.002441, 1.576491
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1013,7 +1013,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_3_0001
-        position                         = 113.779504, 4.954269, -19.248120
+        position                         = 113.779503, 4.954269, -19.248119
         reference_name                   = props\objects\dead_body\skeleton_parts_3
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1024,7 +1024,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0007
-        position                         = -66.236688, -0.534922, -15.973650
+        position                         = -66.236687, -0.534922, -15.973650
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000655, -0.002764, 1.338169
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1046,7 +1046,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0009
-        position                         = -24.213950, 15.249040, -8.596504
+        position                         = -24.213949, 15.249040, -8.596504
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, 0.000000, -1.892397
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1057,7 +1057,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0010
-        position                         = -66.235864, 15.233540, -8.558290
+        position                         = -66.235863, 15.233540, -8.558290
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.108664, -0.312715, 1.894426
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1068,7 +1068,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0011
-        position                         = -60.196368, 22.151030, -3.615458
+        position                         = -60.196369, 22.151030, -3.615458
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.353708, -0.476032, 2.162362
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1079,7 +1079,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0012
-        position                         = -39.838420, 24.331380, 7.250996
+        position                         = -39.838421, 24.331381, 7.250996
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.000271, 0.000966, -1.843752
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1090,7 +1090,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0013
-        position                         = -133.177000, 20.221540, -20.426750
+        position                         = -133.177002, 20.221540, -20.426750
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, 0.000000, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1101,7 +1101,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0014
-        position                         = -126.551496, 20.282320, -23.676200
+        position                         = -126.551498, 20.282320, -23.676201
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1112,7 +1112,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0015
-        position                         = -120.607200, 20.256820, -23.676200
+        position                         = -120.607201, 20.256821, -23.676201
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1123,7 +1123,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0001
-        position                         = -51.317748, -0.009778, -17.214000
+        position                         = -51.317749, -0.009778, -17.214001
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = -0.000002, 0.714600, 3.141592
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1134,7 +1134,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_3_0002
-        position                         = 113.349096, 4.750168, -13.739970
+        position                         = 113.349098, 4.750168, -13.739970
         reference_name                   = props\objects\dead_body\skeleton_parts_3
         rotation                         = 0.000000, -1.917000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1167,7 +1167,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_uglovaya_1_0000
-        position                         = -43.633852, 17.373970, -9.370147
+        position                         = -43.633850, 17.373970, -9.370147
         reference_name                   = props\objects\light\new_light\light_uglovaya_1
         rotation                         = -0.002396, -2.123637, -3.059873
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1255,7 +1255,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\lab_primary_pult_0000
-        position                         = -45.173940, 19.067210, 1.581526
+        position                         = -45.173939, 19.067209, 1.581526
         reference_name                   = props\objects\technica\lab_primary_pult
         rotation                         = 0.000000, 3.133800, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1266,7 +1266,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_military_3_0000
-        position                         = 144.371312, 30.587260, -18.495480
+        position                         = 144.371307, 30.587259, -18.495480
         reference_name                   = props\objects\dead_body\dead_military_3
         rotation                         = 0.000000, -1.371600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1288,7 +1288,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = physics\equipment_cache\equipment_electric_box_01
-        position                         = 110.969904, 24.538800, -20.385990
+        position                         = 110.969902, 24.538799, -20.385990
         reference_name                   = physics\equipment_cache\equipment_electric_box_01
         rotation                         = 0.000000, -3.141576, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1299,7 +1299,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = physics\equipment_cache\equipment_rucksack_01
-        position                         = -111.226696, 20.805120, -36.992480
+        position                         = -111.226692, 20.805120, -36.992481
         reference_name                   = physics\equipment_cache\equipment_rucksack_01
         rotation                         = 0.000182, -0.261799, -0.000680
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1310,7 +1310,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_uglovaya_1_0002
-        position                         = -48.522592, 17.373400, -12.265820
+        position                         = -48.522591, 17.373400, -12.265820
         reference_name                   = props\objects\light\new_light\light_uglovaya_1
         rotation                         = 12.566370, 6.283186, -15.626210
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1321,7 +1321,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\monolit_corp_5_0000
-        position                         = -35.387580, -7.833395, -11.617680
+        position                         = -35.387581, -7.833395, -11.617680
         reference_name                   = props\objects\dead_body\monolit_corp_5
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1343,7 +1343,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_spetsnaz_4_0000
-        position                         = 113.521200, 4.915058, -20.070710
+        position                         = 113.521202, 4.915058, -20.070709
         reference_name                   = props\objects\dead_body\dead_spetsnaz_4
         rotation                         = 0.000000, -2.730600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1354,7 +1354,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\monolit_corp_6_0000
-        position                         = 67.563536, 5.585588, -9.936260
+        position                         = 67.563538, 5.585588, -9.936260
         reference_name                   = props\objects\dead_body\monolit_corp_6
         rotation                         = 0.000000, 1.317600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1365,7 +1365,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_spetsnaz_6_0000
-        position                         = 45.193540, 5.608111, -4.455431
+        position                         = 45.193539, 5.608111, -4.455431
         reference_name                   = props\objects\dead_body\dead_spetsnaz_6
         rotation                         = 0.045000, 1.639800, 0.086400
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1376,7 +1376,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_6
-        position                         = 49.577032, 5.621710, 1.882491
+        position                         = 49.577030, 5.621710, 1.882491
         reference_name                   = props\objects\dead_body\skeleton_parts_6
         rotation                         = 0.000000, -0.918000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1398,7 +1398,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_spetsnaz_7_0000
-        position                         = -72.058888, 21.585430, -15.786900
+        position                         = -72.058891, 21.585430, -15.786900
         reference_name                   = props\objects\dead_body\dead_spetsnaz_7
         rotation                         = 0.000000, 1.722600, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1409,7 +1409,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_1
-        position                         = 48.674360, 5.585547, -4.892762
+        position                         = 48.674358, 5.585547, -4.892762
         reference_name                   = props\objects\dead_body\body_parts_1
         rotation                         = 0.000002, -0.000000, 0.000004
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1420,7 +1420,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_military_6
-        position                         = 152.270800, 33.251370, -17.735110
+        position                         = 152.270798, 33.251369, -17.735109
         reference_name                   = props\objects\dead_body\dead_military_6
         rotation                         = 0.000000, 0.397800, 0.003304
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1431,7 +1431,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_6
-        position                         = 42.392588, 5.585593, 3.615211
+        position                         = 42.392590, 5.585593, 3.615211
         reference_name                   = props\objects\dead_body\body_parts_6
         rotation                         = 0.000002, 0.919800, 0.000004
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1464,7 +1464,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_military_6_0000
-        position                         = 36.987208, 5.585613, 4.156401
+        position                         = 36.987209, 5.585613, 4.156401
         reference_name                   = props\objects\dead_body\dead_military_6
         rotation                         = 0.000003, 2.806614, -0.000002
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1475,7 +1475,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_military_7
-        position                         = 33.211930, 5.866383, 4.179151
+        position                         = 33.211929, 5.866383, 4.179151
         reference_name                   = props\objects\dead_body\dead_military_7
         rotation                         = 0.076030, 0.015031, -0.098439
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1486,7 +1486,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_monolit_1
-        position                         = 34.399152, 5.585587, -12.423430
+        position                         = 34.399151, 5.585587, -12.423430
         reference_name                   = props\objects\dead_body\dead_monolit_1
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1508,7 +1508,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_monolit_6
-        position                         = 49.608520, 5.585559, -1.575826
+        position                         = 49.608521, 5.585559, -1.575826
         reference_name                   = props\objects\dead_body\dead_monolit_6
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1519,7 +1519,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_monolit_7
-        position                         = 42.539460, 5.585589, -3.202044
+        position                         = 42.539459, 5.585589, -3.202044
         reference_name                   = props\objects\dead_body\dead_monolit_7
         rotation                         = 0.000000, -1.281600, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1530,7 +1530,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_monolit_barikada_1
-        position                         = 38.523688, 5.741714, -5.537306
+        position                         = 38.523689, 5.741714, -5.537306
         reference_name                   = props\objects\dead_body\dead_monolit_barikada_1
         rotation                         = -0.226417, 0.137607, -0.095516
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1541,7 +1541,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_8
-        position                         = 143.846608, 35.791692, -12.712660
+        position                         = 143.846603, 35.791691, -12.712660
         reference_name                   = props\objects\dead_body\skeleton_parts_8
         rotation                         = -0.000001, 0.000000, 0.000551
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1552,7 +1552,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_monolit_barikada_2
-        position                         = 49.081500, 5.699074, 4.335819
+        position                         = 49.081501, 5.699074, 4.335819
         reference_name                   = props\objects\dead_body\dead_monolit_barikada_2
         rotation                         = 0.000000, 3.123000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1585,7 +1585,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_neutral_baric_2
-        position                         = 45.302680, 5.585578, 3.962473
+        position                         = 45.302681, 5.585578, 3.962473
         reference_name                   = props\objects\dead_body\dead_neutral_baric_2
         rotation                         = 0.000000, 3.015000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1607,7 +1607,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_6_0000
-        position                         = 43.017812, 5.585590, -0.250771
+        position                         = 43.017811, 5.585590, -0.250771
         reference_name                   = props\objects\dead_body\body_parts_6
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1618,7 +1618,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_8_0001
-        position                         = 40.442960, 5.585598, 4.661626
+        position                         = 40.442959, 5.585598, 4.661626
         reference_name                   = props\objects\dead_body\body_parts_8
         rotation                         = 0.000000, 0.909000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1640,7 +1640,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_6_0001
-        position                         = 39.800700, 5.586315, 7.868292
+        position                         = 39.800701, 5.586315, 7.868292
         reference_name                   = props\objects\dead_body\body_parts_6
         rotation                         = 0.000000, 1.000800, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1651,7 +1651,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_neutral_baric_3
-        position                         = 46.250960, 5.585322, 8.844481
+        position                         = 46.250961, 5.585322, 8.844481
         reference_name                   = props\objects\dead_body\dead_neutral_baric_3
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1662,7 +1662,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_3
-        position                         = 144.057200, 35.791032, -13.265410
+        position                         = 144.057205, 35.791031, -13.265410
         reference_name                   = props\objects\dead_body\skeleton_parts_3
         rotation                         = 0.000341, -0.822600, 0.001129
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1684,7 +1684,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_neutral_baric_2_0000
-        position                         = 41.164348, 5.569611, 18.781500
+        position                         = 41.164349, 5.569611, 18.781500
         reference_name                   = props\objects\dead_body\dead_neutral_baric_2
         rotation                         = 0.000000, 2.891985, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1695,7 +1695,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\dead_neutral_baric_3_0000
-        position                         = 26.416030, 5.586444, 10.037530
+        position                         = 26.416031, 5.586444, 10.037530
         reference_name                   = props\objects\dead_body\dead_neutral_baric_3
         rotation                         = 0.000000, -2.019600, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1717,7 +1717,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\bochka_3_object
-        position                         = -59.500612, 11.516130, -27.839860
+        position                         = -59.500610, 11.516130, -27.839861
         reference_name                   = props\objects\big_object\bochka_3_object
         rotation                         = -0.000138, 0.000000, 0.000180
         scale                            = 0.866800, 0.866800, 0.866800
@@ -1728,7 +1728,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_02_0001
-        position                         = -50.626580, 19.185200, 9.773205
+        position                         = -50.626579, 19.185200, 9.773205
         reference_name                   = props\objects\technica\el_shkaf_02
         rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1750,7 +1750,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0007
-        position                         = -51.326780, -4.168525, -17.046440
+        position                         = -51.326778, -4.168525, -17.046440
         reference_name                   = props\objects\technica\el_shkaf_01
         rotation                         = 0.000000, -2.450987, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1761,7 +1761,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0009
-        position                         = -52.734780, -4.231925, -20.423200
+        position                         = -52.734779, -4.231925, -20.423201
         reference_name                   = props\objects\shkaf\shkaf_el_1
         rotation                         = 0.000000, -2.295001, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1772,7 +1772,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0006
-        position                         = -51.312212, -4.168517, -18.502000
+        position                         = -51.312214, -4.168517, -18.502001
         reference_name                   = props\objects\technica\el_shkaf_04
         rotation                         = 0.000000, 2.460598, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1783,7 +1783,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_3_0000
-        position                         = 144.422192, 35.790480, -13.879350
+        position                         = 144.422195, 35.790482, -13.879350
         reference_name                   = props\objects\dead_body\skeleton_parts_3
         rotation                         = 0.000341, 1.517399, 0.001129
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1794,7 +1794,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0008
-        position                         = -52.711740, -4.168517, -20.296560
+        position                         = -52.711739, -4.168517, -20.296560
         reference_name                   = props\objects\technica\el_shkaf_04
         rotation                         = 0.000000, 2.460598, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1805,7 +1805,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_02_0005
-        position                         = -49.216340, 19.185200, 9.773205
+        position                         = -49.216339, 19.185200, 9.773205
         reference_name                   = props\objects\technica\el_shkaf_01
         rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1816,7 +1816,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_02_0006
-        position                         = -46.760928, 19.185200, 9.773205
+        position                         = -46.760929, 19.185200, 9.773205
         reference_name                   = props\objects\technica\el_shkaf_03
         rotation                         = 0.000000, -1.548000, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1838,7 +1838,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0003
-        position                         = -47.773700, 3.419339, -3.972950
+        position                         = -47.773701, 3.419339, -3.972950
         reference_name                   = props\objects\technica\el_shkaf_01
         rotation                         = -0.000005, 0.354600, 0.000010
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1849,7 +1849,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0004
-        position                         = -45.999628, 3.419286, -5.940794
+        position                         = -45.999626, 3.419286, -5.940794
         reference_name                   = props\objects\technica\el_shkaf_04
         rotation                         = 0.000059, 1.742400, -0.000005
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1860,7 +1860,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0004
-        position                         = -24.234130, 3.418918, -12.821190
+        position                         = -24.234131, 3.418918, -12.821190
         reference_name                   = props\objects\army_base\prop_army_base_06
         rotation                         = 0.000246, -1.618200, 0.000014
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1871,7 +1871,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0000
-        position                         = -27.815030, 3.419017, -6.732081
+        position                         = -27.815029, 3.419017, -6.732081
         reference_name                   = props\objects\army_base\prop_army_base_12
         rotation                         = 0.000105, -1.189800, -0.000003
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1882,7 +1882,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0001
-        position                         = -28.552440, 3.418402, -4.159149
+        position                         = -28.552441, 3.418402, -4.159149
         reference_name                   = props\objects\army_base\prop_army_base_14
         rotation                         = -0.000002, 0.358200, -0.000252
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1893,7 +1893,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0003
-        position                         = -28.071740, 4.659922, -5.963803
+        position                         = -28.071739, 4.659922, -5.963803
         reference_name                   = props\objects\army_base\prop_army_base_15
         rotation                         = 0.000009, 0.316800, -0.000103
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1904,7 +1904,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\skeleton_parts_6_0000
-        position                         = 143.278896, 35.791548, -12.734070
+        position                         = 143.278900, 35.791550, -12.734070
         reference_name                   = props\objects\dead_body\skeleton_parts_6
         rotation                         = -0.000001, 0.000000, 0.000551
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1937,7 +1937,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0002
-        position                         = -54.394140, 11.516650, -12.520700
+        position                         = -54.394138, 11.516650, -12.520700
         reference_name                   = props\objects\technica\el_shkaf_04
         rotation                         = 0.000059, -0.000000, 0.000018
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1948,7 +1948,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_el_1_0005
-        position                         = -52.187648, 11.516580, -11.506710
+        position                         = -52.187649, 11.516580, -11.506710
         reference_name                   = props\objects\technica\el_shkaf_01
         rotation                         = 0.000030, -1.724400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1959,7 +1959,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\bochka_3_object_0003
-        position                         = -58.153128, 11.516130, -26.230740
+        position                         = -58.153130, 11.516130, -26.230740
         reference_name                   = props\objects\big_object\bochka_3_object
         rotation                         = -0.000138, 0.000000, 0.000180
         scale                            = 0.866800, 0.866800, 0.866800
@@ -1970,7 +1970,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\bochka_3_object_0004
-        position                         = -59.500612, 3.418955, -27.839860
+        position                         = -59.500610, 3.418955, -27.839861
         reference_name                   = props\objects\big_object\bochka_3_object
         rotation                         = -0.000158, 0.000000, 0.000189
         scale                            = 0.866800, 0.866800, 0.866800
@@ -1981,7 +1981,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\bochka_3_object_0005
-        position                         = -58.153128, 3.418447, -26.230740
+        position                         = -58.153130, 3.418447, -26.230740
         reference_name                   = props\objects\big_object\bochka_3_object
         rotation                         = -0.000158, 0.000000, 0.000189
         scale                            = 0.866800, 0.866800, 0.866800
@@ -2003,7 +2003,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\bochka_3_object_0007
-        position                         = -56.844088, -4.168708, -24.946480
+        position                         = -56.844090, -4.168708, -24.946480
         reference_name                   = props\objects\big_object\bochka_3_object
         rotation                         = -0.000080, 0.000000, 0.000095
         scale                            = 0.866800, 0.866800, 0.866800
@@ -2014,7 +2014,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0002
-        position                         = -63.792540, 3.418440, -10.433440
+        position                         = -63.792542, 3.418440, -10.433440
         reference_name                   = props\objects\army_base\prop_army_base_14
         rotation                         = -0.000001, 0.000000, 0.000246
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2025,7 +2025,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\dead_body\body_parts_4_0000
-        position                         = 134.178896, 30.707740, -14.110300
+        position                         = 134.178894, 30.707741, -14.110300
         reference_name                   = props\objects\dead_body\body_parts_4
         rotation                         = 0.000000, 0.523596, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2036,7 +2036,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0006
-        position                         = -63.438592, 4.848522, -10.329910
+        position                         = -63.438591, 4.848522, -10.329910
         reference_name                   = props\objects\army_base\prop_army_base_16
         rotation                         = -0.000235, -1.303200, 0.000064
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2047,7 +2047,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0007
-        position                         = -65.993376, 3.418917, -9.762136
+        position                         = -65.993378, 3.418917, -9.762136
         reference_name                   = props\objects\army_base\prop_army_base_14
         rotation                         = -0.000096, -0.397800, 0.000226
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2058,7 +2058,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\el_shkaf_01_0008
-        position                         = -64.915284, 4.859164, -10.384870
+        position                         = -64.915283, 4.859164, -10.384870
         reference_name                   = props\objects\army_base\prop_army_base_14
         rotation                         = -0.060201, -0.386319, 0.000922
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2091,7 +2091,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white
-        position                         = 132.748200, 34.722832, -20.520100
+        position                         = 132.748199, 34.722832, -20.520100
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2102,7 +2102,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0001
-        position                         = 138.084112, 34.134480, -11.249720
+        position                         = 138.084106, 34.134480, -11.249720
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, -1.570796, 1.570773
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2113,7 +2113,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fireplace\prop_fireplace_0000
-        position                         = 151.134208, 51.483760, -13.806060
+        position                         = 151.134201, 51.483761, -13.806060
         reference_name                   = props\objects\fireplace\prop_fireplace
         rotation                         = -0.000000, 0.000000, 0.000673
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2124,7 +2124,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fireplace\prop_fireplace_0001
-        position                         = 143.907392, 35.770940, -17.486320
+        position                         = 143.907394, 35.770939, -17.486320
         reference_name                   = props\objects\fireplace\prop_fireplace
         rotation                         = -0.000000, 0.000000, -0.000275
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2135,7 +2135,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0000
-        position                         = 113.920704, 32.968602, -14.430650
+        position                         = 113.920708, 32.968601, -14.430650
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2157,7 +2157,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0002
-        position                         = 115.328000, 28.951440, -12.328020
+        position                         = 115.328003, 28.951441, -12.328020
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2168,7 +2168,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_nolight
-        position                         = 115.328000, 22.115430, -12.328020
+        position                         = 115.328003, 22.115431, -12.328020
         reference_name                   = props\objects\light\new_light\light_alarm_nolight
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2179,7 +2179,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0003
-        position                         = 115.328000, 15.093430, -12.328020
+        position                         = 115.328003, 15.093430, -12.328020
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2190,7 +2190,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0004
-        position                         = 115.328000, 8.561433, -12.328020
+        position                         = 115.328003, 8.561433, -12.328020
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2201,7 +2201,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0005
-        position                         = 105.831296, 8.248758, -6.529680
+        position                         = 105.831299, 8.248758, -6.529680
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2212,7 +2212,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_0007
-        position                         = 101.914400, 14.806900, -13.478280
+        position                         = 101.914398, 14.806900, -13.478280
         reference_name                   = props\objects\light\new_light\light_big_1
         rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2223,7 +2223,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight
-        position                         = 101.914400, 14.806900, -17.950100
+        position                         = 101.914398, 14.806900, -17.950100
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2234,7 +2234,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight_0000
-        position                         = 94.087344, 14.806900, -13.478280
+        position                         = 94.087341, 14.806900, -13.478280
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2245,7 +2245,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight_0001
-        position                         = 94.087344, 14.806900, -17.950100
+        position                         = 94.087341, 14.806900, -17.950100
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
@@ -2256,7 +2256,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_nolight_0002
-        position                         = 85.937552, 14.806900, -17.950100
+        position                         = 85.937553, 14.806900, -17.950100
         reference_name                   = props\objects\light\new_light\light_big_1_nolight
         rotation                         = 0.000000, 0.000000, -3.141593
         scale                            = 1.000000, 1.000000, 1.000000
