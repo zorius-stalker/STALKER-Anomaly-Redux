@@ -15,6 +15,7 @@ local pos_items = {
 	["lx8_history_documents"] = {"lx8_lx8_history_documents_spawn_point",0},
 	["lx8_history_2_documents"] = {"lx8_lx8_history_2_documents_spawn_point",0},
 	["lx8_history_3_documents"] = {"lx8_lx8_history_3_documents_spawn_point",0},
+	["af_medusa"] = {"esc_spawn_1_11_af_medusa_kmb_spawn_point",0},
 }
 
 function xr_effects.spawn_item_at_pos_redux(actor, npc, p)
@@ -60,4 +61,8 @@ function xr_effects.spawn_item_at_pos_redux(actor, npc, p)
         printe("!ERROR: spawn_item_at_pos | unable to spawn [%s]",item_name)
     end
 
+end
+
+function dialogs_mlr.spawn_1_11_af_medusa_kmb(first_speaker, second_speaker)
+	xr_effects.spawn_item_at_pos_redux(first_speaker, second_speaker, {"af_medusa"})
 end
