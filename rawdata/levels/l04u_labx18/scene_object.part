@@ -78,7 +78,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\santechnika\umivalnik_1_0001
-        position                         = 23.979350, 4.530247, 20.887360
+        position                         = 23.979349, 4.530247, 20.887360
         reference_name                   = props\objects\santechnika\umivalnik_1
         rotation                         = 0.000000, 1.658054, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -199,7 +199,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0002
-        position                         = -0.002777, -16.343069, 35.589040
+        position                         = -0.002777, -16.343069, 35.589039
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -1.396256, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -210,7 +210,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0003
-        position                         = 1.539198, -16.343069, 36.629588
+        position                         = 1.539198, -16.343069, 36.629589
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, 1.396256, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -221,7 +221,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0004
-        position                         = -2.593927, -16.343069, 38.033820
+        position                         = -2.593927, -16.343069, 38.033821
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -1.919852, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -232,7 +232,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0005
-        position                         = -2.217536, -16.343069, 35.192952
+        position                         = -2.217536, -16.343069, 35.192951
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -1.570788, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -243,7 +243,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0006
-        position                         = -0.908030, -15.285910, 35.238752
+        position                         = -0.908030, -15.285910, 35.238750
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, 3.054344, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -254,7 +254,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_01_0006
-        position                         = 25.357710, -16.343069, 63.362700
+        position                         = 25.357710, -16.343069, 63.362701
         reference_name                   = props\objects\big_object\konteyner_small_01
         rotation                         = 0.000000, 0.067398, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -265,7 +265,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0008
-        position                         = 24.712020, -16.343069, 60.775568
+        position                         = 24.712021, -16.343069, 60.775566
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, 1.308990, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -298,7 +298,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0000
-        position                         = 19.319450, -16.343069, 64.446100
+        position                         = 19.319450, -16.343069, 64.446098
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, -2.530748, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -309,7 +309,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_big_open_0001
-        position                         = 1.386555, -14.233010, 43.600268
+        position                         = 1.386555, -14.233010, 43.600269
         reference_name                   = props\objects\big_object\konteyner_big_open
         rotation                         = 0.000000, 2.030145, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -320,7 +320,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_big_crush_0002
-        position                         = 0.868879, -16.345070, 43.410112
+        position                         = 0.868879, -16.345070, 43.410110
         reference_name                   = props\objects\big_object\konteyner_big_crush
         rotation                         = 0.000000, 2.232542, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -331,7 +331,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_2
-        position                         = 28.121970, -13.533140, 38.746928
+        position                         = 28.121969, -13.533140, 38.746929
         reference_name                   = props\objects\stol\stol_2
         rotation                         = 0.000000, -0.087266, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -342,7 +342,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_01
-        position                         = 21.873970, -16.343069, 64.348196
+        position                         = 21.873970, -16.343069, 64.348198
         reference_name                   = props\objects\big_object\konteyner_small_01
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -353,7 +353,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0001
-        position                         = 25.023470, -14.208640, 62.302268
+        position                         = 25.023470, -14.208640, 62.302269
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, 2.967044, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -364,7 +364,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0007
-        position                         = 32.917808, -10.814010, 5.104743
+        position                         = 32.917809, -10.814010, 5.104743
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, 0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -375,7 +375,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0008
-        position                         = 33.226670, -10.814010, 3.391297
+        position                         = 33.226669, -10.814010, 3.391297
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -0.087266, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -386,7 +386,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0009
-        position                         = 33.172822, -9.756859, 4.333981
+        position                         = 33.172821, -9.756859, 4.333981
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -1.658054, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -397,7 +397,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0010
-        position                         = 36.057180, -10.814010, 4.963605
+        position                         = 36.057178, -10.814010, 4.963605
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -0.174532, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -430,7 +430,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musorniy_bak\dangerbox_01_0012
-        position                         = 37.999568, -6.359700, -14.938620
+        position                         = 37.999569, -6.359700, -14.938620
         reference_name                   = props\objects\musorniy_bak\dangerbox_01
         rotation                         = 0.000000, -0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -485,7 +485,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush
-        position                         = -28.828990, -10.811320, -23.848430
+        position                         = -28.828991, -10.811320, -23.848431
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, -0.349098, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -507,7 +507,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0002
-        position                         = -24.386650, -10.811500, -24.479550
+        position                         = -24.386650, -10.811500, -24.479549
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, -2.792546, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -518,7 +518,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0003
-        position                         = -37.360468, -13.005130, -18.140180
+        position                         = -37.360470, -13.005130, -18.140181
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, 2.094384, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -540,7 +540,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\shkaf_rabochiy_03_0002
-        position                         = -33.773572, -10.814020, 2.004434
+        position                         = -33.773571, -10.814020, 2.004434
         reference_name                   = props\objects\shkaf\shkaf_rabochiy_03
         rotation                         = 0.000000, -3.141576, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -661,7 +661,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_3_0002
-        position                         = 25.806920, -6.619234, -18.444520
+        position                         = 25.806919, -6.619234, -18.444521
         reference_name                   = props\objects\stol\stol_3
         rotation                         = 0.000000, 3.141576, 0.000000
         scale                            = 0.937000, 0.937000, 0.937000
@@ -672,7 +672,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_3
-        position                         = 23.300950, -6.619234, -18.444520
+        position                         = 23.300949, -6.619234, -18.444521
         reference_name                   = props\objects\stol\stol_3
         rotation                         = 0.000000, 3.141576, 0.000000
         scale                            = 0.937000, 0.937000, 0.937000
@@ -683,7 +683,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_3_0000
-        position                         = 20.804570, -6.619234, -18.444520
+        position                         = 20.804569, -6.619234, -18.444521
         reference_name                   = props\objects\stol\stol_3
         rotation                         = 0.000000, 3.141576, 0.000000
         scale                            = 0.937000, 0.937000, 0.937000
@@ -694,7 +694,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musor\psiradar_01_0002
-        position                         = 27.113170, -10.815610, -18.570010
+        position                         = 27.113171, -10.815610, -18.570009
         reference_name                   = props\objects\musor\psiradar_01
         rotation                         = 0.000000, 1.745320, 0.000000
         scale                            = 0.679600, 0.679600, 0.679600
@@ -716,7 +716,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\musor\psiradar_01
-        position                         = 35.311720, -10.814010, -5.896461
+        position                         = 35.311722, -10.814010, -5.896461
         reference_name                   = props\objects\musor\psiradar_01
         rotation                         = 0.000000, 0.610862, 0.000000
         scale                            = 0.679600, 0.679600, 0.679600
@@ -738,7 +738,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_big_crush
-        position                         = 8.557709, -16.343069, 46.513240
+        position                         = 8.557709, -16.343069, 46.513241
         reference_name                   = props\objects\big_object\konteyner_big_crush
         rotation                         = 0.000000, -0.068452, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -749,7 +749,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_big_open_0000
-        position                         = 10.270770, -14.227340, 47.123160
+        position                         = 10.270770, -14.227340, 47.123161
         reference_name                   = props\objects\big_object\konteyner_big_open
         rotation                         = 0.000000, 2.382943, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -760,7 +760,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_01_0002
-        position                         = 19.957690, -16.343069, 69.770272
+        position                         = 19.957689, -16.343069, 69.770271
         reference_name                   = props\objects\big_object\konteyner_small_01
         rotation                         = 0.000000, 1.656797, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -771,7 +771,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0000
-        position                         = 40.521772, -3.224608, -18.099510
+        position                         = 40.521770, -3.224608, -18.099510
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, -1.570828, 1.570752
         scale                            = 1.000000, 1.000000, 1.000000
@@ -782,7 +782,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_01_0003
-        position                         = 18.671340, -14.227770, 69.758400
+        position                         = 18.671341, -14.227770, 69.758400
         reference_name                   = props\objects\big_object\konteyner_small_01
         rotation                         = 0.000000, 1.220468, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -804,7 +804,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_01_0004
-        position                         = 17.389330, -16.343069, 70.119160
+        position                         = 17.389330, -16.343069, 70.119164
         reference_name                   = props\objects\big_object\konteyner_small_01
         rotation                         = 0.000000, 1.395000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -815,7 +815,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_4_0003
-        position                         = 29.556040, -6.619377, -17.976630
+        position                         = 29.556040, -6.619377, -17.976629
         reference_name                   = props\objects\stol\stol_4
         rotation                         = 0.000000, 1.571400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -848,7 +848,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\transiver_01_0001
-        position                         = 29.489730, -5.720125, -14.269510
+        position                         = 29.489731, -5.720125, -14.269510
         reference_name                   = props\objects\technica\transiver_01
         rotation                         = 0.000000, -1.648798, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -859,7 +859,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\transiver_01_0000
-        position                         = 29.430150, -5.720125, -15.066680
+        position                         = 29.430149, -5.720125, -15.066680
         reference_name                   = props\objects\technica\transiver_01
         rotation                         = 0.000000, -1.578599, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -870,7 +870,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\transiver_05
-        position                         = 29.455880, -5.720125, -18.504300
+        position                         = 29.455879, -5.720125, -18.504299
         reference_name                   = props\objects\technica\transiver_05
         rotation                         = 0.000000, -1.688400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -892,7 +892,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0000
-        position                         = 41.033192, -3.265369, -37.750192
+        position                         = 41.033192, -3.265369, -37.750191
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 3.141593, -1.570796, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -914,7 +914,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\technica\transiver_07_0000
-        position                         = 18.851400, -5.718200, -17.281180
+        position                         = 18.851400, -5.718200, -17.281179
         reference_name                   = props\objects\technica\transiver_07
         rotation                         = 0.000000, 1.605602, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -925,7 +925,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\stol\stol_4_0001
-        position                         = 18.743350, -6.617452, -16.757271
+        position                         = 18.743349, -6.617452, -16.757271
         reference_name                   = props\objects\stol\stol_4
         rotation                         = 0.000000, 1.571400, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -936,7 +936,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0005
-        position                         = 24.071480, -16.343069, 36.929988
+        position                         = 24.071480, -16.343069, 36.929989
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, 1.308990, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -947,7 +947,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\big_object\konteyner_small_crush_0006
-        position                         = 20.594420, -16.343060, 37.262392
+        position                         = 20.594419, -16.343060, 37.262390
         reference_name                   = props\objects\big_object\konteyner_small_crush
         rotation                         = 0.000000, -2.970796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -958,7 +958,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\prop\prop_fire_shit_2
-        position                         = 26.751440, -15.702860, 70.373440
+        position                         = 26.751440, -15.702860, 70.373444
         reference_name                   = props\objects\prop\prop_fire_shit_2
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 0.798400, 0.798400, 0.798400
@@ -969,7 +969,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\prop\prop_fire_shit_2_0000
-        position                         = 6.169683, -15.384420, 33.688868
+        position                         = 6.169683, -15.384420, 33.688869
         reference_name                   = props\objects\prop\prop_fire_shit_2
         rotation                         = 0.000000, 3.141593, 0.000000
         scale                            = 0.726400, 0.726400, 0.726400
@@ -980,7 +980,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\cabinet_village_140x210_ph
-        position                         = 41.984220, -6.359224, -33.814492
+        position                         = 41.984219, -6.359224, -33.814491
         reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -991,7 +991,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\cabinet_village_140x210_ph_0000
-        position                         = 42.008500, -6.359224, -35.255292
+        position                         = 42.008499, -6.359224, -35.255291
         reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1002,7 +1002,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\shkaf\cabinet_village_140x210_ph_0001
-        position                         = 42.009652, -6.359224, -36.704080
+        position                         = 42.009651, -6.359224, -36.704079
         reference_name                   = props\objects\shkaf\cabinet_village_140x210_ph
         rotation                         = 0.000000, -1.570796, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1035,7 +1035,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = physics\equipment_cache\equipment_box_01_0000
-        position                         = 28.279980, -12.495130, 39.004132
+        position                         = 28.279980, -12.495130, 39.004131
         reference_name                   = physics\equipment_cache\equipment_box_01
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1046,7 +1046,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = physics\equipment_cache\equipment_rucksack_02
-        position                         = 42.412412, -5.199925, -19.782490
+        position                         = 42.412411, -5.199925, -19.782490
         reference_name                   = physics\equipment_cache\equipment_rucksack_02
         rotation                         = 0.000000, 1.308990, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1112,7 +1112,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0001
-        position                         = 20.532060, -3.653388, -26.399960
+        position                         = 20.532061, -3.653388, -26.399960
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = 0.000000, 1.282817, -3.120649
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1123,7 +1123,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_galogen_1_0002
-        position                         = 27.459250, -3.651148, -25.080240
+        position                         = 27.459249, -3.651148, -25.080240
         reference_name                   = props\objects\light\new_light\light_galogen_1
         rotation                         = 0.000000, -0.865745, 3.096214
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1156,7 +1156,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0001
-        position                         = 30.222930, -3.822956, -17.160790
+        position                         = 30.222931, -3.822956, -17.160789
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 3.141593, -0.006981, -1.572542
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1167,7 +1167,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0002
-        position                         = 33.857668, -7.613097, 6.055223
+        position                         = 33.857670, -7.613097, 6.055223
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 0.000033, -1.587159, 1.568760
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1178,7 +1178,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0000
-        position                         = 22.095750, -8.027503, -1.008555
+        position                         = 22.095751, -8.027503, -1.008555
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = -0.000000, -1.570796, 1.570789
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1233,7 +1233,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0007
-        position                         = -26.740390, -5.539190, -4.507813
+        position                         = -26.740391, -5.539190, -4.507813
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1266,7 +1266,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0003
-        position                         = -22.160670, -7.383850, -10.855010
+        position                         = -22.160669, -7.383850, -10.855010
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1288,7 +1288,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0005
-        position                         = -24.386530, -7.540168, -18.080380
+        position                         = -24.386530, -7.540168, -18.080379
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = -0.000000, -1.570794, 1.570794
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1299,7 +1299,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0006
-        position                         = -42.205060, -8.007288, -13.256270
+        position                         = -42.205059, -8.007288, -13.256270
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = -0.000000, -1.570795, 1.569906
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1310,7 +1310,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0008
-        position                         = -33.947312, -5.501391, -18.079370
+        position                         = -33.947311, -5.501391, -18.079370
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1321,7 +1321,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0007
-        position                         = -30.080010, -7.486730, 6.594653
+        position                         = -30.080009, -7.486730, 6.594653
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 3.141593, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1376,7 +1376,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_white_0004
-        position                         = 7.508253, -13.178980, 32.233520
+        position                         = 7.508253, -13.178980, 32.233521
         reference_name                   = props\objects\light\new_light\light_alarm_white
         rotation                         = 0.000000, -1.570796, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1387,7 +1387,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0011
-        position                         = 21.561370, -12.363950, 30.256680
+        position                         = 21.561371, -12.363950, 30.256680
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.003755, -0.000001, 3.141259
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1431,7 +1431,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0008
-        position                         = 9.859714, -8.802109, 27.731240
+        position                         = 9.859714, -8.802109, 27.731239
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 0.000000, -1.570796, 1.570779
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1464,7 +1464,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_0007
-        position                         = 2.219163, -5.884727, 71.472976
+        position                         = 2.219163, -5.884727, 71.472977
         reference_name                   = props\objects\light\new_light\light_big_1
         rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1475,7 +1475,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_0000
-        position                         = 21.445680, -5.884727, 48.242700
+        position                         = 21.445681, -5.884727, 48.242699
         reference_name                   = props\objects\light\new_light\light_big_1
         rotation                         = 0.000000, 0.000000, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1486,7 +1486,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_0001
-        position                         = 0.366447, -5.884727, 46.792808
+        position                         = 0.366447, -5.884727, 46.792809
         reference_name                   = props\objects\light\new_light\light_big_1
         rotation                         = 0.000000, 0.381600, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1497,7 +1497,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_big_1_0002
-        position                         = 21.263530, -5.884726, 63.145148
+        position                         = 21.263531, -5.884726, 63.145149
         reference_name                   = props\objects\light\new_light\light_big_1
         rotation                         = 0.000000, -0.997200, -9.424778
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1508,7 +1508,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0016
-        position                         = 5.417894, -6.617266, 62.088180
+        position                         = 5.417894, -6.617266, 62.088181
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, -0.000002, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1530,7 +1530,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0018
-        position                         = 22.811340, 9.546247, 21.284980
+        position                         = 22.811340, 9.546247, 21.284981
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = 0.000000, 0.000000, -1.570796
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1651,7 +1651,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_alarm_0025
-        position                         = 20.870320, 7.624690, -0.670452
+        position                         = 20.870319, 7.624690, -0.670452
         reference_name                   = props\objects\light\new_light\light_alarm
         rotation                         = -0.000000, -0.000003, 1.573622
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1662,7 +1662,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\light\new_light\light_wire_1_0009
-        position                         = 29.718190, 7.492349, 12.449110
+        position                         = 29.718189, 7.492349, 12.449110
         reference_name                   = props\objects\light\new_light\light_wire_1
         rotation                         = 0.000000, -1.570778, 1.571576
         scale                            = 1.000000, 1.000000, 1.000000
@@ -1783,7 +1783,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0021
-        position                         = -37.599012, -13.005130, -20.725930
+        position                         = -37.599010, -13.005130, -20.725929
         reference_name                   = props\objects\fake\fake
         rotation                         = -1.087657, -1.570788, 0.000000
         scale                            = 2.279795, 4.414598, 1.395997
@@ -1915,7 +1915,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0010
-        position                         = 8.463946, -12.428260, 19.591140
+        position                         = 8.463946, -12.428260, 19.591141
         reference_name                   = props\objects\fake\fake
         rotation                         = -0.913568, 1.570796, 0.000000
         scale                            = 1.100810, 2.504779, 1.395997
@@ -1948,7 +1948,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0012
-        position                         = 25.525020, -16.343069, 49.868128
+        position                         = 25.525021, -16.343069, 49.868130
         reference_name                   = props\objects\fake\fake
         rotation                         = -0.790201, -3.141593, 0.000000
         scale                            = 1.523808, 3.811582, 1.395997
@@ -1959,7 +1959,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0013
-        position                         = 5.313015, -16.409760, 29.671180
+        position                         = 5.313015, -16.409760, 29.671181
         reference_name                   = props\objects\fake\fake
         rotation                         = -0.863167, 1.570796, 0.000000
         scale                            = 2.452611, 3.402977, 1.395997
@@ -1970,7 +1970,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0014
-        position                         = 1.132329, -14.179760, 28.705840
+        position                         = 1.132329, -14.179760, 28.705839
         reference_name                   = props\objects\fake\fake
         rotation                         = -0.970201, -3.141593, -0.000000
         scale                            = 2.436409, 5.816777, 1.395997
@@ -1992,7 +1992,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0016
-        position                         = 13.598950, -8.611085, -17.765910
+        position                         = 13.598950, -8.611085, -17.765909
         reference_name                   = props\objects\fake\fake
         rotation                         = -0.904181, -0.008733, -0.006857
         scale                            = 1.934206, 3.152786, 1.395997
@@ -2003,7 +2003,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0017
-        position                         = 26.287690, -13.567270, 40.935072
+        position                         = 26.287689, -13.567270, 40.935074
         reference_name                   = props\objects\fake\fake
         rotation                         = 1.308990, 1.570788, 0.000000
         scale                            = 1.523808, 0.479784, 1.395997
@@ -2014,7 +2014,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0018
-        position                         = 27.314150, -13.533320, 40.979888
+        position                         = 27.314150, -13.533320, 40.979889
         reference_name                   = props\objects\fake\fake
         rotation                         = -1.221731, 1.570796, 0.000000
         scale                            = 1.523808, 0.299784, 1.395997
@@ -2025,7 +2025,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = props\objects\fake\fake_0019
-        position                         = 5.454048, -16.343069, 79.826320
+        position                         = 5.454048, -16.343069, 79.826317
         reference_name                   = props\objects\fake\fake
         rotation                         = 0.004803, -0.000001, 0.000000
         scale                            = 3.700008, 2.924163, 3.572194
