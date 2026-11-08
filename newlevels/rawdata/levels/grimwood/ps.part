@@ -1,780 +1,617 @@
 [guid]
-         guid_g0                            = 6148914691236517205
-         guid_g1                            = 6148914691236517205
-
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
 [main]
-         objects_count                      = 64
-         version                            = 0
-
+        objects_count                    = 55
+        version                          = 0
+ 
 [modif]
-         name                               = "unknown"
-         time                               = 0
-
+        name                             = "unknown"
+        time                             = 0
+ 
 [object_0]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps
-         position                           = 234.757507, -1.392422, -11.735390
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps
+        position                         = 234.757507, -1.392422, -11.735390
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_1]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0000
-         position                           = 225.301056, -2.906228, -22.018751
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
-[object_2]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0001
-         position                           = 246.498795, -0.703978, -25.808487
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
-[object_3]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0002
-         position                           = 171.223999, 0.305460, -37.083168
-         rotation                           = 0.039624, -0.000551, 0.013903
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
-[object_4]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0003
-         position                           = 177.730545, 0.142283, -28.692850
-         rotation                           = 0.070862, -0.006603, 0.092992
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
-[object_5]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0004
-         position                           = 148.070847, 5.769966, -22.274317
-         rotation                           = 0.085336, -0.001801, 0.021127
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
-[object_6]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0005
-         position                           = 231.767960, -2.264296, -18.859646
-         rotation                           = 0.145468, 0.008086, -0.055730
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
-[object_7]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0006
-         position                           = 182.803940, -4.601493, 207.675552
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
-[object_8]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0007
-         position                           = 162.696945, -4.601492, 219.376694
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
-[object_9]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0008
-         position                           = 142.096695, -4.601492, 208.275314
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0000
+        position                         = 225.301056, -2.906228, -22.018751
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_10]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0009
-         position                           = 166.067490, -4.601493, 193.782028
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0009
+        position                         = 166.067490, -4.601493, 193.782028
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_11]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0010
-         position                           = 217.022507, -4.601494, 240.938965
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0010
+        position                         = 217.022507, -4.601494, 240.938965
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_12]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0011
-         position                           = 22.031506, 1.630027, 70.704147
-         rotation                           = 0.154170, -0.006532, 0.042514
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\fog_tornado_00
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0011
+        position                         = 22.031506, 1.630027, 70.704147
+        ref_name                         = nature\fog_tornado_00
+        rotation                         = 0.154170, -0.006532, 0.042514
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_13]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0012
-         position                           = 10.599842, 2.673656, 72.916153
-         rotation                           = 0.617767, -0.520779, -2.361069
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\fog_tornado_00
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0012
+        position                         = 10.599842, 2.673656, 72.916153
+        ref_name                         = nature\fog_tornado_00
+        rotation                         = 0.617767, -0.520779, -2.361069
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_14]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0013
-         position                           = 24.038612, 1.838644, 81.705170
-         rotation                           = -0.100138, -0.000280, -0.002797
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\fog_tornado_00
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0013
+        position                         = 24.038612, 1.838644, 81.705170
+        ref_name                         = nature\fog_tornado_00
+        rotation                         = -0.100138, -0.000280, -0.002797
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_15]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0014
-         position                           = -48.484039, 7.156960, -21.364925
-         rotation                           = 0.031255, 0.001141, -0.036509
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0014
+        position                         = -48.484039, 7.156960, -21.364925
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.031255, 0.001141, -0.036509
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_16]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0015
-         position                           = -35.810135, 6.245976, -9.181972
-         rotation                           = -0.148411, 0.012082, 0.081529
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0015
+        position                         = -35.810135, 6.245976, -9.181972
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = -0.148411, 0.012082, 0.081529
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_17]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0016
-         position                           = -9.724931, -4.707382, -123.880051
-         rotation                           = 0.031319, 0.002590, -0.082524
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0016
+        position                         = -9.724931, -4.707382, -123.880051
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.031319, 0.002590, -0.082524
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_18]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0017
-         position                           = -20.413013, -4.303018, -119.431107
-         rotation                           = 0.026288, -0.005508, 0.206557
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0017
+        position                         = -20.413013, -4.303018, -119.431107
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.026288, -0.005508, 0.206557
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_19]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0018
-         position                           = -21.233015, -5.196001, -141.567215
-         rotation                           = 0.158390, -0.007208, 0.045668
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0018
+        position                         = -21.233015, -5.196001, -141.567215
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.158390, -0.007208, 0.045668
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0001
+        position                         = 246.498795, -0.703978, -25.808487
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_20]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0019
-         position                           = -6.888448, -4.794939, -140.167953
-         rotation                           = 0.034725, 0.007595, -0.215365
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0019
+        position                         = -6.888448, -4.794939, -140.167953
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.034725, 0.007595, -0.215365
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_21]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0020
-         position                           = -130.291916, -13.233599, -143.342819
-         rotation                           = -0.001000, -0.000007, -0.007003
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0020
+        position                         = -130.291916, -13.233599, -143.342819
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = -0.001000, -0.000007, -0.007003
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_22]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0021
-         position                           = -137.399963, -13.237380, -134.706650
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0021
+        position                         = -137.399963, -13.237380, -134.706650
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_23]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0022
-         position                           = -138.611740, -13.250869, -148.133011
-         rotation                           = 0.003261, 0.000004, -0.001150
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0022
+        position                         = -138.611740, -13.250869, -148.133011
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = 0.003261, 0.000004, -0.001150
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_24]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0023
-         position                           = -110.749817, -13.237374, -151.447144
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0023
+        position                         = -110.749817, -13.237374, -151.447144
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_25]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0024
-         position                           = -100.420097, -13.237372, -145.471283
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0024
+        position                         = -100.420097, -13.237372, -145.471283
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_26]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0025
-         position                           = -124.922821, -13.242625, -177.074585
-         rotation                           = -0.003325, 0.000003, 0.000872
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0025
+        position                         = -124.922821, -13.242625, -177.074585
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = -0.003325, 0.000003, 0.000872
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_27]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0026
-         position                           = -117.647293, -13.246460, -172.431580
-         rotation                           = -0.000954, -0.000003, -0.003188
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0026
+        position                         = -117.647293, -13.246460, -172.431580
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = -0.000954, -0.000003, -0.003188
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_28]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0027
-         position                           = -100.069801, -13.423645, -123.221191
-         rotation                           = 0.005453, 0.000142, -0.025961
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0027
+        position                         = -100.069801, -13.423645, -123.221191
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = 0.005453, 0.000142, -0.025961
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_29]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0028
-         position                           = -96.013771, -13.237378, -131.258377
-         rotation                           = -0.000001, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\effects\marevo2
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0028
+        position                         = -96.013771, -13.237378, -131.258377
+        ref_name                         = anomaly\effects\marevo2
+        rotation                         = -0.000001, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0002
+        position                         = 171.223999, 0.305460, -37.083168
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.039624, -0.000551, 0.013903
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_30]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0029
-         position                           = -121.026428, -12.934072, -164.385620
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0029
+        position                         = -121.026428, -12.934072, -164.385620
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_31]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0030
-         position                           = -134.077393, -12.934076, -151.037460
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0030
+        position                         = -134.077393, -12.934076, -151.037460
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_32]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0031
-         position                           = -115.222359, -12.934075, -151.248337
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0031
+        position                         = -115.222359, -12.934075, -151.248337
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_33]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0032
-         position                           = -104.522697, -12.934078, -133.454315
-         rotation                           = -0.000001, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0032
+        position                         = -104.522697, -12.934078, -133.454315
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = -0.000001, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_34]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0033
-         position                           = -128.605911, -12.934077, -126.182831
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0033
+        position                         = -128.605911, -12.934077, -126.182831
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_35]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0034
-         position                           = 242.000427, -1.818413, -20.869934
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0034
+        position                         = 242.000427, -1.818413, -20.869934
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_36]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0035
-         position                           = 252.662231, -1.567376, -15.087111
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0035
+        position                         = 252.662231, -1.567376, -15.087111
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_37]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0036
-         position                           = 224.737183, -1.177975, -9.903332
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0036
+        position                         = 224.737183, -1.177975, -9.903332
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_38]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0037
-         position                           = 162.756500, 4.425446, -13.871718
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0037
+        position                         = 162.756500, 4.425446, -13.871718
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_39]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0038
-         position                           = -9.375685, 6.645816, -63.885132
-         rotation                           = 0.070910, -0.001234, 0.017409
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0038
+        position                         = -9.375685, 6.645816, -63.885132
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.070910, -0.001234, 0.017409
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0003
+        position                         = 177.730545, 0.142283, -28.692850
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.070862, -0.006603, 0.092992
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_40]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0039
-         position                           = -28.437592, 6.239520, -56.662193
-         rotation                           = 0.079677, 0.008123, -0.101712
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_foggy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0039
+        position                         = -28.437592, 6.239520, -56.662193
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.079677, 0.008123, -0.101712
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_41]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0040
-         position                           = -16.155054, 7.012368, -58.351734
-         rotation                           = 0.033237, -0.000513, 0.015430
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0040
+        position                         = -16.155054, 7.012368, -58.351734
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.033237, -0.000513, 0.015430
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_42]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0041
-         position                           = -32.819645, 4.900662, -65.849876
-         rotation                           = 0.091693, 0.010580, -0.115037
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0041
+        position                         = -32.819645, 4.900662, -65.849876
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.091693, 0.010580, -0.115037
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_43]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0042
-         position                           = -39.420021, 5.675542, -48.817585
-         rotation                           = 0.082571, 0.008843, -0.106809
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0042
+        position                         = -39.420021, 5.675542, -48.817585
+        ref_name                         = anomaly2\anomaly_bolling_small
+        rotation                         = 0.082571, 0.008843, -0.106809
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_44]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0043
-         position                           = -14.532934, 7.200638, -51.608482
-         rotation                           = 0.025476, -0.000376, 0.014762
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0043
+        position                         = -14.532934, 7.200638, -51.608482
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.025476, -0.000376, 0.014762
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_45]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0044
-         position                           = -35.411823, 6.032258, -49.662018
-         rotation                           = 0.079821, 0.008397, -0.104919
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0044
+        position                         = -35.411823, 6.032258, -49.662018
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.079821, 0.008397, -0.104919
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_46]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0045
-         position                           = -16.371822, 5.502883, -75.035614
-         rotation                           = 0.130746, 0.005526, -0.042363
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0045
+        position                         = -16.371822, 5.502883, -75.035614
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.130746, 0.005526, -0.042363
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_47]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0046
-         position                           = -5.217688, 6.395230, -64.211334
-         rotation                           = 0.027923, -0.002226, 0.079579
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0046
+        position                         = -5.217688, 6.395230, -64.211334
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.027923, -0.002226, 0.079579
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_48]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0047
-         position                           = -39.063450, 4.031443, -67.633087
-         rotation                           = 0.105219, 0.009223, -0.087593
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0047
+        position                         = -39.063450, 4.031443, -67.633087
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.105219, 0.009223, -0.087593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_49]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0048
-         position                           = 216.259476, -8.359754, 94.898582
-         rotation                           = -0.000374, -0.000004, -0.011210
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\effects\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0048
+        position                         = 216.259476, -8.359754, 94.898582
+        ref_name                         = anomaly2\effects\anomaly_bolling_small
+        rotation                         = -0.000374, -0.000004, -0.011210
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0004
+        position                         = 148.070847, 5.769966, -22.274317
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.085336, -0.001801, 0.021127
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_50]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0049
-         position                           = 203.910370, -11.813945, 104.755699
-         rotation                           = 0.023870, 0.010828, -0.425920
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\effects\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0049
+        position                         = 203.910370, -11.813945, 104.755699
+        ref_name                         = anomaly2\effects\anomaly_bolling_small
+        rotation                         = 0.023870, 0.010828, -0.425920
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_51]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0050
-         position                           = 212.611099, -8.361315, 84.334808
-         rotation                           = -0.000048, -0.000000, 0.002103
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\effects\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0050
+        position                         = 212.611099, -8.361315, 84.334808
+        ref_name                         = anomaly2\effects\anomaly_bolling_small
+        rotation                         = -0.000048, -0.000000, 0.002103
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_52]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0051
-         position                           = 229.163086, -7.582888, 95.303566
-         rotation                           = 0.001264, 0.000255, -0.198836
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly2\effects\anomaly_bolling_small
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0051
+        position                         = 229.163086, -7.582888, 95.303566
+        ref_name                         = anomaly2\effects\anomaly_bolling_small
+        rotation                         = 0.001264, 0.000255, -0.198836
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_53]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0052
-         position                           = 198.242523, -8.321375, 105.940651
-         rotation                           = -0.000005, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\fog_stormy_dust
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0052
+        position                         = 198.242523, -8.321375, 105.940651
+        ref_name                         = nature\effects\fog_stormy_dust
+        rotation                         = -0.000005, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_54]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0053
-         position                           = 195.627182, -12.762495, 105.345016
-         rotation                           = -0.004346, -0.000089, -0.020396
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = nature\effects\tornado_01_dust_01
-         version                            = 19
-
-[object_55]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0054
-         position                           = -45.937962, 7.286191, -20.037014
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_56]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0055
-         position                           = -42.662590, 7.150186, -26.398458
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_57]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0056
-         position                           = -23.119314, 0.458255, 58.140766
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_58]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0057
-         position                           = 37.979446, 0.059693, 16.578949
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_59]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0058
-         position                           = 38.631264, 0.033805, 14.568907
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_60]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0059
-         position                           = 34.707718, 1.506174, -50.522636
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_61]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0060
-         position                           = 142.164124, 5.825747, -24.001080
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_62]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0061
-         position                           = 179.002563, 1.040070, -10.339427
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
-[object_63]
-         clsid                              = 11
-         co_flags                           = 2
-         flags                              = 0
-         name                               = ps_0062
-         position                           = 161.207199, -0.498522, 93.970421
-         rotation                           = 0.000000, -0.000000, -0.000000
-         scale                              = 1.000000, 1.000000, 1.000000
-         game_type                          = 65535
-         ref_name                           = anomaly\smog_hd_kanop
-         version                            = 19
-
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0053
+        position                         = 195.627182, -12.762495, 105.345016
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = -0.004346, -0.000089, -0.020396
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0005
+        position                         = 231.767960, -2.264296, -18.859646
+        ref_name                         = nature\effects\tornado_01_dust_01
+        rotation                         = 0.145468, 0.008086, -0.055730
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0006
+        position                         = 182.803940, -4.601493, 207.675552
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0007
+        position                         = 162.696945, -4.601492, 219.376694
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = ps_0008
+        position                         = 142.096695, -4.601492, 208.275314
+        ref_name                         = nature\effects\fog_foggy_dust
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 

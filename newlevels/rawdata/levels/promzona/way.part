@@ -1,15 +1,15 @@
 [guid]
         guid_g0                          = 6148914691236517205
         guid_g1                          = 6148914691236517205
-
+ 
 [main]
         objects_count                    = 162
         version                          = 0
-
+ 
 [modif]
-        name                             = 
+        name                             =
         time                             = 0
-
+ 
 [object_0]
         clsid                            = 7
         co_flags                         = 2
@@ -21,10 +21,10 @@
         version                          = 19
         wp_0_flags                       = 8
         wp_0_name                        = wp00|a=hide|t=5000
-        wp_0_pos                         = -103.652900, -18.089090, -14.225010
+        wp_0_pos                         = -103.652901, -18.089090, -14.225010
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_1]
         clsid                            = 7
         co_flags                         = 2
@@ -36,10 +36,1148 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -36.490330, 1.669782, 183.447200
+        wp_0_pos                         = -36.490330, 1.669782, 183.447205
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_10]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -65.238113, -27.163900, -136.026199
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_100]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 186.947906, -28.299080, 113.102097
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_101]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 40.581570, -27.506420, 194.492004
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_102]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 40.271568, -27.506420, 196.591995
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_103]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 37.511570, -27.506420, 195.072006
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_104]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 37.511570, -27.506420, 197.082001
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_105]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 35.031570, -27.506420, 195.781998
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_106]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 34.641571, -27.506420, 197.641998
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_107]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 35.601570, -27.506420, 192.511993
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_108]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_4_surge_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 33.791569, -27.506420, 193.132004
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_109]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_0_2                      = 3.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        link_wp_1_1                      = 2.000000, 1.000000
+        link_wp_1_2                      = 3.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 3.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 1.000000, 1.000000
+        link_wp_3_2                      = 2.000000, 1.000000
+        name                             = prom_5_anomal_zone_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 369.696411, -23.875919, 414.276093
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 371.200012, -26.855520, 400.967590
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = 361.622406, -26.855520, 401.200195
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = 357.441711, -26.855520, 412.015411
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
+[object_11]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -66.411797, -26.935150, -135.703003
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_110]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_5_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 246.994598, -29.505650, 429.502197
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_111]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        link_wp_1_1                      = 2.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        name                             = prom_6_anomal_zone_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -103.363899, -30.032829, 109.458199
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -106.958504, -30.423401, 117.426598
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = -97.872177, -30.792339, 114.378098
+        wp_2_selected                    = off
+        wp_count                         = 3
+ 
+[object_112]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_6_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -171.285706, -28.648609, 130.324799
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_113]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 437.815796, -28.731480, 127.974899
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_114]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 501.760010, -28.731409, 127.628304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_115]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 503.267792, -28.731409, 128.124405
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_116]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 493.559998, -28.731409, 127.628304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_117]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 495.667786, -28.731409, 128.124405
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_118]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 485.660004, -28.731409, 127.628304
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_119]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 487.267792, -28.731409, 126.824402
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_12]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -66.638107, -27.163900, -136.726196
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_120]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 497.160004, -28.731409, 122.928299
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_121]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 499.467804, -28.731409, 122.224403
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_122]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 487.260010, -28.731409, 122.928299
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_123]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_7_surge_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 491.367798, -28.731409, 122.224403
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_124]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_8_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -305.220093, -27.951929, -39.951180
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_125]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -168.667603, -28.517839, 24.447651
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_126]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -168.742203, -28.517839, 27.209999
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_127]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -185.429794, -28.517839, 43.634449
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_128]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -183.517105, -28.517839, 41.208542
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_129]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -152.981201, -28.517839, 40.228851
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_13]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -67.872124, -26.940439, -136.390396
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_130]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -149.804901, -28.517839, 36.329350
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_131]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -187.589203, -28.517839, 22.628969
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_132]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -188.089203, -28.517839, 21.328979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_133]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -182.989197, -28.517839, 22.928980
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_134]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -182.989197, -28.517839, 21.328979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_135]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -180.789200, -28.517839, 26.328979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_136]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -180.789200, -28.517839, 24.728979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_137]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -175.989197, -28.517839, 26.828979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_138]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -175.989197, -28.517839, 25.728979
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_139]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_5_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -175.089203, -28.517839, 30.728970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_14]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=guard
+        wp_0_pos                         = -64.361443, -27.603470, -151.725098
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_140]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_5_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -175.089203, -28.517839, 32.428970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_141]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -169.589203, -28.517839, 32.928970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_142]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_6_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -169.589203, -28.517839, 34.728970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_143]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_7_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -164.589203, -28.517839, 31.328970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_144]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_7_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -164.589203, -28.517839, 32.928970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_145]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_8_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -163.189194, -28.517839, 30.828970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_146]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_8_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -162.689194, -28.517839, 32.228970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_147]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_9_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -159.989197, -28.517839, 28.828970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_148]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_9_surge_9_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -159.989197, -28.517839, 27.228970
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_149]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_crow_spawn_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 346.756104, -24.073469, 469.377502
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_15]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -67.087959, -27.549360, -148.467499
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_150]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_crow_spawn_2
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 477.531494, -17.097059, 114.945198
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_151]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_crow_spawn_3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 331.614197, -26.543610, -99.965973
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_152]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_crow_spawn_4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -76.721878, -28.084480, -386.540314
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_153]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_crow_spawn_5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = -461.591309, -7.112092, 49.382801
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_154]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_space_restrictor_to_military_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -450.077911, -28.731220, 70.044144
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_155]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_space_restrictor_to_tc_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -35.082130, -27.660061, -391.319611
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_156]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = prom_way_if_reject_to_military
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -434.696503, -28.731220, 69.986572
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -425.354614, -28.731220, 69.926743
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_157]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = prom_way_if_reject_to_tc
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -39.193260, -27.648600, -374.489807
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -39.304020, -27.648600, -367.001801
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_158]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_space_restrictor_to_collider_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 83.394897, -14.965700, 415.059296
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_159]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = prom_way_if_reject_to_collider
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 92.400002, -43.009399, 300.299988
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 83.300003, -42.966599, 299.600006
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_16]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=guard
+        wp_0_pos                         = -79.601181, -27.228519, -141.904999
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_160]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_space_restrictor_to_bunker_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 43.748100, -49.367699, 259.370209
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_161]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = prom_way_if_reject_to_bunker
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 45.623798, -49.395100, 266.557098
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = 51.656799, -49.688801, 266.415192
+        wp_1_selected                    = off
+        wp_count                         = 2
+ 
+[object_17]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -75.469200, -27.404499, -144.899902
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_18]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00|a=guard
+        wp_0_pos                         = -52.002048, -28.584961, -136.580002
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_19]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_walker_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -57.200550, -28.465099, -137.487305
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_2]
         clsid                            = 7
         co_flags                         = 2
@@ -57,297 +1195,18 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = -69.923280, -37.987510, 33.101530
+        wp_0_pos                         = -69.923279, -37.987511, 33.101528
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp01
-        wp_1_pos                         = -63.747990, -37.347680, 34.431630
+        wp_1_pos                         = -63.747990, -37.347679, 34.431629
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = -64.383290, -37.551490, 29.741000
+        wp_2_pos                         = -64.383293, -37.551491, 29.740999
         wp_2_selected                    = off
         wp_count                         = 3
-
-[object_3]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_10_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 47.860130, -28.080640, 26.907990
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_4]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        link_wp_0_1                      = 2.000000, 1.000000
-        link_wp_0_2                      = 3.000000, 1.000000
-        link_wp_1_0                      = 0.000000, 1.000000
-        link_wp_1_1                      = 2.000000, 1.000000
-        link_wp_1_2                      = 3.000000, 1.000000
-        link_wp_2_0                      = 0.000000, 1.000000
-        link_wp_2_1                      = 1.000000, 1.000000
-        link_wp_2_2                      = 3.000000, 1.000000
-        link_wp_3_0                      = 0.000000, 1.000000
-        link_wp_3_1                      = 1.000000, 1.000000
-        link_wp_3_2                      = 2.000000, 1.000000
-        name                             = prom_11_anomal_zone_af_way
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -195.597400, -28.517840, -116.460300
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = -192.145700, -28.517840, -110.885800
-        wp_1_selected                    = off
-        wp_2_flags                       = 0
-        wp_2_name                        = wp02
-        wp_2_pos                         = -184.995100, -28.517840, -113.095300
-        wp_2_selected                    = off
-        wp_3_flags                       = 0
-        wp_3_name                        = wp03
-        wp_3_pos                         = -189.253400, -28.517840, -120.711100
-        wp_3_selected                    = off
-        wp_count                         = 4
-
-[object_5]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp
-        wp_0_pos                         = -69.565990, -27.474400, -145.133300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_6]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -60.338100, -27.163900, -135.126200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_7]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -60.182170, -27.072160, -134.222800
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_8]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -62.538110, -27.163900, -135.426200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_9]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -62.273450, -26.997490, -134.458600
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_10]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -65.238110, -27.163900, -136.026200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_11]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -66.411800, -26.935150, -135.703000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_12]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_4_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -66.638110, -27.163900, -136.726200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_13]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_surge_4_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -67.872120, -26.940440, -136.390400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_14]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00|a=guard
-        wp_0_pos                         = -64.361440, -27.603470, -151.725100
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_15]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -67.087960, -27.549360, -148.467500
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_16]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00|a=guard
-        wp_0_pos                         = -79.601180, -27.228520, -141.905000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_17]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -75.469200, -27.404500, -144.899900
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_18]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00|a=guard
-        wp_0_pos                         = -52.002050, -28.584960, -136.580000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_19]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_11_walker_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -57.200550, -28.465100, -137.487300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
+ 
 [object_20]
         clsid                            = 7
         co_flags                         = 2
@@ -359,10 +1218,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=wait
-        wp_0_pos                         = -61.128110, -28.252960, -138.720900
+        wp_0_pos                         = -61.128109, -28.252960, -138.720901
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_21]
         clsid                            = 7
         co_flags                         = 2
@@ -374,10 +1233,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -61.601260, -28.337300, -136.528400
+        wp_0_pos                         = -61.601261, -28.337299, -136.528397
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_22]
         clsid                            = 7
         co_flags                         = 2
@@ -389,10 +1248,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -20.984800, -28.707670, -345.513600
+        wp_0_pos                         = -20.984800, -28.707670, -345.513611
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_23]
         clsid                            = 7
         co_flags                         = 2
@@ -404,10 +1263,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -18.503950, -28.692430, -342.229300
+        wp_0_pos                         = -18.503950, -28.692430, -342.229309
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_24]
         clsid                            = 7
         co_flags                         = 2
@@ -419,10 +1278,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -27.652100, -28.080270, -320.720300
+        wp_0_pos                         = -27.652100, -28.080271, -320.720306
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_25]
         clsid                            = 7
         co_flags                         = 2
@@ -434,10 +1293,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -23.920800, -28.545940, -324.680300
+        wp_0_pos                         = -23.920799, -28.545940, -324.680298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_26]
         clsid                            = 7
         co_flags                         = 2
@@ -449,10 +1308,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 10.570130, -28.415600, -333.674200
+        wp_0_pos                         = 10.570130, -28.415600, -333.674194
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_27]
         clsid                            = 7
         co_flags                         = 2
@@ -464,10 +1323,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 9.186295, -28.309520, -333.897900
+        wp_0_pos                         = 9.186295, -28.309521, -333.897888
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_28]
         clsid                            = 7
         co_flags                         = 2
@@ -479,10 +1338,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 9.186295, -28.309520, -336.197900
+        wp_0_pos                         = 9.186295, -28.309521, -336.197906
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_29]
         clsid                            = 7
         co_flags                         = 2
@@ -494,10 +1353,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 9.186295, -28.309520, -337.797900
+        wp_0_pos                         = 9.186295, -28.309521, -337.797913
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_10_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 47.860130, -28.080641, 26.907990
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_30]
         clsid                            = 7
         co_flags                         = 2
@@ -509,10 +1383,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 10.986290, -28.309520, -336.197900
+        wp_0_pos                         = 10.986290, -28.309521, -336.197906
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_31]
         clsid                            = 7
         co_flags                         = 2
@@ -527,7 +1401,7 @@
         wp_0_pos                         = 8.370130, -28.415600, -338.274200
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_32]
         clsid                            = 7
         co_flags                         = 2
@@ -539,10 +1413,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 10.986290, -28.309520, -338.797900
+        wp_0_pos                         = 10.986290, -28.309521, -338.797913
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_33]
         clsid                            = 7
         co_flags                         = 2
@@ -554,10 +1428,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 10.986290, -28.309520, -340.197900
+        wp_0_pos                         = 10.986290, -28.309521, -340.197906
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_34]
         clsid                            = 7
         co_flags                         = 2
@@ -571,14 +1445,14 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=patrol
-        wp_0_pos                         = -1.462442, -28.648600, -315.066600
+        wp_0_pos                         = -1.462442, -28.648600, -315.066589
         wp_0_selected                    = off
         wp_1_flags                       = 1
         wp_1_name                        = wp01|a=patrol
-        wp_1_pos                         = -4.723163, -28.632790, -349.028700
+        wp_1_pos                         = -4.723163, -28.632790, -349.028687
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_35]
         clsid                            = 7
         co_flags                         = 2
@@ -590,10 +1464,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00|a=wait
-        wp_0_pos                         = 3.610184, -28.415610, -337.370700
+        wp_0_pos                         = 3.610184, -28.415609, -337.370697
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_36]
         clsid                            = 7
         co_flags                         = 2
@@ -605,10 +1479,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 7.008966, -28.415600, -337.424000
+        wp_0_pos                         = 7.008966, -28.415600, -337.424011
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_37]
         clsid                            = 7
         co_flags                         = 2
@@ -650,30 +1524,30 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 90.675780, -30.897270, -181.596900
+        wp_0_pos                         = 90.675781, -30.897270, -181.596893
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp02
-        wp_1_pos                         = 99.357200, -29.817330, -189.498400
+        wp_1_pos                         = 99.357201, -29.817329, -189.498398
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp03
-        wp_2_pos                         = 98.087920, -28.977580, -198.479500
+        wp_2_pos                         = 98.087921, -28.977579, -198.479507
         wp_2_selected                    = off
         wp_3_flags                       = 0
         wp_3_name                        = wp04
-        wp_3_pos                         = 81.860760, -31.513470, -191.896600
+        wp_3_pos                         = 81.860764, -31.513470, -191.896606
         wp_3_selected                    = off
         wp_4_flags                       = 0
         wp_4_name                        = wp05
-        wp_4_pos                         = 90.975200, -31.041190, -188.058300
+        wp_4_pos                         = 90.975197, -31.041189, -188.058304
         wp_4_selected                    = off
         wp_5_flags                       = 0
         wp_5_name                        = wp01
-        wp_5_pos                         = 97.358530, -30.317820, -178.543400
+        wp_5_pos                         = 97.358528, -30.317820, -178.543396
         wp_5_selected                    = off
         wp_count                         = 6
-
+ 
 [object_38]
         clsid                            = 7
         co_flags                         = 2
@@ -697,22 +1571,22 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 273.001500, -33.516080, -88.387570
+        wp_0_pos                         = 273.001495, -33.516079, -88.387573
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp01
-        wp_1_pos                         = 267.455400, -33.686130, -82.751390
+        wp_1_pos                         = 267.455414, -33.686131, -82.751389
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = 270.736500, -33.677550, -77.156950
+        wp_2_pos                         = 270.736511, -33.677551, -77.156952
         wp_2_selected                    = off
         wp_3_flags                       = 0
         wp_3_name                        = wp03
-        wp_3_pos                         = 276.421000, -33.250540, -82.449390
+        wp_3_pos                         = 276.420990, -33.250542, -82.449387
         wp_3_selected                    = off
         wp_count                         = 4
-
+ 
 [object_39]
         clsid                            = 7
         co_flags                         = 2
@@ -724,10 +1598,49 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 166.569000, -26.320860, -170.239300
+        wp_0_pos                         = 166.569000, -26.320860, -170.239304
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        link_wp_0_1                      = 2.000000, 1.000000
+        link_wp_0_2                      = 3.000000, 1.000000
+        link_wp_1_0                      = 0.000000, 1.000000
+        link_wp_1_1                      = 2.000000, 1.000000
+        link_wp_1_2                      = 3.000000, 1.000000
+        link_wp_2_0                      = 0.000000, 1.000000
+        link_wp_2_1                      = 1.000000, 1.000000
+        link_wp_2_2                      = 3.000000, 1.000000
+        link_wp_3_0                      = 0.000000, 1.000000
+        link_wp_3_1                      = 1.000000, 1.000000
+        link_wp_3_2                      = 2.000000, 1.000000
+        name                             = prom_11_anomal_zone_af_way
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = -195.597397, -28.517839, -116.460297
+        wp_0_selected                    = off
+        wp_1_flags                       = 0
+        wp_1_name                        = wp01
+        wp_1_pos                         = -192.145706, -28.517839, -110.885803
+        wp_1_selected                    = off
+        wp_2_flags                       = 0
+        wp_2_name                        = wp02
+        wp_2_pos                         = -184.995102, -28.517839, -113.095299
+        wp_2_selected                    = off
+        wp_3_flags                       = 0
+        wp_3_name                        = wp03
+        wp_3_pos                         = -189.253403, -28.517839, -120.711098
+        wp_3_selected                    = off
+        wp_count                         = 4
+ 
 [object_40]
         clsid                            = 7
         co_flags                         = 2
@@ -751,22 +1664,22 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 366.707400, -27.276450, -269.658400
+        wp_0_pos                         = 366.707397, -27.276449, -269.658386
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp01
-        wp_1_pos                         = 357.765200, -27.276440, -271.599900
+        wp_1_pos                         = 357.765198, -27.276440, -271.599915
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = 359.602600, -27.276450, -267.246600
+        wp_2_pos                         = 359.602600, -27.276449, -267.246613
         wp_2_selected                    = off
         wp_3_flags                       = 0
         wp_3_name                        = wp03
-        wp_3_pos                         = 364.946800, -27.276450, -265.996000
+        wp_3_pos                         = 364.946808, -27.276449, -265.996002
         wp_3_selected                    = off
         wp_count                         = 4
-
+ 
 [object_41]
         clsid                            = 7
         co_flags                         = 2
@@ -778,10 +1691,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 252.924000, -21.369260, -263.250200
+        wp_0_pos                         = 252.923996, -21.369261, -263.250214
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_42]
         clsid                            = 7
         co_flags                         = 2
@@ -793,10 +1706,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 256.727700, -21.840190, -263.291900
+        wp_0_pos                         = 256.727692, -21.840191, -263.291901
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_43]
         clsid                            = 7
         co_flags                         = 2
@@ -808,10 +1721,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 278.365700, -22.739630, -260.665700
+        wp_0_pos                         = 278.365692, -22.739630, -260.665710
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_44]
         clsid                            = 7
         co_flags                         = 2
@@ -823,10 +1736,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 343.650200, -27.276450, -261.555300
+        wp_0_pos                         = 343.650208, -27.276449, -261.555298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_45]
         clsid                            = 7
         co_flags                         = 2
@@ -838,10 +1751,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 345.950200, -27.276450, -261.555300
+        wp_0_pos                         = 345.950195, -27.276449, -261.555298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_46]
         clsid                            = 7
         co_flags                         = 2
@@ -853,10 +1766,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 343.150200, -27.276450, -264.355300
+        wp_0_pos                         = 343.150208, -27.276449, -264.355286
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_47]
         clsid                            = 7
         co_flags                         = 2
@@ -868,10 +1781,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 344.250200, -27.276450, -264.755300
+        wp_0_pos                         = 344.250214, -27.276449, -264.755310
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_48]
         clsid                            = 7
         co_flags                         = 2
@@ -883,10 +1796,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 344.650200, -27.276450, -267.655300
+        wp_0_pos                         = 344.650208, -27.276449, -267.655304
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_49]
         clsid                            = 7
         co_flags                         = 2
@@ -898,10 +1811,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 346.150200, -27.276450, -267.855300
+        wp_0_pos                         = 346.150208, -27.276449, -267.855286
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_5]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_home_1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -69.565987, -27.474400, -145.133301
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_50]
         clsid                            = 7
         co_flags                         = 2
@@ -913,10 +1841,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 341.950200, -27.276450, -268.555300
+        wp_0_pos                         = 341.950195, -27.276449, -268.555298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_51]
         clsid                            = 7
         co_flags                         = 2
@@ -928,10 +1856,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 343.150200, -27.276450, -269.355300
+        wp_0_pos                         = 343.150208, -27.276449, -269.355286
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_52]
         clsid                            = 7
         co_flags                         = 2
@@ -943,10 +1871,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 337.550200, -27.276450, -268.555300
+        wp_0_pos                         = 337.550201, -27.276449, -268.555298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_53]
         clsid                            = 7
         co_flags                         = 2
@@ -958,10 +1886,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 339.850200, -27.276450, -268.555300
+        wp_0_pos                         = 339.850189, -27.276449, -268.555298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_54]
         clsid                            = 7
         co_flags                         = 2
@@ -973,10 +1901,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 338.950200, -27.276450, -266.455300
+        wp_0_pos                         = 338.950195, -27.276449, -266.455292
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_55]
         clsid                            = 7
         co_flags                         = 2
@@ -988,10 +1916,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 340.550200, -27.276450, -265.855300
+        wp_0_pos                         = 340.550201, -27.276449, -265.855286
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_56]
         clsid                            = 7
         co_flags                         = 2
@@ -1003,10 +1931,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 336.350200, -27.276450, -265.255200
+        wp_0_pos                         = 336.350189, -27.276449, -265.255188
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_57]
         clsid                            = 7
         co_flags                         = 2
@@ -1018,10 +1946,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 337.850200, -27.276450, -264.055300
+        wp_0_pos                         = 337.850189, -27.276449, -264.055298
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_58]
         clsid                            = 7
         co_flags                         = 2
@@ -1033,14 +1961,14 @@
         version                          = 19
         wp_0_flags                       = 2
         wp_0_name                        = wp01|p=100|t=15
-        wp_0_pos                         = 270.077100, -22.067160, -256.380100
+        wp_0_pos                         = 270.077087, -22.067160, -256.380096
         wp_0_selected                    = off
         wp_1_flags                       = 1
         wp_1_name                        = wp00|p=100|t=15
-        wp_1_pos                         = 272.582200, -22.019470, -278.164900
+        wp_1_pos                         = 272.582214, -22.019470, -278.164886
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_59]
         clsid                            = 7
         co_flags                         = 2
@@ -1054,14 +1982,29 @@
         version                          = 19
         wp_0_flags                       = 2
         wp_0_name                        = wp01|a=patrol
-        wp_0_pos                         = 267.490500, -22.025850, -258.027700
+        wp_0_pos                         = 267.490509, -22.025850, -258.027710
         wp_0_selected                    = off
         wp_1_flags                       = 1
         wp_1_name                        = wp00|a=patrol
-        wp_1_pos                         = 267.786000, -21.927950, -276.283300
+        wp_1_pos                         = 267.786011, -21.927950, -276.283295
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
+[object_6]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -60.338100, -27.163900, -135.126205
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_60]
         clsid                            = 7
         co_flags                         = 2
@@ -1073,10 +2016,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp
-        wp_0_pos                         = 230.086600, -28.648600, 33.384820
+        wp_0_pos                         = 230.086594, -28.648600, 33.384819
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_61]
         clsid                            = 7
         co_flags                         = 2
@@ -1088,10 +2031,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 37.551640, -28.648600, 247.808000
+        wp_0_pos                         = 37.551640, -28.648600, 247.807999
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_62]
         clsid                            = 7
         co_flags                         = 2
@@ -1103,10 +2046,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 35.702910, -28.648610, 252.170200
+        wp_0_pos                         = 35.702911, -28.648609, 252.170197
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_63]
         clsid                            = 7
         co_flags                         = 2
@@ -1118,14 +2061,14 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|p=100|t=15
-        wp_0_pos                         = 54.343700, -28.648610, 270.863200
+        wp_0_pos                         = 54.343700, -28.648609, 270.863190
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01|p=100|t=15
-        wp_1_pos                         = 51.979080, -28.648610, 283.458100
+        wp_1_pos                         = 51.979080, -28.648609, 283.458099
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_64]
         clsid                            = 7
         co_flags                         = 2
@@ -1139,14 +2082,14 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=patrol
-        wp_0_pos                         = 49.256340, -28.648610, 263.961600
+        wp_0_pos                         = 49.256340, -28.648609, 263.961609
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01|a=patrol
-        wp_1_pos                         = 46.235660, -28.648600, 279.517600
+        wp_1_pos                         = 46.235661, -28.648600, 279.517609
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_65]
         clsid                            = 7
         co_flags                         = 2
@@ -1158,10 +2101,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 47.206340, -28.648600, 270.868700
+        wp_0_pos                         = 47.206341, -28.648600, 270.868713
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_66]
         clsid                            = 7
         co_flags                         = 2
@@ -1173,10 +2116,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 23.849620, -28.345140, 297.862600
+        wp_0_pos                         = 23.849621, -28.345140, 297.862610
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_67]
         clsid                            = 7
         co_flags                         = 2
@@ -1188,10 +2131,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 23.639620, -28.345140, 298.972600
+        wp_0_pos                         = 23.639620, -28.345140, 298.972595
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_68]
         clsid                            = 7
         co_flags                         = 2
@@ -1203,10 +2146,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 24.729620, -28.345140, 295.152600
+        wp_0_pos                         = 24.729620, -28.345140, 295.152588
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_69]
         clsid                            = 7
         co_flags                         = 2
@@ -1218,10 +2161,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 23.639620, -28.345140, 295.592500
+        wp_0_pos                         = 23.639620, -28.345140, 295.592499
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_7]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_1_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -60.182171, -27.072161, -134.222794
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_70]
         clsid                            = 7
         co_flags                         = 2
@@ -1233,10 +2191,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 26.289620, -28.345140, 292.392500
+        wp_0_pos                         = 26.289619, -28.345140, 292.392487
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_71]
         clsid                            = 7
         co_flags                         = 2
@@ -1248,10 +2206,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 25.099620, -28.345140, 292.392500
+        wp_0_pos                         = 25.099621, -28.345140, 292.392487
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_72]
         clsid                            = 7
         co_flags                         = 2
@@ -1263,10 +2221,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 28.779620, -28.345140, 291.592600
+        wp_0_pos                         = 28.779619, -28.345140, 291.592590
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_73]
         clsid                            = 7
         co_flags                         = 2
@@ -1278,10 +2236,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 27.969620, -28.345140, 290.702500
+        wp_0_pos                         = 27.969620, -28.345140, 290.702515
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_74]
         clsid                            = 7
         co_flags                         = 2
@@ -1293,10 +2251,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 29.659620, -28.345140, 293.232600
+        wp_0_pos                         = 29.659620, -28.345140, 293.232605
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_75]
         clsid                            = 7
         co_flags                         = 2
@@ -1308,10 +2266,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 29.089620, -28.345140, 294.162600
+        wp_0_pos                         = 29.089621, -28.345140, 294.162598
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_76]
         clsid                            = 7
         co_flags                         = 2
@@ -1323,10 +2281,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 31.679620, -28.345140, 293.032600
+        wp_0_pos                         = 31.679621, -28.345140, 293.032593
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_77]
         clsid                            = 7
         co_flags                         = 2
@@ -1338,10 +2296,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 31.679620, -28.345140, 294.082600
+        wp_0_pos                         = 31.679621, -28.345140, 294.082611
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_78]
         clsid                            = 7
         co_flags                         = 2
@@ -1353,10 +2311,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 32.199620, -28.345140, 291.962600
+        wp_0_pos                         = 32.199619, -28.345140, 291.962585
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_79]
         clsid                            = 7
         co_flags                         = 2
@@ -1368,10 +2326,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 31.019620, -28.345140, 291.202500
+        wp_0_pos                         = 31.019621, -28.345140, 291.202515
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_8]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -62.538109, -27.163900, -135.426193
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_80]
         clsid                            = 7
         co_flags                         = 2
@@ -1383,10 +2356,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 30.749620, -28.345140, 297.622500
+        wp_0_pos                         = 30.749620, -28.345140, 297.622498
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_81]
         clsid                            = 7
         co_flags                         = 2
@@ -1398,10 +2371,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 30.749620, -28.345140, 298.792500
+        wp_0_pos                         = 30.749620, -28.345140, 298.792511
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_82]
         clsid                            = 7
         co_flags                         = 2
@@ -1413,10 +2386,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 28.939620, -28.345140, 297.692500
+        wp_0_pos                         = 28.939619, -28.345140, 297.692505
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_83]
         clsid                            = 7
         co_flags                         = 2
@@ -1428,10 +2401,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 28.939620, -28.345140, 298.792500
+        wp_0_pos                         = 28.939619, -28.345140, 298.792511
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_84]
         clsid                            = 7
         co_flags                         = 2
@@ -1443,10 +2416,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=wait
-        wp_0_pos                         = 38.266700, -28.648610, 284.306300
+        wp_0_pos                         = 38.266701, -28.648609, 284.306305
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_85]
         clsid                            = 7
         co_flags                         = 2
@@ -1458,10 +2431,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 38.074000, -28.500190, 286.452100
+        wp_0_pos                         = 38.074001, -28.500191, 286.452087
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_86]
         clsid                            = 7
         co_flags                         = 2
@@ -1473,10 +2446,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00|a=guard
-        wp_0_pos                         = 37.647910, -28.648600, 269.834300
+        wp_0_pos                         = 37.647911, -28.648600, 269.834290
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_87]
         clsid                            = 7
         co_flags                         = 2
@@ -1488,10 +2461,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 31.471660, -24.132960, 288.562200
+        wp_0_pos                         = 31.471661, -24.132959, 288.562195
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_88]
         clsid                            = 7
         co_flags                         = 2
@@ -1503,10 +2476,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 132.690900, -23.648100, 338.493600
+        wp_0_pos                         = 132.690903, -23.648100, 338.493591
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_89]
         clsid                            = 7
         co_flags                         = 2
@@ -1518,10 +2491,25 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 133.761600, -23.648100, 338.490200
+        wp_0_pos                         = 133.761597, -23.648100, 338.490204
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
+[object_9]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = prom_11_surge_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -62.273449, -26.997490, -134.458603
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_90]
         clsid                            = 7
         co_flags                         = 2
@@ -1533,10 +2521,10 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 214.812200, -28.648570, 390.616900
+        wp_0_pos                         = 214.812195, -28.648569, 390.616913
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_91]
         clsid                            = 7
         co_flags                         = 2
@@ -1548,10 +2536,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 212.981500, -28.648570, 390.449500
+        wp_0_pos                         = 212.981506, -28.648569, 390.449493
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_92]
         clsid                            = 7
         co_flags                         = 2
@@ -1563,10 +2551,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 214.666000, -28.648570, 390.632700
+        wp_0_pos                         = 214.666000, -28.648569, 390.632690
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_93]
         clsid                            = 7
         co_flags                         = 2
@@ -1578,10 +2566,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 168.311100, -28.648600, 289.846400
+        wp_0_pos                         = 168.311096, -28.648600, 289.846405
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_94]
         clsid                            = 7
         co_flags                         = 2
@@ -1593,10 +2581,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 280.456200, -28.648600, 211.447400
+        wp_0_pos                         = 280.456207, -28.648600, 211.447403
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_95]
         clsid                            = 7
         co_flags                         = 2
@@ -1614,18 +2602,18 @@
         version                          = 19
         wp_0_flags                       = 0
         wp_0_name                        = wp00
-        wp_0_pos                         = 254.152100, -39.849160, 115.352400
+        wp_0_pos                         = 254.152100, -39.849159, 115.352402
         wp_0_selected                    = off
         wp_1_flags                       = 0
         wp_1_name                        = wp01
-        wp_1_pos                         = 257.625700, -39.849160, 107.136700
+        wp_1_pos                         = 257.625702, -39.849159, 107.136703
         wp_1_selected                    = off
         wp_2_flags                       = 0
         wp_2_name                        = wp02
-        wp_2_pos                         = 256.092300, -39.849160, 99.085420
+        wp_2_pos                         = 256.092285, -39.849159, 99.085419
         wp_2_selected                    = off
         wp_count                         = 3
-
+ 
 [object_96]
         clsid                            = 7
         co_flags                         = 2
@@ -1637,10 +2625,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 177.106700, -28.648610, 152.432800
+        wp_0_pos                         = 177.106705, -28.648609, 152.432800
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_97]
         clsid                            = 7
         co_flags                         = 2
@@ -1652,10 +2640,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 186.347900, -28.299080, 112.702100
+        wp_0_pos                         = 186.347900, -28.299080, 112.702103
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_98]
         clsid                            = 7
         co_flags                         = 2
@@ -1667,10 +2655,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 186.347900, -28.299080, 112.102100
+        wp_0_pos                         = 186.347900, -28.299080, 112.102097
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_99]
         clsid                            = 7
         co_flags                         = 2
@@ -1682,994 +2670,7 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 186.147900, -28.299080, 113.502100
+        wp_0_pos                         = 186.147903, -28.299080, 113.502098
         wp_0_selected                    = off
         wp_count                         = 1
-
-[object_100]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 186.947900, -28.299080, 113.102100
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_101]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 40.581570, -27.506420, 194.492000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_102]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 40.271570, -27.506420, 196.592000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_103]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_4_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 37.511570, -27.506420, 195.072000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_104]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_4_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 37.511570, -27.506420, 197.082000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_105]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_5_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 35.031570, -27.506420, 195.782000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_106]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_5_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 34.641570, -27.506420, 197.642000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_107]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_6_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 35.601570, -27.506420, 192.512000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_108]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_4_surge_6_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 33.791570, -27.506420, 193.132000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_109]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        link_wp_0_1                      = 2.000000, 1.000000
-        link_wp_0_2                      = 3.000000, 1.000000
-        link_wp_1_0                      = 0.000000, 1.000000
-        link_wp_1_1                      = 2.000000, 1.000000
-        link_wp_1_2                      = 3.000000, 1.000000
-        link_wp_2_0                      = 0.000000, 1.000000
-        link_wp_2_1                      = 1.000000, 1.000000
-        link_wp_2_2                      = 3.000000, 1.000000
-        link_wp_3_0                      = 0.000000, 1.000000
-        link_wp_3_1                      = 1.000000, 1.000000
-        link_wp_3_2                      = 2.000000, 1.000000
-        name                             = prom_5_anomal_zone_af_way
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 369.696400, -23.875920, 414.276100
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = 371.200000, -26.855520, 400.967600
-        wp_1_selected                    = off
-        wp_2_flags                       = 0
-        wp_2_name                        = wp02
-        wp_2_pos                         = 361.622400, -26.855520, 401.200200
-        wp_2_selected                    = off
-        wp_3_flags                       = 0
-        wp_3_name                        = wp03
-        wp_3_pos                         = 357.441700, -26.855520, 412.015400
-        wp_3_selected                    = off
-        wp_count                         = 4
-
-[object_110]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_5_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 246.994600, -29.505650, 429.502200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_111]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        link_wp_0_1                      = 2.000000, 1.000000
-        link_wp_1_0                      = 0.000000, 1.000000
-        link_wp_1_1                      = 2.000000, 1.000000
-        link_wp_2_0                      = 0.000000, 1.000000
-        link_wp_2_1                      = 1.000000, 1.000000
-        name                             = prom_6_anomal_zone_af_way
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -103.363900, -30.032830, 109.458200
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = -106.958500, -30.423400, 117.426600
-        wp_1_selected                    = off
-        wp_2_flags                       = 0
-        wp_2_name                        = wp02
-        wp_2_pos                         = -97.872180, -30.792340, 114.378100
-        wp_2_selected                    = off
-        wp_count                         = 3
-
-[object_112]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_6_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -171.285700, -28.648610, 130.324800
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_113]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 437.815800, -28.731480, 127.974900
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_114]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 501.760000, -28.731410, 127.628300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_115]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 503.267800, -28.731410, 128.124400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_116]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 493.560000, -28.731410, 127.628300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_117]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 495.667800, -28.731410, 128.124400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_118]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 485.660000, -28.731410, 127.628300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_119]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 487.267800, -28.731410, 126.824400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_120]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_4_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 497.160000, -28.731410, 122.928300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_121]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_4_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 499.467800, -28.731410, 122.224400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_122]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_5_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 487.260000, -28.731410, 122.928300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_123]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_7_surge_5_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = 491.367800, -28.731410, 122.224400
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_124]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_8_home_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -305.220100, -27.951930, -39.951180
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_125]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -168.667600, -28.517840, 24.447650
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_126]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -168.742200, -28.517840, 27.210000
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_127]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -185.429800, -28.517840, 43.634450
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_128]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -183.517100, -28.517840, 41.208540
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_129]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -152.981200, -28.517840, 40.228850
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_130]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_guard_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -149.804900, -28.517840, 36.329350
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_131]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -187.589200, -28.517840, 22.628970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_132]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_1_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -188.089200, -28.517840, 21.328980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_133]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_2_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -182.989200, -28.517840, 22.928980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_134]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_2_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -182.989200, -28.517840, 21.328980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_135]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_3_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -180.789200, -28.517840, 26.328980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_136]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_3_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -180.789200, -28.517840, 24.728980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_137]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_4_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -175.989200, -28.517840, 26.828980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_138]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_4_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -175.989200, -28.517840, 25.728980
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_139]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_5_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -175.089200, -28.517840, 30.728970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_140]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_5_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -175.089200, -28.517840, 32.428970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_141]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_6_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -169.589200, -28.517840, 32.928970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_142]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_6_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -169.589200, -28.517840, 34.728970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_143]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_7_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -164.589200, -28.517840, 31.328970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_144]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_7_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -164.589200, -28.517840, 32.928970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_145]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_8_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -163.189200, -28.517840, 30.828970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_146]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_8_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -162.689200, -28.517840, 32.228970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_147]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_9_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -159.989200, -28.517840, 28.828970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_148]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_9_surge_9_walk
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 1
-        wp_0_name                        = wp00
-        wp_0_pos                         = -159.989200, -28.517840, 27.228970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_149]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_crow_spawn_1
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = "wp00"
-        wp_0_pos                         = 346.756100, -24.073470, 469.377500
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_150]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_crow_spawn_2
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = "wp00"
-        wp_0_pos                         = 477.531500, -17.097060, 114.945200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_151]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_crow_spawn_3
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = "wp00"
-        wp_0_pos                         = 331.614200, -26.543610, -99.965970
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_152]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_crow_spawn_4
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = "wp00"
-        wp_0_pos                         = -76.721880, -28.084480, -386.540300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_153]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_crow_spawn_5
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = "wp00"
-        wp_0_pos                         = -461.591300, -7.112092, 49.382800
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_154]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_space_restrictor_to_military_drop
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -450.077900, -28.731220, 70.044140
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_155]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_space_restrictor_to_tc_drop
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -35.082130, -27.660060, -391.319600
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_156]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = prom_way_if_reject_to_military
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -434.696500, -28.731220, 69.986570
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = -425.354600, -28.731220, 69.926740
-        wp_1_selected                    = off
-        wp_count                         = 2
-
-[object_157]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = prom_way_if_reject_to_tc
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = -39.193260, -27.648600, -374.489800
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = -39.304020, -27.648600, -367.001800
-        wp_1_selected                    = off
-        wp_count                         = 2
-
-[object_158]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_space_restrictor_to_collider_drop
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 83.394900, -14.965700, 415.059300
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_159]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = prom_way_if_reject_to_collider
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 92.400000, -43.009400, 300.300000
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = 83.300000, -42.966600, 299.600000
-        wp_1_selected                    = off
-        wp_count                         = 2
-
-[object_160]
-        clsid                            = 7
-        co_flags                         = 2
-        name                             = prom_space_restrictor_to_bunker_drop
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 43.748100, -49.367700, 259.370200
-        wp_0_selected                    = off
-        wp_count                         = 1
-
-[object_161]
-        clsid                            = 7
-        co_flags                         = 2
-        link_wp_0_0                      = 1.000000, 1.000000
-        name                             = prom_way_if_reject_to_bunker
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 45.623800, -49.395100, 266.557100
-        wp_0_selected                    = off
-        wp_1_flags                       = 0
-        wp_1_name                        = wp01
-        wp_1_pos                         = 51.656800, -49.688800, 266.415200
-        wp_1_selected                    = off
-        wp_count                         = 2
+ 

@@ -720,7 +720,7 @@
         co_flags                         = 2
         name                             = graph_point_0116
         position                         = -124.745399, 4.776699, -27.407129
-        rotation                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, -2.093693, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
@@ -40036,7 +40036,7 @@ path = darkvalley_way_if_reject_to_pos"
         000038                           = 0.000000
         000039                           = 0.000000, 0.000000, 0.000000
         000040                           = "poselok_ug"
-        000041                           = "level_game_graph"
+        000041                           = "graph_point_0304"
         000042                           = 1
         000043                           = 1
         000044                           = "level_changer_invitation"

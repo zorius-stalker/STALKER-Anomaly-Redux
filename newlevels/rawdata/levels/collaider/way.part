@@ -1,15 +1,15 @@
 [guid]
         guid_g0                          = 6148914691236517205
         guid_g1                          = 6148914691236517205
-
+ 
 [main]
         objects_count                    = 5
         version                          = 0
-
+ 
 [modif]
-        name                             = 
+        name                             =
         time                             = 0
-
+ 
 [object_0]
         clsid                            = 7
         co_flags                         = 2
@@ -24,7 +24,7 @@
         wp_0_pos                         = 4.169400, 4.570000, 40.700100
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_1]
         clsid                            = 7
         co_flags                         = 2
@@ -36,10 +36,10 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = 21.760540, 2.567038, 62.403110
+        wp_0_pos                         = 21.760540, 2.567038, 62.403111
         wp_0_selected                    = off
         wp_count                         = 1
-
+ 
 [object_2]
         clsid                            = 7
         co_flags                         = 2
@@ -52,14 +52,14 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = wp00
-        wp_0_pos                         = -20.300000, 0.092400, 60.200000
+        wp_0_pos                         = -20.299999, 0.092400, 60.200001
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01
-        wp_1_pos                         = -17.500000, 0.092400, 60.200000
+        wp_1_pos                         = -17.500000, 0.092400, 60.200001
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_3]
         clsid                            = 7
         co_flags                         = 2
@@ -76,10 +76,10 @@
         wp_0_selected                    = off
         wp_1_flags                       = 2
         wp_1_name                        = wp01
-        wp_1_pos                         = 14.400000, 2.567038, 61.721160
+        wp_1_pos                         = 14.400000, 2.567038, 61.721161
         wp_1_selected                    = off
         wp_count                         = 2
-
+ 
 [object_4]
         clsid                            = 7
         co_flags                         = 2
@@ -91,6 +91,7 @@
         version                          = 19
         wp_0_flags                       = 1
         wp_0_name                        = "wp00"
-        wp_0_pos                         = 9.351455, 9.059210, 264.242700
+        wp_0_pos                         = 9.351455, 9.059210, 264.242706
         wp_0_selected                    = off
         wp_count                         = 1
+ 
