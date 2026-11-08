@@ -1,0 +1,96 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+
+[main]
+        objects_count                    = 5
+        version                          = 0
+
+[modif]
+        name                             = 
+        time                             = 0
+
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = collider_space_restrictor_to_bunker_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 4.169400, 4.570000, 40.700100
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = collider_space_restrictor_to_prom_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 21.760540, 2.567038, 62.403110
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = collider_way_if_reject_to_bunker
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -20.300000, 0.092400, 60.200000
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -17.500000, 0.092400, 60.200000
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = collider_way_if_reject_to_prom
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 16.910000, 2.593038, 62.450840
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 14.400000, 2.567038, 61.721160
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_4]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = pas_b400_track_vano_3_1_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = "wp00"
+        wp_0_pos                         = 9.351455, 9.059210, 264.242700
+        wp_0_selected                    = off
+        wp_count                         = 1

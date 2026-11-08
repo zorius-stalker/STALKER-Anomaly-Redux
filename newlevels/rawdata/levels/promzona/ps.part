@@ -1,0 +1,120 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 9
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps
+         position                           = 11.991944, -27.463709, -338.316559
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_1]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0000
+         position                           = 9.874763, -28.268642, -332.308716
+         rotation                           = 0.000000, 0.959926, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_2]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0001
+         position                           = 339.336334, -27.954784, 180.107986
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_3]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0002
+         position                           = 260.273712, -39.702194, 120.326111
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_4]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0003
+         position                           = 264.901489, -39.277351, 121.139000
+         rotation                           = 0.000000, 1.308990, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+
+[object_5]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0004
+         position                           = 259.438934, -36.243504, 106.798561
+         rotation                           = -1.308994, 0.959909, 1.570770
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = industrial_particles\exhaust_isparenie_white_hor
+         version                            = 19
+
+[object_6]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0005
+         position                           = 253.125275, -35.729748, 114.812843
+         rotation                           = -1.102944, -1.214300, -1.175512
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = industrial_particles\exhaust_isparenie_white_hor
+         version                            = 19
+
+[object_7]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0006
+         position                           = 252.951920, -35.501968, 91.558632
+         rotation                           = -1.570788, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = industrial_particles\exhaust_isparenie_white_hor
+         version                            = 19
+
+[object_8]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0007
+         position                           = 139.307510, -22.301992, 333.477661
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = explosions\gas_light
+         version                            = 19
+

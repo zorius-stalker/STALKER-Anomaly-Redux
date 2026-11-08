@@ -1,0 +1,81 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+
+[main]
+        objects_count                    = 4
+        version                          = 0
+
+[modif]
+        name                             = 
+        time                             = 0
+
+[object_0]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bunker_space_restrictor_to_collider_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -96.856480, -30.246780, 30.669090
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_1]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = bunker_space_restrictor_to_prom_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.992082, 19.107510, 36.583150
+        wp_0_selected                    = off
+        wp_count                         = 1
+
+[object_2]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = bunker_way_if_reject_to_collider
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = -100.638600, -27.507080, 34.419730
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = -101.386000, -27.507080, 32.920340
+        wp_1_selected                    = off
+        wp_count                         = 2
+
+[object_3]
+        clsid                            = 7
+        co_flags                         = 2
+        link_wp_0_0                      = 1.000000, 1.000000
+        name                             = bunker_way_if_reject_to_prom
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = wp00
+        wp_0_pos                         = 9.685725, 19.090140, 30.796290
+        wp_0_selected                    = off
+        wp_1_flags                       = 2
+        wp_1_name                        = wp01
+        wp_1_pos                         = 9.347239, 19.227990, 28.911130
+        wp_1_selected                    = off
+        wp_count                         = 2

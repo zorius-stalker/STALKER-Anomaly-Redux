@@ -1,0 +1,120 @@
+[guid]
+         guid_g0                            = 6148914691236517205
+         guid_g1                            = 6148914691236517205
+
+[main]
+         objects_count                      = 9
+         version                            = 0
+
+[modif]
+         name                               = "unknown"
+         time                               = 0
+
+[object_0]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps
+         position                           = 138.272049, -4.352726, -34.121029
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_1]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0000
+         position                           = 133.873459, -4.620301, -35.449814
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_2]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0001
+         position                           = 128.536484, -3.908103, -38.824787
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_3]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0002
+         position                           = 127.022064, -3.541978, -42.646065
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_4]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0003
+         position                           = 132.041946, -2.917019, 17.423849
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_5]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0004
+         position                           = 141.961517, -2.827030, 14.704617
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_thermal_idle
+         version                            = 19
+
+[object_6]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0005
+         position                           = 125.630867, 0.961639, -10.618117
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_psychic_idle_
+         version                            = 19
+
+[object_7]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0006
+         position                           = 125.187515, 3.626790, -10.381028
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = zones\zone_psychic_idle_
+         version                            = 19
+
+[object_8]
+         clsid                              = 11
+         co_flags                           = 2
+         flags                              = 0
+         name                               = ps_0007
+         position                           = 126.017342, -1.980000, -10.584988
+         rotation                           = 0.000000, -0.000000, -0.000000
+         scale                              = 1.000000, 1.000000, 1.000000
+         game_type                          = 65535
+         ref_name                           = anomaly2\anomaly_spatial_bubble_rupture_el
+         version                            = 19
+
