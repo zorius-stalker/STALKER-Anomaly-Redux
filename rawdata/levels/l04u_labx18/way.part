@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 70
+        objects_count                    = 74
         version                          = 0
  
 [modif]
@@ -1290,6 +1290,66 @@
         wp_0_flags                       = 1
         wp_0_name                        = wp00
         wp_0_pos                         = 22.115431, -16.343069, 68.359802
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_70]
+        clsid                            = 7
+        co_flags                         = 3
+        name                             = dar_particle_way5
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 27.320280, -8.714486, -10.145533
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_71]
+        clsid                            = 7
+        co_flags                         = 3
+        name                             = dar_particle_way3
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 28.720287, -9.214489, -10.145532
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_72]
+        clsid                            = 7
+        co_flags                         = 3
+        name                             = dar_particle_way4
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 28.720285, -9.814487, -10.145535
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_73]
+        clsid                            = 7
+        co_flags                         = 3
+        name                             = dar_particle_way1
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = name00
+        wp_0_pos                         = 27.320282, -10.014488, -10.145534
         wp_0_selected                    = off
         wp_count                         = 1
  
