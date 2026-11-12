@@ -1,0 +1,117 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 5
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.250000
+        name                             = sound_src
+        play_time                        = 0.000000, 0.000000
+        position                         = 5.095510, -4.695338, 11.306326
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\daylight_lamp_1
+        snd_position                     = 5.095510, -4.695338, 11.306326
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_1]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 20.000000
+        max_dist                         = 50.000000
+        min_dist                         = 1.000000
+        name                             = sound_src_0000
+        play_time                        = 0.000000, 0.000000
+        position                         = -10.724852, -4.690996, 23.416285
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\new_drops1
+        snd_position                     = -10.724852, -4.690996, 23.416285
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_2]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 50.000000
+        min_dist                         = 4.000000
+        name                             = sound_src_0001
+        play_time                        = 0.000000, 0.000000
+        position                         = 18.273314, -35.539745, 27.525454
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\mine\wind_mine_1
+        snd_position                     = 18.273314, -35.539745, 27.525454
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_3]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 25.000000
+        max_dist                         = 30.000000
+        min_dist                         = 4.000000
+        name                             = sound_src_0002
+        play_time                        = 0.000000, 0.000000
+        position                         = -18.570284, -63.622456, -111.963097
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\lamp_squeaks_1
+        snd_position                     = -18.570284, -63.622456, -111.963097
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 
+[object_4]
+        active_time                      = 0.000000, 0.000000
+        clsid                            = 5
+        co_flags                         = 2
+        flags                            = 1
+        freq                             = 1.000000
+        max_ai_dist                      = 2.000000
+        max_dist                         = 10.000000
+        min_dist                         = 0.250000
+        name                             = sound_src_0003
+        play_time                        = 0.000000, 0.000000
+        position                         = 115.251480, -66.131477, -97.783211
+        random_pause                     = 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        snd_name                         = ambient\daylight_lamp_2
+        snd_position                     = 115.251480, -66.131477, -97.783211
+        snd_type                         = 0
+        version                          = 20
+        volume                           = 1.000000
+ 

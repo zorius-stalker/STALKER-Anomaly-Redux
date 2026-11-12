@@ -1,0 +1,276 @@
+[guid]
+        guid_g0                          = 6148914691236517205
+        guid_g1                          = 6148914691236517205
+ 
+[main]
+        objects_count                    = 24
+        version                          = 0
+ 
+[modif]
+        name                             = "unknown"
+        time                             = 0
+ 
+[object_0]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps
+        position                         = -6.299058, -78.772415, -138.168884
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.004511, -0.000000, -0.000048
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_1]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0000
+        position                         = -20.922161, -78.777298, -141.607559
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.010923, -0.000020, -0.001802
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_10]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0009
+        position                         = 4.126420, -36.244682, -23.692308
+        ref_name                         = anomaly2\mozg
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_11]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0010
+        position                         = 68.414986, -43.438507, -54.898785
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.090579, 0.006364, -0.070235
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_12]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0011
+        position                         = 9.780678, -10.455443, 60.238544
+        ref_name                         = anomaly2\studen_idle_bottom
+        rotation                         = -0.197558, 0.033446, 0.168842
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_13]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0012
+        position                         = 3.188906, -38.406097, -33.542812
+        ref_name                         = _samples_particles_\face_align_01
+        rotation                         = -0.119563, -0.015446, -0.128790
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_14]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0013
+        position                         = 3.219882, -33.650318, -31.905495
+        ref_name                         = _samples_particles_\glow_01
+        rotation                         = 0.000000, -0.000000, 1.570797
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_15]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0014
+        position                         = 5.330812, -73.050621, -155.783630
+        ref_name                         = _samples_particles_\holo_disk
+        rotation                         = -0.000049, -0.000000, -0.000797
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_16]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0015
+        position                         = 59.230850, -73.410240, -122.321335
+        ref_name                         = _samples_particles_\holo_sparks
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_17]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0016
+        position                         = 14.527984, -17.971523, 27.478092
+        ref_name                         = _samples_particles_\holo_sparks
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_18]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0017
+        position                         = 42.096394, -73.222061, -156.140778
+        ref_name                         = _samples_particles_\parent_motion_02
+        rotation                         = 0.033117, -0.001140, 0.034416
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_19]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0018
+        position                         = 117.119789, -65.431488, -99.910484
+        ref_name                         = anomaly2\plasma_generator
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_2]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0001
+        position                         = -9.976523, -78.777130, -152.822754
+        ref_name                         = explosions\gas_light
+        rotation                         = -0.004265, -0.000044, -0.010216
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_20]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0019
+        position                         = 94.824867, -64.431511, -130.174591
+        ref_name                         = anomaly2\emi_damage_big_smoke
+        rotation                         = -0.000001, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_21]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0020
+        position                         = 4.362979, -2.250070, 41.908890
+        ref_name                         = anomaly2\electra_idle
+        rotation                         = -0.000149, -0.000000, -0.000003
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_22]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0021
+        position                         = 33.195595, -7.906078, 43.709183
+        ref_name                         = anomaly2\oasis_way
+        rotation                         = -0.523596, -1.483522, -0.959926
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_23]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0022
+        position                         = 46.523594, -73.210197, -141.895935
+        ref_name                         = anomaly2\artefact_electra_blast_start
+        rotation                         = 0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_3]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0002
+        position                         = -5.358694, -72.653389, -143.222626
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, -0.000000, 0.000485
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0003
+        position                         = 3.047345, -38.390835, -30.503836
+        ref_name                         = anomaly2\effects\anomaly_studen
+        rotation                         = 0.148455, 0.015179, -0.102271
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_5]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0004
+        position                         = 2.884436, -38.425865, -33.256512
+        ref_name                         = anomaly2\effects\anomaly_studen00
+        rotation                         = 0.059144, -0.000254, 0.004301
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_6]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0005
+        position                         = 3.133017, -38.384914, -31.685532
+        ref_name                         = anomaly2\studen_idle_bottom
+        rotation                         = -0.113920, 0.008249, 0.072442
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_7]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0006
+        position                         = 87.087868, -48.731701, -40.382412
+        ref_name                         = anomaly2\studen_idle_bottom
+        rotation                         = -0.001450, 0.000001, 0.000585
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_8]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0007
+        position                         = 88.947075, -48.712811, -41.631210
+        ref_name                         = anomaly2\studen_idle_bottom
+        rotation                         = 0.003926, 0.000847, -0.212525
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_9]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 0
+        name                             = ps_0008
+        position                         = 88.522156, -48.731743, -41.021141
+        ref_name                         = anomaly2\mozg
+        rotation                         = -0.000325, -0.000000, 0.001139
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
