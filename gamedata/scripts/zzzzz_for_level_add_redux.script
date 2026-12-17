@@ -13,7 +13,6 @@
 
 -----------------------------
 
-
 table.insert(ui_sleep_dialog.sleep_zones, "pol_farm_sleep")
 
 --- PDA sleep zone script by: NLTP_ASHES   
@@ -366,12 +365,20 @@ txr_routes.st_buy_route_esc_pol = function(first_speaker, second_speaker)
 end
 
 
+dialogs_mlr.have_money_to_escape_guid_barn = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(1000)
+end
+
+dialogs_mlr.sell_money_to_escape_guid_barn = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 1000)
+end
+
 dialogs_mlr.have_money_to_meadow_guid_bar = function(first_speaker, second_speaker)
-	return mlr_utils.have_money(4000)
+	return mlr_utils.have_money(2500)
 end
 
 dialogs_mlr.sell_money_to_meadow_guid_bar = function(first_speaker, second_speaker)
-	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 4000)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 2500)
 end
 
 dialogs_mlr.meadow_guid = function(actor,npc,p)
