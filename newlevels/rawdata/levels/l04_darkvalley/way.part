@@ -15343,17 +15343,17 @@
  
 [object_769]
         clsid                            = 7
-        co_flags                         = 0
-        name                             = val_space_restrictor_to_pole_1_drop
+        co_flags                         = 2
+        name                             = val_smart_terrain_1_2_isg_1_look
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 0
         version                          = 19
         wp_0_flags                       = 0
-        wp_0_name                        = wp
-        wp_0_pos                         = -166.602997, 0.520299, -419.414368
-        wp_0_selected                    = on
+        wp_0_name                        = wp00
+        wp_0_pos                         = 119.609001, 0.233503, -236.995804
+        wp_0_selected                    = off
         wp_count                         = 1
  
 [object_77]
@@ -15374,21 +15374,6 @@
 [object_770]
         clsid                            = 7
         co_flags                         = 2
-        name                             = val_smart_terrain_1_2_isg_1_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 119.609001, 0.233503, -236.995804
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_771]
-        clsid                            = 7
-        co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_1_walk
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
@@ -15401,7 +15386,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_772]
+[object_771]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_2_look
@@ -15416,7 +15401,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_773]
+[object_772]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_2_walk
@@ -15431,7 +15416,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_774]
+[object_773]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_3_look
@@ -15446,7 +15431,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_775]
+[object_774]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_3_walk
@@ -15461,7 +15446,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_776]
+[object_775]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_4_look
@@ -15476,7 +15461,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_777]
+[object_776]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_4_walk
@@ -15491,7 +15476,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_778]
+[object_777]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_5_look
@@ -15506,7 +15491,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_779]
+[object_778]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_5_walk
@@ -15518,6 +15503,21 @@
         wp_0_flags                       = 0
         wp_0_name                        = wp00
         wp_0_pos                         = 151.852600, 0.233503, -228.177399
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_779]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = val_smart_terrain_1_2_isg_6_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp00
+        wp_0_pos                         = 150.535400, 0.234502, -239.587906
         wp_0_selected                    = off
         wp_count                         = 1
  
@@ -15539,21 +15539,6 @@
 [object_780]
         clsid                            = 7
         co_flags                         = 2
-        name                             = val_smart_terrain_1_2_isg_6_look
-        position                         = 0.000000, 0.000000, 0.000000
-        rotation                         = 0.000000, 0.000000, 0.000000
-        scale                            = 1.000000, 1.000000, 1.000000
-        type                             = 0
-        version                          = 19
-        wp_0_flags                       = 0
-        wp_0_name                        = wp00
-        wp_0_pos                         = 150.535400, 0.234502, -239.587906
-        wp_0_selected                    = off
-        wp_count                         = 1
- 
-[object_781]
-        clsid                            = 7
-        co_flags                         = 2
         name                             = val_smart_terrain_1_2_isg_6_walk
         position                         = 0.000000, 0.000000, 0.000000
         rotation                         = 0.000000, 0.000000, 0.000000
@@ -15566,7 +15551,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_782]
+[object_781]
         clsid                            = 7
         co_flags                         = 2
         link_wp_0_0                      = 1.000000, 1.000000
@@ -15656,7 +15641,7 @@
         wp_9_selected                    = off
         wp_count                         = 16
  
-[object_783]
+[object_782]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_leader_look
@@ -15671,7 +15656,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_784]
+[object_783]
         clsid                            = 7
         co_flags                         = 2
         name                             = val_smart_terrain_1_2_leader_walk
@@ -15686,7 +15671,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_785]
+[object_784]
         clsid                            = 7
         co_flags                         = 2
         name                             = darkvalley_space_restrictor_to_pos_drop
@@ -15701,7 +15686,7 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
-[object_786]
+[object_785]
         clsid                            = 7
         co_flags                         = 2
         link_wp_0_0                      = 1.000000, 1.000000
@@ -15720,6 +15705,21 @@
         wp_1_pos                         = -127.251900, 4.272222, -22.389820
         wp_1_selected                    = off
         wp_count                         = 2
+ 
+[object_786]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = val_space_restrictor_to_pole_drop
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = -181.278076, 2.184781, -420.683197
+        wp_0_selected                    = on
+        wp_count                         = 1
  
 [object_79]
         clsid                            = 7
