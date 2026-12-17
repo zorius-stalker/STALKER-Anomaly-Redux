@@ -1,3 +1,4 @@
+-- S.t.a.l.k.e.r. Anomaly Redux spawned objects' gvids/lvids fixes (-> 'redux temp fix, first gvid of prom level') plus remove Hidden Threat disabler
 
 --[[
 	add to:
@@ -716,10 +717,10 @@ function actor_on_first_update()
 	-- idk why some people have lc tracker on them
 	remove_actor_lc_tracker()
 
-	-- disable hidden threat
-	if not db.actor:has_info("hidden_threat_disabled") then
-		db.actor:give_info_portion("hidden_threat_disabled")
-	end
+	-- disable hidden threat -> removed for Anomaly Redux
+	-- if not db.actor:has_info("hidden_threat_disabled") then
+	-- 	db.actor:give_info_portion("hidden_threat_disabled")
+	-- end
 
 	-- add promzone objects to block bugged vents etc
 	if not (objects_placed) then
