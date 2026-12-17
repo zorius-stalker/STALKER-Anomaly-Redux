@@ -48,9 +48,9 @@
 				<next>8</next>
 			</phrase>
 			<phrase id="2">
-				<text>travel_guid_bar_2</text>
-				<precondition>dialogs_mlr.have_money_to_escape_guid_bar</precondition>
-				<action>dialogs_mlr.sell_money_to_escape_guid_bar</action>
+				<text>travel_guid_barn_2</text>
+				<precondition>dialogs_mlr.have_money_to_escape_guid_barn</precondition>
+				<action>dialogs_mlr.sell_money_to_escape_guid_barn</action>
 				<action>dialogs_mlr.escape_guid</action>
 			</phrase>
 			<phrase id="3">

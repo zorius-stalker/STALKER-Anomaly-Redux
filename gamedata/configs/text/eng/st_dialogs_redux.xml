@@ -13,4 +13,7 @@
 	<string id="meet_guid_barn_1">
 		<text>Yep, Nomad's the name. I can take you to a few places for a modest fee. Rookies are my customers most of the time, but I can lead any experienced stalker as well - no shame in it. I'll break it down: you pay, I get you wherever you want to go and I return here. I can take you to Yantar, the Great Swamp, the Army Warehouses, the Garbage, the Cordon and Jupiter.</text>
 	</string>
+	<string id="travel_guid_barn_2">
+		<text>To the Cordon. %c[d_orange][1000 RU]</text>
+	</string>
 </string_table>
