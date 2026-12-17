@@ -5,7 +5,7 @@
 [main]
         flags                            = 0
         glow_tool_version                = 0
-        objects_count                    = 82
+        objects_count                    = 83
  
 [modif]
         name                             = "unknown"
@@ -1062,6 +1062,19 @@
         scale                            = 1.000000, 1.000000, 1.000000
         shader_name                      = effects\glow
         texture_name                     = glow\glow_04
+        version                          = 18
+ 
+[object_82]
+        clsid                            = 1
+        co_flags                         = 3
+        flags                            = 0
+        name                             = light_wire_12m_glow
+        position                         = -168.946884, -23.724955, 19.313871
+        radius                           = 0.700000
+        rotation                         = 0.000000, -1.570796, 1.570796
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
         version                          = 18
  
 [object_9]
