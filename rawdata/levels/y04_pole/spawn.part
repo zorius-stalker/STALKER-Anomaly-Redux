@@ -4,7 +4,7 @@
  
 [main]
         flags                            = 0
-        objects_count                    = 1438
+        objects_count                    = 1441
         version                          = 0
  
 [modif]
@@ -27101,6 +27101,138 @@ cfg = scripts\pole\pol_crow_spawner.ltx"
         fl                               = 0
         name                             = level_changer
  
+[object_1438]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_smart_cover_mechanic
+        position                         = -45.405975, -38.897476, -230.173233
+        rotation                         = -0.000001, -3.054908, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1438_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             =
+        position                         = -45.405975, -38.897476, -230.173233
+        rotation                         = -0.000001, -3.054908, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_1438_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = ""
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 0
+        000028                           = "animpoint_stay_wall"
+        000029                           = 0.000000
+        000030                           = 15.000000
+        000031                           = 10.000000
+        000032                           = 0
+        000033                           = 0
+        000034                           = "animpoint_stay_wall"
+        000035                           = 1
+        000036                           = "animpoint_stay_wall"
+        000037                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
+[object_1439]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_smart_cover_medic
+        position                         = -28.440504, -39.795757, -254.073792
+        rotation                         = 0.000000, 0.696555, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1439_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             =
+        position                         = -28.440504, -39.795757, -254.073792
+        rotation                         = 0.000000, 0.696555, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_1439_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = ""
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 0
+        000028                           = "animpoint_stay_ohrana"
+        000029                           = 0.000000
+        000030                           = 15.000000
+        000031                           = 10.000000
+        000032                           = 0
+        000033                           = 0
+        000034                           = "animpoint_stay_ohrana"
+        000035                           = 1
+        000036                           = "animpoint_stay_ohrana"
+        000037                           = 1
+        fl                               = 0
+        name                             = smart_cover
+ 
 [object_143_spawndata]
         000001                           = 1
         000002                           = "radio_connections_pda"
@@ -27144,6 +27276,72 @@ cfg = scripts\pole\pol_crow_spawner.ltx"
         scale                            = 1.000000, 1.000000, 1.000000
         type                             = 2
         version                          = 23
+ 
+[object_1440]
+        attached_count                   = 1
+        clsid                            = 6
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_smart_cover_trader
+        position                         = 1.434516, -21.404327, -104.245178
+        rotation                         = 0.000000, 0.608944, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_1440_attached_0]
+        clsid                            = 4
+        co_flags                         = 0
+        name                             =
+        position                         = 1.434516, -21.404327, -104.245178
+        rotation                         = 0.000000, 0.608944, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        shape_center_0                   = 0.000000, 0.000000, 0.000000
+        shape_radius_0                   = 2.000000
+        shape_type                       = 0
+        shape_type_0                     = 0
+        shapes_count                     = 1
+        version                          = 2
+ 
+[object_1440_spawndata]
+        000001                           = 1
+        000002                           = "smart_cover"
+        000003                           = ""
+        000004                           = 0
+        000005                           = 254
+        000006                           = 0.000000, 0.000000, 0.000000
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -65
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = 0
+        000028                           = "animpoint_stay_table"
+        000029                           = 0.000000
+        000030                           = 15.000000
+        000031                           = 10.000000
+        000032                           = 0
+        000033                           = 0
+        000034                           = "animpoint_stay_table"
+        000035                           = 1
+        000036                           = "animpoint_stay_table"
+        000037                           = 1
+        fl                               = 0
+        name                             = smart_cover
  
 [object_144_spawndata]
         000001                           = 1
