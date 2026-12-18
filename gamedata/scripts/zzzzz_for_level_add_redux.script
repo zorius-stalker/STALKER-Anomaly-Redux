@@ -365,13 +365,8 @@ txr_routes.st_buy_route_esc_pol = function(first_speaker, second_speaker)
 end
 
 
-dialogs_mlr.have_money_to_escape_guid_barn = function(first_speaker, second_speaker)
-	return mlr_utils.have_money(1000)
-end
-
-dialogs_mlr.sell_money_to_escape_guid_barn = function(first_speaker, second_speaker)
-	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 1000)
-end
+-- guide bar
+-- to pol
 
 dialogs_mlr.have_money_to_meadow_guid_bar = function(first_speaker, second_speaker)
 	return mlr_utils.have_money(2500)
@@ -383,6 +378,48 @@ end
 
 dialogs_mlr.meadow_guid = function(actor,npc,p)
 	mlr_utils.change_lvl('meadow_guid')
+end
+
+
+-- guide barn
+-- to esc
+
+dialogs_mlr.have_money_to_escape_guid_barn = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(1000)
+end
+
+dialogs_mlr.sell_money_to_escape_guid_barn = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 1000)
+end
+
+-- to marsh
+
+dialogs_mlr.have_money_to_marsh_guid_barn = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(2000)
+end
+
+dialogs_mlr.sell_money_to_marsh_guid_barn = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 2000)
+end
+
+-- to bar
+
+dialogs_mlr.have_money_to_bar_guid_barn = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(3000)
+end
+
+dialogs_mlr.sell_money_to_bar_guid_barn = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 3000)
+end
+
+-- to mil
+
+dialogs_mlr.have_money_to_military_guid_barn = function(first_speaker, second_speaker)
+	return mlr_utils.have_money(4000)
+end
+
+dialogs_mlr.sell_money_to_military_guid_barn = function(first_speaker, second_speaker)
+	dialogs.relocate_money_from_actor(first_speaker, second_speaker, 4000)
 end
 
 

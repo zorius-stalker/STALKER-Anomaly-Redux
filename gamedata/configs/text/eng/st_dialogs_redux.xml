@@ -16,4 +16,13 @@
 	<string id="travel_guid_barn_2">
 		<text>To the Cordon. %c[d_orange][1000 RU]</text>
 	</string>
+	<string id="travel_guid_barn_3">
+		<text>To the Great Swamps. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_barn_4">
+		<text>To the Army Warehouses. %c[d_orange][3000 RU]</text>
+	</string>
+	<string id="travel_guid_barn_7">
+		<text>To the Bar. %c[d_orange][4000 RU]</text>
+	</string>
 </string_table>

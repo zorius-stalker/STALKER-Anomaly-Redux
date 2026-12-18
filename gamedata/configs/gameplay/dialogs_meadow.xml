@@ -54,15 +54,15 @@
 				<action>dialogs_mlr.escape_guid</action>
 			</phrase>
 			<phrase id="3">
-				<text>travel_guid_bar_3</text>
-				<precondition>dialogs_mlr.have_money_to_garbage_guid_bar</precondition>
-				<action>dialogs_mlr.sell_money_to_garbage_guid_bar</action>
-				<action>dialogs_mlr.garbage_guid</action>
+				<text>travel_guid_barn_3</text>
+				<precondition>dialogs_mlr.have_money_to_marsh_guid_barn</precondition>
+				<action>dialogs_mlr.sell_money_to_marsh_guid_barn</action>
+				<action>dialogs_mlr.marsh_guid</action>
 			</phrase>
 			<phrase id="4">
-				<text>travel_guid_bar_4</text>
-				<precondition>dialogs_mlr.have_money_to_military_guid_bar</precondition>
-				<action>dialogs_mlr.sell_money_to_military_guid_bar</action>
+				<text>travel_guid_barn_4</text>
+				<precondition>dialogs_mlr.have_money_to_military_guid_barn</precondition>
+				<action>dialogs_mlr.sell_money_to_military_guid_barn</action>
 				<action>dialogs_mlr.military_guid</action>
 			</phrase>
 			<phrase id="5">
@@ -78,10 +78,10 @@
 				<action>dialogs_mlr.jupiter_guid</action>
 			</phrase>
 			<phrase id="7">
-				<text>travel_guid_bar_7</text>
-				<precondition>dialogs_mlr.have_money_to_jupiter_guid_bar</precondition>
-				<action>dialogs_mlr.sell_money_to_jupiter_guid_bar</action>
-				<action>dialogs_mlr.marsh_guid</action>
+				<text>travel_guid_barn_7</text>
+				<precondition>dialogs_mlr.have_money_to_bar_guid_barn</precondition>
+				<action>dialogs_mlr.sell_money_to_bar_guid_barn</action>
+				<action>dialogs_mlr.l05_bar_guid</action>
 			</phrase>
 			<phrase id="8">
 				<text>travel_guid_bar_8</text>
