@@ -6,4 +6,9 @@
 <specific_character>guid_barn_stalker_navigator</specific_character>
 </character>
 
+<character id="pol_smart_terrain_3_1_mechanic_stalker">
+<class>pol_smart_terrain_3_1_mechanic_stalker</class>
+<specific_character>pol_smart_terrain_3_1_mechanic_stalker</specific_character>
+</character>
+
 </xml>
