@@ -45,7 +45,7 @@
  
 [main]
         flags                            = -805306368
-        objects_count                    = 3812
+        objects_count                    = 3813
         version                          = 0
  
 [modif]
@@ -26831,7 +26831,7 @@
         co_flags                         = 0
         flags                            = 0
         name                             = statics\stol\stol_8_ph
-        position                         = 0.568478, -21.404327, -102.925705
+        position                         = 0.650963, -21.404327, -103.074944
         reference_name                   = statics\stol\stol_8_ph
         rotation                         = 0.000000, -0.218728, -0.000000
         scale                            = 1.000000, 1.000000, 1.000000
@@ -34447,6 +34447,17 @@
         reference_name                   = statics\street_trash\tina
         rotation                         = 0.000000, -1.134464, 1.570796
         scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_3812]
+        clsid                            = 2
+        co_flags                         = 0
+        flags                            = 0
+        name                             = statics\kitchen\box_paper_03
+        position                         = 1.209846, -20.493938, -103.405602
+        reference_name                   = statics\kitchen\box_paper
+        rotation                         = 0.000000, -2.269260, -0.000000
+        scale                            = 0.762200, 0.762200, 0.762200
         version                          = 18
  
 [object_382]
