@@ -1,0 +1,23 @@
+[pol_smart_terrain_3_1_medic_stalker_task_1]
+icon = ui_inGame2_D_Sisshik
+prior = 50
+repeat_timeout = 43200
+storyline = false
+precondition = {-pol_smart_terrain_3_1_medic_stalker_drugkit_done} true, false
+
+title = pol_smart_terrain_3_1_medic_stalker_task_1_name
+title_functor = general_fetch_task
+descr = pol_smart_terrain_3_1_medic_stalker_task_1_text
+descr_functor = general_fetch_task
+job_descr = pol_smart_terrain_3_1_medic_stalker_task_1_about
+fetch_descr = pol_smart_terrain_3_1_medic_stalker_task_1_fetch_about
+task_complete_descr = pol_smart_terrain_3_1_medic_stalker_task_1_fetch_finish
+
+stage_complete = 1
+status_functor = actor_has_fetch_item
+target_functor = general_fetch_task
+
+fetch_func = %=setup_generic_fetch_task(pol_smart_terrain_3_1_medic_stalker_task_1_fetch:1:itm_drugkit)%
+on_complete = %=reward_stash(true) +pol_smart_terrain_3_1_medic_stalker_drugkit_done =fetch_reward_and_remove(pol_smart_terrain_3_1_medic_stalker_task_1_fetch:1.5) =complete_task_inc_goodwill(50:stalker) =inc_task_stage(pol_smart_terrain_3_1_medic_stalker_task_1) =pstor_reset(pol_smart_terrain_3_1_medic_stalker_task_1_fetch) =drx_sl_unregister_task_giver(pol_smart_terrain_3_1_medic_stalker_task_1) =drx_sl_reset_stored_task(pol_smart_terrain_3_1_medic_stalker_task_1)%
+on_fail = %=pstor_reset(pol_smart_terrain_3_1_medic_stalker_task_1_fetch) =drx_sl_unregister_task_giver(pol_smart_terrain_3_1_medic_stalker_task_1) =drx_sl_reset_stored_task(pol_smart_terrain_3_1_medic_stalker_task_1)%
+condlist_0 = {!task_giver_alive(pol_smart_terrain_3_1_medic_stalker_task_1)} fail
