@@ -2,6 +2,7 @@
 <string_table>
 
 <!-- Ibuprovolon (Loner Medic) -->
+
 	<string id="pol_smart_terrain_3_1_medic_stalker_task_1_name">
 		<text>Find %s for Ibuprovolon</text>
 	</string>
@@ -16,6 +17,57 @@
 	</string>
 	<string id="pol_smart_terrain_3_1_medic_stalker_task_1_fetch_finish">
 		<text>Heh, about time! Meadow's going to thank you for this, mark my words.</text>
+	</string>
+
+
+<!-- Wrench (Loner Mechanic) -->
+
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_1_name">
+		<text>Find %s for Wrench</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_1_text">
+		<text>%s are required by Wrench to install basic equipment upgrades, I should bring them back to him if I find any.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_1_about">
+		<text>I need a favour, man. A lot of stalkers have come by here asking if I can tune their weapons a certain way but I can't. Between the bandits and the renegades, I've lost all my tools. If you could get me some more - even just some basic ones - I could start performing upgrades on equipment and maybe help the Meadow become more than just a place for rookies. So, man, will you help me out?</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_1_fetch_about">
+		<text>Great! I'll pay a real premium for the kit, too - much more than you'd get selling it to Looter or any other trader. Once you have the goods, well, you know where to find me.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_1_fetch_finish">
+		<text>Finally! I've been looking forward to holding a half-decent set of tools in my hands. As for you, here; take this as my way of saying thanks.</text>
+	</string>
+
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_2_name">
+		<text>Find %s for Wrench</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_2_text">
+		<text>%s are required by Wrench to install advanced equipment upgrades, I should bring them back to him if I find any.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_2_about">
+		<text>My business is starting to grow a bit, thanks to the tools you brought me, but I could really use a better set so I can keep up with the demand. You brought me a decent toolkit last time, but I'll need something of real quality now. If you find me an advanced set of tools, I'll pay you well.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_2_fetch_about">
+		<text>You're just full of good news, aren't you? Take care of yourself out there.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_2_fetch_finish">
+		<text>Yes, yes! This is just what I needed! Help yourself to some roubles, stalker. Your help is appreciated.</text>
+	</string>
+
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_3_name">
+		<text>Find %s for Wrench</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_3_text">
+		<text>%s are required by Wrench to install expert equipment upgrades, I should bring them back to him if I find any.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_3_about">
+		<text>My business is booming now; more and more stalkers come to me when they need their weapon fine-tuned... but I know I could do better. You brought me a quality toolkit last time, but I need an even higher quality set. If you're up for it, I need a set of tools worthy of an expert. So, will you go find this for me?</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_3_fetch_about">
+		<text>Thank you, stalker. Remember, these are expert tools for calibration work. Try not to break them on a pseudogiant or something. But in all seriousness - I appreciate you agreeing to do this. Take care.</text>
+	</string>
+	<string id="pol_smart_terrain_3_1_mechanic_stalker_task_3_fetch_finish">
+		<text>You've proven yourself a true friend, stalker. You'll always be welcome in my workshop.</text>
 	</string>
 
 </string_table>
