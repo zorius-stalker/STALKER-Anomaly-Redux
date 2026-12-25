@@ -46,7 +46,7 @@
 		
 	<class>pol_smart_terrain_3_1_mechanic_stalker</class>
 	<community>stalker</community> <terrain_sect>stalker_terrain</terrain_sect>
-	<snd_config>characters_voice\human\stalker_3\</snd_config>
+	<snd_config>characters_voice\human\stalker_2\</snd_config>
 		
 	<rank>5800</rank>
 	<money min="16345" max="18255" infinitive="0"/>
@@ -95,7 +95,7 @@
 		<reputation>1500</reputation>
  
 		<visual>actors\stalker_dolg\stalker_dolg_2a_face_medicine</visual>
-		<snd_config>characters_voice\human\dolg_1\</snd_config>
+		<snd_config>characters_voice\human\stalker_1\</snd_config>
 		<crouch_type>0</crouch_type>
 
 		<supplies>
@@ -126,7 +126,7 @@
 		
 		<class>pol_smart_terrain_3_1_medic_stalker</class>
 		<community>trader</community><terrain_sect>stalker_terrain</terrain_sect>
-		<snd_config>characters_voice\human\stalker_3\</snd_config>
+		<snd_config>characters_voice\human\stalker_4\</snd_config>
 		
 		<rank>1500</rank>
 		<money min="1000000" max="1000000" infinitive="1"/>

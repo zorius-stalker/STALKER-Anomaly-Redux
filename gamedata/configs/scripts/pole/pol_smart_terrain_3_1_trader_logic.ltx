@@ -15,12 +15,24 @@ cover_name = pol_smart_terrain_3_1_smart_cover_trader
 avail_animations = animpoint_stay_table
 use_camp = false
 meet = meet
+on_info = {=is_night} sleeper@sleeper_1
 combat_ignore_cond = {=is_warfare} false, {=actor_true_enemy =check_enemy_name(actor)} false, true
 combat_ignore_keep_when_attacked = {=is_warfare} false, true
 invulnerable = {=is_warfare} false, {!actor_true_enemy} true, false
 gather_items_enabled = false
 help_wounded_enabled = false
 corpse_detection_enabled = false
+
+[sleeper@sleeper_1]
+combat_ignore_cond = {=is_warfare} false, {=actor_true_enemy =check_enemy_name(actor)} false, true
+combat_ignore_keep_when_attacked = {=is_warfare} false, true
+gather_items_enabled = false
+help_wounded_enabled = false
+corpse_detection_enabled = false
+invulnerable = {=is_warfare} false, {!actor_true_enemy} true, false
+path_main = trader_sleeper
+meet = no_meet
+on_info = {!is_night} animpoint@base1
 
 [meet]
 close_anim 		= nil
