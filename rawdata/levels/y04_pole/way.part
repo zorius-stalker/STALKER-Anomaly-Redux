@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 153
+        objects_count                    = 154
         version                          = 0
  
 [modif]
@@ -1026,6 +1026,21 @@
         wp_0_name                        = wp|a=smoking_stand
         wp_0_pos                         = -127.462807, -32.880859, -154.732849
         wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_153]
+        clsid                            = 7
+        co_flags                         = 0
+        name                             = pol_smart_terrain_3_1_trader_sleeper
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 0
+        wp_0_name                        = wp
+        wp_0_pos                         = 2.125940, -20.732075, -108.508797
+        wp_0_selected                    = on
         wp_count                         = 1
  
 [object_16]

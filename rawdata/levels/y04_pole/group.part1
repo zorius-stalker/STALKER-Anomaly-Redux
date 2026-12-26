@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 30
+        objects_count                    = 37
         version                          = 0
  
 [modif]
@@ -3849,6 +3849,1019 @@ period = 500      // время прикладывания силы."
         scale                            = 1.000000, 1.000000, 1.000000
         version                          = 18
  
+[object_30]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 1
+        name                             = light_preset\ow\light_illicha_2_03
+        position                         = 1.000000, -18.204327, -104.588165
+        ref_name                         = light_preset\ow\light_illicha_2
+        rotation                         = 0.000000, 0.000001, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_30_ingroup_0]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_light_illicha_2_00_03
+        position                         = 1.000000, -18.204327, -104.588165
+        rotation                         = 0.000000, 0.000002, -3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_30_ingroup_0_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_illicha_2_00_03"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 1.000000, -18.204327, -104.588165
+        000007                           = 0.000000, 0.000002, -3.141593
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+
+[logic]
+active = ph_oscillate
+
+[ph_oscillate]
+joint = provod    // имя кости к которой будет применена сила
+force = 1.5       // собственно сила (в ньютонах)
+period = 500      // время прикладывания силы."
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_illicha_2"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -1
+        000033                           = 0.600000
+        000034                           = "light\light_omni_white_idle"
+        000035                           = 6.000000
+        000036                           = 31
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 3.500000
+        000042                           = 0.500000
+        000043                           = ""
+        000044                           = "lights\lights_spot_wire_02"
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_31]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 1
+        name                             = light_preset\ow\light_illicha_2_04
+        position                         = 1.000000, -18.204327, -106.813972
+        ref_name                         = light_preset\ow\light_illicha_2
+        rotation                         = 0.000000, -0.000000, 3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_31_ingroup_0]
+        clsid                            = 6
+        co_flags                         = 2
+        name                             = y04_pole_item_light_illicha_2_00_04
+        position                         = 1.000000, -18.204327, -106.813972
+        rotation                         = 0.000000, 0.000001, 3.141593
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_31_ingroup_0_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_illicha_2_00_04"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 1.000000, -18.204327, -106.813972
+        000007                           = 0.000000, 0.000001, 3.141593
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+
+[logic]
+active = ph_oscillate
+
+[ph_oscillate]
+joint = provod    // имя кости к которой будет применена сила
+force = 1.5       // собственно сила (в ньютонах)
+period = 500      // время прикладывания силы."
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_illicha_2"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -1
+        000033                           = 0.600000
+        000034                           = "light\light_omni_white_idle"
+        000035                           = 6.000000
+        000036                           = 31
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 3.500000
+        000042                           = 0.500000
+        000043                           = ""
+        000044                           = "lights\lights_spot_wire_02"
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_32]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 5
+        name                             = light_preset\ow\light_gas_4m_05
+        position                         = 3.169236, -20.504328, -107.697823
+        ref_name                         = light_preset\ow\light_gas_4m
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_32_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_gas_1_0001_05
+        position                         = 3.169236, -20.504328, -107.697823
+        reference_name                   = statics\light\light_gas_1
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_32_ingroup_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.600000
+        attenuation2                     = 0.200000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.725490, 0.129412, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.045265, -0.021055, -0.073287
+        fuzzy_point_1                    = -0.024213, -0.066057, -0.020005
+        fuzzy_point_2                    = -0.026992, 0.010368, 0.092280
+        fuzzy_point_3                    = 0.020785, 0.064414, -0.013548
+        fuzzy_point_4                    = -0.077401, 0.043721, 0.005081
+        fuzzy_point_5                    = -0.028207, -0.017162, 0.001360
+        fuzzy_point_count                = 6
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 0
+        light_flags                      = -303174151
+        name                             = light_gas_4m_color_05
+        position                         = 3.169236, -20.210327, -107.697823
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_32_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.776471, 0.349020, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174166
+        name                             = light_gas_4m_dinamic_05
+        position                         = 3.169236, -20.004328, -107.697823
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_32_ingroup_3]
+        clsid                            = 6
+        co_flags                         = 3
+        name                             = y04_pole_item_light_gas_4m_04
+        position                         = 3.212372, -20.038710, -107.669289
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_32_ingroup_3_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_gas_4m_04"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 3.212372, -20.038710, -107.669289
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = ""
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -13439
+        000033                           = 0.600000
+        000034                           = "koster"
+        000035                           = 3.000000
+        000036                           = 10
+        000037                           = "$editor"
+        000038                           = ""
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 1.000000
+        000042                           = 0.100000
+        000043                           = ""
+        000044                           = ""
+        000045                           = ""
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = ""
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_32_ingroup_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = light_gas_4m_particles_05
+        position                         = 3.170332, -20.357368, -107.697006
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_33]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 5
+        name                             = light_preset\ow\light_gas_4m_06
+        position                         = 1.640959, -20.804327, -97.754280
+        ref_name                         = light_preset\ow\light_gas_4m
+        rotation                         = -0.000000, -0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_33_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_gas_1_0001_06
+        position                         = 1.640959, -20.804327, -97.754280
+        reference_name                   = statics\light\light_gas_1
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_33_ingroup_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.600000
+        attenuation2                     = 0.200000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.725490, 0.129412, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.045265, -0.021055, -0.073287
+        fuzzy_point_1                    = -0.024213, -0.066057, -0.020005
+        fuzzy_point_2                    = -0.026992, 0.010368, 0.092280
+        fuzzy_point_3                    = 0.020785, 0.064414, -0.013548
+        fuzzy_point_4                    = -0.077401, 0.043721, 0.005081
+        fuzzy_point_5                    = -0.028207, -0.017162, 0.001360
+        fuzzy_point_count                = 6
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 0
+        light_flags                      = -303174151
+        name                             = light_gas_4m_color_06
+        position                         = 1.640959, -20.510326, -97.754280
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_33_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.776471, 0.349020, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174166
+        name                             = light_gas_4m_dinamic_06
+        position                         = 1.640959, -20.304327, -97.754280
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_33_ingroup_3]
+        clsid                            = 6
+        co_flags                         = 3
+        name                             = y04_pole_item_light_gas_4m_05
+        position                         = 1.684095, -20.338709, -97.725746
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_33_ingroup_3_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_gas_4m_05"
+        000004                           = 0
+        000005                           = 254
+        000006                           = 1.684095, -20.338709, -97.725746
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = ""
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -13439
+        000033                           = 0.600000
+        000034                           = "koster"
+        000035                           = 3.000000
+        000036                           = 10
+        000037                           = "$editor"
+        000038                           = ""
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 1.000000
+        000042                           = 0.100000
+        000043                           = ""
+        000044                           = ""
+        000045                           = ""
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = ""
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_33_ingroup_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = light_gas_4m_particles_06
+        position                         = 1.642055, -20.657368, -97.753464
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
+[object_34]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 6
+        name                             = light_preset\ow\light_white_4m_00
+        position                         = -5.103724, -18.605659, -99.538841
+        ref_name                         = light_preset\ow\light_white_4m
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_34_ingroup_0]
+        clsid                            = 1
+        co_flags                         = 3
+        flags                            = 0
+        name                             = light_white_4m_glow_00
+        position                         = -5.014091, -18.676189, -99.538864
+        radius                           = 0.700000
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_34_ingroup_1]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\light\light_white_0002_00
+        position                         = -5.103724, -18.605659, -99.538841
+        reference_name                   = statics\light\light_white
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_34_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 0.400000
+        attenuation1                     = 0.700000
+        attenuation2                     = 0.500000
+        brightness                       = 1.200000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.996078, 0.878431, 0.678431, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.013653, -0.027113, -0.001120
+        fuzzy_point_1                    = -0.007157, 0.024518, 0.023872
+        fuzzy_point_2                    = 0.000405, -0.000033, -0.032317
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.050000
+        light_control                    = 0
+        light_flags                      = 17
+        name                             = light_white_4m_00
+        position                         = -5.016743, -18.686306, -99.538940
+        range                            = 4.000000
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_34_ingroup_3]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.020000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.001133, 0.001054, -0.100870
+        fuzzy_point_1                    = -0.035365, 0.033089, 0.129983
+        fuzzy_point_2                    = -0.013710, 0.070459, -0.061329
+        fuzzy_point_3                    = -0.114945, 0.098715, 0.049742
+        fuzzy_point_4                    = -0.010362, -0.059296, -0.185061
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.200000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_white_4m_ambient_00
+        position                         = -3.653783, -18.614096, -99.538795
+        range                            = 4.000000
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_34_ingroup_4]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.200000
+        attenuation2                     = 0.100000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 3
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 2
+        name                             = light_white_4m_dinamic_00
+        position                         = -4.884802, -18.687044, -99.538956
+        range                            = 4.000000
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_34_ingroup_5]
+        clsid                            = 6
+        co_flags                         = 67
+        name                             = y04_pole_item_level_prefix_lights_white_4m_glass_00
+        position                         = -5.103724, -18.605659, -99.538841
+        rotation                         = -0.000001, -0.000240, 1.576614
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_34_ingroup_5_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_level_prefix_lights_white_4m_glass_00"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -5.103724, -18.605659, -99.538841
+        000007                           = -0.000001, -0.000240, 1.576614
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_white_glass"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -7243
+        000033                           = 0.500000
+        000034                           = "light\light_omni_white_idle"
+        000035                           = 3.000000
+        000036                           = 14
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 2.500000
+        000042                           = 0.600000
+        000043                           = ""
+        000044                           = ""
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_35]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 6
+        name                             = light_preset\ow\light_white_4m_01
+        position                         = -42.971058, -36.213852, -229.853607
+        ref_name                         = light_preset\ow\light_white_4m
+        rotation                         = 3.141593, -0.000000, -1.570797
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_35_ingroup_0]
+        clsid                            = 1
+        co_flags                         = 3
+        flags                            = 0
+        name                             = light_white_4m_glow_01
+        position                         = -43.061108, -36.283863, -229.853607
+        radius                           = 0.700000
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 0.700000, 0.700000, 0.700000
+        shader_name                      = effects\glow
+        texture_name                     = glow\glow_white
+        version                          = 18
+ 
+[object_35_ingroup_1]
+        clsid                            = 2
+        co_flags                         = 3
+        flags                            = 0
+        name                             = statics\light\light_white_0002_01
+        position                         = -42.971058, -36.213852, -229.853607
+        reference_name                   = statics\light\light_white
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_35_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 0.400000
+        attenuation1                     = 0.700000
+        attenuation2                     = 0.500000
+        brightness                       = 1.200000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 0.996078, 0.878431, 0.678431, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = 0.013653, -0.027113, -0.001120
+        fuzzy_point_1                    = -0.007157, 0.024518, 0.023872
+        fuzzy_point_2                    = 0.000405, -0.000033, -0.032317
+        fuzzy_point_count                = 3
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.050000
+        light_control                    = 0
+        light_flags                      = 17
+        name                             = light_white_4m_01
+        position                         = -43.058506, -36.293995, -229.853531
+        range                            = 4.000000
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_35_ingroup_3]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 0.100000
+        attenuation2                     = 0.020000
+        brightness                       = 0.300000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 1.000000, 1.000000, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.001133, 0.001054, -0.100870
+        fuzzy_point_1                    = -0.035365, 0.033089, 0.129983
+        fuzzy_point_2                    = -0.013710, 0.070459, -0.061329
+        fuzzy_point_3                    = -0.114945, 0.098715, 0.049742
+        fuzzy_point_4                    = -0.010362, -0.059296, -0.185061
+        fuzzy_point_count                = 5
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.200000
+        light_control                    = 1
+        light_flags                      = 17
+        name                             = light_white_4m_ambient_01
+        position                         = -44.421024, -36.213852, -229.854004
+        range                            = 4.000000
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_35_ingroup_4]
+        anim_ref_name                    =
+        attenuation0                     = 0.600000
+        attenuation1                     = 0.200000
+        attenuation2                     = 0.100000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 3
+        color                            = 1.000000, 0.843137, 0.627451, 0.000000
+        cone                             = 0.392699
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = 2
+        name                             = light_white_4m_dinamic_01
+        position                         = -43.190449, -36.293964, -229.853546
+        range                            = 4.000000
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_35_ingroup_5]
+        clsid                            = 6
+        co_flags                         = 67
+        name                             = y04_pole_item_level_prefix_lights_white_4m_glass_01
+        position                         = -42.971058, -36.213852, -229.853607
+        rotation                         = 3.141593, 0.000000, -1.570796
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_35_ingroup_5_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_level_prefix_lights_white_4m_glass_01"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -42.971058, -36.213852, -229.853607
+        000007                           = 3.141593, 0.000000, -1.570796
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = "[collide]
+ignore_static
+"
+        000025                           = -1
+        000026                           = -1
+        000027                           = "dynamics\light\light_white_glass"
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -7243
+        000033                           = 0.500000
+        000034                           = "light\light_omni_white_idle"
+        000035                           = 3.000000
+        000036                           = 14
+        000037                           = "$editor"
+        000038                           = "link"
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 2.500000
+        000042                           = 0.600000
+        000043                           = ""
+        000044                           = ""
+        000045                           = "bone_lamp"
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = "bone_omni"
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_36]
+        clsid                            = 0
+        co_flags                         = 3
+        ingroup_count                    = 5
+        name                             = light_preset\ow\light_gas_4m_07
+        position                         = -125.706612, -31.371838, -146.623566
+        ref_name                         = light_preset\ow\light_gas_4m
+        rotation                         = 0.000000, 0.000000, -0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_36_ingroup_0]
+        clsid                            = 2
+        co_flags                         = 2
+        flags                            = 0
+        name                             = statics\light\light_gas_1_0001_07
+        position                         = -125.706612, -31.371838, -146.623566
+        reference_name                   = statics\light\light_gas_1
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 18
+ 
+[object_36_ingroup_1]
+        anim_ref_name                    =
+        attenuation0                     = 0.350000
+        attenuation1                     = 0.600000
+        attenuation2                     = 0.200000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.725490, 0.129412, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        fuzzy_box_dim                    = 0.100000, 0.100000, 0.100000
+        fuzzy_point_0                    = -0.045265, -0.021055, -0.073287
+        fuzzy_point_1                    = -0.024213, -0.066057, -0.020005
+        fuzzy_point_2                    = -0.026992, 0.010368, 0.092280
+        fuzzy_point_3                    = 0.020785, 0.064414, -0.013548
+        fuzzy_point_4                    = -0.077401, 0.043721, 0.005081
+        fuzzy_point_5                    = -0.028207, -0.017162, 0.001360
+        fuzzy_point_count                = 6
+        fuzzy_shape_type                 = 0
+        fuzzy_sphere_radius              = 0.100000
+        light_control                    = 0
+        light_flags                      = -303174151
+        name                             = light_gas_4m_color_07
+        position                         = -125.706612, -31.077837, -146.623566
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_36_ingroup_2]
+        anim_ref_name                    =
+        attenuation0                     = 1.000000
+        attenuation1                     = 1.000000
+        attenuation2                     = 0.300000
+        brightness                       = 1.000000
+        clsid                            = 3
+        co_flags                         = 2
+        color                            = 1.000000, 0.776471, 0.349020, 0.000000
+        cone                             = 0.000000
+        fallof_texture                   =
+        light_control                    = 0
+        light_flags                      = -303174166
+        name                             = light_gas_4m_dinamic_07
+        position                         = -125.706612, -30.871838, -146.623566
+        range                            = 4.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 1
+        use_in_d3d                       = on
+        version                          = 17
+        virtual_size                     = 0.000000
+ 
+[object_36_ingroup_3]
+        clsid                            = 6
+        co_flags                         = 3
+        name                             = y04_pole_item_light_gas_4m_06
+        position                         = -125.663475, -30.906219, -146.595032
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 2
+        version                          = 23
+ 
+[object_36_ingroup_3_spawndata]
+        000001                           = 1
+        000002                           = "lights_hanging_lamp"
+        000003                           = "y04_pole_item_light_gas_4m_06"
+        000004                           = 0
+        000005                           = 254
+        000006                           = -125.663475, -30.906219, -146.595032
+        000007                           = 0.000000, 0.000000, 0.000000
+        000008                           = 0
+        000009                           = 65535
+        000010                           = 65535
+        000011                           = 65535
+        000012                           = 33
+        000013                           = 128
+        000014                           = 65535
+        000015                           = 12
+        000016                           = 0
+        000017                           = 65535
+        000018                           = 0
+        000019                           = 65535
+        000020                           = 0.000000
+        000021                           = 1
+        000022                           = -1
+        000023                           = -198
+        000024                           = ""
+        000025                           = -1
+        000026                           = -1
+        000027                           = ""
+        000028                           = 0
+        000029                           = "$editor"
+        000030                           = 0
+        000031                           = 65535
+        000032                           = -13439
+        000033                           = 0.600000
+        000034                           = "koster"
+        000035                           = 3.000000
+        000036                           = 10
+        000037                           = "$editor"
+        000038                           = ""
+        000039                           = 100.000000
+        000040                           = 0.100000
+        000041                           = 1.000000
+        000042                           = 0.100000
+        000043                           = ""
+        000044                           = ""
+        000045                           = ""
+        000046                           = 2.094395
+        000047                           = ""
+        000048                           = 0.700000
+        000049                           = ""
+        000050                           = 1.000000
+        000051                           = 1.000000
+        000052                           = 1.000000
+        fl                               = 0
+        name                             = lights_hanging_lamp
+ 
+[object_36_ingroup_4]
+        clsid                            = 11
+        co_flags                         = 2
+        game_type                        = 65535
+        name                             = light_gas_4m_particles_07
+        position                         = -125.705513, -31.224878, -146.622742
+        ref_name                         = explosions\gas_light
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        version                          = 19
+ 
 [object_3_ingroup_0]
         clsid                            = 6
         co_flags                         = 66
@@ -4046,7 +5059,7 @@ period = 500      // время прикладывания силы."
  
 [object_4_ingroup_5]
         clsid                            = 6
-        co_flags                         = 3
+        co_flags                         = 67
         name                             = y04_pole_item_level_prefix_lights_white_4m_glass
         position                         = -47.368427, -35.685963, -230.699799
         rotation                         = 0.000000, 1.570796, 1.570797
@@ -4089,7 +5102,7 @@ ignore_static
         000030                           = 0
         000031                           = 65535
         000032                           = -7243
-        000033                           = 0.800000
+        000033                           = 0.700000
         000034                           = "light\light_omni_white_idle"
         000035                           = 4.000000
         000036                           = 14

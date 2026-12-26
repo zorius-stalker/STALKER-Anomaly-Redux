@@ -15,8 +15,8 @@
         weld_distance                    = 0.005000
  
 [camera]
-        hpb                              = -3.347344, -0.151415, 0.000000
-        pos                              = 0.957077, -19.774014, -98.976303
+        hpb                              = 0.199648, -0.709189, 0.000000
+        pos                              = -137.471970, 18.218781, 147.608902
  
 [guid]
         guid_g0                          = 6148914691236517205
@@ -36,6 +36,9 @@
 [level_tag]
         create_time                      = 0
         owner                            = "unknown"
+ 
+[snap_objects]
+        levels\meadow\meadow_terrain     =
  
 [version]
         value                            = 5
