@@ -3,7 +3,7 @@
         guid_g1                          = 6148914691236517205
  
 [main]
-        objects_count                    = 529
+        objects_count                    = 535
         version                          = 0
  
 [modif]
@@ -10044,6 +10044,21 @@
         wp_0_selected                    = off
         wp_count                         = 1
  
+[object_529]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_2_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -255.221848, -22.447418, 278.413361
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
 [object_53]
         clsid                            = 7
         co_flags                         = 2
@@ -10056,6 +10071,81 @@
         wp_0_flags                       = 0
         wp_0_name                        = name00
         wp_0_pos                         = -228.650497, -21.774639, 197.736694
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_530]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_2_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -252.057693, -22.249077, 282.969452
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_531]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_3_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -236.059906, -20.418638, 290.236511
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_532]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_3_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -243.369904, -21.699976, 285.818420
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_533]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_4_look
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -251.234329, -21.370489, 304.695496
+        wp_0_selected                    = off
+        wp_count                         = 1
+ 
+[object_534]
+        clsid                            = 7
+        co_flags                         = 2
+        name                             = mil_smart_terrain_4_3_guard_4_walk
+        position                         = 0.000000, 0.000000, 0.000000
+        rotation                         = 0.000000, 0.000000, 0.000000
+        scale                            = 1.000000, 1.000000, 1.000000
+        type                             = 0
+        version                          = 19
+        wp_0_flags                       = 1
+        wp_0_name                        = name00
+        wp_0_pos                         = -253.048584, -22.505995, 297.125458
         wp_0_selected                    = off
         wp_count                         = 1
  
