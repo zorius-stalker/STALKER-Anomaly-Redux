@@ -8,7 +8,7 @@ labx5 - testmap
 
 newlevels - 
 
-  fomod - fomod installer source
+      fomod - fomod installer source
   
   gamedata - changed configs/scripts for S.T.A.L.K.E.R. Anomaly Redux
   
