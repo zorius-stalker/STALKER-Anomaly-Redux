@@ -8,18 +8,18 @@ labx5 - testmap
 
 newlevels - 
 
-      fomod - fomod installer source
+- fomod - fomod installer source
   
-      gamedata - changed configs/scripts for S.T.A.L.K.E.R. Anomaly Redux
+- gamedata - changed configs/scripts for S.T.A.L.K.E.R. Anomaly Redux
   
-      rawdata - New Levels related levels' rawdata
+- rawdata - New Levels related levels' rawdata
   
-      vanilla - original New levels configs/scripts
+- vanilla - original New levels configs/scripts
   
 rawdata - 
 
-  levels - S.T.A.L.K.E.R. Anomaly Redux levels' rawdata
+- levels - S.T.A.L.K.E.R. Anomaly Redux levels' rawdata
   
-  objects - All Meadow related rawdata objects
+- objects - All Meadow related rawdata objects
   
-  vanilla - original S.T.A.L.K.E.R. Anomaly configs/scripts
+- vanilla - original S.T.A.L.K.E.R. Anomaly configs/scripts
