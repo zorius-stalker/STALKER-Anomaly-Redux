@@ -1,6 +1,6 @@
 fomod - fomod installer source
 
-gamedata - S.T.A.L.K.E.R. Anomaly Redux configs/scripts
+gamedata - S.T.A.L.K.E.R. Anomaly Redux configs/scripts/terrain textures
 
 gvidfixes - solutions for fixed gvid/lvid replacement
 
