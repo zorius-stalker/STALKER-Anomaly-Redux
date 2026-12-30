@@ -10,11 +10,11 @@ newlevels -
 
       fomod - fomod installer source
   
-  gamedata - changed configs/scripts for S.T.A.L.K.E.R. Anomaly Redux
+      gamedata - changed configs/scripts for S.T.A.L.K.E.R. Anomaly Redux
   
-  rawdata - New Levels related levels' rawdata
+      rawdata - New Levels related levels' rawdata
   
-  vanilla - original New levels configs/scripts
+      vanilla - original New levels configs/scripts
   
 rawdata - 
 
